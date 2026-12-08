@@ -1,0 +1,21 @@
+{
+  "expedition": "017",
+  "date": "2026-12-08",
+  "scope": "Python teaching model + Node JSON interoperability probes; NOT Gleam/Erlang runtime testing",
+  "python": "3.13.5",
+  "node": "v22.16.0",
+  "tests_run": 24,
+  "passed": 24,
+  "failures": 0,
+  "skips": 0,
+  "source_sha256": {
+    "LICENSE": "c9265c3fc4346c43d05b2161700bc7f1b1639ab5e6c7efde0e9c95ed886e6cda",
+    "README.md": "a77daaf6ebd0138cf96996ab4f5e5f59c25a2eccc34786a26ca9014d654efa49",
+    "SOURCES.md": "58c9950b7ebc65d401e1cf1b5a39b469beae980730805d9b3307919401d1ceb9",
+    "STORY.md": "354aed4c6f94ef667550710da494e78c165a7e601c1175c29e975890dc3c5822",
+    "fixtures.json": "ecc881cff9364d3735c34dc863d5a9816b914c55d6ddf515b732e1c674d9dfdb",
+    "lab017.py": "228e7c7d2a45dd0787bb4b46dd5cad3b2ee8c00ae1bd34416fadf496752d6ef3",
+    "node_probe.js": "f9f7c52d19388bbde05e0192c26edcad67148ae76b244eba46643a484bebea8d"
+  },
+  "note": "Lattice issue #218 closed and already handled upstream. This lab makes no upstream fix or #55 acceptance claim."
+}
