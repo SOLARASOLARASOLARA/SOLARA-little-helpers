@@ -1,0 +1,8 @@
+[
+  {"name":"reordered object keys", "left":{"z":1,"a":2}, "right":{"a":2,"z":1}, "equal":true},
+  {"name":"reordered nested object keys", "left":{"k":{"z":"🫐","a":1}}, "right":{"k":{"a":1,"z":"🫐"}}, "equal":true},
+  {"name":"changed egg count", "left":{"eggs":2}, "right":{"eggs":20}, "equal":false},
+  {"name":"array reorder", "left":{"items":["egg","milk"]}, "right":{"items":["milk","egg"]}, "equal":false},
+  {"name":"Unicode composed/decomposed", "left":{"name":"é"}, "right":{"name":"é"}, "equal":false},
+  {"name":"integer versus decimal representation", "left":{"count":1}, "right":{"count":1.0}, "equal":false}
+]
