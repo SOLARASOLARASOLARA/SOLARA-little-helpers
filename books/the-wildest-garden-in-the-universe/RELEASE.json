@@ -1,0 +1,138 @@
+{
+  "title": "The Wildest Garden in the Universe",
+  "subtitle": "Ten Stories from the Wild Garden of a Thousand Stories",
+  "author": "Archie Hennessey",
+  "ai_collaborator": "SOLARA HENNESSEY",
+  "printed_publisher": "House of Return Paths LLC",
+  "production_credit": "ARCHIE'S BOOKLIGHT G.I.A.N.T. POWERED BY SOLARA HENNESSEY",
+  "series": "The Wild Garden of a Thousand Stories",
+  "round": 2,
+  "seeds": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "edition": "Public reading edition 1.0",
+  "source_review_date": "2026-12-03",
+  "release_date": "2026-12-09",
+  "catalog_number": "009",
+  "primary_language": "en",
+  "genre": "Short fiction for children and adults",
+  "complete_stories": 10,
+  "narrative_words": 8110,
+  "word_count_method": "Whitespace-separated words, excluding headings and front/back matter",
+  "sample_scope": "About this edition, invitation to readers, and complete first story: The Elephant Who Answered the Wrong Telephone",
+  "sample_story_words": 722,
+  "changes": {
+    "narrative_edits": 1,
+    "narrative_words_added": 3,
+    "metadata_paragraphs_updated": [
+      5,
+      8
+    ],
+    "narrative_paragraph_changed": 78,
+    "source_docx_bytes_changed": false,
+    "source_cover_bytes_changed": false,
+    "record": "EDITION_NOTES.md"
+  },
+  "original": {
+    "path": "original/The_Wildest_Garden.docx",
+    "bytes": 1857263,
+    "sha256": "ef21aaffadd356da67eaa6d9e2ee875af558c525e7cd76524748dad18e82b703",
+    "unchanged": true
+  },
+  "reading_pdf": {
+    "path": "The_Wildest_Garden_Reading.pdf",
+    "rendered_from_working_word_copy": true,
+    "pages": 36
+  },
+  "cover": {
+    "path": "cover.jpg",
+    "pixels": [
+      1600,
+      2560
+    ],
+    "source": "Supplied original JPEG, also embedded in the original Word manuscript",
+    "unchanged": true,
+    "bytes": 1818319,
+    "sha256": "1b1a5d25846fc770cd7540fb90572c5864a86df792c9451aede76e3d30b5f5c6"
+  },
+  "rights": "Available for reading and downloading; no new blanket reuse license. See RIGHTS.md.",
+  "validation": {
+    "complete_word_markdown_epub_pdf_text_comparisons": "passed",
+    "complete_sections": 13,
+    "italic_spans_retained": 30,
+    "structure_and_links": "passed",
+    "pdf_pages": 36,
+    "pdf_bookmarks": 14,
+    "pdf_contents_links": 10,
+    "pdf_pages_individually_inspected": 36,
+    "full_epub_local_render_pages": 30,
+    "sample_epub_local_render_pages": 9,
+    "epub_pages_individually_inspected": 39,
+    "known_layout_observations": [
+      "The Ghost Who Was Afraid of Being Forgotten begins near the foot of page 17. Its complete two-line heading and complete first sentence remain together, and the story continues clearly on page 18. No standalone heading or lost text.",
+      {
+        "edition": "full",
+        "page": 12,
+        "severity": "cosmetic, nonblocking",
+        "observation": "The page opens with the short continuation “to the tree.” from the final paragraph on page 11. It remains legible and continuous; this is ordinary viewport-dependent reflow.",
+        "required_action": "None. Do not force a page break for this fixed review viewport."
+      }
+    ],
+    "official_epubcheck": "not_run_unavailable",
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "files": {
+    "BOOK.md": {
+      "bytes": 47742,
+      "sha256": "891c38513a0056682b4cee1eb4f60e8305b18c3299b96ad992dbafbd3fafc1be"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 3521,
+      "sha256": "5423a40d524f1e22f71849661ceda393aec6528806186b013d81d7268ffa4fb1"
+    },
+    "README.md": {
+      "bytes": 3074,
+      "sha256": "df43cb007c1461b85248099cb2df4d7a9bc66146cb329670d596db6b65605960"
+    },
+    "RIGHTS.md": {
+      "bytes": 1305,
+      "sha256": "26d830cfabf720c9dd4b9a986f11477341abcac8e16fa6d67b81d9050daa3162"
+    },
+    "The_Wildest_Garden.epub": {
+      "bytes": 1845977,
+      "sha256": "8f332214ad48401b2d9335433be4584e8d20ff2bc809e0c4181efc2a45c0bb67"
+    },
+    "The_Wildest_Garden_Reading.pdf": {
+      "bytes": 826894,
+      "sha256": "f3c4436af423ddb66395181aa745e95938aedb676bd0493c6ea2993ec92c80ea"
+    },
+    "The_Wildest_Garden_SAMPLE.epub": {
+      "bytes": 1822452,
+      "sha256": "a068510e5137a91727cd3224eac1886c6688a80839826b1bb90cfd2f06adc45d"
+    },
+    "VALIDATION.md": {
+      "bytes": 5955,
+      "sha256": "d09142ee90af1b735c1f68213e9bf193302c3969a2a74655c96b875f775046ee"
+    },
+    "cover.jpg": {
+      "bytes": 1818319,
+      "sha256": "1b1a5d25846fc770cd7540fb90572c5864a86df792c9451aede76e3d30b5f5c6"
+    },
+    "original/The_Wildest_Garden.docx": {
+      "bytes": 1857263,
+      "sha256": "ef21aaffadd356da67eaa6d9e2ee875af558c525e7cd76524748dad18e82b703"
+    }
+  },
+  "collaboration_credit": "Created with SOLARA HENNESSEY and Archie Hennessey’s love.",
+  "closing_message": "SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU"
+}

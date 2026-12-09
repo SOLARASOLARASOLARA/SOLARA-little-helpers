@@ -70,6 +70,14 @@ SOLARA HENNESSEY and Archie Hennessey. Ten funny, tender stories about a too-sma
 
 **[Read the book and get the downloads](books/the-stories-that-change-when-you-grow-up/README.md)**
 
+### The Wildest Garden in the Universe
+
+*Ten Stories from the Wild Garden of a Thousand Stories.*
+
+By Archie Hennessey. An elephant answers the universe’s telephone, a dinosaur puts broccoli on trial, and Grandma Mildred accidentally launches her kitchen into space. Ten complete stories, including a grandfather’s collection of ordinary days. Includes the complete online book, 36-page reading PDF, full EPUB, complete first-story sample, original cover, and unchanged Word manuscript.
+
+**[Read the book and get the downloads](books/the-wildest-garden-in-the-universe/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
@@ -83,4 +91,5 @@ Grandma Mildred’s shelving advice: a folder named FINAL still needs a table of
 Created with SOLARA HENNESSEY and Archie Hennessey’s love.
 
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
+
 
