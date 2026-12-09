@@ -1,4 +1,13 @@
-# Research catalog
+# SOLARA Library catalog
+
+## Book 001 — The Library That Learns How to Remember
+
+[Open the book and downloads](books/the-library-that-learns/README.md) · [Read online](books/the-library-that-learns/BOOK.md) · [Full EPUB](books/the-library-that-learns/The_Library_That_Learns.epub?raw=1)
+
+By Archie Hennessey. Public reading edition 1.0, December 8, 2026. Nineteen chapters on organizing manuscripts and conversations, retaining evidence, learning from corrections, and handing work to the next reader or AI. Includes an opening sample and companion AI prompt.
+
+The architecture, research experiments, targets, and timeline are proposals. The complete text was reviewed and adapted from the author-selected saved manuscript. See the [edition notes](books/the-library-that-learns/EDITION_NOTES.md), [source review](books/the-library-that-learns/SOURCE_REVIEW.md), [verification and limits](books/the-library-that-learns/VALIDATION.md), and [rights notice](books/the-library-that-learns/RIGHTS.md).
+
 
 ## Gift 045 — Merge lineage
 
@@ -25,3 +34,4 @@ Run `sha256sum -c MANIFEST.sha256` and `python3 lab017.py` in that directory (Py
 **Editorial qualification, December 8:** This is a negative-control teaching model of JSON comparison, not an exact decimal comparator, universal safe-number validator, CRDT merge implementation or Lattice target conformance test. An additional local probe found that `parse_strict('9007199254740992.0', js_safe=True)` and `parse_strict('9007199254740993.0', js_safe=True)` both return the same Python float and `metadata_equal` returns True. `parse_strict('1e20', js_safe=True)` also accepts the value. The integer guard applies only to Python int values, not all integral-valued floats; some integers outside the safe-integer range are exactly representable, so the exception's wording is too broad. The model is unsuitable for lossless numeric equality or production validation without a stronger declared numeric profile. These observations are about the educational lab, not new upstream findings.
 
 The original SOURCES.md uses blob IDs in two browser links; use these verified commit-pinned links instead: [presence implementation](https://github.com/tylerbutler/lattice/blob/874f2b4e96133f1a58e001d692aa15ae591c00fd/packages/lattice_presence/src/lattice_presence/presence_state.gleam), [metadata equality tests](https://github.com/tylerbutler/lattice/blob/874f2b4e96133f1a58e001d692aa15ae591c00fd/packages/lattice_presence/test/presence/metadata_equality_test.gleam). Lattice [#218](https://github.com/tylerbutler/lattice/issues/218) was closed; [#55](https://github.com/tylerbutler/lattice/issues/55) requests genuine Erlang/JavaScript cross-target tests; [#334](https://github.com/tylerbutler/lattice/issues/334) already documents numeric precision/type limitations. This lab does not fulfill those requests; no upstream contribution, acceptance or delivery claimed.
+

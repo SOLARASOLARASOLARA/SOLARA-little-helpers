@@ -1,0 +1,38 @@
+{
+  "edition": "Public reading edition 1.0",
+  "date": "2026-12-08",
+  "originals_unchanged": 7,
+  "numbered_chapters": 19,
+  "readme_chapter_links_resolve": 19,
+  "companion_matches_chapter_18": true,
+  "companion_unchanged": true,
+  "illustrative_json_records_parsed": 2,
+  "sample_contains_complete_chapter_1": true,
+  "epubs": [
+    {
+      "file": "The_Library_That_Learns.epub",
+      "sha256": "c9c0c953e7be90dd077a6eb3c9baf0ea4ff02a7cef84b7384d05bdd4db5e25eb",
+      "bytes": 369678,
+      "zip_integrity": "pass",
+      "xml_files_parsed": 35,
+      "internal_links_resolved": 129,
+      "spine_documents": 31,
+      "reading_text_matches_source": true
+    },
+    {
+      "file": "The_Library_That_Learns_SAMPLE.epub",
+      "sha256": "be29752456e5b91fb4dbda39fce2c053d89647537eece8a790a31699bc04eb4a",
+      "bytes": 326930,
+      "zip_integrity": "pass",
+      "xml_files_parsed": 11,
+      "internal_links_resolved": 31,
+      "spine_documents": 7,
+      "reading_text_matches_source": true
+    }
+  ],
+  "official_epubcheck": "not_run_unavailable_in_environment",
+  "render_review": "not_run_no_usable_browser_binary",
+  "cover_visual_review": "existing_cover_inspected",
+  "text_review": "complete_manuscript_and_focused_revision_diff_reviewed",
+  "source_review": "eleven_official_bibliography_pages_checked"
+}
