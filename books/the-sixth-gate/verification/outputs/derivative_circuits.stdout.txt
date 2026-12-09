@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "circuits": 127,
+  "scalar_circuit_evaluations": 8128,
+  "affine_map_evaluations": 8128,
+  "distinct_published_representatives": 72,
+  "exact_MC_histogram": {
+    "5": 127
+  },
+  "lower_bound": "Each six-variable quotient derivative has odd weight, hence degree six, hence MC >= 5.",
+  "upper_bound": "The displayed five-AND circuit matches every input for each derivative."
+}
+

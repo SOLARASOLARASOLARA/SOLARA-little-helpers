@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "scope": "Independent finite verification of supplied records; no new circuit enumeration and no independent proof of census completeness.",
+  "source_census_sha256": "fe9d4d93247e1a95fc91b4a4d9984431886493ae617b679c4c0f3852c75eaf5b",
+  "source_files_unchanged": true,
+  "circuits_checked": 25,
+  "circuit_assignments_checked": 3200,
+  "AND_count_histogram": {
+    "6": 23,
+    "7": 2
+  },
+  "spans_checked": 6010,
+  "global_dimension_of_each_span": 12,
+  "isolating_span_counts": {
+    "0": 1,
+    "1": 3,
+    "4": 0,
+    "5": 7,
+    "7": 8,
+    "8": 32,
+    "12": 2,
+    "13": 6,
+    "14": 0,
+    "15": 2,
+    "16": 2,
+    "18": 8,
+    "20": 2,
+    "22": 4,
+    "24": 6,
+    "25": 16,
+    "26": 7,
+    "28": 5,
+    "34": 4,
+    "40": 5,
+    "41": 32,
+    "42": 2,
+    "43": 1,
+    "56": 60,
+    "63": 3
+  },
+  "point4_minimum_parity_witness_size_histogram": {
+    "4": 5977,
+    "6": 33
+  },
+  "distinct_point4_parity_witnesses": 60,
+  "basis_row_parity_checks": 72120,
+  "combined_support_trace_rank": 25,
+  "same_enumerator_replay_jobs_recorded_byte_equal": 14
+}
+

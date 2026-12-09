@@ -1,0 +1,61 @@
+{
+  "renderer": "PyMuPDF 1.26.6",
+  "layout": {
+    "width": 600,
+    "height": 800,
+    "fontsize": 12
+  },
+  "artifacts": {
+    "compat": {
+      "path": "/workspace/scratch/826ec9a4541c/sixth_release/repo/books/the-sixth-gate/The_Sixth_Gate_COMPAT.epub",
+      "bytes": 2075650,
+      "sha256": "85feedb29ef8ab654f94a163cd1e1ec34d54fdad02e4360fae895bf54fa3c7fe",
+      "pages": 70,
+      "warnings": "unknown epub version: 3.0"
+    },
+    "native": {
+      "path": "/workspace/scratch/826ec9a4541c/sixth_release/repo/books/the-sixth-gate/The_Sixth_Gate.epub",
+      "bytes": 559513,
+      "sha256": "b87319f18665ccc06177b454088f6720afa4da6040a71f6eac3490466ac69d1e",
+      "pages": 70,
+      "warnings": "unknown epub version: 3.0",
+      "cover_pixels_identical_to_compat": true
+    },
+    "sample": {
+      "path": "/workspace/scratch/826ec9a4541c/sixth_release/repo/books/the-sixth-gate/The_Sixth_Gate_SAMPLE.epub",
+      "bytes": 495957,
+      "sha256": "189d1807fc057ad6d8440475544806251e927ba3780a0b4e0683f539ed174d59",
+      "pages": 13,
+      "warnings": "unknown epub version: 3.0",
+      "cover_pixels_identical_to_compat": true
+    }
+  },
+  "body_page_comparisons": [
+    {
+      "page": 54,
+      "identical_to_first_repair": true
+    },
+    {
+      "page": 56,
+      "identical_to_first_repair": true
+    },
+    {
+      "page": 57,
+      "identical_to_first_repair": true
+    },
+    {
+      "page": 61,
+      "identical_to_first_repair": true
+    },
+    {
+      "page": 62,
+      "identical_to_first_repair": true
+    }
+  ],
+  "cover_bbox": [
+    72,
+    36,
+    528,
+    764
+  ]
+}

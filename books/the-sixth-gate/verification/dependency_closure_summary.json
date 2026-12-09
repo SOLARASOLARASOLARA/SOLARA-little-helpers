@@ -1,0 +1,9 @@
+{
+  "directory": "replay",
+  "files": 39,
+  "total_bytes": 5380557,
+  "four_runtime_dependency_bytes": 5273448,
+  "preserved_source_data_notice_bytes": 5355268,
+  "compiled_binaries_included": false,
+  "cached_bytecode_included": false
+}

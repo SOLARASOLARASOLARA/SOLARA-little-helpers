@@ -1,0 +1,44 @@
+{
+  "generator": "make_art.py; SVG primitives and sharp rasterization",
+  "ai_generated_images": false,
+  "truth_table_hex": "81000f041755f1b3",
+  "support": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    20,
+    22,
+    24,
+    25,
+    26,
+    28,
+    34,
+    40,
+    41,
+    42,
+    43,
+    56,
+    63
+  ],
+  "support_count": 25,
+  "lifted_point": 56,
+  "cover_dimensions": [
+    1600,
+    2560
+  ],
+  "cover_color_space": "RGB/sRGB",
+  "descriptions": {
+    "support_board.png": "The 25 support points of N on an eight by eight index board. Columns encode the three low bits c b a; rows encode f e d. Filled circles occur at 0, 1, 4, 5, 7, 8, 12, 13, 14, 15, 16, 18, 20, 22, 24, 25, 26, 28, 34, 40, 41, 42, 43, 56, 63. Points 4 and 14 are ringed; point 56 is square-framed. The board is an indexing diagram, not a drawing of affine geometry.",
+    "lift_56.png": "The 25-point zero set of F56 shown in two Boolean slices. The 24 points of S other than 56 lie in z=0. The single remaining point lies directly above index 56 in z=1. A dashed vertical guide joins the old and lifted locations. The perspective is illustrative, while the slice membership and point labels are exact.",
+    "The_Sixth_Gate_Cover.jpg": "Dark navy and gold cover. The title is The Sixth Gate. An exact binary-index board carries the 25-point set, with point 56 lifted. By Archie Hennessey, with SOLARA HENNESSEY."
+  }
+}

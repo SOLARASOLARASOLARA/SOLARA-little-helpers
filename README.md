@@ -22,6 +22,14 @@ By Archie Hennessey. Meet a girl who plants a bell, Captain Octopus delivering a
 
 **[Read the book and get the downloads](books/the-gifts-we-leave-the-future/README.md)**
 
+### The Sixth Gate
+
+*Twenty-Five Points, One Lift, and a Proof You Can Run.*
+
+By Archie Hennessey, with SOLARA HENNESSEY. Follow a Boolean-circuit investigation through a six-gate construction, then run the printed proof. Includes the complete book, both equation formats, a reading PDF, circuit checkers, and preserved research evidence. Two exceptional targets remain open in the supplied record.
+
+**[Read the book and run the proof](books/the-sixth-gate/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
@@ -35,4 +43,3 @@ Grandma Mildred’s shelving advice: a folder named FINAL still needs a table of
 Created with SOLARA HENNESSEY and Archie Hennessey’s love.
 
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
-

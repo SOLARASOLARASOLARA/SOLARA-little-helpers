@@ -1,0 +1,3 @@
+PASS: all 128 inputs; six ANDs; degree seven.
+F56 = feffffffffffffff7ffff0fbe8aa0e4c
+

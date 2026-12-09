@@ -1,0 +1,22 @@
+[
+  {
+    "before": "First reader edition, 2026",
+    "after": "First reader edition, 2026\n\n**GitHub publication note — December 8, 2026.** The reader edition records the mathematical status of Expedition 041 on December 4, 2026. Its edition checks remain dated to that preparation. This Markdown copy updates evidence and figure links. The public EPUBs include cover and layout repairs; the original Word file and reading PDF are preserved alongside them. See the [edition notes](EDITION_NOTES.md), [separate December 5 research update](RESEARCH_UPDATE.md), and [December 8 verification record](VALIDATION.md).",
+    "reason": "Identify the public copy and distinguish original research status from the current publication checks."
+  },
+  {
+    "before": "../Production/assets/support_board.png",
+    "after": "assets/support_board.png",
+    "reason": "Resolve the support-board figure in the public folder."
+  },
+  {
+    "before": "../Production/assets/lift_56.png",
+    "after": "assets/lift_56.png",
+    "reason": "Resolve the lift figure in the public folder."
+  },
+  {
+    "before": "The complete central witness and its verifier are printed in the book. The larger research archive and production audit are accompanying project files. They are not claimed to be publicly hosted at an unassigned address. No priority claim rests on the literature review, which identifies relevant foundations rather than proving that no earlier related result exists.",
+    "after": "The complete central witness and its verifier are printed in the book. The [public research companion](The_Sixth_Gate_Research_Companion.zip?raw=1) contains the preserved research archives, source records, original production receipts, and the separately dated publication checks. The [reading and verification guide](README.md#run-the-printed-proof) links the standalone programs and explains their scope. No priority claim rests on the literature review, which identifies relevant foundations rather than proving that no earlier related result exists.",
+    "reason": "Replace the historical unassigned-hosting statement with the actual public companion and verification guide."
+  }
+]

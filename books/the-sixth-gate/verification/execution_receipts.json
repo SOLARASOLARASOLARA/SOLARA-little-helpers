@@ -1,0 +1,727 @@
+{
+  "status": "PASS",
+  "review_date_local": "2026-12-08",
+  "timezone": "America/Chicago",
+  "executions": {
+    "standalone_witness": {
+      "command": "python3 sixth_release/originals/Verify_The_Sixth_Gate.py",
+      "cwd": "/workspace/scratch/826ec9a4541c",
+      "exit_code": 0,
+      "tool_reported_wall_time_seconds": 2.6219e-05,
+      "stdout": "PASS: all 128 inputs; six ANDs; degree seven.\nF56 = feffffffffffffff7ffff0fbe8aa0e4c\n"
+    },
+    "full_witness_json": {
+      "command": "python3 sixth_release/work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Proof/verify_sixth_gate.py --json",
+      "cwd": "/workspace/scratch/826ec9a4541c",
+      "exit_code": 0,
+      "tool_reported_wall_time_seconds": 3.6915e-05,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"base_N\": {\n    \"truth_table_hex\": \"81000f041755f1b3\",\n    \"weight\": 25,\n    \"degree\": 6,\n    \"MC\": 5\n  },\n  \"support_points\": [\n    0,\n    1,\n    4,\n    5,\n    7,\n    8,\n    12,\n    13,\n    14,\n    15,\n    16,\n    18,\n    20,\n    22,\n    24,\n    25,\n    26,\n    28,\n    34,\n    40,\n    41,\n    42,\n    43,\n    56,\n    63\n  ],\n  \"explicit_circuit_assignments_checked\": 256,\n  \"family_definition_assignments_checked\": 3200,\n  \"circuits\": [\n    {\n      \"point\": 56,\n      \"assignments_checked\": 128,\n      \"binary_AND_gates\": 6,\n      \"truth_table_hex\": \"feffffffffffffff7ffff0fbe8aa0e4c\",\n      \"weight\": 103,\n      \"degree\": 7,\n      \"gate_degrees_in_order\": [\n        2,\n        3,\n        4,\n        5,\n        6,\n        7\n      ],\n      \"correction_truth_table_hex\": \"77cc000088880000\",\n      \"correction_degree\": 5,\n      \"correction_ANF\": \"abe + bef + abef + def + bdef + abdef\",\n      \"first_five_gates_global_span_dimension\": 12,\n      \"all_pre_final_gates_global_span_dimension\": 12,\n      \"unrestricted_MC_conclusion\": \"exactly 6\"\n    },\n    {\n      \"point\": 4,\n      \"assignments_checked\": 128,\n      \"binary_AND_gates\": 7,\n      \"truth_table_hex\": \"ffffffffffffffef7efff0fbe8aa0e5c\",\n      \"weight\": 103,\n      \"degree\": 7,\n      \"gate_degrees_in_order\": [\n        2,\n        3,\n        4,\n        5,\n        6,\n        4,\n        7\n      ],\n      \"correction_truth_table_hex\": \"00a50000000a0050\",\n      \"correction_degree\": 4,\n      \"correction_ANF\": \"c + ac + cd + acd + ae + ce + ade + cde + cf + acf + cdf + acdf + ef + def\",\n      \"first_five_gates_global_span_dimension\": 12,\n      \"all_pre_final_gates_global_span_dimension\": 13,\n      \"unrestricted_MC_conclusion\": \"between 6 and 7 inclusive\"\n    }\n  ],\n  \"scope\": \"Two explicit circuits and the 25 target definitions; no exhaustive circuit search or census-completeness claim.\"\n}\n",
+      "parsed_stdout": {
+        "status": "PASS",
+        "base_N": {
+          "truth_table_hex": "81000f041755f1b3",
+          "weight": 25,
+          "degree": 6,
+          "MC": 5
+        },
+        "support_points": [
+          0,
+          1,
+          4,
+          5,
+          7,
+          8,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          20,
+          22,
+          24,
+          25,
+          26,
+          28,
+          34,
+          40,
+          41,
+          42,
+          43,
+          56,
+          63
+        ],
+        "explicit_circuit_assignments_checked": 256,
+        "family_definition_assignments_checked": 3200,
+        "circuits": [
+          {
+            "point": 56,
+            "assignments_checked": 128,
+            "binary_AND_gates": 6,
+            "truth_table_hex": "feffffffffffffff7ffff0fbe8aa0e4c",
+            "weight": 103,
+            "degree": 7,
+            "gate_degrees_in_order": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "correction_truth_table_hex": "77cc000088880000",
+            "correction_degree": 5,
+            "correction_ANF": "abe + bef + abef + def + bdef + abdef",
+            "first_five_gates_global_span_dimension": 12,
+            "all_pre_final_gates_global_span_dimension": 12,
+            "unrestricted_MC_conclusion": "exactly 6"
+          },
+          {
+            "point": 4,
+            "assignments_checked": 128,
+            "binary_AND_gates": 7,
+            "truth_table_hex": "ffffffffffffffef7efff0fbe8aa0e5c",
+            "weight": 103,
+            "degree": 7,
+            "gate_degrees_in_order": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              4,
+              7
+            ],
+            "correction_truth_table_hex": "00a50000000a0050",
+            "correction_degree": 4,
+            "correction_ANF": "c + ac + cd + acd + ae + ce + ade + cde + cf + acf + cdf + acdf + ef + def",
+            "first_five_gates_global_span_dimension": 12,
+            "all_pre_final_gates_global_span_dimension": 13,
+            "unrestricted_MC_conclusion": "between 6 and 7 inclusive"
+          }
+        ],
+        "scope": "Two explicit circuits and the 25 target definitions; no exhaustive circuit search or census-completeness claim."
+      }
+    },
+    "full_witness_python_optimized": {
+      "command": "python3 -O sixth_release/work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Proof/verify_sixth_gate.py",
+      "cwd": "/workspace/scratch/826ec9a4541c",
+      "exit_code": 0,
+      "tool_reported_wall_time_seconds": 2.5458e-05,
+      "stdout": "PASS: all 256 assignments of the two printed circuits agree with their targets.\nN: 81000f041755f1b3; weight 25; degree 6; exactly 5 AND gates.\nF56: feffffffffffffff7ffff0fbe8aa0e4c; weight 103; degree 7.\n  Witness: 6 AND gates; unrestricted MC exactly 6.\n  Correction degree 5; N*C is the required singleton.\nF4: ffffffffffffffef7efff0fbe8aa0e5c; weight 103; degree 7.\n  Witness: 7 AND gates; unrestricted MC between 6 and 7 inclusive.\n  Correction degree 4; N*C is the required singleton.\nAll 25 target definitions have weight 103 and degree 7 (3,200 definition evaluations).\nNo census completeness or unrestricted seven-gate lower bound is asserted.\n"
+    },
+    "historical_prefixes": {
+      "command": "python3 sixth_release/work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Proof/audit_historical_prefixes.py sixth_release/work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Research/prior214_certificates.json",
+      "cwd": "/workspace/scratch/826ec9a4541c",
+      "exit_code": 0,
+      "tool_reported_wall_time_seconds": 0.035656872,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"scope\": \"Finite verification of the 56 three-gate prefix spans occurring in the supplied 214 circuit certificates. No new circuit prefixes or circuit census were enumerated.\",\n  \"input_filename\": \"prior214_certificates.json\",\n  \"input_sha256\": \"2cf5c1dd001d3ecfbb184d25436a74384c83faa9bdafb9c482b98bf7d4c909ba\",\n  \"input_unchanged\": true,\n  \"checker_sha256\": \"31988411c1bb2d4e0dedc710e2e1182867522d726f61a59b068fd6c4c241db9f\",\n  \"legal_five_gate_N_circuits_verified\": 214,\n  \"distinct_final_global_spans\": 214,\n  \"supplied_parity_witness_sizes\": {\n    \"4\": 174,\n    \"6\": 40\n  },\n  \"distinct_three_gate_prefix_spans\": 56,\n  \"prefix_index_convention\": \"Zero-based order of first occurrence in the pinned 214-certificate input.\",\n  \"rejection_counts\": {\n    \"joint_linear_rejections\": 28,\n    \"kernel_trace_rejections\": 20,\n    \"rank_rejections\": 8\n  },\n  \"coefficient_matrices_checked\": 16384,\n  \"rank_survivors\": [\n    {\n      \"prefix_index\": 19,\n      \"outer_factor_hex\": \"5aa55f5fa55afafa\",\n      \"coefficient_solution_dimension\": 11,\n      \"coefficient_matrices_checked\": 2048,\n      \"minimum_matrix_rank\": 4,\n      \"rank_histogram\": {\n        \"4\": 20,\n        \"6\": 556,\n        \"8\": 1472\n      }\n    },\n    {\n      \"prefix_index\": 20,\n      \"outer_factor_hex\": \"5aa55f5fa55afafa\",\n      \"coefficient_solution_dimension\": 11,\n      \"coefficient_matrices_checked\": 2048,\n      \"minimum_matrix_rank\": 4,\n      \"rank_histogram\": {\n        \"4\": 20,\n        \"6\": 556,\n        \"8\": 1472\n      }\n    },\n    {\n      \"prefix_index\": 21,\n      \"outer_factor_hex\": \"5aa55f5fa55afafa\",\n      \"coefficient_solution_dimension\": 11,\n      \"coefficient_matrices_checked\": 2048,\n      \"minimum_matrix_rank\": 4,\n      \"rank_histogram\": {\n        \"4\": 24,\n        \"6\": 568,\n        \"8\": 1456\n      }\n    },\n    {\n      \"prefix_index\": 22,\n      \"outer_factor_hex\": \"5aa55f5fa55afafa\",\n      \"coefficient_solution_dimension\": 11,\n      \"coefficient_matrices_checked\": 2048,\n      \"minimum_matrix_rank\": 4,\n      \"rank_histogram\": {\n        \"4\": 24,\n        \"6\": 568,\n        \"8\": 1456\n      }\n    },\n    {\n      \"prefix_index\": 25,\n      \"outer_factor_hex\": \"bebe14147d7d7d7d\",\n      \"coefficient_solution_dimension\": 11,\n      \"coefficient_matrices_checked\": 2048,\n      \"minimum_matrix_rank\": 4,\n      \"rank_histogram\": {\n        \"4\": 24,\n        \"6\": 568,\n        \"8\": 1456\n      }\n    },\n    {\n      \"prefix_index\": 32,\n      \"outer_factor_hex\": \"bebe14147d7d7d7d\",\n      \"coefficient_solution_dimension\": 11,\n      \"coefficient_matrices_checked\": 2048,\n      \"minimum_matrix_rank\": 4,\n      \"rank_histogram\": {\n        \"4\": 24,\n        \"6\": 568,\n        \"8\": 1456\n      }\n    },\n    {\n      \"prefix_index\": 38,\n      \"outer_factor_hex\": \"bebe14147d7d7d7d\",\n      \"coefficient_solution_dimension\": 11,\n      \"coefficient_matrices_checked\": 2048,\n      \"minimum_matrix_rank\": 4,\n      \"rank_histogram\": {\n        \"4\": 20,\n        \"6\": 556,\n        \"8\": 1472\n      }\n    },\n    {\n      \"prefix_index\": 39,\n      \"outer_factor_hex\": \"bebe14147d7d7d7d\",\n      \"coefficient_solution_dimension\": 11,\n      \"coefficient_matrices_checked\": 2048,\n      \"minimum_matrix_rank\": 4,\n      \"rank_histogram\": {\n        \"4\": 20,\n        \"6\": 556,\n        \"8\": 1472\n      }\n    }\n  ],\n  \"rank_interpretation\": \"The minimum is over every coefficient-matrix solution of both quotient conditions, not one arbitrary function representative.\"\n}\n",
+      "parsed_stdout": {
+        "status": "PASS",
+        "scope": "Finite verification of the 56 three-gate prefix spans occurring in the supplied 214 circuit certificates. No new circuit prefixes or circuit census were enumerated.",
+        "input_filename": "prior214_certificates.json",
+        "input_sha256": "2cf5c1dd001d3ecfbb184d25436a74384c83faa9bdafb9c482b98bf7d4c909ba",
+        "input_unchanged": true,
+        "checker_sha256": "31988411c1bb2d4e0dedc710e2e1182867522d726f61a59b068fd6c4c241db9f",
+        "legal_five_gate_N_circuits_verified": 214,
+        "distinct_final_global_spans": 214,
+        "supplied_parity_witness_sizes": {
+          "4": 174,
+          "6": 40
+        },
+        "distinct_three_gate_prefix_spans": 56,
+        "prefix_index_convention": "Zero-based order of first occurrence in the pinned 214-certificate input.",
+        "rejection_counts": {
+          "joint_linear_rejections": 28,
+          "kernel_trace_rejections": 20,
+          "rank_rejections": 8
+        },
+        "coefficient_matrices_checked": 16384,
+        "rank_survivors": [
+          {
+            "prefix_index": 19,
+            "outer_factor_hex": "5aa55f5fa55afafa",
+            "coefficient_solution_dimension": 11,
+            "coefficient_matrices_checked": 2048,
+            "minimum_matrix_rank": 4,
+            "rank_histogram": {
+              "4": 20,
+              "6": 556,
+              "8": 1472
+            }
+          },
+          {
+            "prefix_index": 20,
+            "outer_factor_hex": "5aa55f5fa55afafa",
+            "coefficient_solution_dimension": 11,
+            "coefficient_matrices_checked": 2048,
+            "minimum_matrix_rank": 4,
+            "rank_histogram": {
+              "4": 20,
+              "6": 556,
+              "8": 1472
+            }
+          },
+          {
+            "prefix_index": 21,
+            "outer_factor_hex": "5aa55f5fa55afafa",
+            "coefficient_solution_dimension": 11,
+            "coefficient_matrices_checked": 2048,
+            "minimum_matrix_rank": 4,
+            "rank_histogram": {
+              "4": 24,
+              "6": 568,
+              "8": 1456
+            }
+          },
+          {
+            "prefix_index": 22,
+            "outer_factor_hex": "5aa55f5fa55afafa",
+            "coefficient_solution_dimension": 11,
+            "coefficient_matrices_checked": 2048,
+            "minimum_matrix_rank": 4,
+            "rank_histogram": {
+              "4": 24,
+              "6": 568,
+              "8": 1456
+            }
+          },
+          {
+            "prefix_index": 25,
+            "outer_factor_hex": "bebe14147d7d7d7d",
+            "coefficient_solution_dimension": 11,
+            "coefficient_matrices_checked": 2048,
+            "minimum_matrix_rank": 4,
+            "rank_histogram": {
+              "4": 24,
+              "6": 568,
+              "8": 1456
+            }
+          },
+          {
+            "prefix_index": 32,
+            "outer_factor_hex": "bebe14147d7d7d7d",
+            "coefficient_solution_dimension": 11,
+            "coefficient_matrices_checked": 2048,
+            "minimum_matrix_rank": 4,
+            "rank_histogram": {
+              "4": 24,
+              "6": 568,
+              "8": 1456
+            }
+          },
+          {
+            "prefix_index": 38,
+            "outer_factor_hex": "bebe14147d7d7d7d",
+            "coefficient_solution_dimension": 11,
+            "coefficient_matrices_checked": 2048,
+            "minimum_matrix_rank": 4,
+            "rank_histogram": {
+              "4": 20,
+              "6": 556,
+              "8": 1472
+            }
+          },
+          {
+            "prefix_index": 39,
+            "outer_factor_hex": "bebe14147d7d7d7d",
+            "coefficient_solution_dimension": 11,
+            "coefficient_matrices_checked": 2048,
+            "minimum_matrix_rank": 4,
+            "rank_histogram": {
+              "4": 20,
+              "6": 556,
+              "8": 1472
+            }
+          }
+        ],
+        "rank_interpretation": "The minimum is over every coefficient-matrix solution of both quotient conditions, not one arbitrary function representative."
+      }
+    },
+    "supplied_archive": {
+      "command": "python3 sixth_release/work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Proof/audit_archive_counts.py sixth_release/math_review/Expedition_041",
+      "cwd": "/workspace/scratch/826ec9a4541c",
+      "exit_code": 0,
+      "tool_reported_wall_time_seconds": 0.087745856,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"scope\": \"Independent finite verification of supplied records; no new circuit enumeration and no independent proof of census completeness.\",\n  \"source_census_sha256\": \"fe9d4d93247e1a95fc91b4a4d9984431886493ae617b679c4c0f3852c75eaf5b\",\n  \"source_files_unchanged\": true,\n  \"circuits_checked\": 25,\n  \"circuit_assignments_checked\": 3200,\n  \"AND_count_histogram\": {\n    \"6\": 23,\n    \"7\": 2\n  },\n  \"spans_checked\": 6010,\n  \"global_dimension_of_each_span\": 12,\n  \"isolating_span_counts\": {\n    \"0\": 1,\n    \"1\": 3,\n    \"4\": 0,\n    \"5\": 7,\n    \"7\": 8,\n    \"8\": 32,\n    \"12\": 2,\n    \"13\": 6,\n    \"14\": 0,\n    \"15\": 2,\n    \"16\": 2,\n    \"18\": 8,\n    \"20\": 2,\n    \"22\": 4,\n    \"24\": 6,\n    \"25\": 16,\n    \"26\": 7,\n    \"28\": 5,\n    \"34\": 4,\n    \"40\": 5,\n    \"41\": 32,\n    \"42\": 2,\n    \"43\": 1,\n    \"56\": 60,\n    \"63\": 3\n  },\n  \"point4_minimum_parity_witness_size_histogram\": {\n    \"4\": 5977,\n    \"6\": 33\n  },\n  \"distinct_point4_parity_witnesses\": 60,\n  \"basis_row_parity_checks\": 72120,\n  \"combined_support_trace_rank\": 25,\n  \"same_enumerator_replay_jobs_recorded_byte_equal\": 14\n}\n",
+      "parsed_stdout": {
+        "status": "PASS",
+        "scope": "Independent finite verification of supplied records; no new circuit enumeration and no independent proof of census completeness.",
+        "source_census_sha256": "fe9d4d93247e1a95fc91b4a4d9984431886493ae617b679c4c0f3852c75eaf5b",
+        "source_files_unchanged": true,
+        "circuits_checked": 25,
+        "circuit_assignments_checked": 3200,
+        "AND_count_histogram": {
+          "6": 23,
+          "7": 2
+        },
+        "spans_checked": 6010,
+        "global_dimension_of_each_span": 12,
+        "isolating_span_counts": {
+          "0": 1,
+          "1": 3,
+          "4": 0,
+          "5": 7,
+          "7": 8,
+          "8": 32,
+          "12": 2,
+          "13": 6,
+          "14": 0,
+          "15": 2,
+          "16": 2,
+          "18": 8,
+          "20": 2,
+          "22": 4,
+          "24": 6,
+          "25": 16,
+          "26": 7,
+          "28": 5,
+          "34": 4,
+          "40": 5,
+          "41": 32,
+          "42": 2,
+          "43": 1,
+          "56": 60,
+          "63": 3
+        },
+        "point4_minimum_parity_witness_size_histogram": {
+          "4": 5977,
+          "6": 33
+        },
+        "distinct_point4_parity_witnesses": 60,
+        "basis_row_parity_checks": 72120,
+        "combined_support_trace_rank": 25,
+        "same_enumerator_replay_jobs_recorded_byte_equal": 14
+      }
+    },
+    "derivative_circuits": {
+      "command": "python3 sixth_release/math_review/Expedition_041/research/verify_derivative_certificates.py",
+      "cwd": "/workspace/scratch/826ec9a4541c",
+      "exit_code": 0,
+      "tool_reported_wall_time_seconds": 3.6185e-05,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"circuits\": 127,\n  \"scalar_circuit_evaluations\": 8128,\n  \"affine_map_evaluations\": 8128,\n  \"distinct_published_representatives\": 72,\n  \"exact_MC_histogram\": {\n    \"5\": 127\n  },\n  \"lower_bound\": \"Each six-variable quotient derivative has odd weight, hence degree six, hence MC >= 5.\",\n  \"upper_bound\": \"The displayed five-AND circuit matches every input for each derivative.\"\n}\n",
+      "parsed_stdout": {
+        "status": "PASS",
+        "circuits": 127,
+        "scalar_circuit_evaluations": 8128,
+        "affine_map_evaluations": 8128,
+        "distinct_published_representatives": 72,
+        "exact_MC_histogram": {
+          "5": 127
+        },
+        "lower_bound": "Each six-variable quotient derivative has odd weight, hence degree six, hence MC >= 5.",
+        "upper_bound": "The displayed five-AND circuit matches every input for each derivative."
+      }
+    },
+    "derivative_ranks": {
+      "command": "python3 sixth_release/math_review/Expedition_041/theory/verify_N_derivative_ranks.py",
+      "cwd": "/workspace/scratch/826ec9a4541c",
+      "exit_code": 0,
+      "tool_reported_wall_time_seconds": 2.4547e-05,
+      "stdout": "{\n  \"target\": \"81000f041755f1b3\",\n  \"spans\": 6010,\n  \"nonzero_directions\": 63,\n  \"span_direction_pairs\": 378630,\n  \"all_cpp_ranks_match_python\": true,\n  \"all_rank_two_results_match_four_value_membership\": true,\n  \"translation_unit_vector_checks\": 4096,\n  \"rank_histogram\": {\n    \"2\": 572,\n    \"3\": 2546,\n    \"4\": 17576,\n    \"5\": 76632,\n    \"6\": 281304\n  },\n  \"minimum_rank_per_span_histogram\": {\n    \"2\": 572,\n    \"3\": 2426,\n    \"4\": 3012\n  },\n  \"rank_two_pairs\": 572,\n  \"rank_two_spans\": 572,\n  \"rank_two_directions\": 55,\n  \"rank_two_counts_by_direction\": {\n    \"1\": 16,\n    \"2\": 1,\n    \"3\": 8,\n    \"4\": 13,\n    \"5\": 4,\n    \"6\": 19,\n    \"7\": 4,\n    \"8\": 1,\n    \"9\": 0,\n    \"10\": 8,\n    \"11\": 9,\n    \"12\": 0,\n    \"13\": 20,\n    \"14\": 10,\n    \"15\": 6,\n    \"16\": 4,\n    \"17\": 0,\n    \"18\": 20,\n    \"19\": 10,\n    \"20\": 16,\n    \"21\": 12,\n    \"22\": 0,\n    \"23\": 15,\n    \"24\": 4,\n    \"25\": 10,\n    \"26\": 6,\n    \"27\": 20,\n    \"28\": 8,\n    \"29\": 15,\n    \"30\": 9,\n    \"31\": 24,\n    \"32\": 16,\n    \"33\": 2,\n    \"34\": 8,\n    \"35\": 4,\n    \"36\": 4,\n    \"37\": 13,\n    \"38\": 4,\n    \"39\": 0,\n    \"40\": 0,\n    \"41\": 4,\n    \"42\": 9,\n    \"43\": 2,\n    \"44\": 20,\n    \"45\": 19,\n    \"46\": 6,\n    \"47\": 10,\n    \"48\": 0,\n    \"49\": 4,\n    \"50\": 10,\n    \"51\": 20,\n    \"52\": 6,\n    \"53\": 16,\n    \"54\": 19,\n    \"55\": 0,\n    \"56\": 10,\n    \"57\": 4,\n    \"58\": 20,\n    \"59\": 6,\n    \"60\": 19,\n    \"61\": 8,\n    \"62\": 8,\n    \"63\": 9\n  },\n  \"directions_without_rank_two_span\": [\n    9,\n    12,\n    17,\n    22,\n    39,\n    40,\n    48,\n    55\n  ],\n  \"point56_correction_by_minimum_derivative_rank\": [\n    {\n      \"has_correction\": false,\n      \"minimum_rank\": 2,\n      \"spans\": 562\n    },\n    {\n      \"has_correction\": false,\n      \"minimum_rank\": 3,\n      \"spans\": 2400\n    },\n    {\n      \"has_correction\": false,\n      \"minimum_rank\": 4,\n      \"spans\": 2988\n    },\n    {\n      \"has_correction\": true,\n      \"minimum_rank\": 2,\n      \"spans\": 10\n    },\n    {\n      \"has_correction\": true,\n      \"minimum_rank\": 3,\n      \"spans\": 26\n    },\n    {\n      \"has_correction\": true,\n      \"minimum_rank\": 4,\n      \"spans\": 24\n    }\n  ],\n  \"source_census_sha256\": \"fe9d4d93247e1a95fc91b4a4d9984431886493ae617b679c4c0f3852c75eaf5b\",\n  \"source_spans_sha256\": \"dce94d94e60f2955b9c70bdd4954e62c6a7653e2664ec830c4950dd084e5f810\",\n  \"rank_table_sha256\": \"9c684c50ab56b8cca2da054b9df0b1312ac2209d1e245c7c0908a327c3e0816a\",\n  \"seconds\": 3.440864070000316\n}\n",
+      "parsed_stdout": {
+        "target": "81000f041755f1b3",
+        "spans": 6010,
+        "nonzero_directions": 63,
+        "span_direction_pairs": 378630,
+        "all_cpp_ranks_match_python": true,
+        "all_rank_two_results_match_four_value_membership": true,
+        "translation_unit_vector_checks": 4096,
+        "rank_histogram": {
+          "2": 572,
+          "3": 2546,
+          "4": 17576,
+          "5": 76632,
+          "6": 281304
+        },
+        "minimum_rank_per_span_histogram": {
+          "2": 572,
+          "3": 2426,
+          "4": 3012
+        },
+        "rank_two_pairs": 572,
+        "rank_two_spans": 572,
+        "rank_two_directions": 55,
+        "rank_two_counts_by_direction": {
+          "1": 16,
+          "2": 1,
+          "3": 8,
+          "4": 13,
+          "5": 4,
+          "6": 19,
+          "7": 4,
+          "8": 1,
+          "9": 0,
+          "10": 8,
+          "11": 9,
+          "12": 0,
+          "13": 20,
+          "14": 10,
+          "15": 6,
+          "16": 4,
+          "17": 0,
+          "18": 20,
+          "19": 10,
+          "20": 16,
+          "21": 12,
+          "22": 0,
+          "23": 15,
+          "24": 4,
+          "25": 10,
+          "26": 6,
+          "27": 20,
+          "28": 8,
+          "29": 15,
+          "30": 9,
+          "31": 24,
+          "32": 16,
+          "33": 2,
+          "34": 8,
+          "35": 4,
+          "36": 4,
+          "37": 13,
+          "38": 4,
+          "39": 0,
+          "40": 0,
+          "41": 4,
+          "42": 9,
+          "43": 2,
+          "44": 20,
+          "45": 19,
+          "46": 6,
+          "47": 10,
+          "48": 0,
+          "49": 4,
+          "50": 10,
+          "51": 20,
+          "52": 6,
+          "53": 16,
+          "54": 19,
+          "55": 0,
+          "56": 10,
+          "57": 4,
+          "58": 20,
+          "59": 6,
+          "60": 19,
+          "61": 8,
+          "62": 8,
+          "63": 9
+        },
+        "directions_without_rank_two_span": [
+          9,
+          12,
+          17,
+          22,
+          39,
+          40,
+          48,
+          55
+        ],
+        "point56_correction_by_minimum_derivative_rank": [
+          {
+            "has_correction": false,
+            "minimum_rank": 2,
+            "spans": 562
+          },
+          {
+            "has_correction": false,
+            "minimum_rank": 3,
+            "spans": 2400
+          },
+          {
+            "has_correction": false,
+            "minimum_rank": 4,
+            "spans": 2988
+          },
+          {
+            "has_correction": true,
+            "minimum_rank": 2,
+            "spans": 10
+          },
+          {
+            "has_correction": true,
+            "minimum_rank": 3,
+            "spans": 26
+          },
+          {
+            "has_correction": true,
+            "minimum_rank": 4,
+            "spans": 24
+          }
+        ],
+        "source_census_sha256": "fe9d4d93247e1a95fc91b4a4d9984431886493ae617b679c4c0f3852c75eaf5b",
+        "source_spans_sha256": "dce94d94e60f2955b9c70bdd4954e62c6a7653e2664ec830c4950dd084e5f810",
+        "rank_table_sha256": "9c684c50ab56b8cca2da054b9df0b1312ac2209d1e245c7c0908a327c3e0816a",
+        "seconds": 3.440864070000316
+      }
+    },
+    "independent_controls": {
+      "command": "python3 sixth_release/math_review/independent_checks.py",
+      "cwd": "/workspace/scratch/826ec9a4541c",
+      "exit_code": 0,
+      "tool_reported_wall_time_seconds": 3.5854e-05,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"scope\": \"Independent finite controls; no exhaustive circuit enumeration or negative-sweep reproduction.\",\n  \"bit_sliced_circuit_assignments\": 256,\n  \"independent_subset_parity_degrees\": {\n    \"N\": 6,\n    \"F56\": 7,\n    \"F4\": 7\n  },\n  \"mirror_input_checks\": 64,\n  \"support_plane_counts\": {\n    \"0\": 31,\n    \"1\": 31,\n    \"4\": 37,\n    \"5\": 37,\n    \"7\": 36,\n    \"8\": 30,\n    \"12\": 38,\n    \"13\": 38,\n    \"14\": 37,\n    \"15\": 37,\n    \"16\": 37,\n    \"18\": 36,\n    \"20\": 33,\n    \"22\": 32,\n    \"24\": 38,\n    \"25\": 35,\n    \"26\": 37,\n    \"28\": 32,\n    \"34\": 32,\n    \"40\": 32,\n    \"41\": 30,\n    \"42\": 33,\n    \"43\": 31,\n    \"56\": 23,\n    \"63\": 31\n  },\n  \"deliberate_operand_mutation\": \"REJECTED\",\n  \"mutation_failure\": \"RuntimeError: Circuit failed at x=56, z=0\",\n  \"original_standalone_verifier_unchanged\": true,\n  \"original_standalone_sha256\": \"c3da14debbb17ec1c582908ded288007a19f5aef890ff672907f5e47db19ad96\",\n  \"later_ledgers_arithmetic_consistent\": {\n    \"a\": {\n      \"third_planes\": 43435,\n      \"redundant3\": 14,\n      \"equivalent3\": 2646,\n      \"odd5_rejected3\": 11430,\n      \"third_remaining\": 29345,\n      \"no_odd4_survivors\": 113,\n      \"fourth_after_odd4\": 78894656,\n      \"redundant4\": 0,\n      \"equivalent4\": 624,\n      \"suffix_tested\": 78894032,\n      \"outer_factors\": 490,\n      \"factor_trials\": 1003030,\n      \"winners\": 0\n    },\n    \"b\": {\n      \"third_planes\": 43435,\n      \"redundant3\": 14,\n      \"equivalent3\": 2646,\n      \"odd5_rejected3\": 11430,\n      \"third_remaining\": 29345,\n      \"no_odd4_survivors\": 113,\n      \"fourth_after_odd4\": 78894656,\n      \"redundant4\": 0,\n      \"equivalent4\": 624,\n      \"suffix_tested\": 78894032,\n      \"outer_factors\": 448,\n      \"factor_trials\": 917056,\n      \"winners\": 0\n    }\n  },\n  \"later_positive_control_circuits\": 16,\n  \"later_positive_control_assignments\": 2048,\n  \"later_suffix_trials_reexecuted\": 0\n}\n",
+      "parsed_stdout": {
+        "status": "PASS",
+        "scope": "Independent finite controls; no exhaustive circuit enumeration or negative-sweep reproduction.",
+        "bit_sliced_circuit_assignments": 256,
+        "independent_subset_parity_degrees": {
+          "N": 6,
+          "F56": 7,
+          "F4": 7
+        },
+        "mirror_input_checks": 64,
+        "support_plane_counts": {
+          "0": 31,
+          "1": 31,
+          "4": 37,
+          "5": 37,
+          "7": 36,
+          "8": 30,
+          "12": 38,
+          "13": 38,
+          "14": 37,
+          "15": 37,
+          "16": 37,
+          "18": 36,
+          "20": 33,
+          "22": 32,
+          "24": 38,
+          "25": 35,
+          "26": 37,
+          "28": 32,
+          "34": 32,
+          "40": 32,
+          "41": 30,
+          "42": 33,
+          "43": 31,
+          "56": 23,
+          "63": 31
+        },
+        "deliberate_operand_mutation": "REJECTED",
+        "mutation_failure": "RuntimeError: Circuit failed at x=56, z=0",
+        "original_standalone_verifier_unchanged": true,
+        "original_standalone_sha256": "c3da14debbb17ec1c582908ded288007a19f5aef890ff672907f5e47db19ad96",
+        "later_ledgers_arithmetic_consistent": {
+          "a": {
+            "third_planes": 43435,
+            "redundant3": 14,
+            "equivalent3": 2646,
+            "odd5_rejected3": 11430,
+            "third_remaining": 29345,
+            "no_odd4_survivors": 113,
+            "fourth_after_odd4": 78894656,
+            "redundant4": 0,
+            "equivalent4": 624,
+            "suffix_tested": 78894032,
+            "outer_factors": 490,
+            "factor_trials": 1003030,
+            "winners": 0
+          },
+          "b": {
+            "third_planes": 43435,
+            "redundant3": 14,
+            "equivalent3": 2646,
+            "odd5_rejected3": 11430,
+            "third_remaining": 29345,
+            "no_odd4_survivors": 113,
+            "fourth_after_odd4": 78894656,
+            "redundant4": 0,
+            "equivalent4": 624,
+            "suffix_tested": 78894032,
+            "outer_factors": 448,
+            "factor_trials": 917056,
+            "winners": 0
+          }
+        },
+        "later_positive_control_circuits": 16,
+        "later_positive_control_assignments": 2048,
+        "later_suffix_trials_reexecuted": 0
+      }
+    },
+    "independent_portable": {
+      "command": "python3 sixth_release/review/math/independent_publication_checks.py --standalone-verifier sixth_release/originals/Verify_The_Sixth_Gate.py --later-evidence-dir sixth_release/work/SOLARA_The_Sixth_Gate_Two_Families_Evidence/point4_operand_work",
+      "cwd": "/workspace/scratch/826ec9a4541c",
+      "exit_code": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"scope\": \"Independent finite controls; no exhaustive circuit enumeration or negative-sweep reproduction.\",\n  \"bit_sliced_circuit_assignments\": 256,\n  \"independent_subset_parity_degrees\": {\n    \"N\": 6,\n    \"F56\": 7,\n    \"F4\": 7\n  },\n  \"mirror_input_checks\": 64,\n  \"support_plane_counts\": {\n    \"0\": 31,\n    \"1\": 31,\n    \"4\": 37,\n    \"5\": 37,\n    \"7\": 36,\n    \"8\": 30,\n    \"12\": 38,\n    \"13\": 38,\n    \"14\": 37,\n    \"15\": 37,\n    \"16\": 37,\n    \"18\": 36,\n    \"20\": 33,\n    \"22\": 32,\n    \"24\": 38,\n    \"25\": 35,\n    \"26\": 37,\n    \"28\": 32,\n    \"34\": 32,\n    \"40\": 32,\n    \"41\": 30,\n    \"42\": 33,\n    \"43\": 31,\n    \"56\": 23,\n    \"63\": 31\n  },\n  \"deliberate_operand_mutation\": \"REJECTED\",\n  \"mutation_failure\": \"RuntimeError: Circuit failed at x=56, z=0\",\n  \"original_standalone_verifier_unchanged\": true,\n  \"original_standalone_sha256\": \"c3da14debbb17ec1c582908ded288007a19f5aef890ff672907f5e47db19ad96\",\n  \"later_ledgers_arithmetic_consistent\": {\n    \"a\": {\n      \"third_planes\": 43435,\n      \"redundant3\": 14,\n      \"equivalent3\": 2646,\n      \"odd5_rejected3\": 11430,\n      \"third_remaining\": 29345,\n      \"no_odd4_survivors\": 113,\n      \"fourth_after_odd4\": 78894656,\n      \"redundant4\": 0,\n      \"equivalent4\": 624,\n      \"suffix_tested\": 78894032,\n      \"outer_factors\": 490,\n      \"factor_trials\": 1003030,\n      \"winners\": 0\n    },\n    \"b\": {\n      \"third_planes\": 43435,\n      \"redundant3\": 14,\n      \"equivalent3\": 2646,\n      \"odd5_rejected3\": 11430,\n      \"third_remaining\": 29345,\n      \"no_odd4_survivors\": 113,\n      \"fourth_after_odd4\": 78894656,\n      \"redundant4\": 0,\n      \"equivalent4\": 624,\n      \"suffix_tested\": 78894032,\n      \"outer_factors\": 448,\n      \"factor_trials\": 917056,\n      \"winners\": 0\n    }\n  },\n  \"later_positive_control_circuits\": 16,\n  \"later_positive_control_assignments\": 2048,\n  \"later_suffix_trials_reexecuted\": 0\n}\n\n",
+      "parsed_stdout": {
+        "status": "PASS",
+        "scope": "Independent finite controls; no exhaustive circuit enumeration or negative-sweep reproduction.",
+        "bit_sliced_circuit_assignments": 256,
+        "independent_subset_parity_degrees": {
+          "N": 6,
+          "F56": 7,
+          "F4": 7
+        },
+        "mirror_input_checks": 64,
+        "support_plane_counts": {
+          "0": 31,
+          "1": 31,
+          "4": 37,
+          "5": 37,
+          "7": 36,
+          "8": 30,
+          "12": 38,
+          "13": 38,
+          "14": 37,
+          "15": 37,
+          "16": 37,
+          "18": 36,
+          "20": 33,
+          "22": 32,
+          "24": 38,
+          "25": 35,
+          "26": 37,
+          "28": 32,
+          "34": 32,
+          "40": 32,
+          "41": 30,
+          "42": 33,
+          "43": 31,
+          "56": 23,
+          "63": 31
+        },
+        "deliberate_operand_mutation": "REJECTED",
+        "mutation_failure": "RuntimeError: Circuit failed at x=56, z=0",
+        "original_standalone_verifier_unchanged": true,
+        "original_standalone_sha256": "c3da14debbb17ec1c582908ded288007a19f5aef890ff672907f5e47db19ad96",
+        "later_ledgers_arithmetic_consistent": {
+          "a": {
+            "third_planes": 43435,
+            "redundant3": 14,
+            "equivalent3": 2646,
+            "odd5_rejected3": 11430,
+            "third_remaining": 29345,
+            "no_odd4_survivors": 113,
+            "fourth_after_odd4": 78894656,
+            "redundant4": 0,
+            "equivalent4": 624,
+            "suffix_tested": 78894032,
+            "outer_factors": 490,
+            "factor_trials": 1003030,
+            "winners": 0
+          },
+          "b": {
+            "third_planes": 43435,
+            "redundant3": 14,
+            "equivalent3": 2646,
+            "odd5_rejected3": 11430,
+            "third_remaining": 29345,
+            "no_odd4_survivors": 113,
+            "fourth_after_odd4": 78894656,
+            "redundant4": 0,
+            "equivalent4": 624,
+            "suffix_tested": 78894032,
+            "outer_factors": 448,
+            "factor_trials": 917056,
+            "winners": 0
+          }
+        },
+        "later_positive_control_circuits": 16,
+        "later_positive_control_assignments": 2048,
+        "later_suffix_trials_reexecuted": 0
+      }
+    },
+    "later_suffix_replay": {
+      "command": "python3 verify_sweeps.py",
+      "cwd": "/workspace/scratch/826ec9a4541c/sixth_release/review/math/later_reproduction/point4_operand_work",
+      "exit_code": 0,
+      "elapsed_seconds": 7.530405235999751,
+      "assertions_enabled": true,
+      "source_sha256": {
+        "verify_sweeps.py": "1933b5087b5db1e800a8777161ad10314eb8472b01843664e3ba0e1d2af15abb",
+        "operand_sweep.cpp": "13faedbf0a2e580408229ac34750712715985c68812636841bc016331930023a",
+        "../p4_work/two_and_suffix.cpp": "90cbddd3f880fc43c6d65d2493dde6759024aef3b8699f9d32bf2c49f3bd77a3",
+        "../point4_rank_work/rank_probe.cpp": "09d65f892fbc3acebd091bd8db2b58d10ac800097d921f3f6ed2e508d938fbeb",
+        "../point4_rank_work/rank_filters.txt": "16aa984dd71139584123598f19f6a477e16ef88b76204b4e444c151432bfb887",
+        "../point4_rank_work/rank_filters_four.txt": "b170e7d2cbb1d922c30fc5ef68b8dbf08398af5f1ccb6fc4d72f6c7bc4f5ef10"
+      },
+      "source_files_unchanged": true,
+      "stdout": "{\n  \"families\": {\n    \"a\": {\n      \"fixed_mask_pairs\": [\n        10,\n        98,\n        74,\n        262\n      ],\n      \"odd5_flats\": 17,\n      \"odd4_flats\": 847,\n      \"third_planes\": 43435,\n      \"redundant3\": 14,\n      \"equivalent3\": 2646,\n      \"odd5_rejected3\": 11430,\n      \"third_remaining\": 29345,\n      \"no_odd4_survivors\": 113,\n      \"fourth_after_odd4\": 78894656,\n      \"redundant4\": 0,\n      \"equivalent4\": 624,\n      \"suffix_tested\": 78894032,\n      \"outer_factors\": 490,\n      \"factor_trials\": 1003030,\n      \"winners\": 0,\n      \"independent_verification\": {\n        \"outer\": 490,\n        \"independent_trials\": 1003030,\n        \"witnesses\": 0\n      }\n    },\n    \"b\": {\n      \"fixed_mask_pairs\": [\n        34,\n        64,\n        74,\n        280\n      ],\n      \"odd5_flats\": 17,\n      \"odd4_flats\": 847,\n      \"third_planes\": 43435,\n      \"redundant3\": 14,\n      \"equivalent3\": 2646,\n      \"odd5_rejected3\": 11430,\n      \"third_remaining\": 29345,\n      \"no_odd4_survivors\": 113,\n      \"fourth_after_odd4\": 78894656,\n      \"redundant4\": 0,\n      \"equivalent4\": 624,\n      \"suffix_tested\": 78894032,\n      \"outer_factors\": 448,\n      \"factor_trials\": 917056,\n      \"winners\": 0,\n      \"independent_verification\": {\n        \"outer\": 448,\n        \"independent_trials\": 917056,\n        \"witnesses\": 0\n      }\n    }\n  },\n  \"independent_flat_mask_checks\": [\n    {\n      \"family\": \"a\",\n      \"third_id\": 5867,\n      \"affine_prefix_odd4_flats\": 179,\n      \"allowed_operands\": 387\n    },\n    {\n      \"family\": \"b\",\n      \"third_id\": 20176,\n      \"affine_prefix_odd4_flats\": 177,\n      \"allowed_operands\": 195\n    },\n    {\n      \"family\": \"control\",\n      \"third_id\": 3961,\n      \"affine_prefix_odd4_flats\": 213,\n      \"allowed_operands\": 99\n    }\n  ],\n  \"verified_positive_control_circuits\": 16\n}\n",
+      "stderr": "",
+      "scope": "Fresh replay of every saved late-stage outer-factor context and three selected flat-mask controls; no complete negative sweep.",
+      "parsed_stdout": {
+        "families": {
+          "a": {
+            "fixed_mask_pairs": [
+              10,
+              98,
+              74,
+              262
+            ],
+            "odd5_flats": 17,
+            "odd4_flats": 847,
+            "third_planes": 43435,
+            "redundant3": 14,
+            "equivalent3": 2646,
+            "odd5_rejected3": 11430,
+            "third_remaining": 29345,
+            "no_odd4_survivors": 113,
+            "fourth_after_odd4": 78894656,
+            "redundant4": 0,
+            "equivalent4": 624,
+            "suffix_tested": 78894032,
+            "outer_factors": 490,
+            "factor_trials": 1003030,
+            "winners": 0,
+            "independent_verification": {
+              "outer": 490,
+              "independent_trials": 1003030,
+              "witnesses": 0
+            }
+          },
+          "b": {
+            "fixed_mask_pairs": [
+              34,
+              64,
+              74,
+              280
+            ],
+            "odd5_flats": 17,
+            "odd4_flats": 847,
+            "third_planes": 43435,
+            "redundant3": 14,
+            "equivalent3": 2646,
+            "odd5_rejected3": 11430,
+            "third_remaining": 29345,
+            "no_odd4_survivors": 113,
+            "fourth_after_odd4": 78894656,
+            "redundant4": 0,
+            "equivalent4": 624,
+            "suffix_tested": 78894032,
+            "outer_factors": 448,
+            "factor_trials": 917056,
+            "winners": 0,
+            "independent_verification": {
+              "outer": 448,
+              "independent_trials": 917056,
+              "witnesses": 0
+            }
+          }
+        },
+        "independent_flat_mask_checks": [
+          {
+            "family": "a",
+            "third_id": 5867,
+            "affine_prefix_odd4_flats": 179,
+            "allowed_operands": 387
+          },
+          {
+            "family": "b",
+            "third_id": 20176,
+            "affine_prefix_odd4_flats": 177,
+            "allowed_operands": 195
+          },
+          {
+            "family": "control",
+            "third_id": 3961,
+            "affine_prefix_odd4_flats": 213,
+            "allowed_operands": 99
+          }
+        ],
+        "verified_positive_control_circuits": 16
+      },
+      "matches_archived_summary": true
+    }
+  }
+}

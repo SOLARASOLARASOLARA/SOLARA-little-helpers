@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "scope": "Independent finite controls; no exhaustive circuit enumeration or negative-sweep reproduction.",
+  "bit_sliced_circuit_assignments": 256,
+  "independent_subset_parity_degrees": {
+    "N": 6,
+    "F56": 7,
+    "F4": 7
+  },
+  "mirror_input_checks": 64,
+  "support_plane_counts": {
+    "0": 31,
+    "1": 31,
+    "4": 37,
+    "5": 37,
+    "7": 36,
+    "8": 30,
+    "12": 38,
+    "13": 38,
+    "14": 37,
+    "15": 37,
+    "16": 37,
+    "18": 36,
+    "20": 33,
+    "22": 32,
+    "24": 38,
+    "25": 35,
+    "26": 37,
+    "28": 32,
+    "34": 32,
+    "40": 32,
+    "41": 30,
+    "42": 33,
+    "43": 31,
+    "56": 23,
+    "63": 31
+  },
+  "deliberate_operand_mutation": "REJECTED",
+  "mutation_failure": "RuntimeError: Circuit failed at x=56, z=0",
+  "original_standalone_verifier_unchanged": true,
+  "original_standalone_sha256": "c3da14debbb17ec1c582908ded288007a19f5aef890ff672907f5e47db19ad96",
+  "later_ledgers_arithmetic_consistent": {
+    "a": {
+      "third_planes": 43435,
+      "redundant3": 14,
+      "equivalent3": 2646,
+      "odd5_rejected3": 11430,
+      "third_remaining": 29345,
+      "no_odd4_survivors": 113,
+      "fourth_after_odd4": 78894656,
+      "redundant4": 0,
+      "equivalent4": 624,
+      "suffix_tested": 78894032,
+      "outer_factors": 490,
+      "factor_trials": 1003030,
+      "winners": 0
+    },
+    "b": {
+      "third_planes": 43435,
+      "redundant3": 14,
+      "equivalent3": 2646,
+      "odd5_rejected3": 11430,
+      "third_remaining": 29345,
+      "no_odd4_survivors": 113,
+      "fourth_after_odd4": 78894656,
+      "redundant4": 0,
+      "equivalent4": 624,
+      "suffix_tested": 78894032,
+      "outer_factors": 448,
+      "factor_trials": 917056,
+      "winners": 0
+    }
+  },
+  "later_positive_control_circuits": 16,
+  "later_positive_control_assignments": 2048,
+  "later_suffix_trials_reexecuted": 0
+}
+

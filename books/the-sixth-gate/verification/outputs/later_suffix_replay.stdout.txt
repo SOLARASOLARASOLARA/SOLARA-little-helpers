@@ -1,0 +1,81 @@
+{
+  "families": {
+    "a": {
+      "fixed_mask_pairs": [
+        10,
+        98,
+        74,
+        262
+      ],
+      "odd5_flats": 17,
+      "odd4_flats": 847,
+      "third_planes": 43435,
+      "redundant3": 14,
+      "equivalent3": 2646,
+      "odd5_rejected3": 11430,
+      "third_remaining": 29345,
+      "no_odd4_survivors": 113,
+      "fourth_after_odd4": 78894656,
+      "redundant4": 0,
+      "equivalent4": 624,
+      "suffix_tested": 78894032,
+      "outer_factors": 490,
+      "factor_trials": 1003030,
+      "winners": 0,
+      "independent_verification": {
+        "outer": 490,
+        "independent_trials": 1003030,
+        "witnesses": 0
+      }
+    },
+    "b": {
+      "fixed_mask_pairs": [
+        34,
+        64,
+        74,
+        280
+      ],
+      "odd5_flats": 17,
+      "odd4_flats": 847,
+      "third_planes": 43435,
+      "redundant3": 14,
+      "equivalent3": 2646,
+      "odd5_rejected3": 11430,
+      "third_remaining": 29345,
+      "no_odd4_survivors": 113,
+      "fourth_after_odd4": 78894656,
+      "redundant4": 0,
+      "equivalent4": 624,
+      "suffix_tested": 78894032,
+      "outer_factors": 448,
+      "factor_trials": 917056,
+      "winners": 0,
+      "independent_verification": {
+        "outer": 448,
+        "independent_trials": 917056,
+        "witnesses": 0
+      }
+    }
+  },
+  "independent_flat_mask_checks": [
+    {
+      "family": "a",
+      "third_id": 5867,
+      "affine_prefix_odd4_flats": 179,
+      "allowed_operands": 387
+    },
+    {
+      "family": "b",
+      "third_id": 20176,
+      "affine_prefix_odd4_flats": 177,
+      "allowed_operands": 195
+    },
+    {
+      "family": "control",
+      "third_id": 3961,
+      "affine_prefix_odd4_flats": 213,
+      "allowed_operands": 99
+    }
+  ],
+  "verified_positive_control_circuits": 16
+}

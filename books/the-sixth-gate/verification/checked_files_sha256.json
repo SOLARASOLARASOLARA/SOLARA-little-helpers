@@ -1,0 +1,372 @@
+{
+  "review_date_local": "2026-12-08",
+  "timezone": "America/Chicago",
+  "python": "3.12.16",
+  "files": [
+    {
+      "path_relative_to_release": "originals/The_Sixth_Gate.epub",
+      "bytes": 559011,
+      "sha256": "593fe540be21fc96c5a0226f107065d51fff886fe0f4861e233a0ac68d510be2"
+    },
+    {
+      "path_relative_to_release": "originals/The_Sixth_Gate_COMPAT.epub",
+      "bytes": 2075126,
+      "sha256": "8a60123b1f8a2160d3f8b558b1f3c05e28fa6ab4309ebc3353143d7c6c875b17"
+    },
+    {
+      "path_relative_to_release": "originals/The_Sixth_Gate_Upload_Sheet.txt",
+      "bytes": 8306,
+      "sha256": "87ccbd1e1c4b90dc457b85d5130e8bcd455444285e6ab9cc6c4147237cfd7c7b"
+    },
+    {
+      "path_relative_to_release": "originals/SOLARA_The_Sixth_Gate_Two_Completed_Families.md",
+      "bytes": 6852,
+      "sha256": "701c5a4167488d60fa3353afdb2efa96aeadf8acb4b2147107e01db78f549f56"
+    },
+    {
+      "path_relative_to_release": "originals/The_Sixth_Gate_Cover.jpg",
+      "bytes": 375245,
+      "sha256": "991a630e9367b8c308a3cb2c5c346d2b7cfc19b8b59a49084f14b16622880997"
+    },
+    {
+      "path_relative_to_release": "originals/Verify_The_Sixth_Gate.py",
+      "bytes": 1751,
+      "sha256": "c3da14debbb17ec1c582908ded288007a19f5aef890ff672907f5e47db19ad96"
+    },
+    {
+      "path_relative_to_release": "originals/The_Sixth_Gate_Complete_Package.zip",
+      "bytes": 16474664,
+      "sha256": "8ad4149c8613dca7eba0558793c58b0e4134a254789f06dc49f6566a4a714c9f"
+    },
+    {
+      "path_relative_to_release": "originals/SOLARA_The_Sixth_Gate_Two_Families_Evidence.zip",
+      "bytes": 24066,
+      "sha256": "c2ca2e5f04a44742a7a10535e2493dc47c76e3e0802d690b4c20748e607c410b"
+    },
+    {
+      "path_relative_to_release": "originals/The_Sixth_Gate.docx",
+      "bytes": 258727,
+      "sha256": "00da15b7aa3e6b9b5f7978a18fd8ef1e0ad71a6a24da10fb14d90ba6fc27deac"
+    },
+    {
+      "path_relative_to_release": "originals/The_Sixth_Gate_Book_Readiness.md",
+      "bytes": 7925,
+      "sha256": "c25e6f277b0fc37a6f7fb587ee65e964b4bcf41a029520933683788f02786db6"
+    },
+    {
+      "path_relative_to_release": "originals/The_Sixth_Gate_Reading.pdf",
+      "bytes": 1056598,
+      "sha256": "1ec9269a3c2a2384a51ffb838ad2c8a30d207990c89a8094d8b96b254f914c5c"
+    },
+    {
+      "path_relative_to_release": "originals/The_Sixth_Gate_SAMPLE.epub",
+      "bytes": 495582,
+      "sha256": "4b2f75ab995f64921901bb580ab807d1ce3bcf34f48ba736270b29357e6b58f5"
+    },
+    {
+      "path_relative_to_release": "originals/SOLARA_Point_4_Odd_Flat_Descent.md",
+      "bytes": 7065,
+      "sha256": "74fb2e7b3d2bf2b9fa80ff43fca29519489685e1cc418b933809a116684f6594"
+    },
+    {
+      "path_relative_to_release": "work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Proof/verify_sixth_gate.py",
+      "bytes": 8640,
+      "sha256": "07e4895869c2de509490951847fb69cc3008dc8f0a872730f4d46c47ac3932ba"
+    },
+    {
+      "path_relative_to_release": "work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Proof/audit_archive_counts.py",
+      "bytes": 6484,
+      "sha256": "26b07d518bedd04724837b617f5c6995d159ffef6124b51de2c46019522f1139"
+    },
+    {
+      "path_relative_to_release": "work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Proof/audit_historical_prefixes.py",
+      "bytes": 10410,
+      "sha256": "31988411c1bb2d4e0dedc710e2e1182867522d726f61a59b068fd6c4c241db9f"
+    },
+    {
+      "path_relative_to_release": "work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Research/prior214_certificates.json",
+      "bytes": 59765,
+      "sha256": "2cf5c1dd001d3ecfbb184d25436a74384c83faa9bdafb9c482b98bf7d4c909ba"
+    },
+    {
+      "path_relative_to_release": "work/The_Sixth_Gate_Complete_Package/The_Sixth_Gate_Reader_Edition_1_0/Companion/Research/Expedition_041_Verified_Results.zip",
+      "bytes": 1362480,
+      "sha256": "3fd3e3aa22acce29190a57a18425caa4335834fb01c815b67c25e8249909b82e"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/incoming_verification.json",
+      "bytes": 13677,
+      "sha256": "ebc1f6a1e58a45db37cbd28e6b73840e0d921bf200b93d12918d4d4c0eb3cda6"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/theory/N_derivative_rank_verification.json",
+      "bytes": 2398,
+      "sha256": "d8d22d5802e4fc124b56c009e546008c151380b8babd4a17c23363543d597bf5"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/theory/verify_N_derivative_ranks.py",
+      "bytes": 5527,
+      "sha256": "b79dd9baed980c4b98f5f4893a04c996455d317f310900e017da763f72f596fa"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/theory/N_rank_two_pairs.json",
+      "bytes": 30132,
+      "sha256": "ee85fc82659484b1d9dbdff29e5493f18e68db4aafb0c5d9d2a7956d94908c64"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/theory/N_span_derivative_ranks.tsv.gz",
+      "bytes": 34245,
+      "sha256": "5fbae3d73cb8f8e5ab408d514e54c5fb18c081b57f533b795a9cba7af13da902"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/research/derivatives.json",
+      "bytes": 70521,
+      "sha256": "c85f330c81aa36d1a58385623b55cdf680fd4f76362b1c41a663b1d0ccc5baa8"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/research/derivative_certificates.json",
+      "bytes": 160774,
+      "sha256": "a8526d84d19a354a2cd5fbec1c7406d86d3c7478a21837bcbd685812da813baa"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/research/verify_derivative_certificates.py",
+      "bytes": 3087,
+      "sha256": "d99cf341de91d7badd27a3921645e858e1f4c9ec674a4eb28b895a494c793bdf"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/research/derivative_verification_receipt.json",
+      "bytes": 401,
+      "sha256": "3eeaca197b36dfc6253ebb68caef0fea0d1349c7244c74999ab3ff5048008e33"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/audit/p4_parity_witnesses.json",
+      "bytes": 99664,
+      "sha256": "ae4bdf0b4ee4b07d6efaba0f8fd237cb36cfde6681cbd7c217d488de9f01ee34"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/incoming/lifts.json",
+      "bytes": 7430,
+      "sha256": "a266bdfa0defeb2c537d8ad911f7e7f9e20d82ee30a71a37efc968f23a972057"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/prior/full_census_replay_receipt.json",
+      "bytes": 6491,
+      "sha256": "ac8b6959947291a37264d2ec003884a8672d45720cfcc27294addaa12f4f8959"
+    },
+    {
+      "path_relative_to_release": "math_review/Expedition_041/prior/canonical_spans.json",
+      "bytes": 1622701,
+      "sha256": "fe9d4d93247e1a95fc91b4a4d9984431886493ae617b679c4c0f3852c75eaf5b"
+    },
+    {
+      "path_relative_to_release": "review/math/independent_publication_checks.py",
+      "bytes": 8071,
+      "sha256": "5873a63601fbbe9bd619a653e9f3d7ca82ba952d8ca81c4fc6e02854ea514d81"
+    },
+    {
+      "path_relative_to_release": "originals/SOLARA_Point_4_Evidence_Packet.zip",
+      "bytes": 16370842,
+      "sha256": "1e62d33c1343ea37e5560850c32737a54d44c8f1fbff1ac2a8e71c78622cff93"
+    },
+    {
+      "path_relative_to_release": "originals/SOLARA_Point_4_Flat_Restriction_Evidence.zip",
+      "bytes": 1708274,
+      "sha256": "6444f0dcfedb52ace9d29d4cb7a6f02ccf75ba3658c0dd7d92091761aa7da161"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/REPLAY_README.md",
+      "bytes": 4818,
+      "sha256": "0bc9fc268c430626fef7a901bd6166e2c2eae2e499e7084016d6b0e7bf59a865"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/DEPENDENCY_PROVENANCE.json",
+      "bytes": 16587,
+      "sha256": "e4f970fdcae44428b44c2ce84e0dea6377d1099c0f4dd36bbb95ac01a7453ad8"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/SHA256SUMS.txt",
+      "bytes": 3884,
+      "sha256": "a34b85f423e8b55b21dfa9963b2f09df6c0b651feacae396e4ae0416fe35cc9a"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_rank_work/rank_filters_four.txt",
+      "bytes": 4295641,
+      "sha256": "b170e7d2cbb1d922c30fc5ef68b8dbf08398af5f1ccb6fc4d72f6c7bc4f5ef10"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_rank_work/rank_probe.cpp",
+      "bytes": 4552,
+      "sha256": "09d65f892fbc3acebd091bd8db2b58d10ac800097d921f3f6ed2e508d938fbeb"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_rank_work/rank_filters.txt",
+      "bytes": 967900,
+      "sha256": "16aa984dd71139584123598f19f6a477e16ef88b76204b4e444c151432bfb887"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_a_1.txt",
+      "bytes": 1259,
+      "sha256": "98b9c4f8441953779a3ece13c5d31be5158610de4aaee17dafbd8049f8c87854"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/README.md",
+      "bytes": 2075,
+      "sha256": "678633ef08dece80f202230fdb8f993ce7ac49efd35281eaddb0a34931385e03"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/control_cases.py",
+      "bytes": 1105,
+      "sha256": "84f42b0d18863168fc8a74de74dc7b91c982c9b9aa7cfd2e25eb80dffddcc5df"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_b_6.txt",
+      "bytes": 361,
+      "sha256": "bd42930363b19d4f2343a6d47e2e6338da8e3adee09175d764381683fa465b43"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/summary.json",
+      "bytes": 1800,
+      "sha256": "781a3836ba7e8bdac2ae0e7013db71fdf7e98952fee322d449f1612a8dc18ccb"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/operand_sweep.cpp",
+      "bytes": 7759,
+      "sha256": "13faedbf0a2e580408229ac34750712715985c68812636841bc016331930023a"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/point56_control.txt",
+      "bytes": 7036,
+      "sha256": "62c3701f31116bb6d9200ce524d8d8c9f07fcc2d5eaf7144bcafab2ef5a767fe"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_b_3.txt",
+      "bytes": 1380,
+      "sha256": "462d1d89237b802981ac1615baf927fcdbef16bf0269ce77047cc1cfeb3acbae"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/plan4_b.txt",
+      "bytes": 68,
+      "sha256": "06d3aa6ea71ad2509f72521f7d296930509fbf9d5c38869ddc89c1457e2be2e5"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/run_sweeps.py",
+      "bytes": 806,
+      "sha256": "abdb3ae4977f88e0797ef567ddee78a0181e3ab1e1c6fc428066b3347679051b"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_b_2.txt",
+      "bytes": 951,
+      "sha256": "4a6746743a2cbd93127b4e1ad4b7d1383aebf3a29f01124277fa1700d78416cb"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_a_4.txt",
+      "bytes": 6759,
+      "sha256": "f54bbbb3324386d5dc8555714f85f71785b7c36d34a6d740adea603f08570d88"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_b_0.txt",
+      "bytes": 4943,
+      "sha256": "db324ce75d4b58dfed985e27662eca9fb0c3223520f0219dbfc7eda0a75d6eab"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_b_5.txt",
+      "bytes": 911,
+      "sha256": "2d89fe885dcaba912bf4277409e934dd7948730540ccdc9a362813b999088274"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_a_0.txt",
+      "bytes": 1826,
+      "sha256": "17c92a5295d150ba4da99ed594659633c6b04506fa85164f6070b433d7e26ab5"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_a_7.txt",
+      "bytes": 1733,
+      "sha256": "0ad54117de0e6ed55c10daf00c649462c9ce79fa707b520c4271a491091d6cf7"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/verify_sweeps.py",
+      "bytes": 6560,
+      "sha256": "1933b5087b5db1e800a8777161ad10314eb8472b01843664e3ba0e1d2af15abb"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/plan4.txt",
+      "bytes": 68,
+      "sha256": "06d3aa6ea71ad2509f72521f7d296930509fbf9d5c38869ddc89c1457e2be2e5"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_a_3.txt",
+      "bytes": 1736,
+      "sha256": "dd3dd4d2503e0c135a2e346aa951747a88cbca09ea4e27cc96b4c8838ba56d41"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_a_2.txt",
+      "bytes": 1388,
+      "sha256": "b6de9eb9d44ec749b49d0d241d547c9095c4336695190ff946051f7f7445f4aa"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_a_6.txt",
+      "bytes": 927,
+      "sha256": "1a45b651c5db53e882a2f307f92c347b58bfaaab8dc75c5446321a5a04ee252e"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_b_7.txt",
+      "bytes": 2760,
+      "sha256": "a069c24a23697112bf5269dad54a920fd9eefe3f0d24bb6043f0c569ee1f82b4"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_b_4.txt",
+      "bytes": 2754,
+      "sha256": "bbce5752181c9429dcdae910529b526bd54f3f5830a758d591f2f54a31ede51f"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_b_1.txt",
+      "bytes": 1062,
+      "sha256": "1f052bccf546ad0c9cccf64ec6b8caf8116e0eb99b57e73885811666455d64ca"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/point4_operand_work/sweep_a_5.txt",
+      "bytes": 761,
+      "sha256": "ea4ffeeb478791755bab7baeaf31d9ff32e7afaecb17138526f68acb97f75426"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/p4_work/two_and_suffix.cpp",
+      "bytes": 5355,
+      "sha256": "90cbddd3f880fc43c6d65d2493dde6759024aef3b8699f9d32bf2c49f3bd77a3"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/provenance/Flat_Restriction_EXPANSION_LEDGER_SHA256SUMS.txt",
+      "bytes": 2752,
+      "sha256": "ceba8094ce0891e86b9e815e642f78aad0570c4dc7ab1cd937fd11b673b3c180"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/provenance/Point_4_Evidence_Packet_README.md",
+      "bytes": 3793,
+      "sha256": "c1b090368e97054f5ab6720f5e43ad75c2c6cfe152c130d2c5168fbf32020410"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/provenance/Two_Families_Evidence_SHA256SUMS.txt",
+      "bytes": 2619,
+      "sha256": "2ba1d914b60554132696cdcc2c905c436ded36635d29d296893f294e6e2c555e"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/provenance/Flat_Restriction_Evidence_SHA256SUMS.txt",
+      "bytes": 2766,
+      "sha256": "783ca9c6adcc24b0f5893455530050439495a25f6aa982c82646a984f9fa6540"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/provenance/Point_4_Evidence_Packet_SHA256SUMS.txt",
+      "bytes": 4762,
+      "sha256": "9d7d9462849aa605cf09facda62684611eabd4dddd549067de9661c34be56a1b"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/provenance/NIST_PROVENANCE_AND_LICENSE.txt",
+      "bytes": 3237,
+      "sha256": "421acae2f4667b9ec18c04cf2cf32779d993e0442bb370c9d212d70327d0baf4"
+    },
+    {
+      "path_relative_to_release": "review/math/replay/provenance/Flat_Restriction_Evidence_README.md",
+      "bytes": 3103,
+      "sha256": "8fe33cd546b245f19c1dc992b4c45ab19f9f47e02f680db9f0ddcdb0baf24e17"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "edition": "GitHub reading edition 1.1",
+  "date": "2026-12-08",
+  "modified_utc": "2026-12-09T01:04:11Z",
+  "epubs": [
+    {
+      "file": "The_Sixth_Gate.epub",
+      "original_sha256": "593fe540be21fc96c5a0226f107065d51fff886fe0f4861e233a0ac68d510be2",
+      "public_sha256": "b87319f18665ccc06177b454088f6720afa4da6040a71f6eac3490466ac69d1e",
+      "bytes": 559513,
+      "original_identifier": "urn:uuid:d86ff623-9086-50b6-bee5-7064f08f88d3",
+      "public_identifier": "urn:uuid:c334a51d-823d-5caf-b6e6-7ea9e8116d20",
+      "math_occurrences_preserved": 532,
+      "changed_members": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx",
+        "EPUB/styles/stylesheet1.css",
+        "EPUB/text/cover.xhtml",
+        "EPUB/text/ch002.xhtml",
+        "EPUB/text/ch014.xhtml",
+        "EPUB/text/ch017.xhtml"
+      ],
+      "stacked_evidence_entries": 5,
+      "original_evidence_rows_text": [
+        [
+          "Explicit verified witness",
+          "NN costs five; 23 lifted targets cost six; F4F_4 and F14F_{14} have seven-gate upper bounds.",
+          "Truth-table identities and the elementary degree bound suffice."
+        ],
+        [
+          "Same-enumerator replay",
+          "All 14 recorded census jobs reproduced their original outputs.",
+          "Repetition does not independently establish the enumeration's coverage theorem."
+        ],
+        [
+          "Conditional enumeration claim",
+          "No z-last six-gate circuit exists for F4F_4 or F14F_{14}; restricted z-last complexity is seven.",
+          "Requires completeness of the identified 6,010-span census."
+        ],
+        [
+          "Completed finite experiment",
+          "The stated 6,154,240-template family has no point-4 six-gate witness.",
+          "Applies to that selected family of circuit presentations."
+        ],
+        [
+          "Open frontier",
+          "Unrestricted MC(F4)=MC(F14)∈{6,7}\\operatorname{MC}(F_4)=\\operatorname{MC}(F_{14})\\in\\{6,7\\}.",
+          "A six-gate witness or an unrestricted exclusion remains needed."
+        ]
+      ],
+      "cover_intrinsic_dimensions": [
+        1600,
+        2560
+      ]
+    },
+    {
+      "file": "The_Sixth_Gate_COMPAT.epub",
+      "original_sha256": "8a60123b1f8a2160d3f8b558b1f3c05e28fa6ab4309ebc3353143d7c6c875b17",
+      "public_sha256": "85feedb29ef8ab654f94a163cd1e1ec34d54fdad02e4360fae895bf54fa3c7fe",
+      "bytes": 2075650,
+      "original_identifier": "urn:uuid:3c405f3f-a677-51d8-a3aa-77e207d47174",
+      "public_identifier": "urn:uuid:03114dc4-f409-5ad5-8272-81e4181c7883",
+      "math_occurrences_preserved": 532,
+      "changed_members": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx",
+        "EPUB/styles/stylesheet1.css",
+        "EPUB/text/cover.xhtml",
+        "EPUB/text/ch002.xhtml",
+        "EPUB/text/ch014.xhtml",
+        "EPUB/text/ch017.xhtml"
+      ],
+      "stacked_evidence_entries": 5,
+      "original_evidence_rows_text": [
+        [
+          "Explicit verified witness",
+          "costs five; 23 lifted targets cost six; and have seven-gate upper bounds.",
+          "Truth-table identities and the elementary degree bound suffice."
+        ],
+        [
+          "Same-enumerator replay",
+          "All 14 recorded census jobs reproduced their original outputs.",
+          "Repetition does not independently establish the enumeration's coverage theorem."
+        ],
+        [
+          "Conditional enumeration claim",
+          "No z-last six-gate circuit exists for or ; restricted z-last complexity is seven.",
+          "Requires completeness of the identified 6,010-span census."
+        ],
+        [
+          "Completed finite experiment",
+          "The stated 6,154,240-template family has no point-4 six-gate witness.",
+          "Applies to that selected family of circuit presentations."
+        ],
+        [
+          "Open frontier",
+          "Unrestricted .",
+          "A six-gate witness or an unrestricted exclusion remains needed."
+        ]
+      ],
+      "cover_intrinsic_dimensions": [
+        1600,
+        2560
+      ]
+    },
+    {
+      "file": "The_Sixth_Gate_SAMPLE.epub",
+      "original_sha256": "4b2f75ab995f64921901bb580ab807d1ce3bcf34f48ba736270b29357e6b58f5",
+      "public_sha256": "189d1807fc057ad6d8440475544806251e927ba3780a0b4e0683f539ed174d59",
+      "bytes": 495957,
+      "original_identifier": "urn:uuid:de54ef21-fde9-5c71-afef-3e05c23579f1",
+      "public_identifier": "urn:uuid:693e5a97-428b-51bc-b389-33629c2f2270",
+      "math_occurrences_preserved": 65,
+      "changed_members": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx",
+        "EPUB/styles/stylesheet1.css",
+        "EPUB/text/cover.xhtml",
+        "EPUB/text/ch002.xhtml"
+      ],
+      "stacked_evidence_entries": 0,
+      "original_evidence_rows_text": [],
+      "cover_intrinsic_dimensions": [
+        1600,
+        2560
+      ]
+    }
+  ]
+}

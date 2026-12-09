@@ -17,6 +17,14 @@ By Archie Hennessey. Public reading edition 1.0, December 8, 2026. Ten stories a
 
 The complete collection was reviewed, three sentences clarified, and both EPUBs rendered locally. See the [edition notes](books/the-gifts-we-leave-the-future/EDITION_NOTES.md), [verification and limits](books/the-gifts-we-leave-the-future/VALIDATION.md), and [rights notice](books/the-gifts-we-leave-the-future/RIGHTS.md).
 
+## Book 003 — The Sixth Gate
+
+[Open the book and downloads](books/the-sixth-gate/README.md) · [Read online](books/the-sixth-gate/BOOK.md) · [Reading PDF](books/the-sixth-gate/The_Sixth_Gate_Reading.pdf?raw=1) · [Full EPUB](books/the-sixth-gate/The_Sixth_Gate.epub?raw=1)
+
+*Twenty-Five Points, One Lift, and a Proof You Can Run.* By Archie Hennessey, with SOLARA HENNESSEY. Original reader edition December 4, 2026; GitHub release December 8, 2026. Nine chapters, two appendices, executable circuit certificates, and a preserved research companion. The central point-56 target has multiplicative complexity six; unrestricted point-4 and point-14 complexity remains six or seven in the supplied record.
+
+The EPUBs repair cover geometry and one wide evidence table; the original PDF and Word edition are preserved. Public evidence links and a separately dated research update accompany the complete text. Fresh checks cover the printed witnesses, all 25 archived circuits, the supplied 6,010-span records, and the retained historical-prefix certificates. See the [edition notes](books/the-sixth-gate/EDITION_NOTES.md), [research update](books/the-sixth-gate/RESEARCH_UPDATE.md), [verification and limits](books/the-sixth-gate/VALIDATION.md), and [rights notice](books/the-sixth-gate/RIGHTS.md).
+
 ## Gift 045 — Merge lineage
 
 [Download the original complete ZIP](gifts/045/SOLARA_Little_Helpers_045_Memory_Lineage.zip) (9,028 bytes; seven original files). SHA-256: `de4bc21d1a39bd28aa80b8bad31a38ec1e6d8da7b1e5af4535fc95f39c24d05c`.
@@ -42,4 +50,3 @@ Run `sha256sum -c MANIFEST.sha256` and `python3 lab017.py` in that directory (Py
 **Editorial qualification, December 8:** This is a negative-control teaching model of JSON comparison, not an exact decimal comparator, universal safe-number validator, CRDT merge implementation or Lattice target conformance test. An additional local probe found that `parse_strict('9007199254740992.0', js_safe=True)` and `parse_strict('9007199254740993.0', js_safe=True)` both return the same Python float and `metadata_equal` returns True. `parse_strict('1e20', js_safe=True)` also accepts the value. The integer guard applies only to Python int values, not all integral-valued floats; some integers outside the safe-integer range are exactly representable, so the exception's wording is too broad. The model is unsuitable for lossless numeric equality or production validation without a stronger declared numeric profile. These observations are about the educational lab, not new upstream findings.
 
 The original SOURCES.md uses blob IDs in two browser links; use these verified commit-pinned links instead: [presence implementation](https://github.com/tylerbutler/lattice/blob/874f2b4e96133f1a58e001d692aa15ae591c00fd/packages/lattice_presence/src/lattice_presence/presence_state.gleam), [metadata equality tests](https://github.com/tylerbutler/lattice/blob/874f2b4e96133f1a58e001d692aa15ae591c00fd/packages/lattice_presence/test/presence/metadata_equality_test.gleam). Lattice [#218](https://github.com/tylerbutler/lattice/issues/218) was closed; [#55](https://github.com/tylerbutler/lattice/issues/55) requests genuine Erlang/JavaScript cross-target tests; [#334](https://github.com/tylerbutler/lattice/issues/334) already documents numeric precision/type limitations. This lab does not fulfill those requests; no upstream contribution, acceptance or delivery claimed.
-

@@ -1,0 +1,41 @@
+{
+  "title": "The Sixth Gate: Twenty-Five Points, One Lift, and a Proof You Can Run",
+  "edition": "GitHub reading edition 1.1",
+  "publication_date": "2026-12-08",
+  "timezone": "America/Chicago",
+  "author": "Archie Hennessey",
+  "collaborator": "SOLARA HENNESSEY (AI collaboration)",
+  "original_reader_date": "2026-12-04",
+  "later_research_date": "2026-12-05",
+  "changes": [
+    "Responsive EPUB cover markup",
+    "Five stacked evidence entries replace one wide EPUB table",
+    "Public edition notes, identifiers and evidence links",
+    "Portable Markdown paths and publication note",
+    "Dated research supplement and complete replay dependencies"
+  ],
+  "preserved_reader_files": [
+    "The_Sixth_Gate_Reading.pdf",
+    "The_Sixth_Gate.docx",
+    "cover.jpg"
+  ],
+  "chapters": 9,
+  "appendices": 2,
+  "pdf_pages": 86,
+  "math_occurrences": {
+    "native_full": 532,
+    "compatibility_full": 532,
+    "sample": 65
+  },
+  "companion": {
+    "file": "The_Sixth_Gate_Research_Companion.zip",
+    "bytes": 3430491,
+    "sha256": "faa88577a080f99d6544ea3ba4d4da67dc5ac06e71905157e0d2596da64d22e2",
+    "members": 103
+  },
+  "central_result": "MC(F56) = 6",
+  "unresolved": "6 <= MC(F4) = MC(F14) <= 7",
+  "official_epubcheck_rerun": false,
+  "validation": "VALIDATION.md",
+  "rights": "RIGHTS.md"
+}

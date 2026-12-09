@@ -1,0 +1,11 @@
+PASS: all 256 assignments of the two printed circuits agree with their targets.
+N: 81000f041755f1b3; weight 25; degree 6; exactly 5 AND gates.
+F56: feffffffffffffff7ffff0fbe8aa0e4c; weight 103; degree 7.
+  Witness: 6 AND gates; unrestricted MC exactly 6.
+  Correction degree 5; N*C is the required singleton.
+F4: ffffffffffffffef7efff0fbe8aa0e5c; weight 103; degree 7.
+  Witness: 7 AND gates; unrestricted MC between 6 and 7 inclusive.
+  Correction degree 4; N*C is the required singleton.
+All 25 target definitions have weight 103 and degree 7 (3,200 definition evaluations).
+No census completeness or unrestricted seven-gate lower bound is asserted.
+

@@ -1,0 +1,101 @@
+{
+  "command": "python3 verify_sweeps.py",
+  "cwd": "/workspace/scratch/826ec9a4541c/sixth_release/review/math/later_reproduction/point4_operand_work",
+  "exit_code": 0,
+  "elapsed_seconds": 7.530405235999751,
+  "assertions_enabled": true,
+  "source_sha256": {
+    "verify_sweeps.py": "1933b5087b5db1e800a8777161ad10314eb8472b01843664e3ba0e1d2af15abb",
+    "operand_sweep.cpp": "13faedbf0a2e580408229ac34750712715985c68812636841bc016331930023a",
+    "../p4_work/two_and_suffix.cpp": "90cbddd3f880fc43c6d65d2493dde6759024aef3b8699f9d32bf2c49f3bd77a3",
+    "../point4_rank_work/rank_probe.cpp": "09d65f892fbc3acebd091bd8db2b58d10ac800097d921f3f6ed2e508d938fbeb",
+    "../point4_rank_work/rank_filters.txt": "16aa984dd71139584123598f19f6a477e16ef88b76204b4e444c151432bfb887",
+    "../point4_rank_work/rank_filters_four.txt": "b170e7d2cbb1d922c30fc5ef68b8dbf08398af5f1ccb6fc4d72f6c7bc4f5ef10"
+  },
+  "source_files_unchanged": true,
+  "stdout": "{\n  \"families\": {\n    \"a\": {\n      \"fixed_mask_pairs\": [\n        10,\n        98,\n        74,\n        262\n      ],\n      \"odd5_flats\": 17,\n      \"odd4_flats\": 847,\n      \"third_planes\": 43435,\n      \"redundant3\": 14,\n      \"equivalent3\": 2646,\n      \"odd5_rejected3\": 11430,\n      \"third_remaining\": 29345,\n      \"no_odd4_survivors\": 113,\n      \"fourth_after_odd4\": 78894656,\n      \"redundant4\": 0,\n      \"equivalent4\": 624,\n      \"suffix_tested\": 78894032,\n      \"outer_factors\": 490,\n      \"factor_trials\": 1003030,\n      \"winners\": 0,\n      \"independent_verification\": {\n        \"outer\": 490,\n        \"independent_trials\": 1003030,\n        \"witnesses\": 0\n      }\n    },\n    \"b\": {\n      \"fixed_mask_pairs\": [\n        34,\n        64,\n        74,\n        280\n      ],\n      \"odd5_flats\": 17,\n      \"odd4_flats\": 847,\n      \"third_planes\": 43435,\n      \"redundant3\": 14,\n      \"equivalent3\": 2646,\n      \"odd5_rejected3\": 11430,\n      \"third_remaining\": 29345,\n      \"no_odd4_survivors\": 113,\n      \"fourth_after_odd4\": 78894656,\n      \"redundant4\": 0,\n      \"equivalent4\": 624,\n      \"suffix_tested\": 78894032,\n      \"outer_factors\": 448,\n      \"factor_trials\": 917056,\n      \"winners\": 0,\n      \"independent_verification\": {\n        \"outer\": 448,\n        \"independent_trials\": 917056,\n        \"witnesses\": 0\n      }\n    }\n  },\n  \"independent_flat_mask_checks\": [\n    {\n      \"family\": \"a\",\n      \"third_id\": 5867,\n      \"affine_prefix_odd4_flats\": 179,\n      \"allowed_operands\": 387\n    },\n    {\n      \"family\": \"b\",\n      \"third_id\": 20176,\n      \"affine_prefix_odd4_flats\": 177,\n      \"allowed_operands\": 195\n    },\n    {\n      \"family\": \"control\",\n      \"third_id\": 3961,\n      \"affine_prefix_odd4_flats\": 213,\n      \"allowed_operands\": 99\n    }\n  ],\n  \"verified_positive_control_circuits\": 16\n}\n",
+  "stderr": "",
+  "scope": "Fresh replay of every saved late-stage outer-factor context and three selected flat-mask controls; no complete negative sweep.",
+  "parsed_stdout": {
+    "families": {
+      "a": {
+        "fixed_mask_pairs": [
+          10,
+          98,
+          74,
+          262
+        ],
+        "odd5_flats": 17,
+        "odd4_flats": 847,
+        "third_planes": 43435,
+        "redundant3": 14,
+        "equivalent3": 2646,
+        "odd5_rejected3": 11430,
+        "third_remaining": 29345,
+        "no_odd4_survivors": 113,
+        "fourth_after_odd4": 78894656,
+        "redundant4": 0,
+        "equivalent4": 624,
+        "suffix_tested": 78894032,
+        "outer_factors": 490,
+        "factor_trials": 1003030,
+        "winners": 0,
+        "independent_verification": {
+          "outer": 490,
+          "independent_trials": 1003030,
+          "witnesses": 0
+        }
+      },
+      "b": {
+        "fixed_mask_pairs": [
+          34,
+          64,
+          74,
+          280
+        ],
+        "odd5_flats": 17,
+        "odd4_flats": 847,
+        "third_planes": 43435,
+        "redundant3": 14,
+        "equivalent3": 2646,
+        "odd5_rejected3": 11430,
+        "third_remaining": 29345,
+        "no_odd4_survivors": 113,
+        "fourth_after_odd4": 78894656,
+        "redundant4": 0,
+        "equivalent4": 624,
+        "suffix_tested": 78894032,
+        "outer_factors": 448,
+        "factor_trials": 917056,
+        "winners": 0,
+        "independent_verification": {
+          "outer": 448,
+          "independent_trials": 917056,
+          "witnesses": 0
+        }
+      }
+    },
+    "independent_flat_mask_checks": [
+      {
+        "family": "a",
+        "third_id": 5867,
+        "affine_prefix_odd4_flats": 179,
+        "allowed_operands": 387
+      },
+      {
+        "family": "b",
+        "third_id": 20176,
+        "affine_prefix_odd4_flats": 177,
+        "allowed_operands": 195
+      },
+      {
+        "family": "control",
+        "third_id": 3961,
+        "affine_prefix_odd4_flats": 213,
+        "allowed_operands": 99
+      }
+    ],
+    "verified_positive_control_circuits": 16
+  },
+  "matches_archived_summary": true
+}

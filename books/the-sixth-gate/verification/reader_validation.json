@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "date": "2026-12-08",
+  "edition": "GitHub reading edition 1.1",
+  "official_epubcheck_rerun": false,
+  "epubcheck_limitation": "Official EPUBCheck was unavailable; these are structural, preservation, resource and content checks, supplemented by a separate visual review.",
+  "epubs": [
+    {
+      "file": "The_Sixth_Gate.epub",
+      "status": "PASS",
+      "bytes": 559513,
+      "sha256": "b87319f18665ccc06177b454088f6720afa4da6040a71f6eac3490466ac69d1e",
+      "xml_documents_parsed": 25,
+      "manifest_items": 26,
+      "internal_resource_and_fragment_references_checked": 92,
+      "images_decoded_and_unchanged": 3,
+      "math_occurrences_preserved": 532,
+      "stacked_entries_exact_content_preserved": 5,
+      "external_links": [
+        "https://arxiv.org/abs/2005.01778",
+        "https://doi.org/10.1007/s12095-018-0297-2",
+        "https://doi.org/10.1007/s12095-020-00445-z",
+        "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/main/books/the-sixth-gate/README.md",
+        "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/main/books/the-sixth-gate/README.md#run-the-printed-proof",
+        "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/main/books/the-sixth-gate/The_Sixth_Gate_Research_Companion.zip?raw=1",
+        "https://github.com/usnistgov/Circuits/tree/12030e3187853d670158608d986568416b425307",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7802510/",
+        "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=928931",
+        "https://www.nist.gov/publications/multiplicative-complexity-6-variable-boolean-functions"
+      ],
+      "changed_members": [
+        "EPUB/content.opf",
+        "EPUB/styles/stylesheet1.css",
+        "EPUB/text/ch002.xhtml",
+        "EPUB/text/ch014.xhtml",
+        "EPUB/text/ch017.xhtml",
+        "EPUB/text/cover.xhtml",
+        "EPUB/toc.ncx"
+      ]
+    },
+    {
+      "file": "The_Sixth_Gate_COMPAT.epub",
+      "status": "PASS",
+      "bytes": 2075650,
+      "sha256": "85feedb29ef8ab654f94a163cd1e1ec34d54fdad02e4360fae895bf54fa3c7fe",
+      "xml_documents_parsed": 25,
+      "manifest_items": 278,
+      "internal_resource_and_fragment_references_checked": 876,
+      "images_decoded_and_unchanged": 255,
+      "math_occurrences_preserved": 532,
+      "stacked_entries_exact_content_preserved": 5,
+      "external_links": [
+        "https://arxiv.org/abs/2005.01778",
+        "https://doi.org/10.1007/s12095-018-0297-2",
+        "https://doi.org/10.1007/s12095-020-00445-z",
+        "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/main/books/the-sixth-gate/README.md",
+        "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/main/books/the-sixth-gate/README.md#run-the-printed-proof",
+        "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/main/books/the-sixth-gate/The_Sixth_Gate_Research_Companion.zip?raw=1",
+        "https://github.com/usnistgov/Circuits/tree/12030e3187853d670158608d986568416b425307",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7802510/",
+        "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=928931",
+        "https://www.nist.gov/publications/multiplicative-complexity-6-variable-boolean-functions"
+      ],
+      "changed_members": [
+        "EPUB/content.opf",
+        "EPUB/styles/stylesheet1.css",
+        "EPUB/text/ch002.xhtml",
+        "EPUB/text/ch014.xhtml",
+        "EPUB/text/ch017.xhtml",
+        "EPUB/text/cover.xhtml",
+        "EPUB/toc.ncx"
+      ]
+    },
+    {
+      "file": "The_Sixth_Gate_SAMPLE.epub",
+      "status": "PASS",
+      "bytes": 495957,
+      "sha256": "189d1807fc057ad6d8440475544806251e927ba3780a0b4e0683f539ed174d59",
+      "xml_documents_parsed": 11,
+      "manifest_items": 12,
+      "internal_resource_and_fragment_references_checked": 36,
+      "images_decoded_and_unchanged": 3,
+      "math_occurrences_preserved": 65,
+      "stacked_entries_exact_content_preserved": 0,
+      "external_links": [
+        "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/main/books/the-sixth-gate/README.md"
+      ],
+      "changed_members": [
+        "EPUB/content.opf",
+        "EPUB/styles/stylesheet1.css",
+        "EPUB/text/ch002.xhtml",
+        "EPUB/text/cover.xhtml",
+        "EPUB/toc.ncx"
+      ]
+    }
+  ],
+  "preserved_pdf_docx_cover_and_four_verifiers": true,
+  "markdown_matches_four_declared_adaptations": true,
+  "chapters": 9,
+  "appendices": 2
+}

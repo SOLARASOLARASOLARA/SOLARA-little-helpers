@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "base_N": {
+    "truth_table_hex": "81000f041755f1b3",
+    "weight": 25,
+    "degree": 6,
+    "MC": 5
+  },
+  "support_points": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    20,
+    22,
+    24,
+    25,
+    26,
+    28,
+    34,
+    40,
+    41,
+    42,
+    43,
+    56,
+    63
+  ],
+  "explicit_circuit_assignments_checked": 256,
+  "family_definition_assignments_checked": 3200,
+  "circuits": [
+    {
+      "point": 56,
+      "assignments_checked": 128,
+      "binary_AND_gates": 6,
+      "truth_table_hex": "feffffffffffffff7ffff0fbe8aa0e4c",
+      "weight": 103,
+      "degree": 7,
+      "gate_degrees_in_order": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "correction_truth_table_hex": "77cc000088880000",
+      "correction_degree": 5,
+      "correction_ANF": "abe + bef + abef + def + bdef + abdef",
+      "first_five_gates_global_span_dimension": 12,
+      "all_pre_final_gates_global_span_dimension": 12,
+      "unrestricted_MC_conclusion": "exactly 6"
+    },
+    {
+      "point": 4,
+      "assignments_checked": 128,
+      "binary_AND_gates": 7,
+      "truth_table_hex": "ffffffffffffffef7efff0fbe8aa0e5c",
+      "weight": 103,
+      "degree": 7,
+      "gate_degrees_in_order": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        7
+      ],
+      "correction_truth_table_hex": "00a50000000a0050",
+      "correction_degree": 4,
+      "correction_ANF": "c + ac + cd + acd + ae + ce + ade + cde + cf + acf + cdf + acdf + ef + def",
+      "first_five_gates_global_span_dimension": 12,
+      "all_pre_final_gates_global_span_dimension": 13,
+      "unrestricted_MC_conclusion": "between 6 and 7 inclusive"
+    }
+  ],
+  "scope": "Two explicit circuits and the 25 target definitions; no exhaustive circuit search or census-completeness claim."
+}
+

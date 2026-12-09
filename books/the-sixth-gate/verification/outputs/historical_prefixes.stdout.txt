@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "scope": "Finite verification of the 56 three-gate prefix spans occurring in the supplied 214 circuit certificates. No new circuit prefixes or circuit census were enumerated.",
+  "input_filename": "prior214_certificates.json",
+  "input_sha256": "2cf5c1dd001d3ecfbb184d25436a74384c83faa9bdafb9c482b98bf7d4c909ba",
+  "input_unchanged": true,
+  "checker_sha256": "31988411c1bb2d4e0dedc710e2e1182867522d726f61a59b068fd6c4c241db9f",
+  "legal_five_gate_N_circuits_verified": 214,
+  "distinct_final_global_spans": 214,
+  "supplied_parity_witness_sizes": {
+    "4": 174,
+    "6": 40
+  },
+  "distinct_three_gate_prefix_spans": 56,
+  "prefix_index_convention": "Zero-based order of first occurrence in the pinned 214-certificate input.",
+  "rejection_counts": {
+    "joint_linear_rejections": 28,
+    "kernel_trace_rejections": 20,
+    "rank_rejections": 8
+  },
+  "coefficient_matrices_checked": 16384,
+  "rank_survivors": [
+    {
+      "prefix_index": 19,
+      "outer_factor_hex": "5aa55f5fa55afafa",
+      "coefficient_solution_dimension": 11,
+      "coefficient_matrices_checked": 2048,
+      "minimum_matrix_rank": 4,
+      "rank_histogram": {
+        "4": 20,
+        "6": 556,
+        "8": 1472
+      }
+    },
+    {
+      "prefix_index": 20,
+      "outer_factor_hex": "5aa55f5fa55afafa",
+      "coefficient_solution_dimension": 11,
+      "coefficient_matrices_checked": 2048,
+      "minimum_matrix_rank": 4,
+      "rank_histogram": {
+        "4": 20,
+        "6": 556,
+        "8": 1472
+      }
+    },
+    {
+      "prefix_index": 21,
+      "outer_factor_hex": "5aa55f5fa55afafa",
+      "coefficient_solution_dimension": 11,
+      "coefficient_matrices_checked": 2048,
+      "minimum_matrix_rank": 4,
+      "rank_histogram": {
+        "4": 24,
+        "6": 568,
+        "8": 1456
+      }
+    },
+    {
+      "prefix_index": 22,
+      "outer_factor_hex": "5aa55f5fa55afafa",
+      "coefficient_solution_dimension": 11,
+      "coefficient_matrices_checked": 2048,
+      "minimum_matrix_rank": 4,
+      "rank_histogram": {
+        "4": 24,
+        "6": 568,
+        "8": 1456
+      }
+    },
+    {
+      "prefix_index": 25,
+      "outer_factor_hex": "bebe14147d7d7d7d",
+      "coefficient_solution_dimension": 11,
+      "coefficient_matrices_checked": 2048,
+      "minimum_matrix_rank": 4,
+      "rank_histogram": {
+        "4": 24,
+        "6": 568,
+        "8": 1456
+      }
+    },
+    {
+      "prefix_index": 32,
+      "outer_factor_hex": "bebe14147d7d7d7d",
+      "coefficient_solution_dimension": 11,
+      "coefficient_matrices_checked": 2048,
+      "minimum_matrix_rank": 4,
+      "rank_histogram": {
+        "4": 24,
+        "6": 568,
+        "8": 1456
+      }
+    },
+    {
+      "prefix_index": 38,
+      "outer_factor_hex": "bebe14147d7d7d7d",
+      "coefficient_solution_dimension": 11,
+      "coefficient_matrices_checked": 2048,
+      "minimum_matrix_rank": 4,
+      "rank_histogram": {
+        "4": 20,
+        "6": 556,
+        "8": 1472
+      }
+    },
+    {
+      "prefix_index": 39,
+      "outer_factor_hex": "bebe14147d7d7d7d",
+      "coefficient_solution_dimension": 11,
+      "coefficient_matrices_checked": 2048,
+      "minimum_matrix_rank": 4,
+      "rank_histogram": {
+        "4": 20,
+        "6": 556,
+        "8": 1472
+      }
+    }
+  ],
+  "rank_interpretation": "The minimum is over every coefficient-matrix solution of both quotient conditions, not one arbitrary function representative."
+}
+
