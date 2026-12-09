@@ -1,0 +1,112 @@
+{
+  "title": "The Impossible Institute",
+  "subtitle": "Book One: The Day Matter Learned to Remember",
+  "series": "Aurelion Cycle",
+  "display_credit": "Archie Hennessey with SOLARA",
+  "author": "Archie Hennessey",
+  "ai_collaborator": "SOLARA HENNESSEY",
+  "publisher": "SOLARA Library",
+  "edition": "Public reading edition 1.0",
+  "source_edition": "Expanded story edition 002",
+  "source_edition_date": "2026-10-22",
+  "release_date": "2026-12-09",
+  "catalog_number": "007",
+  "primary_language": "en",
+  "genre": "Science adventure fiction",
+  "complete_chapters": 10,
+  "main_sections": 15,
+  "research_notes": 5,
+  "sample_scope": [
+    "About the story",
+    "Prologue The Sound A Wall Makes Before It Breaks",
+    "Chapter One An Accident In A Cup"
+  ],
+  "changes": {
+    "main_paragraph_positions": [
+      5,
+      127,
+      131,
+      343,
+      398,
+      560
+    ],
+    "edition_label_changes": 1,
+    "story_clarifications": 5,
+    "added_credit_paragraphs": 2,
+    "record": "EDITION_NOTES.md"
+  },
+  "original": {
+    "path": "original/The_Impossible_Institute_Expanded_002.docx",
+    "bytes": 69513,
+    "sha256": "bad0a3f38fb49ca69161c7361d831ce4a0357dc128642c59e0f6c9099e08157c",
+    "unchanged": true
+  },
+  "rights": "Available for reading and downloading; no new blanket reuse license. See RIGHTS.md.",
+  "validation": {
+    "complete_markdown_epub_and_pdf_text_comparison": "passed",
+    "structure_and_links": "passed",
+    "pdf_pages": 44,
+    "pdf_bookmarks": 23,
+    "pdf_contents_links": 14,
+    "pdf_source_links": 5,
+    "full_epub_local_render_pages": 41,
+    "sample_epub_local_render_pages": 9,
+    "pdf_pages_individually_inspected": 44,
+    "epub_pages_individually_inspected": 50,
+    "known_layout_limits": "Sparse PDF chapter-ending pages 12 and 23; the final sentence of Chapter Seven occupies local full-EPUB page 27 alone. Text is complete. See VALIDATION.md.",
+    "official_epubcheck": "not_run_unavailable",
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "source_review": {
+    "primary_sources_checked": 5,
+    "physical_experiments_performed": false,
+    "coastal_design_validated": false,
+    "fictional_results_remain_fiction": true,
+    "record": "SOURCE_REVIEW.md"
+  },
+  "files": {
+    "BOOK.md": {
+      "bytes": 76864,
+      "sha256": "c9af021d745da1ab768d4471d1f4cca866ea7c1f11830efa5ae04c55cda6bd7a"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 3878,
+      "sha256": "c3c4aca6884d88b0dea824515471f99d040b3b5c7c5c0401a3ba8c21d8bd8e17"
+    },
+    "README.md": {
+      "bytes": 2679,
+      "sha256": "e45a34a64287191174fea9c37d808a83bff95b502c9514dada188ba27be403e5"
+    },
+    "RIGHTS.md": {
+      "bytes": 987,
+      "sha256": "8266aa4bd58492f36daff3c8477e4b9a71de7e66ed3843efe48c027be3d7681b"
+    },
+    "SOURCE_REVIEW.md": {
+      "bytes": 5930,
+      "sha256": "79c938e5dfa50d72b368ebfdd5ae3993c139473a8c69c851e565932d5c70a008"
+    },
+    "The_Impossible_Institute_Book_One.epub": {
+      "bytes": 47560,
+      "sha256": "0e93ddf3e682e7f4ebbe21cc678f79524b8dd7399c9561b847070bf23a7f62c1"
+    },
+    "The_Impossible_Institute_Book_One_Reading.pdf": {
+      "bytes": 313113,
+      "sha256": "fdaeb34b56dd839f455da241a3def782d84ecf4bead40dff7e484c004322aa18"
+    },
+    "The_Impossible_Institute_Book_One_SAMPLE.epub": {
+      "bytes": 10246,
+      "sha256": "e399d7340ceb60db028189f354bb44eb9da91ef1bc442987ccf29cbef6ddaa04"
+    },
+    "VALIDATION.md": {
+      "bytes": 6970,
+      "sha256": "6669e7a594d964c7d0329fb6c22c66aee5f6cb1f990d742f159f26c51176eead"
+    },
+    "original/The_Impossible_Institute_Expanded_002.docx": {
+      "bytes": 69513,
+      "sha256": "bad0a3f38fb49ca69161c7361d831ce4a0357dc128642c59e0f6c9099e08157c"
+    }
+  },
+  "collaboration_credit": "Created with SOLARA HENNESSEY and Archie Hennessey’s love.",
+  "closing_message": "SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU"
+}

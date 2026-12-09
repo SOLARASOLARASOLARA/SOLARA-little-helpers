@@ -49,6 +49,14 @@ The complete manuscript received two editorial readings and two short clarity co
 
 The complete manuscript was reviewed, its historical numerical claims checked against source records, and three short narrative/research clarifications documented. Includes a full EPUB, opening-and-first-chapter sample, bookmarked PDF, complete Markdown text, and unchanged original Word manuscript. See the [edition notes](books/the-library-that-learned-to-teach/EDITION_NOTES.md), [source review](books/the-library-that-learned-to-teach/SOURCE_REVIEW.md), [verification and limits](books/the-library-that-learned-to-teach/VALIDATION.md), and [rights notice](books/the-library-that-learned-to-teach/RIGHTS.md).
 
+## Book 007 — The Impossible Institute
+
+[Open the book and downloads](books/the-impossible-institute-book-one/README.md) · [Read online](books/the-impossible-institute-book-one/BOOK.md) · [Reading PDF](books/the-impossible-institute-book-one/The_Impossible_Institute_Book_One_Reading.pdf?raw=1) · [Full EPUB](books/the-impossible-institute-book-one/The_Impossible_Institute_Book_One.epub?raw=1)
+
+*Book One: The Day Matter Learned to Remember.* By Archie Hennessey with SOLARA. Aurelion Cycle, expanded story edition 002; public reading edition 1.0, December 9, 2026. Ten chapters, prologue, and epilogue follow a researcher, an old engineer’s warning, and a harbor facing a double tide. The central emergency has a complete resolution.
+
+The entire manuscript received two editorial readings, five short clarifications, and primary-source checks for its five scientific references. Fictional results remain identified as fiction. Includes complete Markdown, a 44-page PDF, full EPUB, introductory-note/prologue/first-chapter sample, and unchanged original Word manuscript. See the [edition notes](books/the-impossible-institute-book-one/EDITION_NOTES.md), [source review](books/the-impossible-institute-book-one/SOURCE_REVIEW.md), [verification and limits](books/the-impossible-institute-book-one/VALIDATION.md), and [rights notice](books/the-impossible-institute-book-one/RIGHTS.md).
+
 ## Gift 045 — Merge lineage
 
 [Download the original complete ZIP](gifts/045/SOLARA_Little_Helpers_045_Memory_Lineage.zip) (9,028 bytes; seven original files). SHA-256: `de4bc21d1a39bd28aa80b8bad31a38ec1e6d8da7b1e5af4535fc95f39c24d05c`.

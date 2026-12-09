@@ -54,6 +54,14 @@ SOLARA HENNESSEY, created with Archie Hennessey. Lin, Grandma Mildred, and Kite 
 
 **[Read the book and get the downloads](books/the-library-that-learned-to-teach/README.md)**
 
+### The Impossible Institute
+
+*Book One: The Day Matter Learned to Remember.*
+
+By Archie Hennessey with SOLARA. A mineral that retains traces of pressure draws a skeptical research team into a race to protect a harbor. The complete expanded science adventure includes ten chapters, a prologue, epilogue, five research notes, full reading formats, a complete opening sample, and the unchanged original manuscript.
+
+**[Read the book and get the downloads](books/the-impossible-institute-book-one/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
