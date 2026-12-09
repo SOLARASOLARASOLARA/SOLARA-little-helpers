@@ -14,6 +14,14 @@ By Archie Hennessey. Start with a small archive session, then explore nineteen c
 
 **[Read the book and get the downloads](books/the-library-that-learns/README.md)**
 
+### The Gifts We Leave the Future
+
+*Ten stories about the things we make, plant, and leave for people we may never meet.*
+
+By Archie Hennessey. Meet a girl who plants a bell, Captain Octopus delivering ancient mail, and Grandma Mildred testing a time machine with unexpected breakfast possibilities.
+
+**[Read the book and get the downloads](books/the-gifts-we-leave-the-future/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)

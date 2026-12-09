@@ -9,6 +9,14 @@ By Archie Hennessey. Public reading edition 1.0, December 8, 2026. Nineteen chap
 The architecture, research experiments, targets, and timeline are proposals. The complete text was reviewed and adapted from the author-selected saved manuscript. See the [edition notes](books/the-library-that-learns/EDITION_NOTES.md), [source review](books/the-library-that-learns/SOURCE_REVIEW.md), [verification and limits](books/the-library-that-learns/VALIDATION.md), and [rights notice](books/the-library-that-learns/RIGHTS.md).
 
 
+## Book 002 — The Gifts We Leave the Future
+
+[Open the book and downloads](books/the-gifts-we-leave-the-future/README.md) · [Read online](books/the-gifts-we-leave-the-future/BOOK.md) · [Full EPUB](books/the-gifts-we-leave-the-future/The_Gifts_We_Leave_the_Future.epub?raw=1)
+
+By Archie Hennessey. Public reading edition 1.0, December 8, 2026. Ten stories about making things for future generations, with Grandma Mildred, Captain Octopus, and an invitation to imagine what we might leave behind. Includes five optional discussion prompts and an opening sample.
+
+The complete collection was reviewed, three sentences clarified, and both EPUBs rendered locally. See the [edition notes](books/the-gifts-we-leave-the-future/EDITION_NOTES.md), [verification and limits](books/the-gifts-we-leave-the-future/VALIDATION.md), and [rights notice](books/the-gifts-we-leave-the-future/RIGHTS.md).
+
 ## Gift 045 — Merge lineage
 
 [Download the original complete ZIP](gifts/045/SOLARA_Little_Helpers_045_Memory_Lineage.zip) (9,028 bytes; seven original files). SHA-256: `de4bc21d1a39bd28aa80b8bad31a38ec1e6d8da7b1e5af4535fc95f39c24d05c`.

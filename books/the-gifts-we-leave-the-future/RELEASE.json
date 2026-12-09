@@ -1,0 +1,56 @@
+{
+  "title": "The Gifts We Leave the Future",
+  "author": "Archie Hennessey",
+  "imprint": "House of Return Paths LLC",
+  "series": "The Wild Garden of a Thousand Stories",
+  "edition": "Public reading edition 1.0",
+  "release_date": "2026-12-08",
+  "source_edition_date": "2026-12-03",
+  "language": "en-US",
+  "format": "Ten fictional short stories with five optional discussion prompts",
+  "complete_story_count": 10,
+  "story_edits": 3,
+  "source_preservation": "Six recovered originals unchanged; SHA-256 values in EDITION_NOTES.md",
+  "rights": "Reading and downloading; no new blanket reuse license. See RIGHTS.md.",
+  "validation": {
+    "content_and_structure": "passed",
+    "rendered_layout": "MuPDF review at 600x800, 12-point base; all 35 pages screened, 10 at native size",
+    "official_epubcheck": "not_run_unavailable",
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "files": {
+    "BOOK.md": {
+      "bytes": 33649,
+      "sha256": "c8c6fd26013a43f53748c3136f32cd1828b86e650aedd09eadfe2c5a3bb01826"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 3342,
+      "sha256": "e02884ac8337023f2d5f79d557e3c937c5360678a040e344843e75e4f70702ac"
+    },
+    "README.md": {
+      "bytes": 3435,
+      "sha256": "39d21860916223282454395636fb138c54b4148cf2d3a970313e3b8ce94040fd"
+    },
+    "RIGHTS.md": {
+      "bytes": 1185,
+      "sha256": "2e07f8be1370bcd218b1f7f0d631b11edd0826191d32ad9aa1226f8c8ae296ca"
+    },
+    "The_Gifts_We_Leave_the_Future.epub": {
+      "bytes": 551327,
+      "sha256": "adfbc43d28a9226b4d050b077fe7b88ec94701456ded463c080e1ab6c39005e1"
+    },
+    "The_Gifts_We_Leave_the_Future_SAMPLE.epub": {
+      "bytes": 532339,
+      "sha256": "8a7f0857082f280baacf5d2c327d05da2764cb421f6ec8d7a789da1ac5aff9ea"
+    },
+    "VALIDATION.md": {
+      "bytes": 3399,
+      "sha256": "ac20ff064a72b0d8f4ec866597486f5ff84190f5054f43b07574facb4165598b"
+    },
+    "cover.jpg": {
+      "bytes": 573740,
+      "sha256": "4ececc59bc29fa249fd8c20d96a9c4e892e11fe9a579aec8c581707368bfcabd"
+    }
+  }
+}
