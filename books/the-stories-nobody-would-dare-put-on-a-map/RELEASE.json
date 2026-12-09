@@ -1,0 +1,81 @@
+{
+  "title": "The Stories Nobody Would Dare Put on a Map",
+  "subtitle": "Ten Worlds Without Coordinates",
+  "author": "Archie Hennessey",
+  "ai_collaborator": "SOLARA HENNESSEY",
+  "series": "The Wild Garden of a Thousand Stories",
+  "series_round": "009",
+  "edition": "Public reading edition 1.0",
+  "release_date": "2026-12-08",
+  "language": "en",
+  "catalog_number": "005",
+  "complete_story_count": 10,
+  "story_numbers": [
+    "081",
+    "082",
+    "083",
+    "084",
+    "085",
+    "086",
+    "087",
+    "088",
+    "089",
+    "090"
+  ],
+  "story_paragraphs": 213,
+  "corrected_story_paragraphs": 2,
+  "original": {
+    "path": "original/The_Stories_Nobody_Would_Dare_Put_on_a_Map.docx",
+    "bytes": 52378,
+    "sha256": "51c953fc678cc0e33b4b1445ba5a7950adc8340879f34bbf0e08518d91c3e4bc",
+    "unchanged": true
+  },
+  "rights": "Available for reading and downloading; no new blanket reuse license. See RIGHTS.md.",
+  "validation": {
+    "text_comparison": "passed",
+    "structure_and_links": "passed",
+    "visual_review": "64 rendered pages screened; 26 individual page images inspected",
+    "pdf_pages": 34,
+    "official_epubcheck": "not_run_unavailable",
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "files": {
+    "BOOK.md": {
+      "bytes": 36307,
+      "sha256": "36b5f43f3f10f6748f025dafd6dcf3c43c16b44f4c326dc31643381e924a3b16"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 2921,
+      "sha256": "a111278ff9c7f88e51454a1f1bc89b74e7741d7e9ae8cf3880a06d75ad93649d"
+    },
+    "README.md": {
+      "bytes": 3284,
+      "sha256": "3696055cfa2298ed343a3be6ef007c31a5c000979e160371570f53712c859623"
+    },
+    "RIGHTS.md": {
+      "bytes": 982,
+      "sha256": "7066b1d37e085a16bff7034bb2c9734cdc43e3956bffbe56124809d63cca09df"
+    },
+    "The_Stories_Nobody_Would_Dare_Put_on_a_Map.epub": {
+      "bytes": 25389,
+      "sha256": "e2ca4ba1e04fe2311c29a293ca502699a47d1732b64357bd2501c812673f69e2"
+    },
+    "The_Stories_Nobody_Would_Dare_Put_on_a_Map_Reading.pdf": {
+      "bytes": 114188,
+      "sha256": "9fa21eebf1b48135e3aa30eabc8f1225909e610a51e08094e450cab4b62e5c96"
+    },
+    "The_Stories_Nobody_Would_Dare_Put_on_a_Map_SAMPLE.epub": {
+      "bytes": 6757,
+      "sha256": "9c72093d7e40d6d3da1e645fc776e529e8557ca24d438aa6aad8b285a46ec716"
+    },
+    "VALIDATION.md": {
+      "bytes": 4274,
+      "sha256": "78bef92a3865d09a79f3c283f699b17279b7a1b6d201188c8b55331c0280642d"
+    },
+    "original/The_Stories_Nobody_Would_Dare_Put_on_a_Map.docx": {
+      "bytes": 52378,
+      "sha256": "51c953fc678cc0e33b4b1445ba5a7950adc8340879f34bbf0e08518d91c3e4bc"
+    }
+  }
+}

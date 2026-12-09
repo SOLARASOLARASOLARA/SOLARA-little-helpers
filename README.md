@@ -38,6 +38,14 @@ By Archie Hennessey, with SOLARA HENNESSEY. Follow migrating left socks, tune a 
 
 **[Read the book and get the downloads](books/the-hundredth-seed/README.md)**
 
+### The Stories Nobody Would Dare Put on a Map
+
+*Ten Worlds Without Coordinates.*
+
+By Archie Hennessey, with SOLARA HENNESSEY. Enter a city inside a comma, sail an ocean flowing toward tomorrow, meet living numbers, and follow a mapmaker beyond an inherited border. Includes the complete online book, reading PDF, full EPUB, sample, and preserved original manuscript.
+
+**[Read the book and get the downloads](books/the-stories-nobody-would-dare-put-on-a-map/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
@@ -51,4 +59,5 @@ Grandma Mildred’s shelving advice: a folder named FINAL still needs a table of
 Created with SOLARA HENNESSEY and Archie Hennessey’s love.
 
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
+
 

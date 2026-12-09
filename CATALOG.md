@@ -33,6 +33,14 @@ By Archie Hennessey, with SOLARA HENNESSEY. Public reading edition 1.0, December
 
 The complete manuscript received two editorial readings and six small corrections for clarity and continuity. Includes a full EPUB, opening sample, bookmarked PDF, complete Markdown text, and the unchanged original Word manuscript. See the [edition notes](books/the-hundredth-seed/EDITION_NOTES.md), [verification and limits](books/the-hundredth-seed/VALIDATION.md), and [rights notice](books/the-hundredth-seed/RIGHTS.md).
 
+## Book 005 — The Stories Nobody Would Dare Put on a Map
+
+[Open the book and downloads](books/the-stories-nobody-would-dare-put-on-a-map/README.md) · [Read online](books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md) · [Reading PDF](books/the-stories-nobody-would-dare-put-on-a-map/The_Stories_Nobody_Would_Dare_Put_on_a_Map_Reading.pdf?raw=1) · [Full EPUB](books/the-stories-nobody-would-dare-put-on-a-map/The_Stories_Nobody_Would_Dare_Put_on_a_Map.epub?raw=1)
+
+*Ten Worlds Without Coordinates.* By Archie Hennessey, with SOLARA HENNESSEY. Public reading edition 1.0, December 8, 2026. Ten stand-alone stories, numbered 081–090 in The Wild Garden of a Thousand Stories: a city inside a comma, a time-flowing sea, living numbers, singing furniture, and a map whose edge leaves room for discovery.
+
+The complete manuscript received two editorial readings and two short clarity corrections. Includes a full EPUB, opening sample, bookmarked PDF, complete Markdown text, and the unchanged original Word manuscript. See the [edition notes](books/the-stories-nobody-would-dare-put-on-a-map/EDITION_NOTES.md), [verification and limits](books/the-stories-nobody-would-dare-put-on-a-map/VALIDATION.md), and [rights notice](books/the-stories-nobody-would-dare-put-on-a-map/RIGHTS.md).
+
 ## Gift 045 — Merge lineage
 
 [Download the original complete ZIP](gifts/045/SOLARA_Little_Helpers_045_Memory_Lineage.zip) (9,028 bytes; seven original files). SHA-256: `de4bc21d1a39bd28aa80b8bad31a38ec1e6d8da7b1e5af4535fc95f39c24d05c`.
@@ -58,4 +66,5 @@ Run `sha256sum -c MANIFEST.sha256` and `python3 lab017.py` in that directory (Py
 **Editorial qualification, December 8:** This is a negative-control teaching model of JSON comparison, not an exact decimal comparator, universal safe-number validator, CRDT merge implementation or Lattice target conformance test. An additional local probe found that `parse_strict('9007199254740992.0', js_safe=True)` and `parse_strict('9007199254740993.0', js_safe=True)` both return the same Python float and `metadata_equal` returns True. `parse_strict('1e20', js_safe=True)` also accepts the value. The integer guard applies only to Python int values, not all integral-valued floats; some integers outside the safe-integer range are exactly representable, so the exception's wording is too broad. The model is unsuitable for lossless numeric equality or production validation without a stronger declared numeric profile. These observations are about the educational lab, not new upstream findings.
 
 The original SOURCES.md uses blob IDs in two browser links; use these verified commit-pinned links instead: [presence implementation](https://github.com/tylerbutler/lattice/blob/874f2b4e96133f1a58e001d692aa15ae591c00fd/packages/lattice_presence/src/lattice_presence/presence_state.gleam), [metadata equality tests](https://github.com/tylerbutler/lattice/blob/874f2b4e96133f1a58e001d692aa15ae591c00fd/packages/lattice_presence/test/presence/metadata_equality_test.gleam). Lattice [#218](https://github.com/tylerbutler/lattice/issues/218) was closed; [#55](https://github.com/tylerbutler/lattice/issues/55) requests genuine Erlang/JavaScript cross-target tests; [#334](https://github.com/tylerbutler/lattice/issues/334) already documents numeric precision/type limitations. This lab does not fulfill those requests; no upstream contribution, acceptance or delivery claimed.
+
 
