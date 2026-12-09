@@ -93,6 +93,22 @@ Mara’s yellow chair lets people stop pretending for sixty seconds. Town clerk 
 
 Includes complete Markdown, a 90-page reading PDF, full EPUB, front-matter/complete-first-chapter sample, and the unchanged original Word manuscript. Two complete editorial readings informed continuity corrections to the chair’s movements, HUSH timings, the bridge, and the recovered archive; local spacing repairs keep two chapter endings together. See [edition notes](books/the-one-chair-emergency/EDITION_NOTES.md), [verification and limits](books/the-one-chair-emergency/VALIDATION.md), and [rights](books/the-one-chair-emergency/RIGHTS.md).
 
+## Book 012 — The Last Quack at the End of the Universe
+
+[Open the book and downloads](books/the-last-quack-at-the-end-of-the-universe/README.md) · [Read online](books/the-last-quack-at-the-end-of-the-universe/The_Last_Quack_at_the_End_of_the_Universe_Reading.md) · [Reading PDF](books/the-last-quack-at-the-end-of-the-universe/The_Last_Quack_at_the_End_of_the_Universe_Reading.pdf?raw=1) · [Full EPUB](books/the-last-quack-at-the-end-of-the-universe/The_Last_Quack_at_the_End_of_the_Universe_Reading.epub?raw=1)
+
+*A Cosmic Comedy.* By Archie Hennessey & SOLARA. Public reading edition 1.0, December 9, 2026, prepared from the October 2026 manuscript.
+
+Kevin’s Reply All invites existence to a farewell party, while a perfect-ending service prevents anyone from leaving unsatisfied. A presidential duck, an unauthorized lunar parking installation, Satan’s muffins, and an affectionate roast lead to a complete farewell and a quieter Wednesday. Twenty-one complete chapters, 20,259 narrative words.
+
+Includes complete Markdown, a 104-page reading PDF, full EPUB, an opening-note/two-complete-chapter sample, a corrected Word reading edition, and the unchanged original Word manuscript. Two complete editorial readings informed one sofa-location correction. Printed contents and five stranded chapter endings were repaired without cutting text. See [edition notes](books/the-last-quack-at-the-end-of-the-universe/EDITION_NOTES.md), [verification and limits](books/the-last-quack-at-the-end-of-the-universe/VALIDATION.md), and [rights](books/the-last-quack-at-the-end-of-the-universe/RIGHTS.md).
+
+## Library operations
+
+[Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
+
+Version 0.1 adds a portable publication journal, file and public-revision verification, generated handoff, and a record of tested improvements. It extends the existing catalog and per-book release records. It runs when invoked; current status comes from the latest checkpoint and publication observations.
+
 ## Gift 045 — Merge lineage
 
 [Download the original complete ZIP](gifts/045/SOLARA_Little_Helpers_045_Memory_Lineage.zip) (9,028 bytes; seven original files). SHA-256: `de4bc21d1a39bd28aa80b8bad31a38ec1e6d8da7b1e5af4535fc95f39c24d05c`.

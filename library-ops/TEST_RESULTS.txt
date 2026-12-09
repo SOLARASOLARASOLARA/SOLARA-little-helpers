@@ -1,0 +1,40 @@
+SOLARA Library Operations v0.1 — actual behavioral test transcript
+Date: 2026-12-09
+Python: 3.12.16
+Command: python3 -m unittest discover -s library-ops -p test_library_ops.py -v
+Exit code: 0
+
+test_broken_chain_and_partial_last_line_fail_closed (test_library_ops.LibraryOpsTests.test_broken_chain_and_partial_last_line_fail_closed) ... ok
+test_changed_catalog_makes_checkpoint_stale (test_library_ops.LibraryOpsTests.test_changed_catalog_makes_checkpoint_stale) ... ok
+test_checkpoint_update_preserves_entire_prior_history (test_library_ops.LibraryOpsTests.test_checkpoint_update_preserves_entire_prior_history) ... ok
+test_cli_public_failure_does_not_emit_success (test_library_ops.LibraryOpsTests.test_cli_public_failure_does_not_emit_success) ... ok
+test_cli_public_result_promotes_only_this_run_and_does_not_record_it (test_library_ops.LibraryOpsTests.test_cli_public_result_promotes_only_this_run_and_does_not_record_it) ... ok
+test_cli_retry_after_later_event_reports_current_head (test_library_ops.LibraryOpsTests.test_cli_retry_after_later_event_reports_current_head) ... ok
+test_conflicting_operation_id_cannot_overwrite_history (test_library_ops.LibraryOpsTests.test_conflicting_operation_id_cannot_overwrite_history) ... ok
+test_copied_published_checkpoint_does_not_promote_changed_artifacts (test_library_ops.LibraryOpsTests.test_copied_published_checkpoint_does_not_promote_changed_artifacts) ... ok
+test_duplicate_ids_in_a_rehashed_journal_are_rejected (test_library_ops.LibraryOpsTests.test_duplicate_ids_in_a_rehashed_journal_are_rejected) ... ok
+test_identical_operation_retry_does_not_duplicate_or_change_bytes (test_library_ops.LibraryOpsTests.test_identical_operation_retry_does_not_duplicate_or_change_bytes) ... ok
+test_inline_publication_label_without_matching_observation_stays_prepared (test_library_ops.LibraryOpsTests.test_inline_publication_label_without_matching_observation_stays_prepared) ... ok
+test_lesson_text_is_data_and_readonly_handoff_leaves_files_unchanged (test_library_ops.LibraryOpsTests.test_lesson_text_is_data_and_readonly_handoff_leaves_files_unchanged) ... ok
+test_local_pass_preserves_prepared_status_even_with_a_checkout_commit (test_library_ops.LibraryOpsTests.test_local_pass_preserves_prepared_status_even_with_a_checkout_commit) ... ok
+test_manifest_cannot_escape_book_directory (test_library_ops.LibraryOpsTests.test_manifest_cannot_escape_book_directory) ... ok
+test_missing_artifact_fails (test_library_ops.LibraryOpsTests.test_missing_artifact_fails) ... ok
+test_new_artifact_makes_inventory_stale (test_library_ops.LibraryOpsTests.test_new_artifact_makes_inventory_stale) ... ok
+test_new_book_directory_is_not_silently_omitted (test_library_ops.LibraryOpsTests.test_new_book_directory_is_not_silently_omitted) ... ok
+test_observation_before_later_checkpoint_preserves_unchanged_publication (test_library_ops.LibraryOpsTests.test_observation_before_later_checkpoint_preserves_unchanged_publication) ... ok
+test_old_publication_observation_does_not_promote_changed_edition (test_library_ops.LibraryOpsTests.test_old_publication_observation_does_not_promote_changed_edition) ... ok
+test_partial_scope_is_explicit (test_library_ops.LibraryOpsTests.test_partial_scope_is_explicit) ... ok
+test_path_escape_and_duplicate_json_keys_are_rejected (test_library_ops.LibraryOpsTests.test_path_escape_and_duplicate_json_keys_are_rejected) ... ok
+test_private_repo_and_truncated_or_wrong_public_tree_cannot_verify (test_library_ops.LibraryOpsTests.test_private_repo_and_truncated_or_wrong_public_tree_cannot_verify) ... ok
+test_public_commit_tree_can_verify_prepared_bytes_without_mutating_state (test_library_ops.LibraryOpsTests.test_public_commit_tree_can_verify_prepared_bytes_without_mutating_state) ... ok
+test_published_label_without_evidence_is_rejected (test_library_ops.LibraryOpsTests.test_published_label_without_evidence_is_rejected) ... ok
+test_retry_after_later_event_returns_current_head_and_original_event (test_library_ops.LibraryOpsTests.test_retry_after_later_event_returns_current_head_and_original_event) ... ok
+test_same_length_tamper_fails_hash_check (test_library_ops.LibraryOpsTests.test_same_length_tamper_fails_hash_check) ... ok
+test_selected_source_without_artifacts_is_not_a_successful_release_check (test_library_ops.LibraryOpsTests.test_selected_source_without_artifacts_is_not_a_successful_release_check) ... ok
+test_stale_lock_is_not_automatically_bypassed (test_library_ops.LibraryOpsTests.test_stale_lock_is_not_automatically_bypassed) ... ok
+test_stale_writer_rejected_after_another_operation (test_library_ops.LibraryOpsTests.test_stale_writer_rejected_after_another_operation) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.081s
+
+OK

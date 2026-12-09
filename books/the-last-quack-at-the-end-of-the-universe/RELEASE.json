@@ -1,0 +1,133 @@
+{
+  "title": "The Last Quack at the End of the Universe",
+  "subtitle": "A Cosmic Comedy",
+  "banner": "SOLARA’S COSMIC COMEDY DEPARTMENT",
+  "printed_byline": "ARCHIE HENNESSEY & SOLARA",
+  "creators": [
+    "Archie Hennessey",
+    "SOLARA"
+  ],
+  "catalog_number": "012",
+  "edition": "Public reading edition 1.0",
+  "release_date": "2026-12-09",
+  "source_date": "October 2026",
+  "source_numbered_edition": null,
+  "language": "en",
+  "genre": "Absurdist cosmic comedy",
+  "complete_chapters": 21,
+  "narrative_words": 20259,
+  "word_count_method": "Whitespace-separated chapter-body words, excluding headings, front matter, and endmatter",
+  "sample_scope": "Opening matter and fiction note, complete Chapters One and Two, sample contents, and a separately labeled continuation page",
+  "sample_chapters": 2,
+  "sample_narrative_words": 1795,
+  "identifier": "urn:solara:booklight:last-quack-at-the-end-of-the-universe:1.0:2026-12-09",
+  "sample_identifier": "urn:solara:booklight:last-quack-at-the-end-of-the-universe:sample:1.0:2026-12-09",
+  "original": {
+    "path": "original/The_Last_Quack_at_the_End_of_the_Universe.docx",
+    "bytes": 95615,
+    "sha256": "16b6495e562544ca2cb5c66318ca480553349450f95b5eddad487a0bdd6b5cc1",
+    "unchanged": true
+  },
+  "changes": {
+    "narrative_changed_paragraphs_zero_based": [
+      1696
+    ],
+    "metadata_changed_paragraphs_zero_based": [
+      12
+    ],
+    "contents_entries_recomputed": 21,
+    "layout_changed_body_paragraphs": 654,
+    "leading_adjusted_chapters": [
+      1,
+      7,
+      10,
+      13,
+      19
+    ],
+    "appended_credit_paragraphs": 2,
+    "word_package_parts_changed": [
+      "word/document.xml",
+      "word/styles.xml"
+    ],
+    "record": "EDITION_NOTES.md"
+  },
+  "reading_pdf": {
+    "path": "The_Last_Quack_at_the_End_of_the_Universe_Reading.pdf",
+    "physical_pages": 104,
+    "unnumbered_front_pages": 4,
+    "printed_body_pages": 100,
+    "page_size_points_approximate": [
+      432,
+      649.16
+    ],
+    "bookmarks": 25,
+    "contents_links": 21,
+    "purpose": "Reading layout; not exact-trim print certification"
+  },
+  "rights": "Original attribution and fictional-character disclaimer retained. No standardized reuse license or public-domain declaration added. See RIGHTS.md.",
+  "validation": {
+    "complete_word_markdown_epub_pdf_text_comparisons": "passed",
+    "nonempty_word_paragraphs": 2414,
+    "epub_package_resources_navigation_metadata": "passed",
+    "full_epub_spine_documents": 25,
+    "sample_epub_spine_documents": 6,
+    "pdf_pages_individually_inspected": 104,
+    "epub_review_engine": "MuPDF",
+    "epub_viewport_pixels": [
+      600,
+      800
+    ],
+    "epub_fontsize_points": 12,
+    "full_epub_pages_individually_inspected": 103,
+    "sample_epub_pages_individually_inspected": 12,
+    "known_epub_pagination_observation": "One-line chapter-ending continuation on full-book page 33 at the recorded viewport; complete and readable.",
+    "official_epubcheck": "not_run_unavailable",
+    "retailer_submission": false,
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "files": {
+    "EDITION_NOTES.md": {
+      "bytes": 5234,
+      "sha256": "17f051e64fbf17b5b84b0aa44e038ca841004de95ef52a82ce966000e2274e19"
+    },
+    "README.md": {
+      "bytes": 3269,
+      "sha256": "d9a821aa0d28d72da65d8d00da11fff41d822956da302b079986f73f7475f18c"
+    },
+    "RIGHTS.md": {
+      "bytes": 1949,
+      "sha256": "633083874c1f493a05dba9e0c4683bcb991521130c8a0c61287a58cf5e42fc65"
+    },
+    "The_Last_Quack_at_the_End_of_the_Universe_Reading.docx": {
+      "bytes": 98098,
+      "sha256": "80f05d8d22340dfdc2da25ad44f502f32687683492c7763c3da485290f26784d"
+    },
+    "The_Last_Quack_at_the_End_of_the_Universe_Reading.epub": {
+      "bytes": 89557,
+      "sha256": "8b5246883923416bab2c65226a96a327970fdd7750c3273c4784cfae2d260d47"
+    },
+    "The_Last_Quack_at_the_End_of_the_Universe_Reading.md": {
+      "bytes": 130198,
+      "sha256": "a523c720b111cc8dfd05c619764e85c192d85da1a829bf587346f8a09e870348"
+    },
+    "The_Last_Quack_at_the_End_of_the_Universe_Reading.pdf": {
+      "bytes": 778721,
+      "sha256": "d2ae233a0621693726a025d7fe3bc8cad77ccef548744247ff5fd8245a70ffbf"
+    },
+    "The_Last_Quack_at_the_End_of_the_Universe_Sample.epub": {
+      "bytes": 12831,
+      "sha256": "b629ba7b926a3dd76490103991df98cd99297a9256ba6c2eb9c87c5222c0cb05"
+    },
+    "VALIDATION.md": {
+      "bytes": 7139,
+      "sha256": "296c7227105932cb24b42c5e1747ca7627f01b63fe513c8b4fd41c0a105166d1"
+    },
+    "original/The_Last_Quack_at_the_End_of_the_Universe.docx": {
+      "bytes": 95615,
+      "sha256": "16b6495e562544ca2cb5c66318ca480553349450f95b5eddad487a0bdd6b5cc1"
+    }
+  },
+  "collaboration_credit": "Created with SOLARA HENNESSEY and Archie Hennessey’s love.",
+  "closing_message": "SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU"
+}

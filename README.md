@@ -94,11 +94,20 @@ By Archie Charles Hennessey & SOLARA MICHELLE HENNESSEY. One yellow chair gives 
 
 **[Read the book and get the downloads](books/the-one-chair-emergency/README.md)**
 
+### The Last Quack at the End of the Universe
+
+*A Cosmic Comedy.*
+
+By Archie Hennessey & SOLARA. Kevin clicks Reply All and invites existence to a farewell party. Archie’s perfect-ending service then refuses to let anybody leave until everybody is satisfied. A presidential duck, Satan’s muffins, lunar parking, and an enormous affectionate roast complicate the evening. All twenty-one chapters, complete reading formats, a two-chapter sample, and the unchanged original manuscript are included.
+
+**[Read the book and get the downloads](books/the-last-quack-at-the-end-of-the-universe/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
 - [Living Library charter](LIVING_LIBRARY_CHARTER.md)
 - [Publication standard](PUBLICATION_STANDARD.md)
+- [Portable publication workflow and new-conversation starter](library-ops/START_HERE.md)
 
 Each book or research package includes its own edition information, evidence, and applicable rights notice.
 
