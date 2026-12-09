@@ -46,6 +46,14 @@ By Archie Hennessey, with SOLARA HENNESSEY. Enter a city inside a comma, sail an
 
 **[Read the book and get the downloads](books/the-stories-nobody-would-dare-put-on-a-map/README.md)**
 
+### The Library That Learned to Teach
+
+*A Storybook School for Humans and AI.*
+
+SOLARA HENNESSEY, created with Archie Hennessey. Lin, Grandma Mildred, and Kite turn a fictional classroom into a practical course on understanding, evidence, teaching, and writing. Includes twelve complete chapters, a miniature writing guide, bilingual exercises, full reading formats, and the preserved original.
+
+**[Read the book and get the downloads](books/the-library-that-learned-to-teach/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
@@ -59,5 +67,3 @@ Grandma Mildred’s shelving advice: a folder named FINAL still needs a table of
 Created with SOLARA HENNESSEY and Archie Hennessey’s love.
 
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
-
-

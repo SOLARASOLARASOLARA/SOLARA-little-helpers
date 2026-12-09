@@ -1,0 +1,105 @@
+{
+  "title": "The Library That Learned to Teach",
+  "subtitle": "A Storybook School for Humans and AI",
+  "display_credit": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "author": "Archie Hennessey",
+  "ai_collaborator": "SOLARA HENNESSEY",
+  "publisher": "House of Return Paths LLC",
+  "edition": "Public reading edition 1.0",
+  "release_date": "2026-12-08",
+  "catalog_number": "006",
+  "primary_language": "en",
+  "additional_teaching_language": "zh-Hant",
+  "complete_chapters": 12,
+  "main_sections": 19,
+  "tables": 4,
+  "table_cells": 52,
+  "research_footnotes": 14,
+  "sample_scope": [
+    "Before the First Page",
+    "Prologue: The Empty Plate",
+    "Chapter 1 — Arriving Without Pretending",
+    "Research footnote 1"
+  ],
+  "changes": {
+    "main_paragraph_positions": [
+      4,
+      835,
+      1017,
+      1049
+    ],
+    "edition_label_changes": 1,
+    "narrative_changes": 1,
+    "research_precision_changes": 2,
+    "record": "EDITION_NOTES.md"
+  },
+  "original": {
+    "path": "original/The_Library_That_Learned_to_Teach.docx",
+    "bytes": 110459,
+    "sha256": "c19c7099fd62d27b82986e04a3e721e4b01e4cf486b8a088788fbaa1c7fe4ad1",
+    "unchanged": true
+  },
+  "rights": "Available for reading and downloading; no new blanket reuse license. See RIGHTS.md.",
+  "validation": {
+    "complete_markdown_and_epub_text_comparison": "passed",
+    "structure_and_links": "passed",
+    "pdf_pages": 81,
+    "pdf_bookmarks": 110,
+    "full_epub_local_render_pages": 81,
+    "sample_epub_local_render_pages": 13,
+    "rendered_pages_screened": 175,
+    "known_layout_limit": "Four headings end pages in the local EPUB renderer; full text continues on the next page. See VALIDATION.md.",
+    "official_epubcheck": "not_run_unavailable",
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "source_review": {
+    "public_sources_checked": 5,
+    "internal_claims_checked": true,
+    "historical_experiments_rerun": false,
+    "external_model_evaluation_performed": false,
+    "record": "SOURCE_REVIEW.md"
+  },
+  "files": {
+    "BOOK.md": {
+      "bytes": 190837,
+      "sha256": "5d2cfb7ed3c601608e9baead3b78e603cfc231f4e1b852bc7a3771058a4d71b6"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 2961,
+      "sha256": "970482d68a4297ddbc33bfab16129eb2e74fa3a2c9485232d9902c581c2fb837"
+    },
+    "README.md": {
+      "bytes": 3367,
+      "sha256": "a1381158758c03da8c0b63d4038b0b10727f0160ff96b03fb928e9ea67c1ee38"
+    },
+    "RIGHTS.md": {
+      "bytes": 1146,
+      "sha256": "51715c5c735b7f0e891590e8e1558f9658d2c090fbc4ff30a95f5af567c1b251"
+    },
+    "SOURCE_REVIEW.md": {
+      "bytes": 24766,
+      "sha256": "4708683ed15ee9635f53da1ff4fb59e6ea0eb1c7b94844390c5cb2f31d496147"
+    },
+    "The_Library_That_Learned_to_Teach.epub": {
+      "bytes": 95197,
+      "sha256": "2d782133a2edd2a2d3ed572b716e32017e496cdac1db2f404b696101678d2faf"
+    },
+    "The_Library_That_Learned_to_Teach_Reading.pdf": {
+      "bytes": 729570,
+      "sha256": "3e680f3f4970435b37c6ae1f159f06f46d8c1543ce5c34bea1b9b79549aba01e"
+    },
+    "The_Library_That_Learned_to_Teach_SAMPLE.epub": {
+      "bytes": 15479,
+      "sha256": "e49f835eb0b67fa8d73e65dcf13b14cd322c29e1cf9b421f01b309691e7f0120"
+    },
+    "VALIDATION.md": {
+      "bytes": 6894,
+      "sha256": "874b724cd45c6f7ee32c368c19393545f1068dd977b8961184e69da6bec46ff6"
+    },
+    "original/The_Library_That_Learned_to_Teach.docx": {
+      "bytes": 110459,
+      "sha256": "c19c7099fd62d27b82986e04a3e721e4b01e4cf486b8a088788fbaa1c7fe4ad1"
+    }
+  }
+}
