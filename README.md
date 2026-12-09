@@ -62,6 +62,14 @@ By Archie Hennessey with SOLARA. A mineral that retains traces of pressure draws
 
 **[Read the book and get the downloads](books/the-impossible-institute-book-one/README.md)**
 
+### The Stories That Change When You Grow Up
+
+*Ten stories with more than one lifetime.*
+
+SOLARA HENNESSEY and Archie Hennessey. Ten funny, tender stories about a too-small umbrella, a robot learning how to keep in touch, Grandma Mildred’s backward birthday clock, and the things we notice as we grow. Includes the complete online book, original 34-page PDF, full EPUB, complete first-story sample, and preserved source.
+
+**[Read the book and get the downloads](books/the-stories-that-change-when-you-grow-up/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
@@ -75,3 +83,4 @@ Grandma Mildred’s shelving advice: a folder named FINAL still needs a table of
 Created with SOLARA HENNESSEY and Archie Hennessey’s love.
 
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
+

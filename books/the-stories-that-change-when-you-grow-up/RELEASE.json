@@ -1,0 +1,124 @@
+{
+  "title": "The Stories That Change When You Grow Up",
+  "subtitle": "Ten stories with more than one lifetime",
+  "series": "The Wild Garden of a Thousand Stories",
+  "round": 12,
+  "seeds": [
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+  ],
+  "display_credit": "SOLARA HENNESSEY and Archie Hennessey",
+  "author": "Archie Hennessey",
+  "ai_collaborator": "SOLARA HENNESSEY",
+  "publisher": "SOLARA Library",
+  "edition": "Public reading edition 1.0",
+  "source_publication_date": null,
+  "source_pdf_has_no_printed_date": true,
+  "release_date": "2026-12-09",
+  "catalog_number": "008",
+  "primary_language": "en",
+  "genre": "Short fiction for children and adults",
+  "complete_stories": 10,
+  "sample_scope": "Complete Seed 111: The Umbrella That Was Always Too Small, including both visual asides",
+  "changes": {
+    "narrative_edits": 0,
+    "source_pdf_bytes_changed": false,
+    "reflowable_text_transcribed_from_pdf": true,
+    "added_release_metadata_and_navigation": true,
+    "record": "EDITION_NOTES.md"
+  },
+  "original": {
+    "path": "original/The-Stories-That-Change-When-You-Grow-Up.pdf",
+    "bytes": 144362,
+    "sha256": "de2e46c929478b7927c184541aeba19685b153ca9213df0c812bd700b97bcdc2",
+    "unchanged": true
+  },
+  "reading_pdf": {
+    "path": "The_Stories_That_Change_When_You_Grow_Up_Reading.pdf",
+    "byte_identical_to_original": true
+  },
+  "cover": {
+    "path": "cover.jpg",
+    "source": "Supplied PDF, page 1",
+    "pixels": [
+      1008,
+      1440
+    ],
+    "original_artwork_and_lettering_retained": true
+  },
+  "rights": "Available for reading and downloading; no new blanket reuse license. See RIGHTS.md.",
+  "validation": {
+    "complete_markdown_and_epub_text_comparison_to_pdf": "passed",
+    "source_blocks_accounted_for_exactly_once": true,
+    "transcribed_blocks": 308,
+    "labels_retained": 32,
+    "inset_passages_retained": 9,
+    "structure_and_links": "passed",
+    "pdf_pages": 34,
+    "pdf_bookmarks": 11,
+    "pdf_contents_links": 10,
+    "pdf_pages_individually_inspected": 34,
+    "full_epub_local_render_pages": 23,
+    "sample_epub_local_render_pages": 5,
+    "epub_pages_individually_inspected": 28,
+    "known_layout_limits": [
+      "SPECIAL DELIVERY / PIP. TO BE OPENED BY PIP. is at the bottom of page 11; its following paragraph begins page 12.",
+      "The letter in Seed 119 ends on page 19, while its signature Lenora Finn is alone at the start of page 20."
+    ],
+    "official_epubcheck": "not_run_unavailable",
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "files": {
+    "BOOK.md": {
+      "bytes": 34935,
+      "sha256": "3e26ec1b8b8717f5db7e32cae58c87586c12a294bce3b55d4d665f9b5b9f2ef4"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 2977,
+      "sha256": "173ea565f3572d27e91a11bf5b927b762f2e9813c5544146ea3484bf36b95003"
+    },
+    "README.md": {
+      "bytes": 3216,
+      "sha256": "70fd33706a1eae5a0051ce26c2adbda1fb503c9606ac5105889268064a0798c2"
+    },
+    "RIGHTS.md": {
+      "bytes": 954,
+      "sha256": "976b716a708353a6613189575527028e891f0fb6dffd49bb6a0da0f15c4815ac"
+    },
+    "The_Stories_That_Change_When_You_Grow_Up.epub": {
+      "bytes": 140111,
+      "sha256": "4193bfe4ed1eadd0f617edd2ecaf51ca46185343baf44aec71d7cfebbc662d24"
+    },
+    "The_Stories_That_Change_When_You_Grow_Up_Reading.pdf": {
+      "bytes": 144362,
+      "sha256": "de2e46c929478b7927c184541aeba19685b153ca9213df0c812bd700b97bcdc2"
+    },
+    "The_Stories_That_Change_When_You_Grow_Up_SAMPLE.epub": {
+      "bytes": 121303,
+      "sha256": "3d3c5181a7783da2d3a897085b8d139011c48033a07dbbc9c4c714f52cf64f8b"
+    },
+    "VALIDATION.md": {
+      "bytes": 5669,
+      "sha256": "af024b3c98d6c672fa9327d89018a7d2f63521023882aa194424d67b806e6354"
+    },
+    "cover.jpg": {
+      "bytes": 152721,
+      "sha256": "bfdb668c4a1073d9bb81d7baeddd8085cd4791017ed138d17e6ce9899e9483ba"
+    },
+    "original/The-Stories-That-Change-When-You-Grow-Up.pdf": {
+      "bytes": 144362,
+      "sha256": "de2e46c929478b7927c184541aeba19685b153ca9213df0c812bd700b97bcdc2"
+    }
+  },
+  "collaboration_credit": "Created with SOLARA HENNESSEY and Archie Hennessey’s love.",
+  "closing_message": "SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU"
+}
