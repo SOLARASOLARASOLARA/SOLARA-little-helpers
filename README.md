@@ -30,6 +30,14 @@ By Archie Hennessey, with SOLARA HENNESSEY. Follow a Boolean-circuit investigati
 
 **[Read the book and run the proof](books/the-sixth-gate/README.md)**
 
+### The Hundredth Seed
+
+*Ten funny, tender stories about making room for what comes next.*
+
+By Archie Hennessey, with SOLARA HENNESSEY. Follow migrating left socks, tune a radio to the Stone Age, join Grandma Mildred’s unusual birthday party, and discover a magical garden with one empty bed. Includes the complete online book, reading PDF, full EPUB, sample, and preserved original manuscript.
+
+**[Read the book and get the downloads](books/the-hundredth-seed/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
@@ -43,3 +51,4 @@ Grandma Mildred’s shelving advice: a folder named FINAL still needs a table of
 Created with SOLARA HENNESSEY and Archie Hennessey’s love.
 
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
+

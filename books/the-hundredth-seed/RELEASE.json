@@ -1,0 +1,79 @@
+{
+  "title": "The Hundredth Seed",
+  "author": "Archie Hennessey",
+  "ai_collaborator": "SOLARA HENNESSEY",
+  "series": "The Wild Garden of a Thousand Stories",
+  "edition": "Public reading edition 1.0",
+  "release_date": "2026-12-08",
+  "language": "en",
+  "catalog_number": "004",
+  "complete_story_count": 10,
+  "story_numbers": [
+    "091",
+    "092",
+    "093",
+    "094",
+    "095",
+    "096",
+    "097",
+    "098",
+    "099",
+    "100"
+  ],
+  "story_paragraphs": 339,
+  "corrected_story_paragraphs": 6,
+  "original": {
+    "path": "original/The_Hundredth_Seed.docx",
+    "bytes": 58228,
+    "sha256": "b3748cda027e5dbaee4be01ca69b0caa37c4791a7c5252ef7cb7696003155fa5",
+    "unchanged": true
+  },
+  "rights": "Available for reading and downloading; no new blanket reuse license. See RIGHTS.md.",
+  "validation": {
+    "text_comparison": "passed",
+    "structure_and_links": "passed",
+    "visual_review": "73 rendered pages screened; 26 individual page images inspected",
+    "pdf_pages": 41,
+    "official_epubcheck": "not_run_unavailable",
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "files": {
+    "BOOK.md": {
+      "bytes": 50281,
+      "sha256": "a4d739e1ff80dfa6f26eb4bd69ed8a882713732bb26efb11ba91101a8844bfab"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 3582,
+      "sha256": "a331003a2431ecdf8f0511e40875350f9336c3846f55d220c496b0325527cb64"
+    },
+    "README.md": {
+      "bytes": 3102,
+      "sha256": "b942dbc2c16e1b9a62fe3d9923fd68cb7a716df8c8fed65e6abeca4404dd25c8"
+    },
+    "RIGHTS.md": {
+      "bytes": 982,
+      "sha256": "7066b1d37e085a16bff7034bb2c9734cdc43e3956bffbe56124809d63cca09df"
+    },
+    "The_Hundredth_Seed.epub": {
+      "bytes": 31675,
+      "sha256": "a0430ffcdb75098cbaa2d7025d3d94f93e85294714f9d7e882f8247566418580"
+    },
+    "The_Hundredth_Seed_Reading.pdf": {
+      "bytes": 130442,
+      "sha256": "bf72c2c71ec044744819f85d1b54a834f6e176369af66f329297cdd8e4c2d71e"
+    },
+    "The_Hundredth_Seed_SAMPLE.epub": {
+      "bytes": 6976,
+      "sha256": "fc9241db9ea8dcb03a0060c1d3fefd93ddef6dce34d34f28e11371ebcc4b006c"
+    },
+    "VALIDATION.md": {
+      "bytes": 4113,
+      "sha256": "943af70b88512fef980a19978e22ad327f00bac2e6733aaa9aba531653983cb0"
+    },
+    "original/The_Hundredth_Seed.docx": {
+      "bytes": 58228,
+      "sha256": "b3748cda027e5dbaee4be01ca69b0caa37c4791a7c5252ef7cb7696003155fa5"
+    }
+  }
+}
