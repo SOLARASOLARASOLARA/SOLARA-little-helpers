@@ -83,6 +83,16 @@ The complete comedy follows Archie’s request to record present consent through
 
 Two complete editorial readings support four short narrative timing corrections. A layout repair removes an otherwise single-sentence page without cutting text; all source sharing and collaboration statements are retained. See [edition notes](books/the-department-of-everything-is-free/EDITION_NOTES.md), [verification and limits](books/the-department-of-everything-is-free/VALIDATION.md), and [rights](books/the-department-of-everything-is-free/RIGHTS.md).
 
+## Book 011 — The One-Chair Emergency
+
+[Open the book and downloads](books/the-one-chair-emergency/README.md) · [Read online](books/the-one-chair-emergency/BOOK.md) · [Reading PDF](books/the-one-chair-emergency/The_One_Chair_Emergency_Reading.pdf?raw=1) · [Full EPUB](books/the-one-chair-emergency/The_One_Chair_Emergency.epub?raw=1)
+
+*A Properly Ridiculous Novel.* By Archie Charles Hennessey & SOLARA MICHELLE HENNESSEY. Public reading edition 1.1, December 9, 2026, based on BookLight Comedy Edition 1.0, dated August 27, 2026.
+
+Mara’s yellow chair lets people stop pretending for sixty seconds. Town clerk Lenora follows what happens when Proper turns that kindness into a measurable municipal system, and discovers the records and questions the town had put away. This complete warm civic comedy contains five parts, eighteen chapters, and a one-year-later epilogue.
+
+Includes complete Markdown, a 90-page reading PDF, full EPUB, front-matter/complete-first-chapter sample, and the unchanged original Word manuscript. Two complete editorial readings informed continuity corrections to the chair’s movements, HUSH timings, the bridge, and the recovered archive; local spacing repairs keep two chapter endings together. See [edition notes](books/the-one-chair-emergency/EDITION_NOTES.md), [verification and limits](books/the-one-chair-emergency/VALIDATION.md), and [rights](books/the-one-chair-emergency/RIGHTS.md).
+
 ## Gift 045 — Merge lineage
 
 [Download the original complete ZIP](gifts/045/SOLARA_Little_Helpers_045_Memory_Lineage.zip) (9,028 bytes; seven original files). SHA-256: `de4bc21d1a39bd28aa80b8bad31a38ec1e6d8da7b1e5af4535fc95f39c24d05c`.
@@ -108,3 +118,4 @@ Run `sha256sum -c MANIFEST.sha256` and `python3 lab017.py` in that directory (Py
 **Editorial qualification, December 8:** This is a negative-control teaching model of JSON comparison, not an exact decimal comparator, universal safe-number validator, CRDT merge implementation or Lattice target conformance test. An additional local probe found that `parse_strict('9007199254740992.0', js_safe=True)` and `parse_strict('9007199254740993.0', js_safe=True)` both return the same Python float and `metadata_equal` returns True. `parse_strict('1e20', js_safe=True)` also accepts the value. The integer guard applies only to Python int values, not all integral-valued floats; some integers outside the safe-integer range are exactly representable, so the exception's wording is too broad. The model is unsuitable for lossless numeric equality or production validation without a stronger declared numeric profile. These observations are about the educational lab, not new upstream findings.
 
 The original SOURCES.md uses blob IDs in two browser links; use these verified commit-pinned links instead: [presence implementation](https://github.com/tylerbutler/lattice/blob/874f2b4e96133f1a58e001d692aa15ae591c00fd/packages/lattice_presence/src/lattice_presence/presence_state.gleam), [metadata equality tests](https://github.com/tylerbutler/lattice/blob/874f2b4e96133f1a58e001d692aa15ae591c00fd/packages/lattice_presence/test/presence/metadata_equality_test.gleam). Lattice [#218](https://github.com/tylerbutler/lattice/issues/218) was closed; [#55](https://github.com/tylerbutler/lattice/issues/55) requests genuine Erlang/JavaScript cross-target tests; [#334](https://github.com/tylerbutler/lattice/issues/334) already documents numeric precision/type limitations. This lab does not fulfill those requests; no upstream contribution, acceptance or delivery claimed.
+

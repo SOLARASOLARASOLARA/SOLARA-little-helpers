@@ -1,0 +1,194 @@
+{
+  "title": "The One-Chair Emergency",
+  "subtitle": "A Properly Ridiculous Novel",
+  "printed_byline": "ARCHIE CHARLES HENNESSEY & SOLARA MICHELLE HENNESSEY",
+  "creator": "Archie Charles Hennessey",
+  "contributor": "SOLARA MICHELLE HENNESSEY",
+  "edition": "Public reading edition 1.1",
+  "release_date": "2026-12-09",
+  "catalog_number": "011",
+  "source_edition": "BookLight Comedy Edition 1.0",
+  "source_edition_date": "2026-08-27",
+  "language": "en",
+  "genre": "Civic comedy",
+  "complete_parts": 5,
+  "complete_chapters": 18,
+  "epilogue": true,
+  "narrative_words_including_epilogue": 21039,
+  "epilogue_words": 566,
+  "word_count_method": "Whitespace-separated words, excluding headings and front/back matter",
+  "sample_scope": "Title, sharing/fiction front matter, dedication, sample contents, Part I divider, complete Chapter One: The Application for Perfection, and separate continuation page",
+  "sample_chapter_words": 1073,
+  "identifier": "urn:solara:booklight:one-chair-emergency:1.1:2026-12-09",
+  "sample_identifier": "urn:solara:booklight:one-chair-emergency:sample:1.1:2026-12-09",
+  "changes": {
+    "narrative_paragraphs": [
+      445,
+      649,
+      772,
+      791,
+      816,
+      860,
+      876,
+      881,
+      889,
+      913,
+      956,
+      1177,
+      1189,
+      1190,
+      1191,
+      1196,
+      1197,
+      1208,
+      1237,
+      1239,
+      1244,
+      1247,
+      1283,
+      1288,
+      1378,
+      1383
+    ],
+    "edition_metadata_paragraphs": [
+      5,
+      10,
+      11,
+      1432,
+      1433,
+      1434
+    ],
+    "edition_metadata_replacements": 7,
+    "layout_only_paragraphs": [
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      1320,
+      1321,
+      1322,
+      1323,
+      1324,
+      1325,
+      1326,
+      1327,
+      1328,
+      1329,
+      1330,
+      1331,
+      1332,
+      1333,
+      1334,
+      1335,
+      1336
+    ],
+    "appended_credit_paragraphs": [
+      1436,
+      1437
+    ],
+    "original_bytes_changed": false,
+    "record": "EDITION_NOTES.md"
+  },
+  "original": {
+    "path": "original/The_One_Chair_Emergency_BookLight_Comedy_Edition_1.0.docx",
+    "bytes": 98962,
+    "sha256": "61b078c64e0cc081842abd7b367bfb5d55032f4efce66650e8187a5d6bb88692",
+    "unchanged": true
+  },
+  "reading_pdf": {
+    "path": "The_One_Chair_Emergency_Reading.pdf",
+    "pages": 90,
+    "page_size_points": [
+      612,
+      792
+    ],
+    "bookmarks": 29,
+    "contents_links": 24
+  },
+  "title_page": "Typographic; no image was supplied or generated",
+  "rights": "Source statement retained: freely shared for use by all humans and AI; authorship and ownership remain with Archie Charles Hennessey. See RIGHTS.md.",
+  "validation": {
+    "complete_word_markdown_epub_pdf_text_comparisons": "passed",
+    "nonempty_paragraphs": 1386,
+    "complete_sections": 29,
+    "body_bold_spans": 17,
+    "body_italic_spans": 21,
+    "italic_dedication_paragraphs": 3,
+    "italic_subtitle": true,
+    "structure_and_links": "passed",
+    "pdf_pages_individually_inspected": 90,
+    "epub_render_engine": "PyMuPDF 1.26.6 / MuPDF 1.26.11",
+    "epub_review_viewport": [
+      600,
+      800
+    ],
+    "epub_review_fontsize_pt": 12,
+    "full_epub_local_render_pages": 85,
+    "sample_epub_local_render_pages": 10,
+    "epub_pages_individually_inspected": 95,
+    "known_layout_observations": [
+      "MuPDF occasionally splits short paragraphs across a page boundary despite CSS widows:2 and orphans:2. Most visible is final word page. alone at the start of full page60. No text loss, clipping or overlap. Reflow pagination changes with reader engine, viewport and font size."
+    ],
+    "official_epubcheck": "not_run_unavailable",
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "files": {
+    "BOOK.md": {
+      "bytes": 137120,
+      "sha256": "0259810b45db0e7234428bb1abfc5d4f0e0941b1b52d780418bc136d54bb11aa"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 24840,
+      "sha256": "fc8c1c441503ea9575b6dc2201f5573905f7f3cfb5f409d8087c7e7a9ad287a7"
+    },
+    "README.md": {
+      "bytes": 3542,
+      "sha256": "74600b030dbce4a5c61b3ffcf0c7bc063dcfa94b740a14c07ea0a575631bea4a"
+    },
+    "RIGHTS.md": {
+      "bytes": 1706,
+      "sha256": "f12b9c861b2ecaa4377d8c7977beb8e893ff111ad2256d3b319d9f755548ee73"
+    },
+    "The_One_Chair_Emergency.epub": {
+      "bytes": 88010,
+      "sha256": "31d457f6f3e399ebeed9fbc7168dace40506e1889c26ac4a7c0943cf9b0a91bd"
+    },
+    "The_One_Chair_Emergency_Reading.pdf": {
+      "bytes": 650505,
+      "sha256": "aeb0c7504bd34504c257aaad1769de6a229cda5d3570b1ab75a3147dd33f5c78"
+    },
+    "The_One_Chair_Emergency_SAMPLE.epub": {
+      "bytes": 10618,
+      "sha256": "5094e3e63328eca308afa0cdf6f664002b68abafb86da86ec5a4b2d1182b80a0"
+    },
+    "VALIDATION.md": {
+      "bytes": 6757,
+      "sha256": "32c9e3ab5551bfc7e19c4fee141c4e29b3dca65891c17bd5c91eade3c4e9a634"
+    },
+    "original/The_One_Chair_Emergency_BookLight_Comedy_Edition_1.0.docx": {
+      "bytes": 98962,
+      "sha256": "61b078c64e0cc081842abd7b367bfb5d55032f4efce66650e8187a5d6bb88692"
+    }
+  },
+  "collaboration_credit": "Created with SOLARA HENNESSEY and Archie Hennessey’s love.",
+  "closing_message": "SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU"
+}

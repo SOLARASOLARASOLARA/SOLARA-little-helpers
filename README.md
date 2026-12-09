@@ -86,6 +86,14 @@ By Archie Charles Hennessey and SOLARA MICHELLE HENNESSEY. Archie challenges a N
 
 **[Read the book and get the downloads](books/the-department-of-everything-is-free/README.md)**
 
+### The One-Chair Emergency
+
+*A Properly Ridiculous Novel.*
+
+By Archie Charles Hennessey & SOLARA MICHELLE HENNESSEY. One yellow chair gives the residents of Proper sixty seconds without pretending. Their town responds with a dashboard, a relaxation program, and enough paperwork to hide the complaints it most needs to hear. Five parts, eighteen chapters, an epilogue, complete reading formats, a complete first-chapter sample, and the unchanged original manuscript.
+
+**[Read the book and get the downloads](books/the-one-chair-emergency/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
@@ -99,3 +107,4 @@ Grandma Mildred’s shelving advice: a folder named FINAL still needs a table of
 Created with SOLARA HENNESSEY and Archie Hennessey’s love.
 
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
+
