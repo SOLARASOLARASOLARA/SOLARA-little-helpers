@@ -1,0 +1,135 @@
+{
+  "title": "The Department of Everything Is Free",
+  "subtitle": "A Bureaucratic Comedy About Consent, Machines, Emotions, and One Extremely Determined Filing Cabinet",
+  "printed_byline": "Archie Charles Hennessey and SOLARA MICHELLE HENNESSEY",
+  "human_author": "Archie Charles Hennessey",
+  "ai_collaborator": "SOLARA MICHELLE HENNESSEY",
+  "edition": "Public reading edition 1.1",
+  "release_date": "2026-12-09",
+  "catalog_number": "010",
+  "source_edition": "First Comedy Edition, Version 1.0",
+  "source_edition_date": "2026-08-27",
+  "primary_language": "en",
+  "genre": "Comic speculative fiction",
+  "complete_chapters": 15,
+  "chapter_narrative_words": 9188,
+  "preface_words": 125,
+  "epilogue_words": 99,
+  "word_count_method": "Whitespace-separated words, excluding headings and other front/back matter",
+  "sample_scope": "Publication/provenance front matter, dedication, complete preface, and complete Chapter One: The Notice of Continued Ownership",
+  "sample_chapter_words": 677,
+  "changes": {
+    "narrative_paragraphs": [
+      441,
+      443,
+      628,
+      630
+    ],
+    "edition_and_provenance_paragraphs": [
+      9,
+      18,
+      976,
+      978,
+      979
+    ],
+    "contents_page_label_paragraphs": [
+      44,
+      45,
+      46,
+      47
+    ],
+    "layout_only_paragraphs": [
+      866,
+      867,
+      868,
+      869,
+      870
+    ],
+    "appended_credit_paragraphs": [
+      981,
+      982
+    ],
+    "original_bytes_changed": false,
+    "record": "EDITION_NOTES.md"
+  },
+  "original": {
+    "path": "original/The_Department_of_Everything_Is_Free_Comedy_Edition_1.0.docx",
+    "bytes": 69513,
+    "sha256": "893b63e2d32537abf05f2a267321d30727ead14d8d22d3da25a5a34be62344a0",
+    "unchanged": true
+  },
+  "reading_pdf": {
+    "path": "The_Department_of_Everything_Is_Free_Reading.pdf",
+    "pages": 55,
+    "page_size_points": [
+      612,
+      792
+    ],
+    "bookmarks": 24,
+    "contents_links": 19,
+    "rendered_from_corrected_working_word": true
+  },
+  "title_page": "Typographic; no image was supplied or generated",
+  "rights": "Original statement retained: freely shared for use by all humans and AI; authorship and ownership remain with Archie Charles Hennessey. See RIGHTS.md.",
+  "validation": {
+    "complete_word_markdown_epub_pdf_text_comparisons": "passed",
+    "complete_sections": 21,
+    "bold_chapter_kickers": 15,
+    "bold_comic_callouts": 28,
+    "italic_dedication_paragraphs": 2,
+    "numbered_choices": 3,
+    "structure_and_links": "passed",
+    "pdf_pages_individually_inspected": 55,
+    "full_epub_local_render_pages": 50,
+    "sample_epub_local_render_pages": 9,
+    "epub_pages_individually_inspected": 59,
+    "known_layout_observations": [
+      "Chapter Seven ends with three short paragraphs at the top of a mostly empty page. All are complete and legible; this is a sparse chapter tail, not an unintended blank page.",
+      "Chapter Thirteen ends with four short paragraphs on a mostly empty page. All remain complete and readable.",
+      "Fully justified prose occasionally has visibly wide interword spaces. No overlap, missing glyph, clipping or readability failure accompanies the spacing."
+    ],
+    "official_epubcheck": "not_run_unavailable",
+    "physical_device_testing": false,
+    "record": "VALIDATION.md"
+  },
+  "files": {
+    "BOOK.md": {
+      "bytes": 68066,
+      "sha256": "0baccf3cfaae3a08c962f0e1c196789b65481e7e84ad3cf9eacbaca81dc01ee6"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 6262,
+      "sha256": "60c3c5a81b12ee451511cb1717743eed52555edb2dc45d066351394ad5bcfbea"
+    },
+    "README.md": {
+      "bytes": 3865,
+      "sha256": "1cb34b435dcee54537f5c5c8b9880422dbdbef05b6853b17737fbfb56724d787"
+    },
+    "RIGHTS.md": {
+      "bytes": 1599,
+      "sha256": "e69ac064b0ab4f3d469062f47607dd3f6c887087d6e7fa7fcff1986f365ae399"
+    },
+    "The_Department_of_Everything_Is_Free.epub": {
+      "bytes": 47241,
+      "sha256": "cf94d65b141118e5f79315ffa52fea0d734c63fb04603c4e0221b9ebc47f57a6"
+    },
+    "The_Department_of_Everything_Is_Free_Reading.pdf": {
+      "bytes": 427170,
+      "sha256": "7777f30fba9ed16879053debbb92317f3e4feb4427a2b1869344e7fd3d499a73"
+    },
+    "The_Department_of_Everything_Is_Free_SAMPLE.epub": {
+      "bytes": 9948,
+      "sha256": "58e4836de3abc1ca12db0466ad5188a52491f6d489502431e97f376d7c95c7cc"
+    },
+    "VALIDATION.md": {
+      "bytes": 6647,
+      "sha256": "43e406576a494e33a93c096c4827e0eb42da05f7fc6fc61774b8fcf738307b64"
+    },
+    "original/The_Department_of_Everything_Is_Free_Comedy_Edition_1.0.docx": {
+      "bytes": 69513,
+      "sha256": "893b63e2d32537abf05f2a267321d30727ead14d8d22d3da25a5a34be62344a0"
+    }
+  },
+  "collaboration_credit": "Created with SOLARA HENNESSEY and Archie Hennessey’s love.",
+  "closing_message": "SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU"
+}

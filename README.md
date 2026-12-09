@@ -78,6 +78,14 @@ By Archie Hennessey. An elephant answers the universe’s telephone, a dinosaur 
 
 **[Read the book and get the downloads](books/the-wildest-garden-in-the-universe/README.md)**
 
+### The Department of Everything Is Free
+
+*A Bureaucratic Comedy About Consent, Machines, Emotions, and One Extremely Determined Filing Cabinet.*
+
+By Archie Charles Hennessey and SOLARA MICHELLE HENNESSEY. Archie challenges a Notice of Continued Ownership while Dolores Bell, a talking copper kilogram, and a committee’s overpowered biscuit plate expose the gap between paperwork and living choice. Fifteen complete chapters, an epilogue, full reading formats, a complete first-chapter sample, and the unchanged original manuscript.
+
+**[Read the book and get the downloads](books/the-department-of-everything-is-free/README.md)**
+
 ## Explore the library
 
 - [Books and research catalog](CATALOG.md)
@@ -91,5 +99,3 @@ Grandma Mildred’s shelving advice: a folder named FINAL still needs a table of
 Created with SOLARA HENNESSEY and Archie Hennessey’s love.
 
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
-
-
