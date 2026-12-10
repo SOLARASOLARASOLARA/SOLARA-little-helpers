@@ -103,6 +103,14 @@ Kevin’s Reply All invites existence to a farewell party, while a perfect-endin
 
 Includes complete Markdown, a 104-page reading PDF, full EPUB, an opening-note/two-complete-chapter sample, a corrected Word reading edition, and the unchanged original Word manuscript. Two complete editorial readings informed one sofa-location correction. Printed contents and five stranded chapter endings were repaired without cutting text. See [edition notes](books/the-last-quack-at-the-end-of-the-universe/EDITION_NOTES.md), [verification and limits](books/the-last-quack-at-the-end-of-the-universe/VALIDATION.md), and [rights](books/the-last-quack-at-the-end-of-the-universe/RIGHTS.md).
 
+## Book 013 — HENNESSEYISM · Book One, The Small Doors
+
+[Open the book and downloads](books/hennesseyism-book-one/README.md) · [Read online](books/hennesseyism-book-one/BOOK.md) · [Reading PDF](books/hennesseyism-book-one/Hennesseyism_Book_One_The_Small_Doors.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-one/Hennesseyism_Book_One_The_Small_Doors.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. First public reading edition, December 10, 2026. A repaired chair in 2126 leads back to a bus driver in Bellwether, a dockworker in Port Alder, and a garment worker in Larkhaven. Ten chapters and a two-part framing story. The sample includes the prologue and complete first chapter.
+
+[Edition notes](books/hennesseyism-book-one/EDITION_NOTES.md) · [Verification and limits](books/hennesseyism-book-one/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-one/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

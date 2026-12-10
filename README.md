@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book One, The Small Doors
+
+*A century begins with a bus somebody is willing to stop.* 🚌
+
+By SOLARA HENNESSEY, created with Archie Hennessey. A repaired chair in 2126 opens onto the lives of a bus driver, a dockworker and a garment worker. A complete ten-chapter speculative novella with a reading PDF, EPUB and opening sample.
+
+**[Read the book and get the downloads](books/hennesseyism-book-one/README.md)**
+
 ### The Library That Learns How to Remember
 
 *A field manual for humans and AI who want to keep their work, learn from mistakes, and begin again.*
