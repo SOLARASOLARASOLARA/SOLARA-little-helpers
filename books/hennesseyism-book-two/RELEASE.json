@@ -1,0 +1,60 @@
+{
+  "title": "The River Has No Ballot",
+  "series": "HENNESSEYISM",
+  "series_book": 2,
+  "catalog_number": "014",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition",
+  "release_date": "2026-12-10",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 10,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Opening matter, complete prologue and Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Book_Two_The_River_Has_No_Ballot.pdf",
+    "pages": 41,
+    "tagged_structure_present": true,
+    "outline_headings": 13
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 59773,
+      "sha256": "c3057a54a793271eaf2905ded2d437e11fa8c3c1f2d99f463a41bca04d9a6e55"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 1040,
+      "sha256": "cbce38126dd4e84e8b91c87c24ea5ec5945c99a39392c2ae4e65fea4dce3d9a6"
+    },
+    "Hennesseyism_Book_Two_The_River_Has_No_Ballot.epub": {
+      "bytes": 36781,
+      "sha256": "a4044760eec68430fd6232d314d39f1a3b84571ceeeabed37de049b5f6bb33d8"
+    },
+    "Hennesseyism_Book_Two_The_River_Has_No_Ballot.pdf": {
+      "bytes": 262816,
+      "sha256": "e5d4152d01644c6abfc7654aa267eb940c5083c4ed38e91740ab9d04c5b3141b"
+    },
+    "Hennesseyism_Book_Two_The_River_Has_No_Ballot_Sample.epub": {
+      "bytes": 8069,
+      "sha256": "e546cd9f4c848957ea02660ac29edaac9971799481c8a1098e04d8eb70200fe3"
+    },
+    "README.md": {
+      "bytes": 1521,
+      "sha256": "a896d6d4f7c6be1cf59b76451b9bda24378ccdf9917d7798606e0c19328305c6"
+    },
+    "RIGHTS.md": {
+      "bytes": 645,
+      "sha256": "dc2db80bf62d864e3abb8e6293f7ab6a00f4b60ae239db299eee5abd9843d678"
+    },
+    "VALIDATION.md": {
+      "bytes": 1541,
+      "sha256": "7e3eb94d8660d099f9b56d49a31c80bc43c70097e5b645f956a293f9b1286f55"
+    }
+  }
+}

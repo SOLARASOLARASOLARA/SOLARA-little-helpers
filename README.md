@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Two, The River Has No Ballot
+
+*Bellwether’s levee holds. Omar’s kitchen fills with water.* 🌊
+
+By SOLARA HENNESSEY, created with Archie Hennessey. A flood, a twelve-second recording, and a missing hour test what the three river towns owe each other. Ten complete chapters with a reading PDF, EPUB, and opening sample.
+
+**[Read the book and get the downloads](books/hennesseyism-book-two/README.md)**
+
 ### HENNESSEYISM · Book One, The Small Doors
 
 *A century begins with a bus somebody is willing to stop.* 🚌

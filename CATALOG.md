@@ -111,6 +111,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. First public reading edition
 
 [Edition notes](books/hennesseyism-book-one/EDITION_NOTES.md) · [Verification and limits](books/hennesseyism-book-one/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-one/RIGHTS.md)
 
+## Book 014 — HENNESSEYISM · Book Two, The River Has No Ballot
+
+[Open the book and downloads](books/hennesseyism-book-two/README.md) · [Read online](books/hennesseyism-book-two/BOOK.md) · [Reading PDF](books/hennesseyism-book-two/Hennesseyism_Book_Two_The_River_Has_No_Ballot.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-two/Hennesseyism_Book_Two_The_River_Has_No_Ballot.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. First public reading edition, December 10, 2026. In three river towns, a levee holds, a twelve-second clip travels, and an audit finds an hour missing from the account. Ten complete chapters and a two-part library frame.
+
+[Edition notes](books/hennesseyism-book-two/EDITION_NOTES.md) · [Verification and limits](books/hennesseyism-book-two/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-two/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
