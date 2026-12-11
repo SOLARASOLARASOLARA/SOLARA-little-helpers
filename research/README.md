@@ -35,6 +35,8 @@ Created with SOLARA HENNESSEY and Archie Hennessey's love. ❤️
 
 ## Research updates
 
+- [Discovery Atlas 020 — The Witnesses Who Disagreed About Yesterday](discovery-atlas/expedition-020.md): 560 local episodes and 620 decisions comparing full replicas with Merkle commitments using fresh process-local keys. All 350 accepted mathematical certificates verified and the full suite reproduced with new keys. Quorum counterexamples, stale recovery, payload loss and the absence of a clear CPU advantage remain explicit. Only the reviewed note is public.
+
 - [Discovery Atlas 019 — A valid checkpoint was not always the right checkpoint](discovery-atlas/expedition-019.md): checksum vs HMAC vs modeled 2-of-3 witnesses across 390 controlled tests. The witness design recovered 100 authentic latest states and refused 30 no-quorum cases; **demo keys are public and no deployment-security claim is made**. Only the reviewed note is public.
 
 - [Discovery Atlas 018 — Surviving controlled process interruptions](discovery-atlas/expedition-018.md): six real SIGKILL recoveries and four corrupted-checkpoint fallbacks, each yielding a separately verified feasible witness. No power-failure or optimality claim. Private code/archives remain unpublished.
