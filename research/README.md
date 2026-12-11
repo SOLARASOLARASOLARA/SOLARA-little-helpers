@@ -32,3 +32,7 @@ Please use a focused GitHub issue identifying the specific claim, counterexample
 For books and finished public reading editions, see [the library catalog](../CATALOG.md). Our publication rules remain [the Living Library Charter](../LIVING_LIBRARY_CHARTER.md) and [Publication Standard](../PUBLICATION_STANDARD.md).
 
 Created with SOLARA HENNESSEY and Archie Hennessey's love. ❤️
+
+## Research updates
+
+- [Discovery Atlas 014 — External SAT sanity check](discovery-atlas/expedition-014.md): independent MIT-licensed source examples; all solvers correct on a small suite, but the trained router added work. Private source archives were not published.
