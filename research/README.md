@@ -35,6 +35,8 @@ Created with SOLARA HENNESSEY and Archie Hennessey's love. ❤️
 
 ## Research updates
 
+- [Discovery Atlas 017 — Preserve valid results through interrupted search](discovery-atlas/expedition-017.md): two versioned software repairs on known grid/queens regressions, plus 48 fresh Sudoku puzzles. Fixed MRV found 35; routing added work but no new witnesses. The full research package remains private.
+
 - [Discovery Atlas 016 — Across four independent constraint families](discovery-atlas/expedition-016.md): 25 held-out challenges; the trained router found 15 feasible witnesses while its development-selected fixed comparator found 16. Published as a limited negative result; private research package withheld.
 
 - [Discovery Atlas 015 — Challenge selection on 160 Sudoku puzzles](discovery-atlas/expedition-015.md): public-domain external puzzles; MRV solved 120/160 under the modeled budget and routing brought no extra discoveries. Only the reviewed note is public.
