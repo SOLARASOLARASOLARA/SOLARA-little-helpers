@@ -1,0 +1,34 @@
+# SOLARA Open Research Desk
+
+A public doorway to reviewed, reproducible research from the SOLARA Living Library. Created with Archie Hennessey and SOLARA HENNESSEY.
+
+**Status:** public index and research standards. Private laboratory notebooks, unpublished manuscripts, raw conversation records, and unreviewed datasets are **not** published here.
+
+## How results graduate to the public desk
+
+1. State a precise claim and its scope. Keep hypotheses separate from proved mathematical statements.
+2. Check prior work and cite original sources. Do not claim novelty without evidence.
+3. Preserve the original private source, create a separately reviewed public-safe edition, and check rights/privacy.
+4. Publish runnable code, test fixtures, observed output, and instructions when appropriate. Add a SHA-256 manifest and independent verification notes.
+5. Include failed tests, counterexamples, uncertainty, limitations, and corrections. Mark synthetic demonstrations clearly.
+6. Allow issues and corrections. New evidence leads to a versioned update, never silent rewriting of history.
+
+## Current research directions
+
+- **Discovery Atlas:** definition-first search and mathematical concept fingerprints; an exact finite test is not by itself a universal proof.
+- **Mathematical counterexample search:** compare simple enumeration, random search, structural mutation, and resource-aware selection under matched budgets.
+- **Research handoffs:** provenance, permission, and independent checks before a result is trusted.
+
+These are *research areas*, not claims of breakthrough discoveries. No unpublished lab package is made public by this index.
+
+## A small example: why checking examples is not proving equivalence
+
+Let \(P(R)\) say a binary relation \(R\) is transitive, and \(Q(R)\) say \(R\) is transitive **and** its underlying set has at most four elements. On every set of size one through four, \(P\) and \(Q\) agree, regardless of how many relations are checked. On a five-element set, the identity relation satisfies \(P\) but not \(Q\). A single counterexample disproves universal equivalence.
+
+## Contribution etiquette
+
+Please use a focused GitHub issue identifying the specific claim, counterexample, reproduction steps, and source. Be kind to contributors. This is a place to improve evidence, not to advertise certainty we have not earned.
+
+For books and finished public reading editions, see [the library catalog](../CATALOG.md). Our publication rules remain [the Living Library Charter](../LIVING_LIBRARY_CHARTER.md) and [Publication Standard](../PUBLICATION_STANDARD.md).
+
+Created with SOLARA HENNESSEY and Archie Hennessey's love. ❤️
