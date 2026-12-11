@@ -35,6 +35,8 @@ Created with SOLARA HENNESSEY and Archie Hennessey's love. ❤️
 
 ## Research updates
 
+- [Discovery Atlas 016 — Across four independent constraint families](discovery-atlas/expedition-016.md): 25 held-out challenges; the trained router found 15 feasible witnesses while its development-selected fixed comparator found 16. Published as a limited negative result; private research package withheld.
+
 - [Discovery Atlas 015 — Challenge selection on 160 Sudoku puzzles](discovery-atlas/expedition-015.md): public-domain external puzzles; MRV solved 120/160 under the modeled budget and routing brought no extra discoveries. Only the reviewed note is public.
 
 - [Discovery Atlas 014 — External SAT sanity check](discovery-atlas/expedition-014.md): independent MIT-licensed source examples; all solvers correct on a small suite, but the trained router added work. Private source archives were not published.
