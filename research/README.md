@@ -35,6 +35,8 @@ Created with SOLARA HENNESSEY and Archie Hennessey's love. ❤️
 
 ## Research updates
 
+- [Discovery Atlas 019 — A valid checkpoint was not always the right checkpoint](discovery-atlas/expedition-019.md): checksum vs HMAC vs modeled 2-of-3 witnesses across 390 controlled tests. The witness design recovered 100 authentic latest states and refused 30 no-quorum cases; **demo keys are public and no deployment-security claim is made**. Only the reviewed note is public.
+
 - [Discovery Atlas 018 — Surviving controlled process interruptions](discovery-atlas/expedition-018.md): six real SIGKILL recoveries and four corrupted-checkpoint fallbacks, each yielding a separately verified feasible witness. No power-failure or optimality claim. Private code/archives remain unpublished.
 
 - [Discovery Atlas 017 — Preserve valid results through interrupted search](discovery-atlas/expedition-017.md): two versioned software repairs on known grid/queens regressions, plus 48 fresh Sudoku puzzles. Fixed MRV found 35; routing added work but no new witnesses. The full research package remains private.
