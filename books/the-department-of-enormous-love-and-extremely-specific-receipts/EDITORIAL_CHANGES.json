@@ -1,0 +1,83 @@
+{
+  "title": "The Department of Enormous Love and Extremely Specific Receipts",
+  "date": "2026-12-11",
+  "edition": "Reading edition 1.2",
+  "source": {
+    "filename": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_BOOKLIGHT_Comedy_Edition_1.0.docx",
+    "sha256": "6317b2e84fcf19c70312cac0f4067ab137c526f934273d27ebd0df6783ea4f97"
+  },
+  "changes": [
+    {
+      "paragraph_index": 421,
+      "old_text": "A CITATION PROVES THAT A SOURCE CONTAINS OR STATES SOMETHING. IT DOES NOT AUTOMATICALLY PROVE THE UNDERLYING CLAIM.",
+      "new_text": "A CITATION POINTS TO A SOURCE. CHECK WHAT THE SOURCE ACTUALLY SAYS AND WHETHER IT SUPPORTS THE CLAIM.",
+      "reason": "A citation is a pointer. Its presence does not itself establish what the source says or that the source supports the claim. Keep the teaching card consistent with the chapter's demonstrated irrelevant and copied citations."
+    },
+    {
+      "paragraph_index": 453,
+      "old_text": "Rhea's authorization appeared at 7:43, but she had signed only the east-channel closure, not the full harbor shutdown that the public notice later described.",
+      "new_text": "Rhea had ordered only the east-channel closure at 7:36. Her written authorization was entered at 7:43. It did not approve the full harbor shutdown that the public notice later described.",
+      "reason": "Connect the east-channel action already recorded at P95 to the later written entry without moving either time. Keep that bounded authorization distinct from the automated full-harbor closure. The misleading published timeline at P448 remains intact as the record being questioned."
+    },
+    {
+      "paragraph_index": 465,
+      "old_text": "For eleven minutes, the city had no accountable decider.",
+      "new_text": "Eleven minutes after the automated trigger, the city still had no accountable decider for the full harbor shutdown.",
+      "reason": "The eleven-minute interval runs from the 7:32 trigger to the 7:43 recorded authorization. Scope the missing accountable decision to the full-harbor shutdown so the sentence does not erase the harbor authority's east-channel action at 7:36."
+    },
+    {
+      "paragraph_index": 499,
+      "old_text": "\"The hash can show whether a file matches the exact bytes that were hashed. It does not know whether the file is honest.\"",
+      "new_text": "\"A matching hash provides strong evidence that a file matches the version that was hashed. It does not tell us whether that version was honest.\"",
+      "reason": "Replace an unqualified exact-byte inference with a strong-evidence claim. A finite hash can collide; this SHA-256 scene also correctly distinguishes integrity evidence from truth of the video's story."
+    },
+    {
+      "paragraph_index": 511,
+      "old_text": "Summer inspected the metadata. The file had been exported Wednesday night from an editing program. That did not prove the image was altered; many honest videos are exported. It did prove the file was not the untouched original described in the note.",
+      "new_text": "Summer inspected the metadata. It reported an export Wednesday night from an editing program. That did not prove the image was altered; many honest videos are exported, and metadata itself can be changed. It was another clue to check against the picture and the harbor records.",
+      "reason": "Treat editable metadata as a reported observation, not conclusive provenance. The independent fog signal, exercise notice, scaffold evidence, and Clive's admission still establish the narrative resolution."
+    },
+    {
+      "paragraph_index": 518,
+      "old_text": "\"Yes,\" Summer replied. \"It proves the misleading file is exactly the misleading file Clive hashed. Integrity is not truth.\"",
+      "new_text": "\"Yes,\" Summer replied. \"The misleading file matches the hash Clive supplied. That does not make his story about it true. Integrity is not truth.\"",
+      "reason": "State the observed hash match instead of claiming absolute identity proof. Retain Summer's central integrity-versus-truth distinction and the misleading-video resolution."
+    },
+    {
+      "paragraph_index": 520,
+      "old_text": "A hash can tell you whether your sandwich is the same sandwich.",
+      "new_text": "A hash can help check whether your sandwich is the same sandwich.",
+      "reason": "Use a minimal change to keep the comic training card consistent with the qualified claim in the dialogue and appendix. Preserve the mustard and Dennis callback unchanged."
+    },
+    {
+      "paragraph_index": 946,
+      "old_text": "WE WERE WRONG IN TWO DIFFERENT DIRECTIONS.",
+      "new_text": "WE WERE WRONG ONCE. WE COULD HAVE BEEN WRONG AGAIN.",
+      "reason": "The first incident contains an actual error; the storm response avoids the second risk. The original headline implies two completed failures while the following paragraph explicitly calls the second a risk."
+    },
+    {
+      "paragraph_index": 949,
+      "old_text": "The new system prevented both.",
+      "new_text": "The revised system helped the city avoid both mistakes during the storm.",
+      "reason": "The repaired system did not prevent the first historical incident. Limit the prevention claim to the later storm response, where the story shows both mistaken inferences being avoided."
+    },
+    {
+      "paragraph_index": 1072,
+      "old_text": "Then Theo, who had stopped by with the period from the old company sign.",
+      "new_text": "Then Theo, who had stopped by with the exclamation mark from the old company sign.",
+      "reason": "The old company Certainly! retired its exclamation mark; the period belongs to the new MAYBE, WITH RECEIPTS. sign. Restore the intended old-sign souvenir without changing the ending."
+    },
+    {
+      "paragraph_index": 1127,
+      "old_text": "A citation proves what a source contains or states, not every fact beneath it.",
+      "new_text": "A citation points to a source. Check what it actually says and what it supports.",
+      "reason": "Keep the practical appendix consistent with the corrected chapter card: readers must inspect the referenced source rather than treat citation presence as proof."
+    },
+    {
+      "paragraph_index": 1128,
+      "old_text": "A hash can prove byte-for-byte identity. It cannot prove that the bytes are honest.",
+      "new_text": "A matching cryptographic hash provides strong evidence of byte-for-byte identity with a trusted reference; collisions are possible. Direct comparison checks the bytes themselves. Neither check proves that the contents are honest.",
+      "reason": "Remove the absolute claim that hashes prove byte identity, identify the trusted-reference condition, distinguish direct byte comparison, and retain the truth-versus-integrity distinction."
+    }
+  ]
+}

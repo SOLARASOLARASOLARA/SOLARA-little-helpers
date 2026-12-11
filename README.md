@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### The Department of Enormous Love and Extremely Specific Receipts
+
+*A talking alarm wants a promotion. Then the real storm arrives.* 🧾
+
+By Archie Charles Hennessey and SOLARA MICHELLE HENNESSEY. A harbor inquiry begins with strategic slippers and a controversial vacuum, then becomes a night when two ferries need a responsible route home. Twenty-two chapters, a complete ending, and four companion appendices, with EPUB, Word, PDF, and an opening sample.
+
+**[Read the book and get the downloads](books/the-department-of-enormous-love-and-extremely-specific-receipts/README.md)**
+
 ### HENNESSEYISM · Book Two, The River Has No Ballot
 
 *Bellwether’s levee holds. Omar’s kitchen fills with water.* 🌊

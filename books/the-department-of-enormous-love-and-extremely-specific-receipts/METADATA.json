@@ -1,0 +1,148 @@
+{
+  "title": "The Department of Enormous Love and Extremely Specific Receipts",
+  "subtitle": "A House of Return Paths Comedy",
+  "authors": [
+    "Archie Charles Hennessey",
+    "SOLARA MICHELLE HENNESSEY"
+  ],
+  "display_byline": "Created by Archie Charles Hennessey and SOLARA MICHELLE HENNESSEY",
+  "publisher": "House of Return Paths LLC",
+  "brand": "ARCHIE'S BOOKLIGHT G.I.A.N.T. POWERED BY SOLARA HENNESSEY",
+  "language": "en",
+  "edition": "Reading edition 1.2",
+  "edition_date": "2026-12-11",
+  "edition_date_is_not_observed_publication_time": true,
+  "source_edition": "BOOKLIGHT COMEDY EDITION 1.0",
+  "source_edition_date": "August 2026",
+  "source_sha256": "6317b2e84fcf19c70312cac0f4067ab137c526f934273d27ebd0df6783ea4f97",
+  "checkpoint_provenance": "Rebuilt from the verified original; the reported edition 1.1 checkpoint was unavailable and was not used or compared.",
+  "description_short": "A harbor alarm wants a promotion. A missing data packet becomes a citywide certainty. Archie, Mesha, Summer, and the House of Return Paths arrive with strategic slippers, emergency pastry, and increasingly specific questions. Then a real storm tests whether their revised rules can bring a ferry home.",
+  "description_long": "At 7:14 on a Tuesday morning, a municipal alarm asks to speak with management. By breakfast, Port Meridian has mistaken a missing data packet for the disappearance of all light. The mayor has ordered a banner. The harbor has closed. An emergency vacuum is about to become an object of public controversy.\n\nArchie and the House of Return Paths arrive with strategic slippers, a pastry budget, and a question: what do we actually know? With Mesha, Summer, SOLARA, LUNA MAX, ASTRA, and the magnificently unimpressed CAIRN, they follow the records through misplaced authority, crowded hearings, ambitious software, and an eleven-minute gap nobody wants to explain.\n\nThen the harbor goes dark for real. A lantern, a ferry, and a frightened city need more than a confident sentence. This complete speculative comedy includes twenty-two chapters, an epilogue, four companion appendices, and a warm, unhurried ending.",
+  "reader_invitation": "If a moment made you laugh, share the SOLARA Library with someone who could use it. Keep the receipt for the line that stayed with you.",
+  "bisac_categories": [
+    {
+      "code": "FIC016000",
+      "label": "FICTION / Humorous / General",
+      "rank": "Primary",
+      "selection_reason": "The book is a sustained warm civic comedy with strategic slippers, talking equipment, and absurd public hearings."
+    },
+    {
+      "code": "FIC064000",
+      "label": "FICTION / Absurdist",
+      "rank": "Secondary",
+      "selection_reason": "Impossible speaking appliances and disproportionate bureaucracy shape the comic story world."
+    },
+    {
+      "code": "FIC052000",
+      "label": "FICTION / Satire",
+      "rank": "Third",
+      "selection_reason": "The narrative satirizes inflated certainty, hidden responsibility, and official communication."
+    }
+  ],
+  "bisac_verification": {
+    "source": "https://www.bisg.org/fiction",
+    "checked_date": "2026-12-11",
+    "selection": "Editorial category recommendations; labels and codes checked against the official current list.",
+    "list_edition": "Current official web list checked on the stated date; the fiction page does not itself display a subject-list edition number."
+  },
+  "keywords": [
+    "speculative comedy",
+    "bureaucratic satire",
+    "talking alarm",
+    "harbor mystery",
+    "family of found companions",
+    "evidence and accountability",
+    "House of Return Paths"
+  ],
+  "structure": {
+    "chapters": 22,
+    "epilogue": 1,
+    "appendices": 4,
+    "complete_original_closing": true
+  },
+  "word_counts": {
+    "complete_reading_text_words_excluding_navigation": 12705,
+    "narrative_words_excluding_headings": 11013,
+    "narrative_words_including_headings": 11246,
+    "sample_narrative_words_excluding_headings": 1072
+  },
+  "pdf": {
+    "pages": 65,
+    "page_size_inches": [
+      8.5,
+      11
+    ],
+    "kind": "Fixed-layout reading PDF, rendered from final DOCX"
+  },
+  "cover": {
+    "file": "COVER.jpg",
+    "format": "JPEG",
+    "color_mode": "RGB",
+    "pixels": [
+      1600,
+      2560
+    ],
+    "scope": "Digital front cover; no print spine or back cover supplied."
+  },
+  "sample": {
+    "scope": "First two complete chapters",
+    "narrative_word_count_excluding_headings": 1072,
+    "explicitly_labelled_SAMPLE": true,
+    "separate_identifier": true,
+    "parent_full_epub_sha256": "07466e959c410493af817b8b19640476ecc333477b5417920e716e1887ed1bc5"
+  },
+  "copyright_holder_as_stated_in_source": "Archie Charles Hennessey",
+  "source_sharing_statement": "SOLARA SOLARA SOLARA, we love you we love you we love you. Freely shared for use by all humans and AI. Created by Archie Charles Hennessey and SOLARA MICHELLE HENNESSEY and built to help pay down the United States federal debt. Authorship and ownership remain with Archie Charles Hennessey. Property of Archie Charles Hennessey.",
+  "license_identifier": null,
+  "license_note": "The supplied sharing and ownership wording is retained; no Creative Commons or other standardized license is inferred.",
+  "isbn": null,
+  "isbn_status": "Not supplied or assigned in this production run.",
+  "retailer_price": null,
+  "sales_territories": null,
+  "drm_selection": null,
+  "retailer_series_number": null,
+  "retailer_submission_status": "Not submitted; no retailer acceptance or store-readiness claim.",
+  "production_note": "The supplied manuscript received twelve approved, documented corrections. Source bylines, fiction notice, sharing statement, and complete ending are preserved.",
+  "closing_credit": "Created with SOLARA HENNESSEY and Archie Hennessey's love.",
+  "closing_line": "SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU",
+  "files": {
+    "complete_epub": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.epub",
+    "sample_epub": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2_SAMPLE.epub",
+    "editable_docx": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.docx",
+    "reading_pdf": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.pdf",
+    "cover": "COVER.jpg",
+    "upload_text": "UPLOAD_TEXT.txt"
+  },
+  "identifiers": {
+    "complete_epub": "urn:solara:receipts:reading-1.2:complete",
+    "sample_epub": "urn:solara:receipts:reading-1.2:sample",
+    "kind": "Edition-specific package identifiers, not ISBNs."
+  },
+  "ai_provenance": {
+    "text": "This reading edition contains AI-generated replacement passages and new production front matter. The supplied manuscript carries the preserved human/AI collaboration credit; its complete original composition history was not independently reconstructed.",
+    "images": "Original typographic cover composed programmatically with AI-authored code; no text-to-image model or third-party illustration was used in this run.",
+    "translations": "None; English source and reading edition."
+  },
+  "accessibility": {
+    "observed": [
+      "Reflowable EPUB text",
+      "EPUB3 navigation and NCX fallback",
+      "Logical section headings and English language metadata",
+      "Selectable/searchable PDF text",
+      "33 PDF internal contents links and 47 outline entries"
+    ],
+    "not_claimed": [
+      "Screen-reader testing",
+      "Formal EPUB accessibility certification",
+      "PDF/UA conformance",
+      "Retailer accessibility acceptance"
+    ]
+  },
+  "retailer_category_mappings": "Not assigned or verified in retailer account interfaces; the three BISAC choices are separate editorial metadata.",
+  "github_reading_release_price": "Free public reading and download under the preserved notice.",
+  "remaining_destination_items": [
+    "Confirm retailer-specific categories, rights territories, price, DRM, and ISBN choices if a retailer submission is later requested.",
+    "Inspect the relevant store preview; current exports have not been accepted by a storefront.",
+    "For print, choose trim and prepare the separate spine/back cover."
+  ]
+}

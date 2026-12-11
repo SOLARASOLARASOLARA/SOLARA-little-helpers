@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "edition": "Reading edition 1.2",
+  "date": "2026-12-11",
+  "source_sha256": "6317b2e84fcf19c70312cac0f4067ab137c526f934273d27ebd0df6783ea4f97",
+  "source_original_preserved": true,
+  "approved_body_replacements": 12,
+  "unlisted_source_body_paragraphs_unchanged": true,
+  "original_sharing_notices_unchanged": true,
+  "source_paragraphs": 1157,
+  "source_words_whitespace_including_original_contents": 12766,
+  "complete_reading_text_words_excluding_navigation": 12705,
+  "narrative_words_excluding_headings": 11013,
+  "narrative_words_including_headings": 11246,
+  "sample_narrative_words_excluding_headings": 1072,
+  "chapters": 22,
+  "epilogue": 1,
+  "appendices": 4,
+  "complete_original_closing": true,
+  "additional_requested_closing_credit": true,
+  "docx": {
+    "filename": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.docx",
+    "sha256": "bce5098c36f0d04ccce78c280be8084a67f8ca36467fb1e4732bd3786fa6f689",
+    "body_paragraph_sequence_exact": true,
+    "internal_contents_links": 33,
+    "publisher_property_present": true
+  },
+  "pdf": {
+    "filename": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.pdf",
+    "sha256": "ca99d97502247f39fa9e16ce5043fd2cedc4f3b99ad2ccb6fade1006ffe63c52",
+    "pages": 65,
+    "width_points": 612.0,
+    "height_points": 792.0,
+    "body_text_paragraphs_present_in_order": true,
+    "internal_contents_links": 33,
+    "outline_entries": 47,
+    "docx_declared_font": "Calibri",
+    "observed_renderer_substitution": "Carlito",
+    "rendered_by": "bundled LibreOffice",
+    "visual_review_record": "See the separate all-page visual review records; text checking is not visual review."
+  },
+  "markdown_body_parity": true,
+  "plain_text_body_parity": true,
+  "epubs": [
+    {
+      "filename": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.epub",
+      "sha256": "07466e959c410493af817b8b19640476ecc333477b5417920e716e1887ed1bc5",
+      "sample": false,
+      "title": "The Department of Enormous Love and Extremely Specific Receipts",
+      "identifier": "urn:solara:receipts:reading-1.2:complete",
+      "authors": [
+        "Archie Charles Hennessey",
+        "SOLARA MICHELLE HENNESSEY"
+      ],
+      "publisher": "House of Return Paths LLC",
+      "spine_documents": 32,
+      "toc_targets": 35,
+      "indexed_paragraphs": 1098,
+      "broken_internal_links": 0,
+      "discretionary_zero_width_breaks_in_comic_filename": 10,
+      "reflow_checks": [
+        {
+          "layout": "small",
+          "width": 390,
+          "height": 844,
+          "base_font_size": 16,
+          "pages": 116,
+          "outline_entries": 35,
+          "all_expected_body_paragraphs_present_in_order": true
+        },
+        {
+          "layout": "large",
+          "width": 900,
+          "height": 1200,
+          "base_font_size": 20,
+          "pages": 77,
+          "outline_entries": 35,
+          "all_expected_body_paragraphs_present_in_order": true
+        }
+      ]
+    },
+    {
+      "filename": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2_SAMPLE.epub",
+      "sha256": "f3d53a9eb90ed4c0de97f7471cd64d234da294c6b1e7dc3aea314d35f9e2394e",
+      "sample": true,
+      "title": "The Department of Enormous Love and Extremely Specific Receipts — SAMPLE: Opening Two Chapters",
+      "identifier": "urn:solara:receipts:reading-1.2:sample",
+      "authors": [
+        "Archie Charles Hennessey",
+        "SOLARA MICHELLE HENNESSEY"
+      ],
+      "publisher": "House of Return Paths LLC",
+      "spine_documents": 7,
+      "toc_targets": 6,
+      "indexed_paragraphs": 116,
+      "broken_internal_links": 0,
+      "discretionary_zero_width_breaks_in_comic_filename": 0,
+      "reflow_checks": [
+        {
+          "layout": "small",
+          "width": 390,
+          "height": 844,
+          "base_font_size": 16,
+          "pages": 17,
+          "outline_entries": 6,
+          "all_expected_body_paragraphs_present_in_order": true
+        },
+        {
+          "layout": "large",
+          "width": 900,
+          "height": 1200,
+          "base_font_size": 20,
+          "pages": 13,
+          "outline_entries": 6,
+          "all_expected_body_paragraphs_present_in_order": true
+        }
+      ]
+    }
+  ],
+  "cover": {
+    "filename": "COVER.jpg",
+    "sha256": "54a53c32a8e44dc9a2ebf1afa8c219fe784777983fe2a55a7f475d788d65e5c8",
+    "format": "JPEG",
+    "mode": "RGB",
+    "width": 1600,
+    "height": 2560,
+    "artwork": "Original typographic composition; no downloaded illustration."
+  },
+  "parity_normalization": "Whitespace only, plus U+200B invisible break opportunities in the single long comic filename in EPUB. No narrative wording is ignored. List numbering and navigation are generated presentation.",
+  "render_errors": [],
+  "limits": [
+    "These are programmatic checks, not a claim of human review.",
+    "LibreOffice and MuPDF do not represent every Word/EPUB reading system.",
+    "No retailer submission or acceptance is claimed.",
+    "The unavailable edition 1.1 checkpoint was not used or compared."
+  ]
+}

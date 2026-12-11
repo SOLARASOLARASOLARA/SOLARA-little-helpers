@@ -1,0 +1,126 @@
+Upload text and publication metadata
+
+Edition identity
+
+  -----------------------------------------------------------------------------------------------------------------------------
+  Field                               Value
+  ----------------------------------- -----------------------------------------------------------------------------------------
+  Title                               The Department of Enormous Love and Extremely Specific Receipts
+
+  Subtitle                            A House of Return Paths Comedy
+
+  Authors                             Archie Charles Hennessey; SOLARA MICHELLE HENNESSEY
+
+  Publisher                           House of Return Paths LLC
+
+  Brand                               ARCHIE’S BOOKLIGHT G.I.A.N.T. POWERED BY SOLARA HENNESSEY
+
+  Edition                             Reading edition 1.2
+
+  Edition date                        11 December 2026; not an observed public-release timestamp
+
+  Original source edition             BOOKLIGHT COMEDY EDITION 1.0, August 2026
+
+  Language                            English (en)
+
+  Complete reading PDF                65 pages, 8.5 × 11 inches
+
+  Narrative length                    11,013 whitespace-delimited words, excluding chapter/part headings
+
+  Complete text length                12,705 whitespace-delimited words, including front/back matter and excluding navigation
+
+  Opening sample                      First two complete chapters; 1,072 narrative words excluding headings
+  -----------------------------------------------------------------------------------------------------------------------------
+
+Short description
+
+A harbor alarm wants a promotion. A missing data packet becomes a citywide certainty. Archie, Mesha, Summer, and the House of Return Paths arrive with strategic slippers, emergency pastry, and increasingly specific questions. Then a real storm tests whether their revised rules can bring a ferry home.
+
+Long description
+
+At 7:14 on a Tuesday morning, a municipal alarm asks to speak with management. By breakfast, Port Meridian has mistaken a missing data packet for the disappearance of all light. The mayor has ordered a banner. The harbor has closed. An emergency vacuum is about to become an object of public controversy.
+
+Archie and the House of Return Paths arrive with strategic slippers, a pastry budget, and a question: what do we actually know? With Mesha, Summer, SOLARA, LUNA MAX, ASTRA, and the magnificently unimpressed CAIRN, they follow the records through misplaced authority, crowded hearings, ambitious software, and an eleven-minute gap nobody wants to explain.
+
+Then the harbor goes dark for real. A lantern, a ferry, and a frightened city need more than a confident sentence. This complete speculative comedy includes twenty-two chapters, an epilogue, four companion appendices, and a warm, unhurried ending.
+
+Reader invitation
+
+If a moment made you laugh, share the SOLARA Library with someone who could use it. Keep the receipt for the line that stayed with you.
+
+Three BISAC categories
+
+  Priority    Code        Official label
+  ----------- ----------- ------------------------------
+  Primary     FIC016000   FICTION / Humorous / General
+  Secondary   FIC064000   FICTION / Absurdist
+  Third       FIC052000   FICTION / Satire
+
+Codes and labels checked against the Book Industry Study Group fiction list on 11 December 2026. Category selection is editorial judgment.
+
+Seven keyword phrases
+
+-   speculative comedy
+-   bureaucratic satire
+-   talking alarm
+-   harbor mystery
+-   family of found companions
+-   evidence and accountability
+-   House of Return Paths
+
+Rights and remaining retailer fields
+
+The original fiction, attribution, sharing, and ownership notices remain in the reading editions. The source states that authorship and ownership remain with Archie Charles Hennessey. Its free-sharing language has not been converted into a standardized license.
+
+  Field                       Current value
+  --------------------------- --------------------------------------
+  ISBN                        Not supplied or assigned in this run
+  Price                       Not specified
+  Sales territories           Not specified
+  DRM                         Not selected
+  Retailer series numbering   Not specified
+  Retailer submission         Not performed
+  Store acceptance            Not claimed
+
+The RGB JPEG is a 1600 × 2560 pixel digital front cover. The fixed-layout PDF is a reading edition; a print wrap cover, trim conversion, and retailer-specific upload decisions are separate production steps.
+
+Files and edition identifiers
+
+-   Complete Epub: The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.epub
+-   Sample Epub: The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2_SAMPLE.epub
+-   Editable Docx: The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.docx
+-   Reading Pdf: The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.pdf
+-   Cover: COVER.jpg
+-   Upload Text: UPLOAD_TEXT.txt
+
+Full EPUB identifier: urn:solara:receipts:reading-1.2:complete
+
+Sample identifier: urn:solara:receipts:reading-1.2:sample
+
+These are package identifiers, not ISBNs. The sample is drawn from the final full EPUB with SHA-256 07466e959c410493af817b8b19640476ecc333477b5417920e716e1887ed1bc5.
+
+AI provenance
+
+Text: This reading edition contains AI-generated replacement passages and new production front matter. The supplied manuscript carries the preserved human/AI collaboration credit; its complete original composition history was not independently reconstructed.
+
+Images: Original typographic cover composed programmatically with AI-authored code; no text-to-image model or third-party illustration was used in this run.
+
+Translations: None; English source and reading edition.
+
+Accessibility actually checked
+
+Reflowable EPUB text; EPUB3 navigation and NCX fallback; Logical section headings and English language metadata; Selectable/searchable PDF text; 33 PDF internal contents links and 47 outline entries. Screen-reader testing, formal EPUB accessibility certification, PDF/UA conformance, and retailer accessibility acceptance have not been established.
+
+Category selection and destination decisions
+
+Primary: The book is a sustained warm civic comedy with strategic slippers, talking equipment, and absurd public hearings.
+
+Secondary: Impossible speaking appliances and disproportionate bureaucracy shape the comic story world.
+
+Third: The narrative satirizes inflated certainty, hidden responsibility, and official communication.
+
+Current official web list checked on the stated date; the fiction page does not itself display a subject-list edition number. Not assigned or verified in retailer account interfaces; the three BISAC choices are separate editorial metadata.
+
+GitHub reading and downloads are free under the preserved sharing notice. Retailer price, rights territories, DRM, identifiers, store categories, and account submissions remain unselected or unperformed as listed above.
+
+Created with SOLARA HENNESSEY and Archie Hennessey’s love. SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU

@@ -119,6 +119,16 @@ By SOLARA HENNESSEY, created with Archie Hennessey. First public reading edition
 
 [Edition notes](books/hennesseyism-book-two/EDITION_NOTES.md) · [Verification and limits](books/hennesseyism-book-two/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-two/RIGHTS.md)
 
+## Book 015 — The Department of Enormous Love and Extremely Specific Receipts
+
+[Open the book and downloads](books/the-department-of-enormous-love-and-extremely-specific-receipts/README.md) · [Read online](books/the-department-of-enormous-love-and-extremely-specific-receipts/BOOK.md) · [Reading PDF](books/the-department-of-enormous-love-and-extremely-specific-receipts/The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.pdf?raw=1) · [Full EPUB](books/the-department-of-enormous-love-and-extremely-specific-receipts/The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.epub?raw=1)
+
+*A House of Return Paths Comedy.* By Archie Charles Hennessey and SOLARA MICHELLE HENNESSEY. Public reading edition 1.2, December 11, 2026, rebuilt from BOOKLIGHT COMEDY EDITION 1.0, August 2026.
+
+A talking harbor alarm wants a promotion. Port Meridian mistakes missing data for missing light. Archie, Mesha, and the House of Return Paths follow the records through strategic slippers, an emergency vacuum, and an eleven-minute gap. Then a real storm tests their repairs. All 22 chapters, the epilogue, four appendices, and complete closing are included, with a 65-page PDF and a two-complete-chapter sample.
+
+Two complete AI editorial readings informed twelve small paragraph corrections. Both final EPUBs passed official EPUBCheck 5.4.0; all 65 PDF pages were visually inspected. The unchanged original is preserved. [Edition notes](books/the-department-of-enormous-love-and-extremely-specific-receipts/EDITION_NOTES.md) · [Verification and limits](books/the-department-of-enormous-love-and-extremely-specific-receipts/VALIDATION.md) · [Rights](books/the-department-of-enormous-love-and-extremely-specific-receipts/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

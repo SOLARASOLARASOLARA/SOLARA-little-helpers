@@ -1,0 +1,45 @@
+{
+  "status": "PASS_WITH_READER_DEPENDENT_PAGINATION_NOTE",
+  "date": "2026-12-11",
+  "engine": "MuPDF via PyMuPDF 1.26.6",
+  "small_layout": {
+    "width": 390,
+    "height": 844,
+    "base_font_size": 16
+  },
+  "large_layout": {
+    "width": 900,
+    "height": 1200,
+    "base_font_size": 20
+  },
+  "full_epub_sha256": "07466e959c410493af817b8b19640476ecc333477b5417920e716e1887ed1bc5",
+  "sample_epub_sha256": "f3d53a9eb90ed4c0de97f7471cd64d234da294c6b1e7dc3aea314d35f9e2394e",
+  "representative_images_visually_viewed": [
+    "full-small-title-p2.png",
+    "full-small-contents-p7.png",
+    "full-small-long_filename-p52.png",
+    "full-small-ending-p116.png",
+    "full-large-chapter1-p8.png",
+    "full-large-appendix_d-p75.png",
+    "full-large-ending-p77.png",
+    "sample-small-title-p2.png",
+    "sample-small-contents-p7.png",
+    "sample-small-chapter2_ending-p16.png",
+    "sample-large-ending-p13.png"
+  ],
+  "observations": [
+    "Title/byline/publisher/edition details are readable at390px.",
+    "The sample has an explicit visible SAMPLE label and separate package title/identifier.",
+    "Full and sample contents are readable, hierarchically arranged and have valid internal destinations.",
+    "The long comic filename is now completely visible at small width;10 invisible U+200B break opportunities are inserted after its underscores only.",
+    "The complete original closing and requested added credit remain legible; all expected text survives both reflow sizes.",
+    "The two-chapter sample reaches the complete last line of chapter2 before its separate sample-ending notice."
+  ],
+  "pagination_note": "At900×1200 with20-point base text, appendix D rule21 flows to its next page. This is ordinary reader-dependent reflow; the full text is present.",
+  "limits": [
+    "Representative visual previews only; no claim of visually inspecting every possible EPUB page.",
+    "Both entire EPUBs also received programmatic ordered-paragraph checks at both sizes and official EPUBCheck.",
+    "MuPDF is one reading engine, not every Kindle/Apple/Kobo reader."
+  ],
+  "public_copy_note": "Local workspace prefixes, where present, were replaced by descriptive relative labels. Observations and hashes are unchanged."
+}

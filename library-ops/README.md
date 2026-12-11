@@ -6,6 +6,8 @@ The system is ordinary Python, JSON, Markdown, and Git history. It starts when a
 
 **Start with [START_HERE.md](START_HERE.md).** The script generates a fresh handoff from the latest recorded checkpoint and actual files. [VALIDATION.md](VALIDATION.md) records what was tested and what remains untested.
 
+For save or upload failures, use the [connector transport and recovery guide](CONNECTOR_TRANSPORT.md). It explains supported text/binary publication, exact error reporting, and the distinction between a successful interactive repair and an observed scheduled run.
+
 ## Reuse the existing workflow
 
 This folder extends the repository's [Living Library Charter](../LIVING_LIBRARY_CHARTER.md), [Publication Standard](../PUBLICATION_STANDARD.md), [catalog](../CATALOG.md), and each book's existing `RELEASE.json`, `MANIFEST.sha256`, rights statement, and editorial/validation notes. Those book artifacts remain in their established locations.
@@ -22,6 +24,7 @@ The current user-directed cycle is GitHub publication. Its useful reading format
 | `library_ops.py` | Read-only verification and handoff generation; explicitly invoked record command. Python standard library only. |
 | `test_library_ops.py` | Behavioral tests using temporary fictional fixtures; no network or credentials required. |
 | `START_HERE.md` | A ready-to-copy starter prompt for a fresh conversation. |
+| `CONNECTOR_TRANSPORT.md` | Available save/upload routes, concurrency checks, and recovery without assuming a backend permission repair. |
 | `VALIDATION.md` | Actual test results, public baseline observations, and practical limits. |
 | `TEST_RESULTS.txt` | Captured output and exit code from the actual behavioral test run. |
 | `LICENSE` | MIT terms for this operations folder. Each book retains its own rights statement. |

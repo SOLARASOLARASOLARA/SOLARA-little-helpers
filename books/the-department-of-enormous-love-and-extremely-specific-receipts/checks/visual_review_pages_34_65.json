@@ -1,0 +1,264 @@
+{
+  "status": "complete_no_unresolved_observed_layout_defect_in_reviewed_range",
+  "reviewer": "/root/recover_receipts_checkpoint",
+  "date": "2026-12-11",
+  "review_scope": "Physical PDF pages 34–65 inclusive, 32 individual PNGs at 110 dpi, approximately 935×1210 pixels. Printed numbers agree with physical numbers.",
+  "pipeline": "Bundled LibreOffice render of final DOCX to PDF, then PNGs; same PDF copied into release. Not native Word rendering or independent human review.",
+  "frozen_pdf_sha256": "ca99d97502247f39fa9e16ce5043fd2cedc4f3b99ad2ccb6fade1006ffe63c52",
+  "frozen_docx_sha256": "bce5098c36f0d04ccce78c280be8084a67f8ca36467fb1e4732bd3786fa6f689",
+  "first_page": 34,
+  "last_page": 65,
+  "page_count_reviewed": 32,
+  "pages": [
+    {
+      "physical_page": 34,
+      "printed_page": 34,
+      "image_sha256": "eef3a4855662c00954362ea39811bbba7671c509320d9cc721f7b5b32f3be0a1",
+      "visually_inspected": true,
+      "observation": "Continued chapter prose and dialogue are legible; bottom line clears the footer."
+    },
+    {
+      "physical_page": 35,
+      "printed_page": 35,
+      "image_sha256": "e34a4f660a29902138f498491b4c2ca92c812d0e772c725d763fe42757be9e49",
+      "visually_inspected": true,
+      "observation": "Five short concluding paragraphs remain together; ample white space is an intentional spacious chapter-ending treatment. Header presence confirmed separately with a single crop after batched display deduplication."
+    },
+    {
+      "physical_page": 36,
+      "printed_page": 36,
+      "image_sha256": "7469f88073b7d0aab8ea1fd0709ea2861b9393b5f0c7fa68352c61ba3dca1c39",
+      "visually_inspected": true,
+      "observation": "Chapter 13 heading fits; opening and dialogue are readable with clear margins."
+    },
+    {
+      "physical_page": 37,
+      "printed_page": 37,
+      "image_sha256": "c326d219b96f279ebecc51d8cb3928373aee4ad61f6442d0851d4f31afa15e9f",
+      "visually_inspected": true,
+      "observation": "Hearing testimony and final long paragraph fit without clipping or overlap."
+    },
+    {
+      "physical_page": 38,
+      "printed_page": 38,
+      "image_sha256": "c260e8ceca552e4e0fa4a65f42febd36adcc59ec81e2953c71ead83b5e5b9f6d",
+      "visually_inspected": true,
+      "observation": "Chapter ending has clean paragraph spacing and no stranded heading."
+    },
+    {
+      "physical_page": 39,
+      "printed_page": 39,
+      "image_sha256": "93b6bc4ad117765765c98839f30eb0d6ae59c11c4d7071901ea5798266865e1f",
+      "visually_inspected": true,
+      "observation": "Chapter 14 heading, receipt labels, and dialogue fit; bottom text clears page number."
+    },
+    {
+      "physical_page": 40,
+      "printed_page": 40,
+      "image_sha256": "f3019a243841f5e78f231ae0013b1ea2195aee6afce2b1987b57c32cae132d2c",
+      "visually_inspected": true,
+      "observation": "Signatures and chapter-ending prose are legible."
+    },
+    {
+      "physical_page": 41,
+      "printed_page": 41,
+      "image_sha256": "46da7e867fb240f26a5bba8bad2c110830c97efea9c1741ea788bba60e609a0b",
+      "visually_inspected": true,
+      "observation": "Chapter 15 opening and short dialogue paragraphs fit cleanly."
+    },
+    {
+      "physical_page": 42,
+      "printed_page": 42,
+      "image_sha256": "b1f8c1ee1644a29c9b6b554410393ac3e42264e54fcb013277efcf5ebb110f32",
+      "visually_inspected": true,
+      "observation": "Conclusion, plaque sentence, and four window questions remain readable."
+    },
+    {
+      "physical_page": 43,
+      "printed_page": 43,
+      "image_sha256": "1fb6264ef106cef4139bebd27582491ea98dd5e6fa4e33fc289c3ddf0e43da0c",
+      "visually_inspected": true,
+      "observation": "Part IV and Chapter 16 headings fit together with opening text; no overlap."
+    },
+    {
+      "physical_page": 44,
+      "printed_page": 44,
+      "image_sha256": "1540c9d8d3d44c6bbc62385b358932eea0edb708f5caf463150fcbb35771c4ab",
+      "visually_inspected": true,
+      "observation": "Options and harbor decision dialogue are legible; bottom question fits."
+    },
+    {
+      "physical_page": 45,
+      "printed_page": 45,
+      "image_sha256": "d5b21bce0551afe6e8631e6d0643b4b1d67cc667b3b103ab199fbe427b6e5cfd",
+      "visually_inspected": true,
+      "observation": "Dissent and revised-order conclusion fit with clear margins."
+    },
+    {
+      "physical_page": 46,
+      "printed_page": 46,
+      "image_sha256": "82b6598c576fa6ac29f922e2d13bf2c7101f744dd52bffe333cd8c786ee300f0",
+      "visually_inspected": true,
+      "observation": "Chapter 17 heading and scene opening are readable."
+    },
+    {
+      "physical_page": 47,
+      "printed_page": 47,
+      "image_sha256": "75fa22acaf20ecbcfdfe260359f802c1b567520c8d314ea11cb8abeca3981f83",
+      "visually_inspected": true,
+      "observation": "Dialogue, short chime lines, and ending body line fit without clipping."
+    },
+    {
+      "physical_page": 48,
+      "printed_page": 48,
+      "image_sha256": "3cc6759ffc0fbeb369d7f2e54a830b2efeffea93a02c2d2ae8ec784c6a4dfd41",
+      "visually_inspected": true,
+      "observation": "Three short concluding paragraphs occupy the top of a chapter-ending page; producer confirms intentional spacious layout rather than missing text."
+    },
+    {
+      "physical_page": 49,
+      "printed_page": 49,
+      "image_sha256": "1ce056c94034b7974ee3c7838bd19a62b25965189d5f6b45bf11285197219899",
+      "visually_inspected": true,
+      "observation": "Long Chapter 18 heading fits within margins; prose is legible."
+    },
+    {
+      "physical_page": 50,
+      "printed_page": 50,
+      "image_sha256": "66cca41a3ee5cadd57b5d221752a9cdf1e856fc288bead2728e16cae593ada1c",
+      "visually_inspected": true,
+      "observation": "Navigation timestamps, shaded statement, and final two sentences fit without overlap."
+    },
+    {
+      "physical_page": 51,
+      "printed_page": 51,
+      "image_sha256": "3390f59c1908b96ad743267f68b7429168c437f2e3ebfb70b3dcd908e7e1ec03",
+      "visually_inspected": true,
+      "observation": "Chapter 19 heading and paragraphs fit; bottom question clears footer."
+    },
+    {
+      "physical_page": 52,
+      "printed_page": 52,
+      "image_sha256": "8cf0b06da6b6d81eeed148d49de03cfed187909f7dee4e61b27019b99b51e2e8",
+      "visually_inspected": true,
+      "observation": "Brief dialogue and lamp-flash conclusion are legible."
+    },
+    {
+      "physical_page": 53,
+      "printed_page": 53,
+      "image_sha256": "7b8deb10d1221653e3cb351fa6dcdc424faf0f164b2fe77c298125c043c44958",
+      "visually_inspected": true,
+      "observation": "Part V and Chapter 20 headings fit; approved apology edits display cleanly."
+    },
+    {
+      "physical_page": 54,
+      "printed_page": 54,
+      "image_sha256": "001aa4da616fdf671b8735b91e611546a0c8d9e5a9cb6c8889c6665e22df2281",
+      "visually_inspected": true,
+      "observation": "Interview, company-sign wording, restitution, and Dennis conclusion fit."
+    },
+    {
+      "physical_page": 55,
+      "printed_page": 55,
+      "image_sha256": "2a7e7a111bfc976cad1141f9bd0d506604529ea0e7356485cf5308e4745e5995",
+      "visually_inspected": true,
+      "observation": "Chapter 21 opening and long paragraphs fit; no lost glyphs observed."
+    },
+    {
+      "physical_page": 56,
+      "printed_page": 56,
+      "image_sha256": "fa0cc90583a9526991448cc041eba4aa7feb19b6111982b9cf693d500338c7af",
+      "visually_inspected": true,
+      "observation": "Reviewer-role scene and chapter conclusion are legible."
+    },
+    {
+      "physical_page": 57,
+      "printed_page": 57,
+      "image_sha256": "9fcc9e8daf1a169d4c79b9096b55f68ff60ee4424d622e60ba52faece814bc61",
+      "visually_inspected": true,
+      "observation": "Chapter 22 heading, shaded plaque, and all-caps visitor cards fit cleanly."
+    },
+    {
+      "physical_page": 58,
+      "printed_page": 58,
+      "image_sha256": "45f1f202a08f06beac074c336ee3d418f743b9829cfd23130620fb37982b87ce",
+      "visually_inspected": true,
+      "observation": "Sunset scene and chapter ending fit without clipping."
+    },
+    {
+      "physical_page": 59,
+      "printed_page": 59,
+      "image_sha256": "dc092069bc93cca9e43e9f9f01b3a5ac4bdc4b76b702d4f63cb28bafe765c46d",
+      "visually_inspected": true,
+      "observation": "Epilogue heading and long table scene fit; corrected exclamation-mark callback is visible."
+    },
+    {
+      "physical_page": 60,
+      "printed_page": 60,
+      "image_sha256": "562e1719823f9aaf505793fae93f80e722272d15a514b26d25917c2fcbbd72c6",
+      "visually_inspected": true,
+      "observation": "Complete final epilogue exchange and final sentence remain legible together."
+    },
+    {
+      "physical_page": 61,
+      "printed_page": 61,
+      "image_sha256": "9e75f8888db5abee5a66377c065cfe76ec623258c7e4d9a946a1b82680b7e09b",
+      "visually_inspected": true,
+      "observation": "Appendix A shows all ten numbered subheadings and final shaded integrity check on one page."
+    },
+    {
+      "physical_page": 62,
+      "printed_page": 62,
+      "image_sha256": "72b4b65bba9a78439d73cf7b782e7f2687851ea88e718167df23d610eae756a6",
+      "visually_inspected": true,
+      "observation": "Appendix B heading, eight ladder rungs, and callout fit."
+    },
+    {
+      "physical_page": 63,
+      "printed_page": 63,
+      "image_sha256": "bb05c7500ffe97db445f212a766b815d9c7f8c4f46f0d5adec9a713369308881",
+      "visually_inspected": true,
+      "observation": "Appendix C heading, all four boxes, and callout fit."
+    },
+    {
+      "physical_page": 64,
+      "printed_page": 64,
+      "image_sha256": "7e66f38b217eddc935ee7df40dfedc919bf0da2f7ba5b0db0190f99a0d1fe2da",
+      "visually_inspected": true,
+      "observation": "Reinspected after local numbering repair. Double-digit labels have visible separation from following words. All 21 rules and the qualified hash wording fit without clipping or overlap.",
+      "previous_image_sha256": "2ab1669a949fb5a8e10be06b6dc2b80c0e4e433930b469fa6b80accb0e4602ce",
+      "reinspected_after_local_fix": true
+    },
+    {
+      "physical_page": 65,
+      "printed_page": 65,
+      "image_sha256": "9ff7fdbc13952412b4e1cbb437968a57acfb689ba3cbc7541a5beee6f4cd2b96",
+      "visually_inspected": true,
+      "observation": "Closing heading, full original credit, and added closing credit are readable and not clipped."
+    }
+  ],
+  "defects": [
+    {
+      "physical_page": 64,
+      "location": "Appendix D numbered list, items 10–21",
+      "observed": "Two-digit list labels touch the following words; examples: 10.Dissent, 11.Preserve, 21.Keep.",
+      "requested_fix": "Widen the numbering hanging indent/tab so two-digit labels have visible separation.",
+      "status": "fixed_and_visually_rechecked_on_final_page64",
+      "resolution": "Producer widened list numbering spacing; labels 10–21 now visibly separate from text. All 21 rules still fit on page64 with no clipping or overlap."
+    }
+  ],
+  "resolved_display_observation": "Repeated running labels appeared absent in batched image output due to display deduplication. A single viewed crop of page35 shows the actual header. Producer also confirmed identical nonwhite header pixels and PDF header text.",
+  "other_findings": "No clipping, overlapping text, unreadable glyphs, or stranded headings observed on reviewed pages. Brief chapter-ending pages are an intentional spacious layout tradeoff.",
+  "limits": [
+    "Covers only pages34–65; producer covers1–33.",
+    "Bundled LibreOffice render inspection is not native Microsoft Word or independent human review.",
+    "No claim is made about every ebook-reader rendering."
+  ],
+  "previous_frozen_identity": {
+    "pdf_sha256": "75feff5834c319df1e9de1042dfb6abfbdb5de169bfe7f4e850dec4deac34faf",
+    "docx_sha256": "2c9d4df965f96d8c2286137099359aaec95205e710f7366f2cee1724ed4704cf",
+    "changed_page_in_this_review_range": 64
+  },
+  "final_binding": "New PDF and DOCX hashes independently checked. Exactly page64 changed among pages34–65; the other31 rendered PNGs match the images already visually inspected byte-for-byte. Page64 was visually inspected again at110dpi.",
+  "public_copy_note": "Local workspace prefixes, where present, were replaced by descriptive relative labels. Observations and hashes are unchanged."
+}

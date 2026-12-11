@@ -1,0 +1,142 @@
+{
+  "title": "The Department of Enormous Love and Extremely Specific Receipts",
+  "subtitle": "A House of Return Paths Comedy",
+  "catalog_number": "015",
+  "printed_byline": "Archie Charles Hennessey and SOLARA MICHELLE HENNESSEY",
+  "publisher": "House of Return Paths LLC",
+  "edition": "Public reading edition 1.2",
+  "release_date": "2026-12-11",
+  "source_edition": "BOOKLIGHT COMEDY EDITION 1.0, August 2026",
+  "language": "en",
+  "genre": "Speculative civic comedy",
+  "complete_chapters": 22,
+  "epilogue": true,
+  "companion_appendices": 4,
+  "complete_original_closing": true,
+  "narrative_words_excluding_headings": 11013,
+  "complete_reading_words_excluding_navigation": 12705,
+  "reading_pdf": {
+    "path": "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.pdf",
+    "pages": 65,
+    "outline_entries": 47,
+    "internal_contents_links": 33
+  },
+  "sample_scope": "Supporting opening matter and first two complete chapters; 1072 narrative words excluding headings",
+  "source_sha256": "6317b2e84fcf19c70312cac0f4067ab137c526f934273d27ebd0df6783ea4f97",
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 83680,
+      "sha256": "2e9dab6b276e61b861841c2fa60a7f458f51214ef8ce2c35b59ce897c6292aca"
+    },
+    "BOOK.txt": {
+      "bytes": 80662,
+      "sha256": "54bead9432dc5c187143af94266df5853719e01968371a765b246a097720bc86"
+    },
+    "COVER.jpg": {
+      "bytes": 473416,
+      "sha256": "54a53c32a8e44dc9a2ebf1afa8c219fe784777983fe2a55a7f475d788d65e5c8"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 4895,
+      "sha256": "2c5f2558f23f16161b9bdbb68dd25d3a309c419c70806978624a9e27913cfd11"
+    },
+    "EDITORIAL_CHANGES.json": {
+      "bytes": 6805,
+      "sha256": "35b8eeb31ec928f2a6e14d519c267d93e05044943e8981f7827f816c310c5904"
+    },
+    "METADATA.json": {
+      "bytes": 8225,
+      "sha256": "b3a262bdaa26df3693e77f57dfffcad24ad219d7bf400999752de91b2f7f1f48"
+    },
+    "README.md": {
+      "bytes": 3159,
+      "sha256": "c30058813960d03e1b5e3ab1f437a15705a1f091f756309c3d30bd7b0daf194e"
+    },
+    "RIGHTS.md": {
+      "bytes": 2228,
+      "sha256": "955993342e51137764507b9959f5588da94954f06f851909c5087423b2483bf9"
+    },
+    "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.docx": {
+      "bytes": 79703,
+      "sha256": "bce5098c36f0d04ccce78c280be8084a67f8ca36467fb1e4732bd3786fa6f689"
+    },
+    "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.epub": {
+      "bytes": 347851,
+      "sha256": "07466e959c410493af817b8b19640476ecc333477b5417920e716e1887ed1bc5"
+    },
+    "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2.pdf": {
+      "bytes": 532846,
+      "sha256": "ca99d97502247f39fa9e16ce5043fd2cedc4f3b99ad2ccb6fade1006ffe63c52"
+    },
+    "The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_Reading_Edition_1.2_SAMPLE.epub": {
+      "bytes": 295487,
+      "sha256": "f3d53a9eb90ed4c0de97f7471cd64d234da294c6b1e7dc3aea314d35f9e2394e"
+    },
+    "UPLOAD_TEXT.txt": {
+      "bytes": 7213,
+      "sha256": "ce5db920a210743c034dd7fb687bf3d8c14abfe283f9af1aae07e2da69dc9d4f"
+    },
+    "VALIDATION.md": {
+      "bytes": 6108,
+      "sha256": "11e4d5480dff30dae16dfae12990d71cb7a065c555dff6ce599a4d4b459fb094"
+    },
+    "checks/epub_visual_review.json": {
+      "bytes": 2238,
+      "sha256": "e06bbb8dec83d83225f055012d26c6cbc7eeb5bc8d6d22b5a555bc468d4c0718"
+    },
+    "checks/epubcheck_full.json": {
+      "bytes": 27529,
+      "sha256": "a9109f6efbd6d54a3674aa5722bf9ed4c3153e018eba26067419fa6751238210"
+    },
+    "checks/epubcheck_full.log": {
+      "bytes": 106,
+      "sha256": "7762882cc0e77ad791a4d3cbda6ae124ed8682e19906d72b6983987e55585d12"
+    },
+    "checks/epubcheck_sample.json": {
+      "bytes": 9940,
+      "sha256": "c76c72c45437d3f83032508ef0b373f4b0bdd1d73e59e570196dabded0195a5e"
+    },
+    "checks/epubcheck_sample.log": {
+      "bytes": 230,
+      "sha256": "de829fe8eb5fbed53e2145394cea81c254bfd564cfb05974332303654e401389"
+    },
+    "checks/production_verification.json": {
+      "bytes": 5165,
+      "sha256": "b25c8215030a8bf2d3737d0d6cc8b594684df95b88c9423fbb00c5496ecb735b"
+    },
+    "checks/visual_review_pages_1_33.json": {
+      "bytes": 5092,
+      "sha256": "174f1231f8adc5979157a0ae686e769d6383d55f6281f5682bc4e903ac97f4f0"
+    },
+    "checks/visual_review_pages_34_65.json": {
+      "bytes": 12227,
+      "sha256": "093b05aa4b9d076529e358d7283aa12e52eb25b09b1ab40cd46390e2e730a0c6"
+    },
+    "original/The_Department_of_Enormous_Love_and_Extremely_Specific_Receipts_BOOKLIGHT_Comedy_Edition_1.0.docx": {
+      "bytes": 76904,
+      "sha256": "6317b2e84fcf19c70312cac0f4067ab137c526f934273d27ebd0df6783ea4f97"
+    },
+    "production/ENVIRONMENT.json": {
+      "bytes": 123,
+      "sha256": "ab28d6110086a01dd6be94aa6411e05d0b3cba89c6e0b3b772f90f233d6f1aec"
+    },
+    "production/README.md": {
+      "bytes": 2615,
+      "sha256": "e4305bf0660bc6e4abbd72100449d120400182bb9a85058913c7e969109a717a"
+    },
+    "production/build_release.py": {
+      "bytes": 27778,
+      "sha256": "69f15a13c1e1140d97ad51e2e15f1fb53fbce2be22a6cb5fe452a327f706f204"
+    },
+    "production/render_epub_previews.py": {
+      "bytes": 1841,
+      "sha256": "2f1e3b87a64d27c48fa364fd2054ee8c3277e3498a5dcf50df1abd1d78edc4b6"
+    },
+    "production/verify_release.py": {
+      "bytes": 10761,
+      "sha256": "fcf6017a6c82101a9c4b0113702cf1d471b858924d15c1a511426823eded18ab"
+    }
+  }
+}
