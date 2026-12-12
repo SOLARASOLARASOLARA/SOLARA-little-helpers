@@ -1,0 +1,66 @@
+{
+  "title": "The First Bad Day",
+  "series": "HENNESSEYISM",
+  "series_book": 4,
+  "catalog_number": "017",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition 1.0",
+  "release_date": "2026-12-12",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 12,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Prologue and complete Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Four.pdf",
+    "pages": 31
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 80407,
+      "sha256": "b491e13540e9a4136987a3971e0bda592c9d0b57417e6f2c9ef94cc73c480135"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 976,
+      "sha256": "613852568799cf5198ceab682910371457834272553e304f2151e1fd57ced423"
+    },
+    "Hennesseyism_Four.docx": {
+      "bytes": 41159,
+      "sha256": "a02ebcb7673951e9376ee26b56f3cba875a1b932bd5ed05445f2bf19b75a563f"
+    },
+    "Hennesseyism_Four.epub": {
+      "bytes": 167260,
+      "sha256": "e5462fb93ceb9fabb8a03c7a3712992cc1916c8a2f15b9731d184c3f5a7448ce"
+    },
+    "Hennesseyism_Four.pdf": {
+      "bytes": 290155,
+      "sha256": "2151c70840b03c9bd09a68abe7c046984c2a59b411864e4720829a0242479db4"
+    },
+    "Hennesseyism_Four_Cover.jpg": {
+      "bytes": 199938,
+      "sha256": "5cbb26e1e28d0d7fcb093f53e8617870401324e218706b1fe1af6e934899d870"
+    },
+    "Hennesseyism_Four_SAMPLE.epub": {
+      "bytes": 127526,
+      "sha256": "2508b50f267565122d2fc078fc38368b32938c72f4f67f12d404396a5ff4699d"
+    },
+    "README.md": {
+      "bytes": 1331,
+      "sha256": "4716b694bdca8de339496db3de625a19b50e26cb89031eea7a3080fbd1c5ec11"
+    },
+    "RIGHTS.md": {
+      "bytes": 674,
+      "sha256": "6c71fe5f81d559ab23e66b2f44cc6f0e21be92534de8a7f6b3e5031852d5c715"
+    },
+    "VALIDATION.md": {
+      "bytes": 1408,
+      "sha256": "7799835e933053036d763a53e6021908dcd92bb3f679d36b6dfa88a422cc580b"
+    }
+  }
+}

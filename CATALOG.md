@@ -137,6 +137,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-three/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-three/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-three/RIGHTS.md)
 
+## Book 017 — HENNESSEYISM · Book Four, The First Bad Day
+
+[Open the book and downloads](books/hennesseyism-book-four/README.md) · [Read online](books/hennesseyism-book-four/BOOK.md) · [Reading PDF](books/hennesseyism-book-four/Hennesseyism_Four.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-four/Hennesseyism_Four.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 12, 2026. An emergency law puts a compulsory AI verdict on a reporter’s article. A court must decide which part of the law can stand. Then the government changes hands, and an interpreter has to prove she worked a shift marked canceled.
+
+[Edition notes](books/hennesseyism-book-four/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-four/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-four/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

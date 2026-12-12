@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Four, The First Bad Day
+
+*The minister has signed the order. Grandma Mildred refuses to color in the box.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. An emergency law puts a compulsory AI verdict on a reporter’s article. A court must decide which part of the law can stand. Then the government changes hands, and an interpreter has to prove she worked a shift marked canceled.
+
+**[Read the book and get the downloads](books/hennesseyism-book-four/README.md)**
+
 ### HENNESSEYISM · Book Three, A Person Between Maps
 
 *The clinic can see Nadi. The city cannot find her mother.*
