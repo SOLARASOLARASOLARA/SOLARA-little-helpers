@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Three, A Person Between Maps
+
+*The clinic can see Nadi. The city cannot find her mother.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Sahar brings two spellings of her name to a clinic. Across the sea, a deckhand asks why a form only mentions the owner of his boat. Both need an answer from the people who wrote the forms.
+
+**[Read the book and get the downloads](books/hennesseyism-book-three/README.md)**
+
 ### The Department of Enormous Love and Extremely Specific Receipts
 
 *A talking alarm wants a promotion. Then the real storm arrives.* 🧾

@@ -1,0 +1,66 @@
+{
+  "title": "A Person Between Maps",
+  "series": "HENNESSEYISM",
+  "series_book": 3,
+  "catalog_number": "016",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition 1.0",
+  "release_date": "2026-12-12",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 12,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Prologue and complete Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Three.pdf",
+    "pages": 29
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 71236,
+      "sha256": "7ed6a8def8f5e63bac62d900ae045ff7277b31fb9bb9c0a189615505259f931a"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 957,
+      "sha256": "c1eddb12ccf2f5bd6e155221f1c5f1e66f4fae4162d75561d33a5819f4e66778"
+    },
+    "Hennesseyism_Three.docx": {
+      "bytes": 36883,
+      "sha256": "3d7d5dc7e3904cd6acb64813c804d58e96f52da1205ef4e8498ba721eb2db5cc"
+    },
+    "Hennesseyism_Three.epub": {
+      "bytes": 44622,
+      "sha256": "91161ff65d8f06d85dd5aa32d3c9b5dd579034bea67d83f9246df425865447d8"
+    },
+    "Hennesseyism_Three.pdf": {
+      "bytes": 233367,
+      "sha256": "27b15f538888fcc79384a33637541a88c56dcb1d67c0ca3425635cc06df08b4a"
+    },
+    "Hennesseyism_Three_Cover.jpg": {
+      "bytes": 200089,
+      "sha256": "8581dd591cfd8e3e939ae202cee0ac847c2701d9b702577005d4b0de76f47a13"
+    },
+    "Hennesseyism_Three_SAMPLE.epub": {
+      "bytes": 9118,
+      "sha256": "37dd1001a32175efcc9dde1150a5f57465a9a4fcc6984613ac8b907fe4f10223"
+    },
+    "README.md": {
+      "bytes": 1279,
+      "sha256": "78af66dcea573c68e220dd06d445b16b940148bcbbe83fbcf65c590f449283c5"
+    },
+    "RIGHTS.md": {
+      "bytes": 678,
+      "sha256": "eda2ecec2f10c5dbb9974fde7abcf0a65d406d6b0175759512ce12771b98ae12"
+    },
+    "VALIDATION.md": {
+      "bytes": 1409,
+      "sha256": "e7d59f004619cc2b95ae0fe92496af574309436953d4db265fcfc3997b10ee44"
+    }
+  }
+}

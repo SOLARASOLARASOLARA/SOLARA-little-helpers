@@ -129,6 +129,14 @@ A talking harbor alarm wants a promotion. Port Meridian mistakes missing data fo
 
 Two complete AI editorial readings informed twelve small paragraph corrections. Both final EPUBs passed official EPUBCheck 5.4.0; all 65 PDF pages were visually inspected. The unchanged original is preserved. [Edition notes](books/the-department-of-enormous-love-and-extremely-specific-receipts/EDITION_NOTES.md) · [Verification and limits](books/the-department-of-enormous-love-and-extremely-specific-receipts/VALIDATION.md) · [Rights](books/the-department-of-enormous-love-and-extremely-specific-receipts/RIGHTS.md)
 
+## Book 016 — HENNESSEYISM · Book Three, A Person Between Maps
+
+[Open the book and downloads](books/hennesseyism-book-three/README.md) · [Read online](books/hennesseyism-book-three/BOOK.md) · [Reading PDF](books/hennesseyism-book-three/Hennesseyism_Three.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-three/Hennesseyism_Three.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 12, 2026. Sahar brings two spellings of her name to a clinic. Across the sea, a deckhand asks why a form only mentions the owner of his boat. Both need an answer from the people who wrote the forms.
+
+[Edition notes](books/hennesseyism-book-three/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-three/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-three/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
