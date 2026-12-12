@@ -145,6 +145,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-four/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-four/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-four/RIGHTS.md)
 
+## Book 018 — HENNESSEYISM · Book Five, Every Receipt Has a Shore
+
+[Open the book and downloads](books/hennesseyism-book-five/README.md) · [Read online](books/hennesseyism-book-five/BOOK.md) · [Reading PDF](books/hennesseyism-book-five/Hennesseyism_Five.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-five/Hennesseyism_Five.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 12, 2026. A small cooperative agrees to one trial shipment. Two wrong fittings, an unpaid invoice and a coffee ring on a receipt give Esi and Ben a reason to challenge the harbor’s definition of delivery.
+
+[Edition notes](books/hennesseyism-book-five/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-five/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-five/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

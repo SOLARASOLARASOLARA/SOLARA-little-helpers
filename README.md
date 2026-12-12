@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Five, Every Receipt Has a Shore
+
+*The truck arrived before eleven. Ben left at five. The form had no box for those six hours.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. A small cooperative agrees to one trial shipment. Two wrong fittings, an unpaid invoice and a coffee ring on a receipt give Esi and Ben a reason to challenge the harbor’s definition of delivery.
+
+**[Read the book and get the downloads](books/hennesseyism-book-five/README.md)**
+
 ### HENNESSEYISM · Book Four, The First Bad Day
 
 *The minister has signed the order. Grandma Mildred refuses to color in the box.*
