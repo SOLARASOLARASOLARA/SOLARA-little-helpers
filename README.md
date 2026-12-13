@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Nine, The Emergency That Failed Its Vote
+
+*A vote can stop a search. Can it get a parcel through a locked gate?*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Two ships disappear from the harbor’s reports. While the chamber debates how far investigators may go, Nessa Arlen tries to reach the one person who can let her son’s shipment through.
+
+**[Read the book and get the downloads](books/hennesseyism-book-nine/README.md)**
+
 ### HENNESSEYISM · Book Eight, A Machine May Speak, a Person May Refuse
 
 *Lenn turns down one unsafe shift. Then his phone goes quiet.*

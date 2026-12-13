@@ -177,6 +177,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-eight/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-eight/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-eight/RIGHTS.md)
 
+## Book 022 — HENNESSEYISM · Book Nine, The Emergency That Failed Its Vote
+
+[Open the book and downloads](books/hennesseyism-book-nine/README.md) · [Read online](books/hennesseyism-book-nine/BOOK.md) · [Reading PDF](books/hennesseyism-book-nine/Hennesseyism_Nine.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-nine/Hennesseyism_Nine.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 13, 2026. Two ships disappear from the harbor’s reports. While the chamber debates how far investigators may go, Nessa Arlen tries to reach the one person who can let her son’s shipment through.
+
+[Edition notes](books/hennesseyism-book-nine/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-nine/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-nine/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
