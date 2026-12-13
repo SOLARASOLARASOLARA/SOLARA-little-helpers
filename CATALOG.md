@@ -153,6 +153,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-five/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-five/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-five/RIGHTS.md)
 
+## Book 019 — HENNESSEYISM · Book Six, The Chair at the Waterline
+
+[Open the book and downloads](books/hennesseyism-book-six/README.md) · [Read online](books/hennesseyism-book-six/BOOK.md) · [Reading PDF](books/hennesseyism-book-six/Hennesseyism_Six.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-six/Hennesseyism_Six.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 13, 2026. Leila brings an empty jam jar to school. Her mother, a pump mechanic, brings a harder question to a river meeting. How can a family stop a water trial when the office has no record of their home?
+
+[Edition notes](books/hennesseyism-book-six/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-six/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-six/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

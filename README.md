@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Six, The Chair at the Waterline
+
+*The chair is reserved for future generations. Somebody has left a wet umbrella on it.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Leila brings an empty jam jar to school. Her mother, a pump mechanic, brings a harder question to a river meeting. How can a family stop a water trial when the office has no record of their home?
+
+**[Read the book and get the downloads](books/hennesseyism-book-six/README.md)**
+
 ### HENNESSEYISM · Book Five, Every Receipt Has a Shore
 
 *The truck arrived before eleven. Ben left at five. The form had no box for those six hours.*

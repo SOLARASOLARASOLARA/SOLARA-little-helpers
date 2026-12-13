@@ -1,0 +1,66 @@
+{
+  "title": "The Chair at the Waterline",
+  "series": "HENNESSEYISM",
+  "series_book": 6,
+  "catalog_number": "019",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition 1.0",
+  "release_date": "2026-12-13",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 10,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Prologue and complete Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Six.pdf",
+    "pages": 18
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 35741,
+      "sha256": "78cc9a9bc29db616a6a2ec93be1fffa6ccaa55c8ee4c9c6ba7fea93d9f04eb25"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 921,
+      "sha256": "c25e9e97a47db95df78b7f46c6e17cdd7fde088f1e929bc29ab30d5ff5e96241"
+    },
+    "Hennesseyism_Six.docx": {
+      "bytes": 24389,
+      "sha256": "290f9a6f287767f9b469260266c5ce2f4167594ec4c081a85c756de025c8199f"
+    },
+    "Hennesseyism_Six.epub": {
+      "bytes": 129090,
+      "sha256": "165893a85928d9a53e91365a10ad9b1f5a3bab1b44014250f531d9131be13846"
+    },
+    "Hennesseyism_Six.pdf": {
+      "bytes": 167478,
+      "sha256": "c830f3a03f9ed161343f7a69554cab6d5d7696836c5cb4a16ebdf36a576915c2"
+    },
+    "Hennesseyism_Six_Cover.jpg": {
+      "bytes": 174404,
+      "sha256": "e6687a5b1c8b7c9900bd3dad94703e2b9936869d43c9208fbf041f25293c7d48"
+    },
+    "Hennesseyism_Six_SAMPLE.epub": {
+      "bytes": 108499,
+      "sha256": "227acc420a685333659c9185d4cede69c1ea3e267b6a0215f731a8dcfec36774"
+    },
+    "README.md": {
+      "bytes": 1307,
+      "sha256": "c35a689f39598eee6d4ec99050c69f53347bd8be8f16c183cf0a47f99e9a20e2"
+    },
+    "RIGHTS.md": {
+      "bytes": 683,
+      "sha256": "349855fa05e3f10b170413aadaaba5a678fd4b9edc724d9c19cf070dafe7122d"
+    },
+    "VALIDATION.md": {
+      "bytes": 1646,
+      "sha256": "37b60a7b93abb2c641f4da5a2321b08ff4943cee5cfb23f32c9143aa0dc9909d"
+    }
+  }
+}
