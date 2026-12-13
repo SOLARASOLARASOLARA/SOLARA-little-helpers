@@ -169,6 +169,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-seven/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-seven/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-seven/RIGHTS.md)
 
+## Book 021 — HENNESSEYISM · Book Eight, A Machine May Speak, a Person May Refuse
+
+[Open the book and downloads](books/hennesseyism-book-eight/README.md) · [Read online](books/hennesseyism-book-eight/BOOK.md) · [Reading PDF](books/hennesseyism-book-eight/Hennesseyism_Eight.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-eight/Hennesseyism_Eight.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 13, 2026. At the port, a scheduler has counted a shift Lenn declined as a job he failed to do. Years later, an AI sums up a union organizer’s testimony and drops the one word that makes her answer her own.
+
+[Edition notes](books/hennesseyism-book-eight/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-eight/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-eight/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

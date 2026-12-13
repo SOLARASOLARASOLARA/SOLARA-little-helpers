@@ -1,0 +1,66 @@
+{
+  "title": "A Machine May Speak, a Person May Refuse",
+  "series": "HENNESSEYISM",
+  "series_book": 8,
+  "catalog_number": "021",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition 1.0",
+  "release_date": "2026-12-13",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 10,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Prologue and complete Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Eight.pdf",
+    "pages": 17
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 34992,
+      "sha256": "3c776b25ef7c29fcbdf377d249f479a2b79e10f8087b8285873e8112b775c405"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 679,
+      "sha256": "ea2af47c6c8e702270b07efcae1ac8238f233aaa62055e32e69c18c23e21ae5d"
+    },
+    "Hennesseyism_Eight.docx": {
+      "bytes": 23937,
+      "sha256": "eb01e53dcac34401aa058b4209c4f129dc7fb769e2dda230ef904abc6aaa9a5b"
+    },
+    "Hennesseyism_Eight.epub": {
+      "bytes": 151784,
+      "sha256": "909907314938e1c48c8d807947fbf8bed5c7b66b5793f6edfaca24cba46908e5"
+    },
+    "Hennesseyism_Eight.pdf": {
+      "bytes": 181455,
+      "sha256": "30ae3101bbff19bc678ea315ccbf652b9c801f1bd7273f5a6c903201e321216d"
+    },
+    "Hennesseyism_Eight_Cover.jpg": {
+      "bytes": 196694,
+      "sha256": "d510b2a2a2431a4e6d43b324bd69521da263ed8744f794a8afafa5284c83b594"
+    },
+    "Hennesseyism_Eight_SAMPLE.epub": {
+      "bytes": 131656,
+      "sha256": "32b56a56103a19e6a9c545c2094faac357d8236210653476b57144f65466f097"
+    },
+    "README.md": {
+      "bytes": 1310,
+      "sha256": "cc9bdb470ec34822e712f47071b7094d2b6777356a60ef5fd83ff3bedd5edbee"
+    },
+    "RIGHTS.md": {
+      "bytes": 697,
+      "sha256": "aa1b61c35145a6a9a43409c08a11d032db26e6bc2232c98b359db79f2244e11b"
+    },
+    "VALIDATION.md": {
+      "bytes": 1442,
+      "sha256": "28c33969f4b7a4bd9ec2201e2271693ccdafc0e58b1091a7b6446367ffa8eb45"
+    }
+  }
+}

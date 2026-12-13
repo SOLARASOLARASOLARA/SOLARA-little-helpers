@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Eight, A Machine May Speak, a Person May Refuse
+
+*Lenn turns down one unsafe shift. Then his phone goes quiet.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. At the port, a scheduler has counted a shift Lenn declined as a job he failed to do. Years later, an AI sums up a union organizer’s testimony and drops the one word that makes her answer her own.
+
+**[Read the book and get the downloads](books/hennesseyism-book-eight/README.md)**
+
 ### HENNESSEYISM · Book Seven, The Inheritance of Maintenance
 
 *Three towns have a cupboard full of spare parts. What they need is a second crew.*
