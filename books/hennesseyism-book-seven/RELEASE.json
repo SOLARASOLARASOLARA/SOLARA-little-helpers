@@ -1,0 +1,66 @@
+{
+  "title": "The Inheritance of Maintenance",
+  "series": "HENNESSEYISM",
+  "series_book": 7,
+  "catalog_number": "020",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition 1.0",
+  "release_date": "2026-12-13",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 10,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Prologue and complete Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Seven.pdf",
+    "pages": 17
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 34355,
+      "sha256": "5d18cfd9a08087ababb81f0a57986c3ec0d49edf7080d811f97d44ed628e8542"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 684,
+      "sha256": "18384eb8c04665d86148702645383fed47bc5e7fed83a21a408ff3c734bb0dc5"
+    },
+    "Hennesseyism_Seven.docx": {
+      "bytes": 23662,
+      "sha256": "b1f50ad98b64cdf7a03b441192da7628a8a8078083f896046fbb6b7789d8b216"
+    },
+    "Hennesseyism_Seven.epub": {
+      "bytes": 133484,
+      "sha256": "2a1f5231fb6418a247b780267c0d17e15d03e4258160d15e63ca170d8173465d"
+    },
+    "Hennesseyism_Seven.pdf": {
+      "bytes": 182177,
+      "sha256": "9762a1c81a336b19161506644c929de9a6712f1ff693d26a02f5cb23e691950c"
+    },
+    "Hennesseyism_Seven_Cover.jpg": {
+      "bytes": 179421,
+      "sha256": "b987c27aa76f07e6646917b2557f793c2e700e02f1c395d8225380de8da5796e"
+    },
+    "Hennesseyism_Seven_SAMPLE.epub": {
+      "bytes": 113494,
+      "sha256": "1cfb6f649efba22a6d1ec1aec041c3675982209fba0ed283e997454f670cccd0"
+    },
+    "README.md": {
+      "bytes": 1345,
+      "sha256": "f0c2f1a53e3f9b51727ed3fff5b4a1edb096874afbb843ec955db5cf2e5c7ee6"
+    },
+    "RIGHTS.md": {
+      "bytes": 687,
+      "sha256": "df787abf627fc4e2d80c15ea29d19293020fac07bfb71c2c65f2f01d533b1f25"
+    },
+    "VALIDATION.md": {
+      "bytes": 1442,
+      "sha256": "28c33969f4b7a4bd9ec2201e2271693ccdafc0e58b1091a7b6446367ffa8eb45"
+    }
+  }
+}

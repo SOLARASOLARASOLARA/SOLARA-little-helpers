@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Seven, The Inheritance of Maintenance
+
+*Three towns have a cupboard full of spare parts. What they need is a second crew.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Sami Noll takes the keys to a water plant and inherits a missing inspection record. When a clinic and a town need the same workers in the same week, Nura wants to know who will bring water to the cottages while they wait.
+
+**[Read the book and get the downloads](books/hennesseyism-book-seven/README.md)**
+
 ### HENNESSEYISM · Book Six, The Chair at the Waterline
 
 *The chair is reserved for future generations. Somebody has left a wet umbrella on it.*

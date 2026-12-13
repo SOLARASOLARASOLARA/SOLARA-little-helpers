@@ -161,6 +161,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-six/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-six/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-six/RIGHTS.md)
 
+## Book 020 — HENNESSEYISM · Book Seven, The Inheritance of Maintenance
+
+[Open the book and downloads](books/hennesseyism-book-seven/README.md) · [Read online](books/hennesseyism-book-seven/BOOK.md) · [Reading PDF](books/hennesseyism-book-seven/Hennesseyism_Seven.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-seven/Hennesseyism_Seven.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 13, 2026. Sami Noll takes the keys to a water plant and inherits a missing inspection record. When a clinic and a town need the same workers in the same week, Nura wants to know who will bring water to the cottages while they wait.
+
+[Edition notes](books/hennesseyism-book-seven/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-seven/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-seven/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
