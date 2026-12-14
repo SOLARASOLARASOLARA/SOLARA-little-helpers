@@ -193,6 +193,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-ten/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-ten/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-ten/RIGHTS.md)
 
+## Book 024 — HENNESSEYISM · Book Eleven, The Cost of a Beautiful Number
+
+[Open the book and downloads](books/hennesseyism-book-eleven/README.md) · [Read online](books/hennesseyism-book-eleven/BOOK.md) · [Reading PDF](books/hennesseyism-book-eleven/Hennesseyism_Eleven.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-eleven/Hennesseyism_Eleven.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 14, 2026. A child shows Ada a black streak on a stone. Following that lead takes her beyond the edge of a celebrated survey, into a dispute with a terminal engineer who spots a mistake in Ada’s own reporting.
+
+[Edition notes](books/hennesseyism-book-eleven/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-eleven/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-eleven/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

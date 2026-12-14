@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Eleven, The Cost of a Beautiful Number
+
+*The dashboard says the coast is healing. On the ferry home, Ada smells fuel.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. A child shows Ada a black streak on a stone. Following that lead takes her beyond the edge of a celebrated survey, into a dispute with a terminal engineer who spots a mistake in Ada’s own reporting.
+
+**[Read the book and get the downloads](books/hennesseyism-book-eleven/README.md)**
+
 ### HENNESSEYISM · Book Ten, The Price of a Generation
 
 *On one side of Tavi’s receipt is a payment. On the other is a school’s telephone number.*

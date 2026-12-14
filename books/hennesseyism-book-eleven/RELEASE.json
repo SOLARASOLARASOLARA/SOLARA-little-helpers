@@ -1,0 +1,66 @@
+{
+  "title": "The Cost of a Beautiful Number",
+  "series": "HENNESSEYISM",
+  "series_book": 11,
+  "catalog_number": "024",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition 1.0",
+  "release_date": "2026-12-14",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 10,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Prologue and complete Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Eleven.pdf",
+    "pages": 17
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 31300,
+      "sha256": "f7ff07b9cf6b399bf94861e2bce3f3556fd0bef2a7003dbf524e41b0c9c6c73e"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 846,
+      "sha256": "ec6c286687b490dab6fe2b630304143a453319536c10bd7c81a98085b28ff4c1"
+    },
+    "Hennesseyism_Eleven.docx": {
+      "bytes": 23337,
+      "sha256": "b45c7752baa0c9ee0b507adbdce5bca9bf37ed87785c8d68e89d59d89f1ef625"
+    },
+    "Hennesseyism_Eleven.epub": {
+      "bytes": 154254,
+      "sha256": "eeaaecfe58816e94ed50b4b31a983450748f8efb8b2fe20b0a63d74967fcefa2"
+    },
+    "Hennesseyism_Eleven.pdf": {
+      "bytes": 169356,
+      "sha256": "7a20e40256cdc57940b6a8c420e302e802b3ab29cd00f685b622c0df04d969a2"
+    },
+    "Hennesseyism_Eleven_Cover.jpg": {
+      "bytes": 205366,
+      "sha256": "3c47697b4d577ec862b8779a1cbac476211b856188df3c149ef01dbef2a6578f"
+    },
+    "Hennesseyism_Eleven_SAMPLE.epub": {
+      "bytes": 134940,
+      "sha256": "cd537cca502d8ca455b8844eade7bcb09dfe2c189977ac44cf94f01d19317e0e"
+    },
+    "README.md": {
+      "bytes": 1325,
+      "sha256": "30f464f155ff8967a100f4c5f72e065e2826483b0a6785bedce66429ea2f522b"
+    },
+    "RIGHTS.md": {
+      "bytes": 687,
+      "sha256": "60b18e7dd6f04a50217fb18b554a2e6c7d5bc865732d0ea7513d0325a305c8d2"
+    },
+    "VALIDATION.md": {
+      "bytes": 1793,
+      "sha256": "55240f504652027a144651e8ef45542fddd1953d95145855729968832837dd84"
+    }
+  }
+}
