@@ -1,0 +1,66 @@
+{
+  "title": "The Last Signatures",
+  "series": "HENNESSEYISM",
+  "series_book": 14,
+  "catalog_number": "027",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition 1.0",
+  "release_date": "2026-12-14",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 10,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Prologue and complete Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Fourteen.pdf",
+    "pages": 16
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 30193,
+      "sha256": "5752c584101457ee3ebc585c782570b899e78925c791f4af6fc1357e6e223193"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 664,
+      "sha256": "162a9e8b4321c86ae30e4e98abeef94cc378f83d7eb844a374b57d48eb6971fd"
+    },
+    "Hennesseyism_Fourteen.docx": {
+      "bytes": 22181,
+      "sha256": "4f2ec75159058fc4890e3d8df0ccc22933b17b30b3650332796da94613b90d91"
+    },
+    "Hennesseyism_Fourteen.epub": {
+      "bytes": 152548,
+      "sha256": "d5ff0cec1f64027401713ab4574b190b013433f0e6d84058f87ada49a26259d7"
+    },
+    "Hennesseyism_Fourteen.pdf": {
+      "bytes": 181679,
+      "sha256": "ad51cd0a9407575277a2acc9d1b11ccb8665f29952256ea414c630aa5b288fc3"
+    },
+    "Hennesseyism_Fourteen_Cover.jpg": {
+      "bytes": 202136,
+      "sha256": "5ecf7c6975bda54b943f5b2ad0bb67d805d4481db3052501bac5db4a6066302c"
+    },
+    "Hennesseyism_Fourteen_SAMPLE.epub": {
+      "bytes": 134567,
+      "sha256": "d93e9f18dd8b34b957bb78a9996dc1367db2d6710c6091a60e0bf0baeed17eba"
+    },
+    "README.md": {
+      "bytes": 1363,
+      "sha256": "2b7c2c9706833e80cb5c4680c290f7df17c48592be42655d809a271ffa41ad03"
+    },
+    "RIGHTS.md": {
+      "bytes": 676,
+      "sha256": "f77a57af1fa4d9d003a176ecd4a09d0a5b96dd54a2b9ac6c3a5ea0e777736500"
+    },
+    "VALIDATION.md": {
+      "bytes": 1486,
+      "sha256": "9f2e786fd69251d2bb47fc778f06f6ea0bb4e32d0ccef94f6f6b550c2c2b1dbf"
+    }
+  }
+}

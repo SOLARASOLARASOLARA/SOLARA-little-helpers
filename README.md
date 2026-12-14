@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Fourteen, The Last Signatures
+
+*The director’s last signature ends his power to sign. Pella is still waiting to be paid.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Neri wants her grandfather’s name taken off the door of the office he founded. She also wants the office to pay its debts. When the staff rehearse closing day, every file arrives safely and nobody can authorize a payment.
+
+**[Read the book and get the downloads](books/hennesseyism-book-fourteen/README.md)**
+
 ### HENNESSEYISM · Book Thirteen, The Things We Chose to Forget
 
 *Meren wants a record taken down. Corin needs it kept.*

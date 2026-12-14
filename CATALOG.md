@@ -217,6 +217,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0.1
 
 [Edition notes](books/hennesseyism-book-thirteen/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-thirteen/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-thirteen/RIGHTS.md)
 
+## Book 027 — HENNESSEYISM · Book Fourteen, The Last Signatures
+
+[Open the book and downloads](books/hennesseyism-book-fourteen/README.md) · [Read online](books/hennesseyism-book-fourteen/BOOK.md) · [Reading PDF](books/hennesseyism-book-fourteen/Hennesseyism_Fourteen.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-fourteen/Hennesseyism_Fourteen.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 14, 2026. Neri wants her grandfather’s name taken off the door of the office he founded. She also wants the office to pay its debts. When the staff rehearse closing day, every file arrives safely and nobody can authorize a payment.
+
+[Edition notes](books/hennesseyism-book-fourteen/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-fourteen/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-fourteen/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
