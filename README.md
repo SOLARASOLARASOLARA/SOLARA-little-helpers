@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Twelve, The World That Could Survive the House
+
+*The lights go out at the Common House. One small window stays lit.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Hana has finished the work, but the office that owes her money has closed. A port director offers to help if she’ll let him rate her workshop. At the court window, Mira can take the papers without making that bargain.
+
+**[Read the book and get the downloads](books/hennesseyism-book-twelve/README.md)**
+
 ### HENNESSEYISM · Book Eleven, The Cost of a Beautiful Number
 
 *The dashboard says the coast is healing. On the ferry home, Ada smells fuel.*

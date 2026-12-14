@@ -201,6 +201,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-eleven/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-eleven/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-eleven/RIGHTS.md)
 
+## Book 025 — HENNESSEYISM · Book Twelve, The World That Could Survive the House
+
+[Open the book and downloads](books/hennesseyism-book-twelve/README.md) · [Read online](books/hennesseyism-book-twelve/BOOK.md) · [Reading PDF](books/hennesseyism-book-twelve/Hennesseyism_Twelve.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-twelve/Hennesseyism_Twelve.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0.1, December 14, 2026. Hana has finished the work, but the office that owes her money has closed. A port director offers to help if she’ll let him rate her workshop. At the court window, Mira can take the papers without making that bargain.
+
+[Edition notes](books/hennesseyism-book-twelve/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-twelve/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-twelve/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
