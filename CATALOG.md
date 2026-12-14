@@ -185,6 +185,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-nine/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-nine/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-nine/RIGHTS.md)
 
+## Book 023 — HENNESSEYISM · Book Ten, The Price of a Generation
+
+[Open the book and downloads](books/hennesseyism-book-ten/README.md) · [Read online](books/hennesseyism-book-ten/BOOK.md) · [Reading PDF](books/hennesseyism-book-ten/Hennesseyism_Ten.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-ten/Hennesseyism_Ten.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 14, 2026. Tavi votes for his island to leave the Common House. When an upstream government refuses to pay him and a school turns away a boy over a debt his family never owed, Tavi has to find out which promises survived the vote.
+
+[Edition notes](books/hennesseyism-book-ten/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-ten/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-ten/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

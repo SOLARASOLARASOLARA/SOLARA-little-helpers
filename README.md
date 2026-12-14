@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Ten, The Price of a Generation
+
+*On one side of Tavi’s receipt is a payment. On the other is a school’s telephone number.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Tavi votes for his island to leave the Common House. When an upstream government refuses to pay him and a school turns away a boy over a debt his family never owed, Tavi has to find out which promises survived the vote.
+
+**[Read the book and get the downloads](books/hennesseyism-book-ten/README.md)**
+
 ### HENNESSEYISM · Book Nine, The Emergency That Failed Its Vote
 
 *A vote can stop a search. Can it get a parcel through a locked gate?*
