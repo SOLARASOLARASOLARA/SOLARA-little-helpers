@@ -209,6 +209,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0.1
 
 [Edition notes](books/hennesseyism-book-twelve/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-twelve/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-twelve/RIGHTS.md)
 
+## Book 026 — HENNESSEYISM · Book Thirteen, The Things We Chose to Forget
+
+[Open the book and downloads](books/hennesseyism-book-thirteen/README.md) · [Read online](books/hennesseyism-book-thirteen/BOOK.md) · [Reading PDF](books/hennesseyism-book-thirteen/Hennesseyism_Thirteen.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-thirteen/Hennesseyism_Thirteen.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0.1, December 14, 2026. Lio finds a request his grandmother filed in 2058. Nearly forty years later, it still says pending. His mother wants a childhood label out of public view. A stranger needs evidence from the same collection to collect a judgment.
+
+[Edition notes](books/hennesseyism-book-thirteen/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-thirteen/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-thirteen/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

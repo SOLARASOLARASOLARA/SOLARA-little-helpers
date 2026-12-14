@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Thirteen, The Things We Chose to Forget
+
+*Meren wants a record taken down. Corin needs it kept.*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Lio finds a request his grandmother filed in 2058. Nearly forty years later, it still says pending. His mother wants a childhood label out of public view. A stranger needs evidence from the same collection to collect a judgment.
+
+**[Read the book and get the downloads](books/hennesseyism-book-thirteen/README.md)**
+
 ### HENNESSEYISM · Book Twelve, The World That Could Survive the House
 
 *The lights go out at the Common House. One small window stays lit.*

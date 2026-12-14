@@ -1,0 +1,66 @@
+{
+  "title": "The Things We Chose to Forget",
+  "series": "HENNESSEYISM",
+  "series_book": 13,
+  "catalog_number": "026",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition 1.0.1",
+  "release_date": "2026-12-14",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 10,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Prologue and complete Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Thirteen.pdf",
+    "pages": 20
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 39453,
+      "sha256": "1a2168c89d018054f21d6ab37920ababade423c8b3495e9771fc867a66877962"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 712,
+      "sha256": "737c89bfdbd7e7948831bf1abe4a6a299cf010424e575d2a679cfa619d533942"
+    },
+    "Hennesseyism_Thirteen.docx": {
+      "bytes": 25639,
+      "sha256": "7d693b7a721edda6201504fe5546494194a286b615f28422d7d4f7189a434657"
+    },
+    "Hennesseyism_Thirteen.epub": {
+      "bytes": 162842,
+      "sha256": "4212448a703740ca4460f1628e795db940e92905a37768e7b3a6797612cf1c4b"
+    },
+    "Hennesseyism_Thirteen.pdf": {
+      "bytes": 204766,
+      "sha256": "a1b26001e222a66f53a2c89dd755de52a25c584603fd4db8ffe853954bf0245f"
+    },
+    "Hennesseyism_Thirteen_Cover.jpg": {
+      "bytes": 210194,
+      "sha256": "d22cd2698b113b640f89b3182e4d1c82b8b4a0148dfcdd0c548509602ed1997d"
+    },
+    "Hennesseyism_Thirteen_SAMPLE.epub": {
+      "bytes": 141206,
+      "sha256": "420e0712e4d718d3e6aba74d4a4a9b9baa078514fb8e21ef5a846255de4accbf"
+    },
+    "README.md": {
+      "bytes": 1341,
+      "sha256": "772de64ed4bb5630901ab287633c078d1b157d23a323978b4ad8cb52c7950515"
+    },
+    "RIGHTS.md": {
+      "bytes": 686,
+      "sha256": "2262d47c517c64cd7d71927d4319f801dfc823b7cc274613b4c91c9960f65cc1"
+    },
+    "VALIDATION.md": {
+      "bytes": 1486,
+      "sha256": "b8c667e75d84e700fbe8f8b0214dc71195d39c677d3fc790390f7adb56c22672"
+    }
+  }
+}
