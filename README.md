@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### HENNESSEYISM · Book Fifteen, The Question We Kept
+
+*The last label in the exhibition asks whether Hennesseyism worked. How much of the answer will fit inside a gold border?*
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Cera finally gets a decision on her claim. Davi and her daughter need a room, but the form asks for a permanent address. In Bellwether, a class repairs an old folding chair and tries to work out who belongs in it.
+
+**[Read the book and get the downloads](books/hennesseyism-book-fifteen/README.md)**
+
 ### HENNESSEYISM · Book Fourteen, The Last Signatures
 
 *The director’s last signature ends his power to sign. Pella is still waiting to be paid.*

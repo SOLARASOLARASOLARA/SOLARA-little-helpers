@@ -1,0 +1,66 @@
+{
+  "title": "The Question We Kept",
+  "series": "HENNESSEYISM",
+  "series_book": 15,
+  "catalog_number": "028",
+  "printed_byline": "SOLARA HENNESSEY, created with Archie Hennessey",
+  "edition": "First public reading edition 1.0",
+  "release_date": "2026-12-15",
+  "language": "en",
+  "genre": "Speculative fiction",
+  "complete_chapters": 10,
+  "framing_sections": [
+    "Prologue",
+    "Epilogue"
+  ],
+  "source": "BOOK.md",
+  "sample_scope": "Prologue and complete Chapter 1",
+  "reading_pdf": {
+    "path": "Hennesseyism_Fifteen.pdf",
+    "pages": 16
+  },
+  "rights_notice": "RIGHTS.md",
+  "verification": "VALIDATION.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 31022,
+      "sha256": "2b1eebd212d81c628b2981ce81af970100af74932b5022c4d79ab7145686e6d5"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 674,
+      "sha256": "bc970e5a3509ba4c7c1d2a19a53f0bb2d8feef9343a0e8fedf3b9202d7142e92"
+    },
+    "Hennesseyism_Fifteen.docx": {
+      "bytes": 22582,
+      "sha256": "3e595bfc36a923de6ba8d4ac7bde98f932942694655611bdb4da814f3b3a5b82"
+    },
+    "Hennesseyism_Fifteen.epub": {
+      "bytes": 146629,
+      "sha256": "78b75ad53e0b8c69a33698084fe4b27fa546980ddb426fce506497037784d796"
+    },
+    "Hennesseyism_Fifteen.pdf": {
+      "bytes": 184275,
+      "sha256": "07ee65b6aabb8bf266f02608286cd022e926923f72252c9ffae9b4756b80d3fb"
+    },
+    "Hennesseyism_Fifteen_Cover.jpg": {
+      "bytes": 195965,
+      "sha256": "8f756a3d02f5c0c63ff400b2c04539e3d0132736b9a482a8a6fe8065f00db64b"
+    },
+    "Hennesseyism_Fifteen_SAMPLE.epub": {
+      "bytes": 128072,
+      "sha256": "12944427499eefe7be1da7aa360286b37ad6b025a343c8e0914d96593a12ef43"
+    },
+    "README.md": {
+      "bytes": 2459,
+      "sha256": "e0b99a262f56a370e7d92023bf0ae00002304bdbc1ee6b8074c6db6fc8643beb"
+    },
+    "RIGHTS.md": {
+      "bytes": 677,
+      "sha256": "171f143ef5d582ed8801a3d2e71e7372fee73761e88f0cb294166d178b0714d8"
+    },
+    "VALIDATION.md": {
+      "bytes": 1456,
+      "sha256": "b7611238c3975fb1c158b990860249fec240851b399f3221672f99ead35b8913"
+    }
+  }
+}

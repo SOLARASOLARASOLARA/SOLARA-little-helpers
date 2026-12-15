@@ -225,6 +225,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-fourteen/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-fourteen/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-fourteen/RIGHTS.md)
 
+## Book 028 — HENNESSEYISM · Book Fifteen, The Question We Kept
+
+[Open the book and downloads](books/hennesseyism-book-fifteen/README.md) · [Read online](books/hennesseyism-book-fifteen/BOOK.md) · [Reading PDF](books/hennesseyism-book-fifteen/Hennesseyism_Fifteen.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-fifteen/Hennesseyism_Fifteen.epub?raw=1)
+
+By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 15, 2026. Cera finally gets a decision on her claim. Davi and her daughter need a room, but the form asks for a permanent address. In Bellwether, a class repairs an old folding chair and tries to work out who belongs in it.
+
+[Edition notes](books/hennesseyism-book-fifteen/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-fifteen/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-fifteen/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
