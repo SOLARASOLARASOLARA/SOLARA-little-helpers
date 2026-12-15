@@ -233,6 +233,14 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 [Edition notes](books/hennesseyism-book-fifteen/EDITION_NOTES.md) · [Verification](books/hennesseyism-book-fifteen/VALIDATION.md) · [Rights and attribution](books/hennesseyism-book-fifteen/RIGHTS.md)
 
+## Book 029 — The Stories Grandchildren Keep Forever
+
+[Open the book and downloads](books/the-stories-grandchildren-keep-forever/README.md) · [Read online](books/the-stories-grandchildren-keep-forever/BOOK.md) · [Reading PDF](books/the-stories-grandchildren-keep-forever/The_Stories_Grandchildren_Keep_Forever.pdf?raw=1) · [Full EPUB](books/the-stories-grandchildren-keep-forever/The_Stories_Grandchildren_Keep_Forever.epub?raw=1)
+
+GitHub reading edition 1.0 · December 15, 2026. Ten short stories from The Wild Garden of a Thousand Stories. A girl calls herself fifty years from now, a teacup-sized dragon listens to a bear’s heart, and Grandma Mildred disputes a pirate’s account of a lawn chair.
+
+[Edition notes](books/the-stories-grandchildren-keep-forever/EDITION_NOTES.md) · [Verification](books/the-stories-grandchildren-keep-forever/VALIDATION.md) · [Rights and attribution](books/the-stories-grandchildren-keep-forever/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

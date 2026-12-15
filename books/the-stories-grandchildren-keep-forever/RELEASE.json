@@ -1,0 +1,61 @@
+{
+  "title": "The Stories Grandchildren Keep Forever",
+  "collection": "The Wild Garden of a Thousand Stories",
+  "catalog_number": "029",
+  "edition": "GitHub reading edition 1.0 · December 15, 2026",
+  "release_date": "2026-12-15",
+  "language": "en",
+  "publisher": "House of Return Paths LLC",
+  "source_metadata_creator": "SOLARA HENNESSEY and Archie Hennessey",
+  "complete_stories": 10,
+  "sample_scope": "Grandpa’s Suitcase Full of Tuesdays",
+  "source": "The_Stories_Grandchildren_Keep_Forever.docx",
+  "reading_pdf": {
+    "path": "The_Stories_Grandchildren_Keep_Forever.pdf",
+    "pages": 36
+  },
+  "verification": "VALIDATION.md",
+  "rights_notice": "RIGHTS.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 38571,
+      "sha256": "f28cd90a4ec3454075f60c85c261ec74cf3e31f7843f81ccecfc199406cddc05"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 715,
+      "sha256": "387bd0f8d22e898439520f1c3f64f344a43b8dfd15c45070870c3994174b8696"
+    },
+    "README.md": {
+      "bytes": 1662,
+      "sha256": "c9f04bd9c838224af1bd77b1e069501018fb5473a0e7c8f31fa05a08e9086832"
+    },
+    "RIGHTS.md": {
+      "bytes": 689,
+      "sha256": "28613108fb5d1bcfaeae1512720ef0cca0884acfef00234f6ce37cc37e5b9e56"
+    },
+    "The_Stories_Grandchildren_Keep_Forever.docx": {
+      "bytes": 53481,
+      "sha256": "99ecbe28e57f5f3598fd0c0a33a3429dd5e9e954b8b68434c40a7381726dc9ad"
+    },
+    "The_Stories_Grandchildren_Keep_Forever.epub": {
+      "bytes": 305690,
+      "sha256": "04f2d5cf39ccb7ec2eed34932cac5b49bdd62e17f6bb540248e6ca0bd0e7aafb"
+    },
+    "The_Stories_Grandchildren_Keep_Forever.pdf": {
+      "bytes": 127301,
+      "sha256": "7bee123fd6a650c90b821577d2d115320ed07875c1bcd9efe406a66c2fee98f0"
+    },
+    "The_Stories_Grandchildren_Keep_Forever_Cover.jpg": {
+      "bytes": 321823,
+      "sha256": "1121a3c4e1eac776278c425b401f2fae723529ef15394e54c23bb33e91cb6412"
+    },
+    "The_Stories_Grandchildren_Keep_Forever_SAMPLE.epub": {
+      "bytes": 286405,
+      "sha256": "652c134eae0e9bb688c8f41e02106421ec773a02b992a0ee057d5d7f0751c87c"
+    },
+    "VALIDATION.md": {
+      "bytes": 1277,
+      "sha256": "10febb592b879a47ecee20c125ab5b0f868bf9cf1b2e6aced213c9c165541913"
+    }
+  }
+}

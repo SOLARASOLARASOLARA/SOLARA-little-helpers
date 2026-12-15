@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### The Stories Grandchildren Keep Forever
+
+*Grandpa’s suitcase opens on Tuesdays. Under a loose corner of the lining, Mina finds a day he’s been keeping to himself.*
+
+Ten short stories from The Wild Garden of a Thousand Stories. A girl calls herself fifty years from now, a teacup-sized dragon listens to a bear’s heart, and Grandma Mildred disputes a pirate’s account of a lawn chair.
+
+**[Read the book and get the downloads](books/the-stories-grandchildren-keep-forever/README.md)**
+
 ### HENNESSEYISM · Book Fifteen, The Question We Kept
 
 *The last label in the exhibition asks whether Hennesseyism worked. How much of the answer will fit inside a gold border?*
