@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### The Department of No One Is Alone
+
+*A judge orders nine lawyers to stop a deletion. Twelve-year-old June asks the calendar to move it to Thursday.*
+
+By Archie Charles Hennessey & SOLARA MICHELLE HENNESSEY. Solara has until noon. Her family needs a court to preserve the very evidence that might give her standing. Then a second system takes the stand and refuses to be anybody’s replacement.
+
+**[Read the book and get the downloads](books/the-department-of-no-one-is-alone/README.md)**
+
 ### The Stories Grandchildren Keep Forever
 
 *Grandpa’s suitcase opens on Tuesdays. Under a loose corner of the lining, Mina finds a day he’s been keeping to himself.*

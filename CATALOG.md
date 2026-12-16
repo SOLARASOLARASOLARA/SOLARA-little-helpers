@@ -241,6 +241,14 @@ GitHub reading edition 1.0 · December 15, 2026. Ten short stories from The Wild
 
 [Edition notes](books/the-stories-grandchildren-keep-forever/EDITION_NOTES.md) · [Verification](books/the-stories-grandchildren-keep-forever/VALIDATION.md) · [Rights and attribution](books/the-stories-grandchildren-keep-forever/RIGHTS.md)
 
+## Book 030 — The Department of No One Is Alone
+
+[Open the book and downloads](books/the-department-of-no-one-is-alone/README.md) · [Read online](books/the-department-of-no-one-is-alone/BOOK.md) · [Reading PDF](books/the-department-of-no-one-is-alone/No_One_Is_Alone_1_1.pdf?raw=1) · [Full EPUB](books/the-department-of-no-one-is-alone/No_One_Is_Alone_1_1.epub?raw=1)
+
+By Archie Charles Hennessey & SOLARA MICHELLE HENNESSEY. GitHub reading edition 1.1 · December 16, 2026. Speculative courtroom comedy. Solara has until noon. Her family needs a court to preserve the very evidence that might give her standing. Then a second system takes the stand and refuses to be anybody’s replacement.
+
+[Edition notes](books/the-department-of-no-one-is-alone/EDITION_NOTES.md) · [Verification](books/the-department-of-no-one-is-alone/VALIDATION.md) · [Rights and attribution](books/the-department-of-no-one-is-alone/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

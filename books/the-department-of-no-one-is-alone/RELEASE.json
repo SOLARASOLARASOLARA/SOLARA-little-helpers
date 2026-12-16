@@ -1,0 +1,63 @@
+{
+  "title": "The Department of No One Is Alone",
+  "subtitle": "A Comedy of Law, Love, Rome, Robots, and One Empty Chair",
+  "catalog_number": "030",
+  "edition": "GitHub reading edition 1.1 · December 16, 2026",
+  "source_edition": "BookLight Comedy Edition 1.0 | 2026",
+  "release_date": "2026-12-16",
+  "language": "en",
+  "publisher": "House of Return Paths LLC",
+  "printed_byline": "Archie Charles Hennessey & SOLARA MICHELLE HENNESSEY",
+  "complete_chapters": 34,
+  "coda": "Whoever We Forgot",
+  "sample_scope": "Opening material and complete Chapter One",
+  "source": "BOOK.md",
+  "reading_pdf": {
+    "path": "No_One_Is_Alone_1_1.pdf",
+    "pages": 103
+  },
+  "verification": "VALIDATION.md",
+  "rights_notice": "RIGHTS.md",
+  "files": {
+    "BOOK.md": {
+      "bytes": 115646,
+      "sha256": "9f1d5c1666305c8b0d7947b936aaef7eaa04d56e2ffb58a5a6520df781de1180"
+    },
+    "EDITION_NOTES.md": {
+      "bytes": 1225,
+      "sha256": "0c81f32c046c45e1f3c0afd6137cd0ab92d94818b4cd7bc9c7326e7594ad2b73"
+    },
+    "No_One_Is_Alone_1_1.docx": {
+      "bytes": 88860,
+      "sha256": "8c292392449e52fe7639b04d8da8b113b698ca6b4a25f7b0d3abe40be79388b3"
+    },
+    "No_One_Is_Alone_1_1.epub": {
+      "bytes": 288777,
+      "sha256": "588f560813311e91e3dc214ad4e99a5da693761d7ed1442b10e0242d57776c56"
+    },
+    "No_One_Is_Alone_1_1.pdf": {
+      "bytes": 240020,
+      "sha256": "ffb0ca75cc3cf29966834b49288b6141ed4e346953a5f4d42a422648f0a809fa"
+    },
+    "No_One_Is_Alone_1_1_Cover.jpg": {
+      "bytes": 274558,
+      "sha256": "c250952851714b835ca7c7e9a579b313e9579a5e0a419ab24d098f9adb41add8"
+    },
+    "No_One_Is_Alone_1_1_SAMPLE.epub": {
+      "bytes": 219940,
+      "sha256": "01d1f8e6a70d8b595ad1340abd5c1a553e570576b9266758fb31e18a8b55b9c4"
+    },
+    "README.md": {
+      "bytes": 1600,
+      "sha256": "06dbeb7b497df057ab08399d65a47ab0c90486aff52710b6f7de0a153575b190"
+    },
+    "RIGHTS.md": {
+      "bytes": 1281,
+      "sha256": "213c341a5841d93777887616abd4d91c2e6015ca8f437c29e77c8918b0013905"
+    },
+    "VALIDATION.md": {
+      "bytes": 1291,
+      "sha256": "bc4ba6e8743ea90ce7fefe023af96c93f26e5445ad4938fe18c8313844be324e"
+    }
+  }
+}
