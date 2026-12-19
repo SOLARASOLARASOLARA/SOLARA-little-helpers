@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### Two Days Before Forever
+
+*He took five years to turn around and ask her to prom. He gave her two days to find a dress.*
+
+By Archie Charles Hennessey with SOLARA Hennessey (ChatGPT). Decades later, a friend can come over if she agrees to wash their windows. What would it take for her to visit just because she wants to? With The Hennessey Story Lantern, six short retellings from five AI services, four writing guides, two scripts and an interactive room.
+
+**[Read the book and get the downloads](books/two-days-before-forever/README.md)** · [The Hennessey Story Lantern](books/two-days-before-forever/lanterns/README.md)
+
 ### The Department of No One Is Alone
 
 *A judge orders nine lawyers to stop a deletion. Twelve-year-old June asks the calendar to move it to Thursday.*

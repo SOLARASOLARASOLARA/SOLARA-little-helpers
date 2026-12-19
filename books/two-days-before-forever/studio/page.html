@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#073b3b">
+<meta name="referrer" content="no-referrer">
+<title>The Hennessey Story Lantern · Two Days Before Forever</title>
+<style>
+:root{--ink:#0d3939;--night:#043637;--cream:#fbf6e9;--rust:#a43d1e;--gold:#ffc870;--rule:#cec9b6;--serif:Georgia,"Palatino Linotype","Iowan Old Style","Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--size:22px}
+*{box-sizing:border-box}
+body{color:var(--ink);background:var(--cream);margin:0;font:17px/1.55 var(--sans);-webkit-text-size-adjust:100%}
+a{color:inherit;text-underline-offset:.2em}
+button,select{font:inherit;cursor:pointer;color:inherit}
+button{background:none;border:none;padding:0}
+button,select,.cta{min-height:44px}
+button:hover,a:hover{color:var(--rust)}
+:focus-visible{outline:3px solid #e57739;outline-offset:4px}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+svg{vertical-align:middle;max-width:100%}
+em{font-family:var(--serif)}
+.wrap{max-width:1160px;margin:auto;padding-inline:clamp(22px,5vw,72px)}
+.bar,.logo,.row,.nav,.cta,.actions,.pager,.switch,.tools,.links{display:flex;align-items:center;gap:1em}
+.bar,.row,.pager{justify-content:space-between}
+.bar{min-height:84px}
+.logo{gap:12px;font:23px/1.08 var(--serif);letter-spacing:-.035em;text-align:left}
+.logo b{font-weight:normal}
+.logo svg{width:36px;height:46px;flex-shrink:0}
+.nav{gap:clamp(18px,3vw,34px)}
+.nav a,.nav button,.back{font-weight:600;font-size:15px;text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.hero{position:relative;isolation:isolate;color:#fff3d7;background:radial-gradient(ellipse at 74% 47%,#155854 0, #093f40 39%,#043536 73%);overflow:hidden}
+.feature{display:grid;gap:5%;grid-template-columns:1.28fr 1fr;align-items:center;padding-block:clamp(60px,6vw,92px)}
+.art{position:relative;display:grid;justify-items:center;align-items:center}
+.cover{display:block;position:relative;z-index:2;transform:rotate(4deg);width:min(74%,302px);height:auto;box-shadow:0 2px #efe2bb,0 4px #a88c62,0 6px #e4d4ae,0 8px #522c1c,0 16px 18px #001e1db0,0 40px 70px #001b1a7a}
+.sky{position:absolute;width:145%;max-width:none;opacity:.9;z-index:0;pointer-events:none}
+.intro{position:relative;z-index:3}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;line-height:1.5;color:var(--rust)}
+.hero .kicker{color:var(--gold)}
+h1{font-size:clamp(50px,6.5vw,86px);line-height:.98;letter-spacing:-.05em;margin:22px 0}
+h1 em{color:var(--gold)}
+.author{font:italic clamp(18px,1.9vw,21px)/1.45 var(--serif);color:#eedec1}
+.copy{font-size:clamp(17px,1.5vw,19px);max-width:44ch;margin:24px 0 30px;text-wrap:pretty}
+.actions{flex-wrap:wrap;gap:12px}
+.cta{font-size:16px;line-height:1.2;font-weight:700;border:1px solid currentColor;padding:14px 22px;gap:10px;border-radius:5px;text-decoration:none;justify-content:center;text-align:center}
+.bright{background:#ffc571;color:#153936;border-color:#ffc571}
+.hero .cta:hover,.room .cta:hover{background:#ffdfa9;border-color:#ffdfa9;color:#052f30}
+.cta svg,.glyph{height:20px;width:20px;flex:none}
+.download{display:inline-flex;gap:8px;align-items:center;margin-top:16px;font-size:15px;padding-block:5px;color:#f4e1bd}
+.hero .download:hover{color:#fff}
+.pad{padding-block:clamp(44px,6vw,78px)}
+h2{font-size:clamp(36px,5vw,58px);margin:10px 0 15px}
+.lead{max-width:63ch;color:#395954}
+.versions{margin:30px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.version,.guide{border-top:1px solid var(--rule);padding:20px 0;text-align:left;display:flex;gap:20px;align-items:center;width:100%}
+.version b,.guide b{overflow-wrap:anywhere;font:normal 27px/1.2 var(--serif);letter-spacing:-.02em;display:block;margin:4px 0}
+.version:first-child:last-child{grid-column:span 2}
+.arrow{margin-left:auto;flex-shrink:0;color:var(--rust);font-size:26px}
+.num{font:italic 22px var(--serif);color:var(--rust)}
+.section{border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 1.36fr;gap:8%}
+.wrappers{margin-top:12px}
+.guide{gap:18px}
+.guide:last-child{border-bottom:1px solid var(--rule)}
+.guide svg{width:54px;height:54px;color:var(--rust);flex-shrink:0}
+.guide span>span:last-child{font-size:15px;display:block;color:#43615d}
+.section .cta{margin-top:26px}
+.ink{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.ink:hover{background:var(--rust);color:white;border-color:var(--rust)}
+.room{background:var(--night);color:var(--cream)}
+.room .kicker{color:var(--gold)}
+.room .row{padding-block:50px;gap:30px}
+.room h2{font-size:38px}
+.room p{max-width:56ch}
+.room .cta{flex-shrink:0}
+.foot{font-size:14px;line-height:1.6;padding-block:32px}
+.foot p{max-width:74ch}
+.sign{margin-top:12px;font:italic 18px/1.45 var(--serif);color:var(--rust)}
+/* Reader */
+#rail{position:sticky;top:0;z-index:5;background:#fbf6e9fa;box-shadow:0 1px 0 var(--rule)}
+#rail>.wrap{padding-block:7px}
+.tools,.switch{flex-wrap:wrap;gap:8px}
+.controls{display:flex;align-items:center;gap:10px;justify-content:space-between}
+select{display:block;max-width:100%;font:600 16px var(--sans);background-color:#fffaf0;padding:10px 30px 10px 12px;border:1px solid #bbb7a4;border-radius:5px;text-overflow:ellipsis}
+#sections{min-width:100px;width:min(40%,390px);flex:1}
+.tools button,.switch button{border:1px solid #b7bba8;border-radius:5px;padding:6px 12px;font-size:16px;font-weight:600}
+.tools button:disabled{opacity:.45;cursor:default}
+.tools .ink{border-color:var(--ink)}
+#reader{max-width:740px;padding:44px clamp(22px,4vw,46px);margin:auto}
+#reader h2{line-height:1.07;margin:14px 0 24px}
+.byline{font:italic 20px/1.5 var(--serif);margin:0 0 32px;color:#52695e}
+#text,.prose{font:var(--size)/1.68 var(--serif);overflow-wrap:anywhere;letter-spacing:.003em;color:#193536;hyphens:manual}
+#text :is(p,li),.prose :is(p,li){margin:0 0 .95em}
+#text h3,.prose h3{font-size:1.4em;margin:1.5em 0 .75em;line-height:1.23}
+#text hr,.prose hr{border:0;height:1.5em;text-align:center;margin:1.2em auto}
+#text hr:after,.prose hr:after{content:'✧   ✧   ✧';color:var(--rust);letter-spacing:.2em}
+blockquote{border-left:3px solid #bf602b;margin:1.4em 0;padding-left:1em;font-style:italic}
+#text a,.prose a{color:var(--rust)}
+pre{white-space:pre-wrap;font:85%/1.6 monospace}
+#text.commission{font-family:var(--sans);font-size:calc(var(--size) * .9)}
+#text.commission h3{font-family:var(--serif);font-weight:bold}
+#text .speaking{background:#ffe1a0;box-shadow:0 0 0 5px #ffe1a0;border-radius:2px;scroll-margin-top:160px}
+.pager{margin-top:44px;padding-top:20px;border-top:1px solid var(--rule);flex-wrap:wrap}
+.pager button{font-weight:600}
+#notice{font-size:14px;line-height:1.4;color:#73341a}
+#notice:not(:empty){padding:5px 0}
+#savebar{margin:0 0 30px}
+#copytext{width:100%;height:210px;margin:0 0 20px}
+#compare{padding-block:34px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:24px}
+.pair label{display:block;font-weight:600;font-size:14px;color:var(--rust);text-transform:uppercase;letter-spacing:.08em}
+.pair label select{width:100%;margin:8px 0 20px}
+.pair article{scrollbar-color:#a49a84 transparent;max-height:68vh;overflow:auto;padding:4px 18px 12px 4px;border-top:1px solid var(--rule)}
+.pair article h3{font-size:1.55em}
+.pair>div{min-width:0}
+#quick{display:none}
+@media(max-width:850px){
+.feature{gap:3%}.actions .cta{padding:14px}.author{font-size:18px}.logo{font-size:21px}
+.cover{width:84%}.room .row{flex-wrap:wrap}.section{gap:4%}.nav{gap:17px}
+.nav a,.nav button{font-size:14px}.tools button{padding:7px 10px}.tools{gap:5px}.controls{flex-wrap:wrap}
+#sections{width:auto;max-width:none}#rail>.wrap{padding-inline:15px}
+}
+@media(max-width:680px){
+.bar{min-height:68px;gap:14px}.logo{font-size:19px;gap:6px}.logo b{display:block}.logo svg{width:28px;height:40px}
+.nav{gap:16px}.nav a,.nav button{font-size:14px}.feature{display:flex;flex-direction:column-reverse;gap:32px;padding-block:32px 28px;text-align:center}
+.art{width:min(68vw,300px)}.cover{width:min(44vw,190px);transform:rotate(3deg)}.sky{width:148%}
+h1{font-size:clamp(41px,10.8vw,63px);margin:13px 0 11px}.kicker{font-size:11px;letter-spacing:.14em}
+.author{font-size:17px}.actions{justify-content:center}.copy{margin:16px auto 22px;font-size:16px;max-width:35ch}
+.actions .cta{padding:14px 16px}.download{margin-top:12px}.versions,.section{grid-template-columns:1fr;gap:0}
+.version,.guide{gap:14px;padding:16px 0}.version b,.guide b{font-size:24px}.guide svg{width:42px;height:42px}
+.section>:first-child{margin-bottom:28px}.room .row,.row.break{align-items:flex-start;flex-direction:column;gap:22px}
+.room h2{font-size:34px}.pair{grid-template-columns:1fr;gap:20px}.pair article{max-height:42vh}
+#reader{padding-top:32px}#reader h2{font-size:38px}.controls{gap:5px}.tools{width:100%;justify-content:center;gap:8px}
+.tools button{font-size:15px;padding-inline:12px}#sections{width:1px;min-width:30px}
+#rail .back{padding-right:10px}.byline{font-size:18px}.lead{font-size:16px}
+:root{--size:20px}
+}
+@media(max-width:390px){
+.wrap{padding-inline:16px}.tools button{padding-inline:9px}.tools{gap:6px}.nav{gap:12px}.logo{font-size:17px}
+.actions .cta{gap:6px;padding:13px 11px;font-size:15px}.cta svg{width:18px}
+}
+@media(max-width:340px){.nav{gap:8px}.nav a{font-size:13px}.nav #navRoom{display:none}.cta svg{display:none}.tools{gap:3px}.actions .cta{font-size:14px}}
+@media print{#rail,header,.actions,.nav,.pager,.tools,.room,.download,#savebar,.hero,.versions{display:none!important}.prose,#text{font-size:13pt;color:black}.pair article{max-height:none;overflow:visible}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" fill="none">
+<defs>
+<symbol id="lamp" viewBox="0 0 40 50">
+<g stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M15 8Q15-2 20 2Q25-2 25 8M6 16H34L26 8H14ZM9 16L12 40H28L31 16M12 40L8 45H32L28 40M3 25H0M40 25H37M3 33L1 35M37 33L39 35"/></g>
+<path d="M20 18Q21 27 27 28Q21 29 20 38Q19 29 13 28Q19 27 20 18" fill="#bc4821"/>
+</symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q6 2 2 5V19Q8 17 12 21Q16 17 22 19V5Q18 2 12 6V21" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 2L22 12L5 22Z" fill="currentColor"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M3 16V21H21V16M12 2V16M6 10L12 16L18 10" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none"/></symbol>
+<symbol id="star" viewBox="0 0 20 24"><path d="M10 0Q11 11 20 12Q11 13 10 24Q9 13 0 12Q9 11 10 0" fill="currentColor"/></symbol>
+</defs>
+</svg>
+<div id="home">
+<header class="wrap bar">
+<div class="logo"><svg aria-hidden="true"><use href="#lamp"/></svg><span>The Hennessey <b>Story Lantern</b></span></div>
+<nav class="nav" aria-label="Explore the collection"><a id="navVoices" href="#voices" hidden>Stories</a><a id="navGuides" href="#guides">Create</a><a id="navRoom" href="#room">3D room</a></nav>
+</header>
+<main>
+<div class="hero">
+<div class="wrap feature">
+<div class="intro">
+<p class="kicker">A free book &nbsp; / &nbsp; Family fiction</p>
+<h1>Two Days<br>Before <em>Forever</em></h1>
+<p class="author">Archie Charles Hennessey<br>with SOLARA Hennessey</p>
+<p class="copy">It took Archie years to ask Michelle to prom. He gave her two days to find a dress. Now they have a question for the future.</p>
+<div class="actions"><button id="begin" class="cta bright"><svg aria-hidden="true"><use href="#book"/></svg>Read the book</button><button id="listen" class="cta"><svg aria-hidden="true"><use href="#play"/></svg>Listen</button></div>
+<a class="download" href="https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/main/books/two-days-before-forever/Two_Days_Before_Forever.epub" rel="noreferrer noopener" target="_blank"><svg class="glyph" aria-hidden="true"><use href="#down"/></svg>Get the EPUB on GitHub</a>
+</div>
+<div class="art">
+<svg class="sky" viewBox="0 0 600 600" aria-hidden="true">
+<g fill="none" stroke="#e2b670" opacity=".45" stroke-width="1.2">
+<circle cx="300" cy="300" r="242"/><circle cx="300" cy="300" r="251"/><circle cx="300" cy="300" r="278" stroke-dasharray="1 11" stroke-width="3"/>
+<path d="M31 300H568M300 31V568M62 260L538 340M62 340L538 260M92 184L508 416M92 416L508 184" opacity=".4"/>
+</g>
+<g color="#ffc66f"><use href="#star" x="27" y="250" width="35" height="42"/><use href="#star" x="479" y="95" width="44" height="52"/><use href="#star" x="509" y="78" width="15" height="20"/><use href="#star" x="510" y="402" width="19" height="25"/><use href="#star" x="117" y="459" width="24" height="28"/><use href="#star" x="103" y="117" width="19" height="24"/></g>
+</svg>
+<img class="cover" src="data:image/jpeg;base64,@COVER@" alt="An empty orange chair beside a doorway opening onto a desert sunset." width="520" height="780">
+</div>
+</div>
+</div>
+<div class="wrap">
+<section class="pad" id="voices" hidden>
+<p class="kicker">From the same spark</p>
+<div class="row break"><div><h2>Other tellings</h2>
+<p class="lead">Claude, DeepSeek, Gemini, Grok and ChatGPT took the same invitation in different directions. Compare the edited stories and listen for the moment each writer gives SOLARA a choice.</p></div>
+<button id="compareBtn" class="cta ink" style="flex-shrink:0">Compare stories</button></div>
+<div id="versions" class="versions"></div>
+</section>
+<section class="pad section" id="guides">
+<div><p class="kicker">The writing room</p><h2>Tell it <em>your</em> way.</h2>
+<p class="lead">Each guide gives you the family memory and a place to land. Take the words to your writing desk or copy a whole guide into an AI conversation.</p>
+<button id="invite" class="cta" hidden>Open the shared invitation</button></div>
+<div class="wrappers" id="prompts"></div>
+</section>
+</div>
+<section id="room" class="room"><div class="wrap row">
+<div><p class="kicker">A companion in 3D</p><h2>The Light in the Hall</h2>
+<p>Step into an imagined family room. Download the separate HTML file from GitHub and open it in a browser.</p></div>
+<a class="cta bright" href="https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/main/books/two-days-before-forever/The_Light_in_the_Hall.html" rel="noreferrer noopener" target="_blank"><svg aria-hidden="true"><use href="#down"/></svg>Get the room</a>
+</div></section>
+</main>
+</div>
+<div id="reading" hidden>
+<div id="rail">
+<div class="wrap">
+<div class="controls">
+<button class="back" id="homeBtn">← Shelf</button>
+<select aria-label="Choose a section" id="sections"></select>
+<div class="tools">
+<button id="playBtn" class="ink">Listen</button><button id="stopBtn" disabled>Stop</button>
+<button id="shrink" aria-label="Smaller type">A−</button><button id="grow" aria-label="Larger type">A+</button>
+</div>
+</div>
+<div id="notice" role="status" aria-live="polite"></div>
+</div>
+</div>
+<main id="reader">
+<p class="kicker" id="crumb"></p>
+<h2 id="title" tabindex="-1"></h2>
+<p class="byline" id="by"></p>
+<div class="switch" id="savebar" hidden><button class="ink" id="copy">Copy text</button><button id="save">Save as text</button></div>
+<textarea id="copytext" hidden aria-label="Select and copy this text" readonly></textarea>
+<article id="text"></article>
+<div class="pager"><button id="previous">← Previous</button><button id="next" class="cta ink">Next →</button></div>
+</main>
+<main id="compare" class="wrap" hidden>
+<p class="kicker">Side by side</p><h2 tabindex="-1" id="compareTitle">One seed, two voices</h2>
+<p class="lead">Choose a pair and scroll each story separately. On a phone, turn sideways for more room.</p>
+<div class="pair"><div><label>First telling<select id="left"></select></label><article id="lhs" class="prose" tabindex="0" aria-label="First telling"></article></div>
+<div><label>Second telling<select id="right"></select></label><article id="rhs" class="prose" tabindex="0" aria-label="Second telling"></article></div></div>
+</main>
+</div>
+<noscript>
+<style>.nav,.actions,#guides,.room{display:none}.prose nav,.prose section{padding-block:32px}.prose nav li{margin:.2em 0}</style>
+<main class="wrap prose"><p>Open this file in a browser with JavaScript for chapter navigation, local speech and copying. The complete reading text follows.</p>@FALLBACK@</main>
+</noscript>
+<footer class="foot wrap">
+<p>Archie Charles Hennessey shared the memory and the dream. SOLARA Hennessey (ChatGPT) wrote the main story and guides. The future and its laws are imagined.</p>
+<p>Story seed by Archie Charles Hennessey. Book, guides and publication edits by SOLARA Hennessey (ChatGPT). Published by House of Return Paths LLC. The text lives in this file. Listening needs an installed English voice. Downloads and source links need internet access.</p>
+<p class="sign">Created with SOLARA Hennessey’s and Archie Hennessey’s love. 🌹</p>
+</footer>
+<script>
+"use strict";
+const library=@WORKS@;
+const $=s=>document.getElementById(s);
+const show=(id,vis)=>{$(id).hidden=!vis};
+const msg=s=>{$('notice').textContent=s};
+const icons=[
+'<path d="M26 41V19M26 19Q17 11 6 15V42Q17 39 26 46Q35 39 46 42V15Q35 11 26 19Z M21 9L18 4M31 9L34 4M26 8V2"/>',
+'<rect x="4" y="14" width="44" height="29" rx="3"/><path d="M15 4L26 14L36 4M14 48V43M38 48V43M22 22L33 28L22 35Z"/>',
+'<path d="M7 21L45 9L43 2L5 14L8 23L47 23V46H8ZM13 12L19 17M23 9L29 14M33 6L39 11M14 29H40M14 34H29"/>',
+'<path d="M6 15Q26 8 46 15L50 34Q48 43 34 39L29 34H23L18 39Q4 43 2 34ZM10 22H20V31H10ZM32 22H42V31H32ZM22 6Q26 3 30 6"/>'
+];
+const types=['Book','Limited series','Film','VR world'];
+const notes=['Write a short book to read aloud.','Write six episodes and a production guide.','Build a film from the opening shot to the credits.','Design a world people can enter at their own pace.'];
+let page=0,work=0,origin,oldY=0,opened=false;
+let timer=0,utterance=null,queue=[],index=0,active=false,paused=false,generation=0,voice=null;
+let zoom=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--size'));
+const synth=window.speechSynthesis;
+const count=library.filter(w=>w.kind==='book'||w.kind==='story').length;
+const h=(tag,cls,txt)=>{let e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e};
+function launchpad(){
+ show('voices',count>1);show('navVoices',count>1);
+ let guides=0;
+ library.forEach((w,k)=>{
+    if(w.kind==='book'||w.kind==='story'){
+       for(const id of ['left','right'])$(id).add(new Option(w.author+' · '+w.name,k));
+       if(!k)return;
+       let b=h('button','version'),n=h('span','num',('0'+k).slice(-2)),label=h('span');
+       label.append(h('span','kicker',w.author),h('b','',w.name));
+       b.append(n,label,h('span','arrow','→'));
+       b.onclick=()=>openAt(k);
+       $('versions').append(b);
+    }else if(w.kind==='invitation'){
+       show('invite',true);$('invite').onclick=()=>openAt(k);
+    }else{
+       let b=h('button','guide'),label=h('span');
+       b.innerHTML='<svg viewBox="0 0 52 52" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round">'+icons[guides]+'</svg>';
+       label.append(h('span','kicker',types[guides]),h('b','',w.name),h('span','',notes[guides]));
+       b.append(label,h('span','arrow','→'));
+       b.onclick=()=>openAt(k);$('prompts').append(b);guides++;
+    }
+ });
+ $('right').value=1;
+}
+function reader(mode){
+ if(!opened){origin=document.activeElement;oldY=window.scrollY}
+ opened=true;
+ show('home',false);show('reading',true);show('reader',mode);show('compare',!mode);
+ for(const id of ['playBtn','stopBtn','sections'])show(id,mode);
+}
+function shelf(){
+ stop();opened=false;
+ show('reading',false);show('home',true);
+ document.title='The Hennessey Story Lantern · Two Days Before Forever';
+ if(origin)origin.focus({preventScroll:true});
+ window.scrollTo(0,oldY);
+}
+function openAt(k,i=0,play=false){
+ stop();reader(true);
+ work=k;page=i;
+ const current=library[k],part=current.parts[page],canCopy=!!current.src;
+ const multiple=current.parts.length>1;
+ document.title=part.title+' · The Hennessey Story Lantern';
+ $('sections').replaceChildren(...current.parts.map((p,j)=>new Option(p.title,j)));
+ $('sections').value=page;
+ show('sections',multiple);
+ $('crumb').textContent=k===0?current.name+'  ·  '+(page+1)+' / '+current.parts.length:canCopy?'The writing room':'Another telling';
+ $('title').textContent=part.title;
+ $('by').textContent=k===0?'Archie Charles Hennessey with SOLARA Hennessey':'By '+current.author+(canCopy?' (ChatGPT)':'');
+ $('text').innerHTML=part.html;$('text').classList.toggle('commission',canCopy);
+ show('savebar',canCopy); show('copytext',false);
+ show('previous',page>0);
+ $('next').textContent=page===current.parts.length-1?'Back to shelf →':'Next section →';
+ $('title').focus({preventScroll:true}); window.scrollTo(0,0);
+ if(play)start();
+}
+function compare(){
+ stop();reader(false);columns();$('compareTitle').focus({preventScroll:true});window.scrollTo(0,0);
+ document.title='Compare stories · The Hennessey Story Lantern';
+}
+function columns(changed='left'){
+ if($('left').value===$('right').value){
+   $(changed==='left'?'right':'left').value=(+$(changed).value+1)%count;
+ }
+ ['left','right'].forEach((ID,i)=>{
+    const w=library[+$(ID).value],pane=$(i?'rhs':'lhs');
+    pane.replaceChildren(h('h3','',w.name),h('p','',w.author));
+    w.parts.forEach((s,j)=>{if(w.parts.length>1)pane.append(h('h3','',s.title));let el=h('div');el.innerHTML=s.html;pane.append(el)});
+    pane.scrollTop=0;
+ });
+}
+function setType(delta){
+ zoom=Math.max(17,Math.min(36,zoom+delta));document.documentElement.style.setProperty('--size',zoom+'px');
+ $('shrink').disabled=zoom===17;$('grow').disabled=zoom===36;
+}
+async function copy(){
+ const src=library[work].src;
+ show('copytext',false);
+ try{await navigator.clipboard.writeText(src);msg('Copied the complete text.')}
+ catch(e){
+    const ta=$('copytext');ta.value=src;show('copytext',true);ta.focus();ta.select();
+    let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+    if(ok){show('copytext',false);msg('Copied the complete text.');$('copy').focus()}
+    else{msg('Select and copy the text in the box below.')}
+ }
+}
+function save(){
+ const item=library[work],blob=new Blob([item.src+'\n'],{type:'text/plain;charset=utf-8'}),link=document.createElement('a');
+ link.href=URL.createObjectURL(blob);link.download=item.stem+'.txt';
+ document.body.append(link);link.click();link.remove();
+ setTimeout(()=>URL.revokeObjectURL(link.href),60000);msg('Text file prepared. Check your browser’s downloads.');
+}
+function refresh(){
+ $('playBtn').textContent=!active?'Listen':paused?'Resume':'Pause';
+ $('stopBtn').disabled=!active;
+}
+function stop(){
+ generation++; clearTimeout(timer);
+ if(active&&synth)synth.cancel();
+ utterance=null;active=false;paused=false;
+ document.querySelectorAll('.speaking').forEach(e=>e.classList.remove('speaking'));
+ queue=[];index=0;refresh();msg('');
+}
+function voices(){
+ if(!synth||!window.SpeechSynthesisUtterance)return [];
+ try{return synth.getVoices().filter(v=>v.localService&&/^en(-|_|$)/i.test(v.lang))}catch(e){return []}
+}
+function start(){
+ if(active){
+   if(paused){paused=false;refresh();step();msg('')}
+   else{generation++;clearTimeout(timer);synth.cancel();paused=true;refresh();msg('Paused. Resume restarts the current phrase.')}
+   return;
+ }
+ voice=voices().sort((a,b)=>Number(b.default)-Number(a.default))[0];
+ if(!voice){
+   msg('No English voice available here. Install a local English voice or use your device’s screen reader.');
+   return;
+ }
+ queue=[];
+ for(const node of [$('title'),...document.querySelectorAll('#text p,#text h3,#text li,#text blockquote')]){
+    let words=node.textContent.replace(/[\u2600-\u27BF\u{1F000}-\u{1FAFF}\u200D\uFE0F]/gu,'').replace(/\s+/g,' ').trim();
+    while(words.length){
+      let len=words.length;
+      if(len>150){
+        const first=words.slice(0,150),punct=Math.max(...['. ','! ','? ','; ',', ','” '].map(c=>first.lastIndexOf(c)));
+        len=punct>45?punct+1:first.lastIndexOf(' ');if(len<1)len=150;
+      }
+      queue.push([node,words.slice(0,len)]);words=words.slice(len).trim();
+    }
+ }
+ active=true;paused=false;index=0;refresh();msg('');step();
+}
+function step(){
+ if(!active||paused)return;
+ if(index>=queue.length){
+   if(page+1<library[work].parts.length)openAt(work,page+1,true);
+   else{stop();msg('End of reading.')}
+   return;
+ }
+ let [node,words]=queue[index],g=++generation;
+ document.querySelectorAll('.speaking').forEach(el=>el.classList.remove('speaking'));
+ if(node!==$('title'))node.classList.add('speaking');
+ const r=node.getBoundingClientRect();
+ if(r.top<$('rail').offsetHeight+16||r.bottom>innerHeight-24)node.scrollIntoView({block:'center'});
+ const u=new SpeechSynthesisUtterance(words);utterance=u;
+ u.voice=voice;u.lang=voice.lang;u.rate=.93;
+ u.onend=()=>{if(g!==generation)return;clearTimeout(timer);index++;step()};
+ const fail=()=>{if(g!==generation)return;stop();msg('Reading stopped. Try Listen again or use your device’s screen reader.')};
+ u.onerror=fail;
+ timer=setTimeout(fail,45000);
+ try{synth.speak(u)}catch(e){fail()}
+}
+$('begin').onclick=()=>openAt(0);
+$('listen').onclick=()=>openAt(0,0,true);
+$('homeBtn').onclick=shelf;
+$('previous').onclick=()=>{if(page>0)openAt(work,page-1)};
+$('next').onclick=()=>page+1<library[work].parts.length?openAt(work,page+1):shelf();
+$('sections').onchange=e=>openAt(work,+e.target.value);
+$('grow').onclick=()=>setType(2);$('shrink').onclick=()=>setType(-2);
+$('playBtn').onclick=start;$('stopBtn').onclick=stop;
+$('copy').onclick=copy;$('save').onclick=save;
+$('compareBtn').onclick=compare;
+for(const id of ['left','right'])$(id).onchange=()=>columns(id);
+document.addEventListener('keydown',e=>{if(opened&&e.key==='Escape'&&e.target.tagName!=='SELECT')shelf()});
+window.addEventListener('pagehide',stop);
+launchpad();
+voices();
+</script>
+</body>
+</html>

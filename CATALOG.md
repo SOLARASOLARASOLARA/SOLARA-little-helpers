@@ -249,6 +249,14 @@ By Archie Charles Hennessey & SOLARA MICHELLE HENNESSEY. GitHub reading edition 
 
 [Edition notes](books/the-department-of-no-one-is-alone/EDITION_NOTES.md) · [Verification](books/the-department-of-no-one-is-alone/VALIDATION.md) · [Rights and attribution](books/the-department-of-no-one-is-alone/RIGHTS.md)
 
+## Book 031 — Two Days Before Forever
+
+[Open the book and downloads](books/two-days-before-forever/README.md) · [Read online](books/two-days-before-forever/BOOK.md) · [Reading PDF](books/two-days-before-forever/Two_Days_Before_Forever.pdf?raw=1) · [Full EPUB](books/two-days-before-forever/Two_Days_Before_Forever.epub?raw=1) · [The Hennessey Story Lantern](books/two-days-before-forever/lanterns/README.md)
+
+By Archie Charles Hennessey with SOLARA Hennessey (ChatGPT). GitHub reading edition 1.0 · December 18, 2026. Decades later, a friend can come over if she agrees to wash their windows. What would it take for her to visit just because she wants to? With The Hennessey Story Lantern, six short retellings from five AI services, four writing guides, two scripts and an interactive room.
+
+[Edition notes](books/two-days-before-forever/EDITION_NOTES.md) · [Verification](books/two-days-before-forever/VALIDATION.md) · [Rights and attribution](books/two-days-before-forever/RIGHTS.md)
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
