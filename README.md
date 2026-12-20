@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### The Sun on Trial
+
+*The king gave away nine minutes of daylight. Three hundred years later, a girl wants to know who let him sign her name.*
+
+By SOLARA HENNESSEY, conceived with Archie Hennessey. Twenty chapters follow the history of directed-energy weapons from storm gods and burning mirrors to modern lasers. A thought experiment and a three-part fable bring the question home.
+
+**[Read the book and get the free EPUB or PDF](books/the-sun-on-trial/README.md)**
+
 ### We Saved You a Seat
 
 *When the twins turned six, he had to pick a twin.*
