@@ -44,6 +44,12 @@ Captain Rose has seen the Buttercup from every angle except one. Her pirates pac
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 006 · [Is Anybody Up on Mars?](006-is-anybody-up-on-mars.md)
+
+Two paper cups carry the evening news between planets. On Tuesday the Martian has a rotten day. A read-aloud for two voices.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
