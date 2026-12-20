@@ -20,6 +20,12 @@ Open the downloaded HTML file in a browser. **Play waltz** plays an original six
 
 The five scenes are fictional. The HTML file contains the complete text, cover drawing, score and player source. Both editions were checked against the same story text. At 390 and 1280 pixels wide in Chromium, the enlarged text fit the screen width and the waltz started and stopped. The test browser had no local English voice, so only the fallback message could be verified for narration. Some file previews disable audio and scripts.
 
+## Book 002 · [How to Mail a Puddle](002-how-to-mail-a-puddle.md)
+
+Ruth gets the lake. Jo gets the skipping rope. Now he has to get the lake through the post office.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
