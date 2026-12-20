@@ -26,6 +26,12 @@ Ruth gets the lake. Jo gets the skipping rope. Now he has to get the lake throug
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 003 · [The Museum of Small Noises](003-the-museum-of-small-noises.md)
+
+The director has a pea, a loose tooth and a screwdriver. A visitor from the bell factory would like him to leave one particular exhibit alone.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
