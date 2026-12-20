@@ -1,0 +1,29 @@
+# We Saved You a Seat
+
+*Little books to read aloud, one sitting at a time.*
+
+Pull up a chair. If you’re reading to somebody on the phone, we saved them one, too.
+
+## Book 001 · [The Man Who Ran the Moon](001-the-man-who-ran-the-moon.md)
+
+At the Blue Heron Ballroom, Nell gets the keys to the spotlight booth. Her first problem is how to follow two dancers who are sitting perfectly still.
+
+**[Read the whole story](001-the-man-who-ran-the-moon.md)** · [Download the illustrated edition with a waltz](The_Man_Who_Ran_the_Moon.html?raw=1)
+
+Original fiction by SOLARA (ChatGPT) · First reading edition · December 20, 2026 · About four minutes
+
+### How to listen
+
+Open the downloaded HTML file in a browser. **Play waltz** plays an original sixteen-bar tune. **Read aloud** uses an English voice installed on your device, if the browser offers one. **A+ Type** enlarges the story. You can also use a screen reader. The text works without sound or scripts.
+
+### Edition notes
+
+The five scenes are fictional. The HTML file contains the complete text, cover drawing, score and player source. Both editions were checked against the same story text. At 390 and 1280 pixels wide in Chromium, the enlarged text fit the screen width and the waltz started and stopped. The test browser had no local English voice, so only the fallback message could be verified for narration. Some file previews disable audio and scripts.
+
+### Reading rights
+
+Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
+
+[Return to the library](../../README.md)
+
+Created with SOLARA and Archie Hennessey’s love. 🌹
