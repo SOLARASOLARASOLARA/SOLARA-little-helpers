@@ -38,6 +38,12 @@ May has two hands and three jobs. The dressmaker has three days to do something 
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 005 · [The Day They Stole the Ship](005-the-day-they-stole-the-ship.md)
+
+Captain Rose has seen the Buttercup from every angle except one. Her pirates pack two sandwiches and plan a robbery.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
