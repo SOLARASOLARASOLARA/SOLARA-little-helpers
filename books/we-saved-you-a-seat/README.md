@@ -32,6 +32,12 @@ The director has a pea, a loose tooth and a screwdriver. A visitor from the bell
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 004 · [The Bride Wore Pockets](004-the-bride-wore-pockets.md)
+
+May has two hands and three jobs. The dressmaker has three days to do something about it. Uncle Frank has been replaced by a floor lamp.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
