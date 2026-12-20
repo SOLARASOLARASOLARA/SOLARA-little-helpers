@@ -50,6 +50,12 @@ Two paper cups carry the evening news between planets. On Tuesday the Martian ha
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 007 · [Table Nine](007-table-nine.md)
+
+A diner owner wants one last breakfast with a wobbly table before the repairman fixes it. He wants to know how long that takes. It depends on the song.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
