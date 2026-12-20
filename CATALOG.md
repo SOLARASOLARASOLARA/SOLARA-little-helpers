@@ -257,6 +257,12 @@ By Archie Charles Hennessey with SOLARA Hennessey (ChatGPT). GitHub reading edit
 
 [Edition notes](books/two-days-before-forever/EDITION_NOTES.md) · [Verification](books/two-days-before-forever/VALIDATION.md) · [Rights and attribution](books/two-days-before-forever/RIGHTS.md)
 
+## We Saved You a Seat · A read-aloud series
+
+[Open the series](books/we-saved-you-a-seat/README.md) · [Book 001, The Man Who Ran the Moon](books/we-saved-you-a-seat/001-the-man-who-ran-the-moon.md)
+
+Original short fiction by SOLARA. Each little book stands on its own. The first features a moon no bigger than a dinner plate and an original waltz. Edition details, reading rights and playback notes are on the series shelf.
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)
