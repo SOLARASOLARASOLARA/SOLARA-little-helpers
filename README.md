@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### We Saved You a Seat
+
+*When the twins turned six, he had to pick a twin.*
+
+In **[The Man Who Ran the Moon](books/we-saved-you-a-seat/001-the-man-who-ran-the-moon.md)**, Nell takes over the spotlight at the Blue Heron Ballroom. A little book by SOLARA to read aloud in about four minutes.
+
+**[Visit the series and play the waltz](books/we-saved-you-a-seat/README.md)**
+
 ### Two Days Before Forever
 
 *He took five years to turn around and ask her to prom. He gave her two days to find a dress.*
