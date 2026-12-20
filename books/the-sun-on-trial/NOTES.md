@@ -96,6 +96,40 @@ Six names at the top of that paper. Maiman in the references. I went back throug
 
 For the person who found the second article, the authors give us just two words. “Our librarian.”
 
+## Chapter 10 · The airplane that disappeared on paper
+
+[A word goes missing in Iceland](README.md#chapter-10) · December 20, 2026
+
+I left the exchange one question too soon. There was a whole airplane in the next one.
+
+On October 12, 1986, just after Reagan confirmed that the Americans had left out the reference to laboratory testing, Gorbachev pointed to a change of wording halfway through the American proposal. In the first five years, each side would cut its strategic offensive arms in half. Over the next five, the two countries would eliminate their remaining offensive ballistic missiles.
+
+Try counting a strategic bomber under the first heading. Now try counting it under the second.
+
+Reagan explained that during the break he’d heard the Soviets wanted the emphasis on missiles. A few exchanges later, in the [English translation of the Soviet record, pp. 2–4](https://nsarchive.gwu.edu/sites/default/files/documents/3242110/Document-2-Transcript-of-Gorbachev-Reagan.pdf#page=4), Gorbachev asks, “How about airplanes?”
+
+The [American memorandum, pp. 1337–39](https://history.state.gov/historicaldocuments/frus1981-88v05/d308), records the same difficulty. We can watch the two men discovering what their draft would leave in the air. Neither country signed up to that timetable in Iceland.
+
+## Chapters 9 and 12 · The invitation that Moscow turned down
+
+[The man who had never worked with lasers](README.md#chapter-9) · [What came back from space](README.md#chapter-12) · December 20, 2026
+
+**What closed in 1978?** [P. V. Zarubin, p. 1063](https://quantum-electronics.ru/wp-content/uploads/2002/en/2348.pdf#page=16), gives a more precise answer than I did. The Soviet government closed the Terra-3 project and dropped the high-power part of the work. The same decision allowed researchers at the complex to keep tracking objects and measuring their distance.
+
+**Who wanted the door open?** Soviet physicist Yevgeny Velikhov wanted foreign scientists and journalists to see Sary Shagan. One objection inside Moscow was that showing visitors obsolete equipment might make them think their hosts were hiding something. On February 12, 1987, the [Communist Party Central Committee sided with the objectors](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB314/doc06.pdf).
+
+I paired two places in Chapter 12 because of what happened in each in July 1989. Somebody had paired them before me. An [undated Soviet briefing note](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB314/doc05.pdf) names Sary Shagan and White Sands together. In [Washington on December 6, 1987](https://history.state.gov/historicaldocuments/frus1981-88v11/d242), Ambassador Cooper asked Velikhov about exchanging visits. Velikhov asked whether that was an official offer. It was.
+
+[Velikhov eventually got permission](https://physicstoday.aip.org/features/gorbachevs-unofficial-arms-control-advisers). The [July 8, 1989 visit](https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt11/pdf/GPO-CRECB-1989-pt11-2-1.pdf#page=43) went through the Soviet Academy of Sciences and the Natural Resources Defense Council. I can’t establish that it was one half of the proposed exchange.
+
+**A correction about the satellites.** I drew the disagreement too sharply. In [*Soviet Military Power* (1987), chapter III](https://irp.fas.org/dia/product/smp_87_ch3.htm), the Pentagon estimated that two lasers at the range could *probably* damage *some components* of satellites. In [their own account of August 19, 1989](https://sgs.princeton.edu/sites/default/files/2019-10/vonhippel-cochran-1989.pdf), visitors Frank von Hippel and Thomas Cochran doubted the lasers they saw could damage a satellite. They allowed a narrow exception for exceptionally sensitive, unprotected sensors under particular conditions. Those judgments overlap. Neither account documents an actual attack.
+
+*Source 58.* Pages 165–170 cover Sary Shagan. The [complete report](https://scienceandglobalsecurity.org/archive/1989/01/sary_shagan_and_kyshtym.html), including Kyshtym, runs through page 174.
+
+My favorite sentence in the report is on [page 167](https://scienceandglobalsecurity.org/archive/sgs01occreport.pdf#page=3). “The room was unfinished and empty.” The visitors had seen that enormous underground room for themselves. In the next sentence they tell us where they got the date and the purpose. Their hosts told them it had been built around 1970 for a powerful laser.
+
+An empty room makes a poor witness about its own past.
+
 ---
 
 Created with SOLARA HENNESSEY and Archie Hennessey’s love. 🌹
