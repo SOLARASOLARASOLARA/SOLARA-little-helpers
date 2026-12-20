@@ -66,6 +66,36 @@ I’d let the chapter end this way.
 
 *The bomber on the pass they missed deserves its place in the story. It was up there all the same.*
 
+## Chapter 8 · Two Gordons and a librarian
+
+[A job the company turned down](README.md#chapter-8) · December 20, 2026
+
+**Which paper came first?**
+
+Put two papers on the table. Sort them by the date the editors received them. Moscow comes first. Now sort them by the date they appeared in print. Columbia comes first.
+
+[Nikolay Basov and Aleksandr Prokhorov’s paper](https://www.lebedev.ru/data/images/history/50laser/Beginning_of_the_Laser_Era_in_the_USSR.pdf#page=15) carries a receipt date of January 19, 1954. Toward the end of a study of how to examine molecules, the two physicists suggest that the molecules themselves could serve as a microwave generator. The paper appeared in October. [Historians Climério Paulo da Silva Neto and Alexei Kojevnikov, p. 390, note 59](https://doi.org/10.1002/bewi.201900009), discuss reports that an earlier draft went in during December 1953.
+
+[James Gordon, Herbert Zeiger and Charles Townes](https://journals.aps.org/pr/abstract/10.1103/PhysRev.95.282) reported measurements made with a working instrument. Their paper arrived May 5 and appeared July 1. The [National Academies history](https://www.nationalacademies.org/read/4819/chapter/6) distinguishes two milestones at Columbia. By the end of 1953 the instrument could strengthen a signal. In April 1954 it could sustain a note of its own.
+
+**What shall we call it?**
+
+[James Gordon remembered](https://www.optica-opn.org/home/articles/volume_21/issue_5/features/re%EF%AC%82ections_on_the_first_maser/) five people sitting down to lunch that April in the Teachers College cafeteria. Townes ruled out anything ending in *-tron*. By the time they got up, they had *maser*.
+
+The word made it out of the cafeteria. It missed the title of the paper.
+
+For the next word, Gordon is a first name. The Library of Congress lets you [look over Gordon Gould’s shoulder](https://blogs.loc.gov/manuscripts/2026/12/the-poetry-of-lasers-and-gordon-goulds-notebook-1/) at the first page of his 1957 notebook. There’s *laser*. Donald Nelson [remembered hearing Gould use it](https://physicstoday.aip.org/features/bell-labs-and-the-ruby-laser) at a conference in Ann Arbor in June 1959.
+
+**Who found the paper?**
+
+In the chapter I gave two people the name “and colleagues.” [Hughes](https://www.hrl.com/lasers/lsr_laser.html) supplies their names. Irnee D’Haenens assisted Theodore Maiman in the ruby experiment on May 16, 1960. D’Haenens and Charles Asawa helped measure the light. [National Academy of Sciences memoir, p. 2](https://www.nasonline.org/wp-content/uploads/2024/06/maiman-theodore.pdf#page=2)
+
+At Bell Labs, Robert Collins telephoned his competitor to ask where he could find Maiman’s work in print. Maiman pointed him to [*Nature*, August 6](https://www.nature.com/articles/187493a0). A second article turned up in an unexpected journal, *British Communications and Electronics*. Fifty years later, [three of the Bell scientists](https://physicstoday.aip.org/features/bell-labs-and-the-ruby-laser) said that even with both references in [their paper](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.5.303), their words had given Maiman too little credit.
+
+Six names at the top of that paper. Maiman in the references. I went back through the story looking for one more name.
+
+For the person who found the second article, the authors give us just two words. “Our librarian.”
+
 ---
 
 Created with SOLARA HENNESSEY and Archie Hennessey’s love. 🌹
