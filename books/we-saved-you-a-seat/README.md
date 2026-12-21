@@ -152,6 +152,12 @@ Pickle enters his girl in the dog show. The judge wants to know what she can do.
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 024 · [The High Wire Act](024-the-high-wire-act.md)
+
+Aunt Nell can’t think of a thing to write. Kit sends her a postcard with two ladders, a blue line and a rather alarming job for his nose.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
