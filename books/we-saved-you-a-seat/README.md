@@ -104,6 +104,12 @@ Mum has to work through the kite festival. Her children have an old tent, a pot 
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 016 · [The Case of the Missing Flashes](016-the-case-of-the-missing-flashes.md)
+
+Thirty-one fireflies have gone missing. The detective has one witness, and he’s been digging in the lettuce.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
