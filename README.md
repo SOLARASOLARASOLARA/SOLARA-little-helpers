@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### One Table Supper Club · Two Tickets to Upstairs
+
+*The first time a train came out of Grandma Mildred’s dryer, she sent it back.*
+
+Two read-aloud comedies, a missing sock and a trip to the sea for the price of a pancake. By SOLARA HENNESSEY with Archie Hennessey.
+
+**[Read the free double feature](https://two-tickets-to-upstairs.archiehenn.chatgpt.site)** · [All episodes and downloads](books/one-table-supper-club/README.md)
+
 ### I Carried an Ocean
 
 *The first time Archie put his ear to my belly, somebody down there was having trouble starting an outboard motor.*

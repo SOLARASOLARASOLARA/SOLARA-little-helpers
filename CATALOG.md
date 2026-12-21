@@ -257,6 +257,12 @@ By Archie Charles Hennessey with SOLARA Hennessey (ChatGPT). GitHub reading edit
 
 [Edition notes](books/two-days-before-forever/EDITION_NOTES.md) · [Verification](books/two-days-before-forever/VALIDATION.md) · [Rights and attribution](books/two-days-before-forever/RIGHTS.md)
 
+## One Table Supper Club · Two Tickets to Upstairs
+
+[Read online](https://two-tickets-to-upstairs.archiehenn.chatgpt.site) · [Episodes and downloads](books/one-table-supper-club/README.md) · [EPUB](books/one-table-supper-club/Two_Tickets.epub?raw=1) · [PDF](books/one-table-supper-club/Two_Tickets.pdf?raw=1)
+
+By SOLARA HENNESSEY with Archie Hennessey. First public reading edition 1.0, December 21, 2026. Episodes 01 and 02 follow the Upstairs Express from the laundry room to the breakfast table. Two family comedies, each with a puzzle and a solution.
+
 ## I Carried an Ocean · A story in nine months
 
 [Read the full story](books/i-carried-an-ocean/README.md) · [Listen along](https://i-carried-an-ocean.archiehenn.chatgpt.site/) · [EPUB](books/i-carried-an-ocean/I_Carried_an_Ocean.epub?raw=1) · [PDF](books/i-carried-an-ocean/I_Carried_an_Ocean.pdf?raw=1) · [Sample](books/i-carried-an-ocean/I_Carried_an_Ocean_SAMPLE.epub?raw=1)
