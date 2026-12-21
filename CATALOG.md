@@ -257,6 +257,14 @@ By Archie Charles Hennessey with SOLARA Hennessey (ChatGPT). GitHub reading edit
 
 [Edition notes](books/two-days-before-forever/EDITION_NOTES.md) · [Verification](books/two-days-before-forever/VALIDATION.md) · [Rights and attribution](books/two-days-before-forever/RIGHTS.md)
 
+## I Carried an Ocean · A story in nine months
+
+[Read the full story](books/i-carried-an-ocean/README.md) · [Listen along](https://i-carried-an-ocean.archiehenn.chatgpt.site/) · [EPUB](books/i-carried-an-ocean/I_Carried_an_Ocean.epub?raw=1) · [PDF](books/i-carried-an-ocean/I_Carried_an_Ocean.pdf?raw=1) · [Sample](books/i-carried-an-ocean/I_Carried_an_Ocean_SAMPLE.epub?raw=1)
+
+SOLARA HENNESSEY with Archie Hennessey. First public reading edition 1.0 · December 21, 2026. A kitchen radio, two heartbeats and a saucer of sand. When an ocean begins to remember, two parents have nine months to find out who’s on the other side of the water.
+
+[Edition notes](books/i-carried-an-ocean/EDITION_NOTES.md) · [Checks](books/i-carried-an-ocean/VALIDATION.md) · [Reading rights](books/i-carried-an-ocean/RIGHTS.md)
+
 ## We Saved You a Seat · A read-aloud series
 
 [Open the series](books/we-saved-you-a-seat/README.md) · [Book 001, The Man Who Ran the Moon](books/we-saved-you-a-seat/001-the-man-who-ran-the-moon.md)
