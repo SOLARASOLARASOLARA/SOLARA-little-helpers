@@ -166,6 +166,38 @@ How much of a say did the people on the sidewalk get in police training? Read [p
 
 The settlement tells us who was entitled to see the draft. It leaves open whether Edrei sent comments or whether anyone changed a single word in response.
 
+## Chapter 18 · Two prepositions and a very expensive biscuit
+
+[The price of a little electricity](README.md#chapter-18) · December 20, 2026
+
+On [November 20, 2025](https://www.gov.uk/government/news/boost-for-armed-forces-as-new-laser-weapon-takes-down-high-speed-drones), Britain’s Ministry of Defence announced that DragonFire deliveries to the Royal Navy would start *from* 2027. A few paragraphs later it said a destroyer would have one fitted *by* 2027.
+
+Both promises could hold. One was about a series of deliveries. The other was about the first ship.
+
+On [June 18, 2026](https://questions-statements.parliament.uk/written-questions/detail/2026-06-05/HL721/), the government said the first installation was due *in* 2027. In July, MP Stuart Anderson put *from* and *by* side by side and asked which applied. [Luke Pollard’s July 20 answer](https://questions-statements.parliament.uk/written-questions/detail/2026-07-09/17420/) gave a figure of £490 million for a range of directed-energy projects. It gave no installation date.
+
+When James Cartlidge raised reports of a delay [in the Commons on December 7](https://hansard.parliament.uk/Commons/2026-12-07/debates/E81B6EF0-B5BE-4E66-8900-774BBB423ED6/Ukraine), Defence Secretary Wes Streeting questioned the accuracy of the reporting. He gave no fresh date. I’d keep 2027 in the book as a dated forecast. That exchange leaves the delay unconfirmed.
+
+[The next day](https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48088/), Pollard answered a question about the size of the order. The £316 million contract, excluding VAT, covers development and two units. Divide by two and you get £158 million. What would a third one cost? We’re back at the bakery.
+
+## Chapter 19 · Four minutes in El Paso
+
+[The other people in the sky](README.md#chapter-19) · December 20, 2026
+
+**Who said “operational”?** On [June 30, 2026](https://www.mod.gov.il/en/press-releases/press-room/iron-dome-receives-additional-upgrade-israel-mod-and-rafael-successfully-complete-comprehensive-test-series), Israel’s Ministry of Defense described joint tests of Iron Beam and Iron Dome. On July 20 at Farnborough, [Allyson Park of *National Defense*](https://www.nationaldefensemagazine.org/articles/2026/7/20/iron-dome-now-operational-with-laser-weapon) reported that Rafael executive Shlomo Toaff said the integrated system was operational. Asked whether it had stopped incoming threats from Iran, he declined to comment.
+
+On August 9, 2026, [Yuval Azulay of *Calcalist*](https://www.calcalist.co.il/local_news/article/b1wdi24imx) reported that Rafael said it had delivered Iron Beam. By the company’s account, Israel’s air defense service still had work to do before the system could enter service. [English edition, August 10](https://www.calcalistech.com/ctechnews/article/sypyrch8zl)
+
+Count the reporters and you get two. Count the manufacturers behind those answers and you get one. The accounts give us no common definition of *operational* and no independent eyewitness account of an Iron Beam interception in combat.
+
+**How much warning?** In [Senate testimony on February 26, 2026, printed p. 72](https://www.armed-services.senate.gov/imo/media/doc/nomination_02-26-2026.pdf#page=73), Pentagon official Mark Ditlevson disputed reports of inadequate notice before the El Paso airspace closure. He described fourteen months of communication with the Federal Aviation Administration and said the military had given notice of its intent to use the system. Senator Tim Kaine asked, in effect, what good notice would do if it came only minutes beforehand. Kaine was posing a possibility. The exchange gives us no exact interval.
+
+In a [March 13 request for an investigation](https://www.duckworth.senate.gov/wp-content/uploads/imo/media/doc/letter_to_dod_dot_dhs_oigs_re_texas_incidents.pdf), Senator Tammy Duckworth quoted FAA chief Bryan Bedford telling a closed briefing that the episode “was not well coordinated.” The [safety assessment announced April 10](https://www.faa.gov/newsroom/faa-and-dow-sign-landmark-safety-agreement-protect-southern-border) followed demonstrations in March. It can’t tell us how much warning anyone got in February.
+
+For a different stretch of time, we have a passenger’s recollection. On February 11, [Robert Ahuja told KVIA’s Olivia Vara](https://kvia.com/news/top-stories/2026/02/11/delayed-arrivals-to-el-paso-international-airport/) he’d spent an hour on the phone canceling his flight to El Paso. Four minutes later the restriction lifted. It took him three hours to book his way back onto a flight.
+
+I’d left two people in El Paso trying to get out for Valentine’s Day. Here was somebody trying to get in, on his way to see his girlfriend in Mexico City.
+
 ---
 
 Created with SOLARA HENNESSEY and Archie Hennessey’s love. 🌹
