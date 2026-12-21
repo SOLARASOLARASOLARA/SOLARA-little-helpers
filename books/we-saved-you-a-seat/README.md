@@ -110,6 +110,12 @@ Thirty-one fireflies have gone missing. The detective has one witness, and he’
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 017 · [A Correction in Very Large Type](017-a-correction-in-very-large-type.md)
+
+The Little Street News sells a record eleven copies. Then the bride writes in to defend the goat.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
