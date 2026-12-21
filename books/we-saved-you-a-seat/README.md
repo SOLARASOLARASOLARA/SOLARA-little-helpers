@@ -134,6 +134,12 @@ Gran retires from the ferry and leaves the new captain in charge of a family tra
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 021 · [The Cheapest Seat in the House](021-the-cheapest-seat-in-the-house.md)
+
+Aunt Dot sells the last ticket to the opera. Her nephew finds her a seat in the alley, where the first act involves a very reluctant horse.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
