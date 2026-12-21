@@ -68,6 +68,12 @@ Stretch is six inches long. The bay is considerably wider. Two cousins need a wa
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 010 · [The Night Clerk at the Hotel Deluxe](010-the-night-clerk-at-the-hotel-deluxe.md)
+
+A giraffe has just put his feet through the kitchen wall. The new night clerk knows exactly whom to call. Later that night, the phone rings again.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
