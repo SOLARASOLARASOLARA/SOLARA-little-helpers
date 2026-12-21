@@ -56,6 +56,12 @@ A diner owner wants one last breakfast with a wobbly table before the repairman 
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 008 · [The Wind’s Nightgown](008-the-winds-nightgown.md)
+
+Twelve girls, thirteen nightgowns and a mill running backward. Dora thinks the apples have something to do with it.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
