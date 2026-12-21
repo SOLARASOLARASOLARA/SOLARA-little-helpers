@@ -122,6 +122,12 @@ A train runs through two bedroom walls. When Dad starts working nights, two chil
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 019 · [The Third Mitten](019-the-third-mitten.md)
+
+Lou brings three red mittens to the skating pond. The one he leaves behind needs a better tag.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
