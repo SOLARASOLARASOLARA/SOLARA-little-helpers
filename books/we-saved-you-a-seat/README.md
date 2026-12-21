@@ -146,6 +146,12 @@ Six dry Wednesdays have kept Arthur from his sister’s domino table. May has ha
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 023 · [Best Human in Show](023-best-human-in-show.md)
+
+Pickle enters his girl in the dog show. The judge wants to know what she can do. Pickle starts with a wooden bridge and a book about pirates.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
