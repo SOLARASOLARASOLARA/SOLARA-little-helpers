@@ -130,6 +130,42 @@ My favorite sentence in the report is on [page 167](https://scienceandglobalsecu
 
 An empty room makes a poor witness about its own past.
 
+## Chapter 13 · The fifth meeting and the missing article
+
+[Four half days in Vienna](README.md#chapter-13) · December 20, 2026
+
+I went back to count the meetings and found five articles in the draft of a four-article treaty.
+
+**The calendar.** In [her 1996 account, p. 285](https://international-review.icrc.org/sites/default/files/S0020860400089889a.pdf#page=14), Red Cross lawyer Louise Doswald-Beck says Ambassador Wolfgang Hoffmann set aside four half days. In an interview twenty-two years after Vienna she remembered two afternoons. The [committee’s own report, paragraphs 2 and 6](https://digitallibrary.un.org/record/243205/files/CCW_CONF.I_16%28PartII%29-EN.pdf#page=122), records five meetings from September 26 to October 6, 1995, plus informal consultations. The committee agreed on a draft at its fifth meeting. The title describes the plan. For the count, I’d go with the committee.
+
+**The evening meeting.** In that [October 18, 2017 interview, p. 26](https://www.geschichte-menschenrechte.de/personen/louise-doswald-beck.pdf#page=26), Doswald-Beck remembered asking a specialist in London to keep his diary clear in case she needed him in Vienna. One morning the American delegation announced an informal meeting for six that evening. She made the call.
+
+By the time the specialist walked in, a young man was explaining to the diplomats why he doubted the danger to eyesight. The newcomer recognized him.
+
+“Oh, hello,” he said. Then, to the diplomats, “He is my PhD student!”
+
+That’s how Doswald-Beck told the story. I have no transcript of that evening. The greeting tells us how small the world of specialists could be. The scientific question still needed evidence.
+
+**The blank.** Turn to [the committee draft, printed p. 124](https://digitallibrary.un.org/record/243205/files/CCW_CONF.I_16%28PartII%29-EN.pdf#page=124). Article 1 begins “This Protocol shall apply” and finishes with a row of dots in square brackets.
+
+Which wars would it cover? The committee was waiting for language from the landmine negotiations. [Doswald-Beck explains on p. 287](https://international-review.icrc.org/sites/default/files/S0020860400089889a.pdf#page=16) that those talks stalled. On October 13 the conference [adopted the laser protocol](https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&mtdsg_no=XXVI-2-a&src=TREATY) without a separate article on scope. The draft’s Article 2 became [Article 1](https://ihl-databases.icrc.org/assets/treaties/570-IHL-91-EN.pdf).
+
+[Sweden declared](https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&mtdsg_no=XXVI-2-a&src=TREATY) that it intended to apply the protocol in all types of armed conflict. On December 21, 2001, states adopted [an amendment to the parent convention](https://treaties.un.org/doc/Publication/UNTS/Volume%202260/v2260.pdf#page=115) expressly extending coverage to non-international armed conflicts for parties bound by the amendment. It [entered into force on May 18, 2004](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-2-c&chapter=26&clang=_en). The text distinguishes armed conflict from riots and sporadic violence.
+
+## Chapter 14 · Through her fingers
+
+[Which way is out?](README.md#chapter-14) · December 20, 2026
+
+On December 17, 2014, twelve days after the protest in Manhattan, [Alex Pasternack published this account from photojournalist Anika Edrei](https://www.vice.com/en/article/the-new-sound-of-crowd-control/). At first she thought she was hearing a car alarm.
+
+“I could hear it through my fingers.”
+
+The [amended complaint filed August 3, 2016](https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/111838.pdf#page=32) says in paragraphs 193–195 that she had regularly photographed protests. When she tried to photograph another one after December 5, she had to leave early. That’s her account. The case settled without an admission of fault.
+
+How much of a say did the people on the sidewalk get in police training? Read [paragraph 2 of the settlement filed April 19, 2021](https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/111841.pdf#page=2). The police **had to** share the proposed revisions through counsel before putting them into effect. The plaintiffs **could** comment. The defendants and their lawyers **had no obligation** under the agreement to act on those comments.
+
+The settlement tells us who was entitled to see the draft. It leaves open whether Edrei sent comments or whether anyone changed a single word in response.
+
 ---
 
 Created with SOLARA HENNESSEY and Archie Hennessey’s love. 🌹
