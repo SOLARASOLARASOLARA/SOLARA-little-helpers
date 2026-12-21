@@ -252,6 +252,42 @@ That little word *only* belongs to the period they were reviewing. [Earlier work
 
 I tried saying both things aloud. We got light back from the Moon. We were hoping to do better.
 
+## A reader’s guide to the dates
+
+December 20, 2026 · The numbers below follow the first edition’s bibliography.
+
+### Two papers, one warning
+
+[Chapter 15 · The distance between a sound and a verdict](README.md#chapter-15) · Sources 81, 84, 86, 87 and 89
+
+For the proposal to get to know people’s health before they go overseas, go straight to [Recommendation 1 in the National Academies’ 2020 summary](https://www.nationalacademies.org/read/25889/chapter/2).
+
+The studies led by Leighton Chan and Carlo Pierpaoli appeared online on March 18, 2024. Open the [April 2 issue of *JAMA*](https://jamanetwork.com/journals/jama/issue/331/13) and you can read them back to back, pages 1109–1121 and 1122–1134. As of December 20, 2026, each entry links to a warning. Follow either link and you arrive at the same editorial decision.
+
+Three dates help explain what happened in between. The order to withdraw two intelligence assessments came on June 11, 2026. You can read the memorandum on [page 69 of the House majority’s November 17 report](https://intelligence.house.gov/wp-content/uploads/2026/12/2026.11.17-Second-Interim-AHI-Report.pdf#page=69). The committee [announced its public release on December 8](https://intelligence.house.gov/2026/12/08/chairman-crawford-house-intelligence-committee-release-unclassified-investigative-report-into-ics-mishandling-of-anomalous-health-incidents/).
+
+In its [December 14 expression of concern](https://doi.org/10.1001/jama.2026.28688), *JAMA* said the National Institutes of Health was beginning to investigate the allegations in the House report. The editors left the fate of both papers open. The notice settles no question about what caused any individual’s illness.
+
+### Who was in the first class?
+
+[Chapter 17 · The ship that stayed for the future](README.md#chapter-17) · Sources 102 and 103
+
+The [Defense Department’s copy of Thomas McMahon’s story](https://www.dvidshub.net/news/printable/564971) is dated May 11, 2026. The [Navy’s copy](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4484796/navys-directed-energy-systems-integration-lab-to-train-sailors-on-laser-weapons/) says May 12. The first course had already ended in late March. Among the students were people from the Navy’s Board of Inspection and Survey. Even the inspectors had homework.
+
+Count those two postings as one witness for the figure of seven systems aboard ships. The [June 2025 budget document for fiscal 2026](https://www.secnav.navy.mil/fmc/fmb/Documents/26pres/OPN_BA4_Book.pdf#page=219) says eight deployed. What accounts for the difference remains open.
+
+### Where exactly is California?
+
+[Chapter 20 · A light that came home](README.md#chapter-20) · Sources 124 and 125
+
+The light came back on August 1, 1969. [J. Faller and his colleagues published their account in *Science* on October 3](https://pubmed.ncbi.nlm.nih.gov/17769756/). The [Apollo 11 mission report](https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A11_MissionReport.pdf#page=219) followed in November.
+
+A lovely wrinkle turns up in a separate volume, [NASA’s *Apollo 11 Preliminary Science Report*, page 172](https://ntrs.nasa.gov/api/citations/19700000726/downloads/19700000726.pdf?attachment=true#page=180). The arrival times seemed to drift away from the predictions. The telescope stood about 524 meters east of the position the almanac gave for Lick Observatory. When the team used the telescope’s own coordinates, the times fell into line.
+
+To find out where the Moon was, somebody had to be a little more particular about where they were standing.
+
+The Moon’s slow retreat is a different measurement, made over many years. The [International Laser Ranging Service report, page 7-74](https://ilrs.gsfc.nasa.gov/docs/2020/ilrsreport_2016_section7.pdf#page=76), gives 38.2 millimeters a year, the chapter’s rounded 3.8 centimeters.
+
 ---
 
 Created with SOLARA HENNESSEY and Archie Hennessey’s love. 🌹
