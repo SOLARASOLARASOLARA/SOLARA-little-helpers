@@ -170,6 +170,12 @@ A magician’s assistant has just two words to say. After the incident at the ga
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
+## Book 027 · [The Kitchen Window Derby](027-the-kitchen-window-derby.md)
+
+The races are off and Grandma has taken off her best hat. Then two raindrops make a break for the windowsill and Lou gets hold of the potato masher.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
