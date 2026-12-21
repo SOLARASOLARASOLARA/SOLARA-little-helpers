@@ -74,6 +74,12 @@ A giraffe has just put his feet through the kitchen wall. The new night clerk kn
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 011 · [The Morning Cartoon](011-the-morning-cartoon.md)
+
+June leaves for the bakery before Benny wakes up. By Tuesday a fish is eating a sea captain’s moustache. It started with a coffee ring.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
