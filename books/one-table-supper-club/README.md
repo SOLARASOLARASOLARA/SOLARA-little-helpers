@@ -19,6 +19,7 @@ Read aloud if you like. Somebody gets to be the train. Somebody has to be the co
 - **[03 · The Ant in the Ticket](003-the-ant-in-the-ticket.md)** — Pip is ready to dance on her own six feet. Her father isn’t so sure about his.
 - **[04 · The Rest of Basil](004-the-rest-of-basil.md)** — In seven family portraits, the waiter appears as a sleeve. Pip would like to see his head.
 - **[05 · Front Row for the Lake](005-front-row-for-the-lake.md)** — Three napkin swans soak up the lake. While the cast dries, Pip finds a new audience under the chairs.
+- **[06 · The Peppermint Concerto](006-the-peppermint-concerto.md)** — Ernest the elephant has a trombone. Grandma Mildred is trying very hard to open a peppermint quietly.
 
 Each story ends with an optional puzzle. Lift the ticket when you’re ready for the answer.
 
