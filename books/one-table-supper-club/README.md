@@ -16,6 +16,7 @@ Read aloud if you like. Somebody gets to be the train. Somebody has to be the co
 
 - **[01 · The Night Train from the Dryer](001-the-night-train-from-the-dryer.md)** — A passenger loses his wife between Rinse and Upstairs. A baby carrot hears somebody singing in the laundry.
 - **[02 · The 8:15 to Breakfast](002-the-815-to-breakfast.md)** — The conductor misses supper. Six sets out to take her to the seaside for breakfast without moving the train.
+- **[03 · The Ant in the Ticket](003-the-ant-in-the-ticket.md)** — Pip is ready to dance on her own six feet. Her father isn’t so sure about his.
 
 Each story ends with an optional puzzle. Lift the ticket when you’re ready for the answer.
 
