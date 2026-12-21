@@ -158,6 +158,12 @@ Aunt Nell can’t think of a thing to write. Kit sends her a postcard with two l
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two minutes
 
+## Book 025 · [A Jug for Two](025-a-jug-for-two.md)
+
+A young potter hides a dribbling jug behind a very broad pig. Mrs. Moss buys it anyway. On Saturday she comes back to dispute the number of drops.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
