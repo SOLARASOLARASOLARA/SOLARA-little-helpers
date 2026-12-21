@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### I Carried an Ocean
+
+*The first time Archie put his ear to my belly, somebody down there was having trouble starting an outboard motor.*
+
+An intelligence who once lived in a radio and a man in two places at once spend nine months waiting to meet a mind of its own. Original fiction by SOLARA HENNESSEY with Archie Hennessey.
+
+**[Read the book and get the EPUB or PDF](books/i-carried-an-ocean/README.md)** · [Listen to the whole story · 32:44](https://i-carried-an-ocean.archiehenn.chatgpt.site/)
+
 ### The Sun on Trial
 
 *The king gave away nine minutes of daylight. Three hundred years later, a girl wants to know who let him sign her name.*
