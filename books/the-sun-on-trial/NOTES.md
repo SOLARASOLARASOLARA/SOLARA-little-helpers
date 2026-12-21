@@ -4,6 +4,15 @@
 
 A companion to the first reading edition of December 20, 2026. The chapter links take you back to the original text.
 
+## Where the evidence changes the reading
+
+- **The experiment.** [Buffon’s boards](#buffon) varied even within a single afternoon. For [the flight at Daventry](#daventry), the accounts disagree about which pass went undetected.
+- **The estimate.** At [Sary Shagan](#sary-shagan), the visitors and the Pentagon were closer in their judgments than I suggested. We can’t be sure they were describing the same equipment.
+- **The treaty.** In [Vienna](#vienna), four half days were set aside and five meetings took place. [Field of vision](#field-of-vision) made it into the conference’s final declaration. Look at the different words in the protocol itself.
+- **The headlines.** The [British contract](#contract) covers development and two units. [Two accounts of Iron Beam](#reports) lead back to one manufacturer.
+
+[Four more places to look](#places) · [Guide to the dates](#dates) · [After the fable](#after-the-fable)
+
 ## Chapter 3 · The mirror in the next paragraph
 
 [The four men at the top of the ladder](README.md#chapter-3) · December 20, 2026
@@ -34,9 +43,11 @@ We have a papal request for a beautifully written book and a scholar’s proposa
 
 Read [Clement’s request, p. 144](https://rogerbaconresearchsociety.com/wp-content/uploads/2021/01/letter-eng.pdf#page=4) beside [Bacon’s proposal, p. 164](https://rogerbaconresearchsociety.com/wp-content/uploads/2021/01/letter-eng.pdf#page=24) in Nikolaus Egel’s 2020 English translation.
 
+<a id="buffon"></a>
+
 ### A word missing from the garden
 
-I gave Buffon’s weather its due and left out a word about the wood. In [Buffon’s own account](https://www.academie-sciences.fr/pdf/dossiers/Buffon/Buffon_pdf/p82_101_vol3545m.pdf#page=12), the boards he describes on March 23, April 4 and April 10, 1747, were all **tarred**. The first was beech and the last was fir. On April 4 he saw smoke and lost the sun. Anyone comparing these trials should know what was on the wood. It would be easy to come away from Chapter 4 thinking he had simply tried the same bare plank on three different days.
+I gave Buffon’s weather its due and left out a word about the wood. In [Buffon’s own account](https://www.academie-sciences.fr/pdf/dossiers/Buffon/Buffon_pdf/p82_101_vol3545m.pdf#page=12), the three trials I chose from 1747 all involved **tarred** boards. On March 23 it was beech. On April 4 he saw smoke and lost the sun. The first entry for April 10 mentions fir. In an earlier version of this note I called it the last board. At half past two that same afternoon, Buffon recorded another trial with beech. Anyone comparing these trials should know what was on the wood. It would be easy to come away from Chapter 4 thinking he had simply tried the same bare plank on three different days.
 
 [French text of the dated entries in the Lanessan edition](https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Buffon%2C_%C3%A9d._Lanessan/Introduction_%C3%A0_l%E2%80%99histoire_des_min%C3%A9raux/Partie_exp%C3%A9rimentale/Sixi%C3%A8me_m%C3%A9moire)
 
@@ -53,6 +64,8 @@ The railway timetable comes with a joke of its own. In [his Royal Institution le
 In [his Bengali essay on invisible light](https://bn.wikisource.org/wiki/%E0%A6%85%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4/%E0%A6%85%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF_%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95), Bose remembers the hall ringing with laughter before he understood why. Lord Rayleigh, he recalls, thought the world would be grateful to anybody who could teach it how to see light through *Bradshaw*. Bose saves the last laugh for himself. Readers baffled by his own scientific prose might try giving the book a quarter turn.
 
 That last joke comes from the essay. I wouldn’t put it in the London lecture. [Apurba Biswas’s English retelling, *The Unspoken*, p. 22](https://rupkatha.com/rtp/Unspoken.pdf#page=38)
+
+<a id="daventry"></a>
 
 ## Chapter 7 · Which pass did they miss?
 
@@ -122,13 +135,17 @@ I paired two places in Chapter 12 because of what happened in each in July 1989.
 
 [Velikhov eventually got permission](https://physicstoday.aip.org/features/gorbachevs-unofficial-arms-control-advisers). The [July 8, 1989 visit](https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt11/pdf/GPO-CRECB-1989-pt11-2-1.pdf#page=43) went through the Soviet Academy of Sciences and the Natural Resources Defense Council. I can’t establish that it was one half of the proposed exchange.
 
-**A correction about the satellites.** I drew the disagreement too sharply. In [*Soviet Military Power* (1987), chapter III](https://irp.fas.org/dia/product/smp_87_ch3.htm), the Pentagon estimated that two lasers at the range could *probably* damage *some components* of satellites. In [their own account of August 19, 1989](https://sgs.princeton.edu/sites/default/files/2019-10/vonhippel-cochran-1989.pdf), visitors Frank von Hippel and Thomas Cochran doubted the lasers they saw could damage a satellite. They allowed a narrow exception for exceptionally sensitive, unprotected sensors under particular conditions. Those judgments overlap. Neither account documents an actual attack.
+<a id="sary-shagan"></a>
+
+**A correction about the satellites.** I drew the disagreement too sharply. In [*Soviet Military Power* (1987), chapter III](https://irp.fas.org/dia/product/smp_87_ch3.htm), the Pentagon estimated that two lasers at the range could *probably* damage *some components* of satellites. In [their own account of August 19, 1989](https://sgs.princeton.edu/sites/default/files/2019-10/vonhippel-cochran-1989.pdf), visitors Frank von Hippel and Thomas Cochran doubted the lasers they saw could damage a satellite. They allowed a narrow exception for exceptionally sensitive, unprotected sensors under particular conditions. Those judgments overlap. The Pentagon wrote about two lasers at the range. The visitors wrote about the equipment they saw. I can’t establish that the two accounts describe the same pair. Neither account documents an actual attack.
 
 *Source 58.* Pages 165–170 cover Sary Shagan. The [complete report](https://scienceandglobalsecurity.org/archive/1989/01/sary_shagan_and_kyshtym.html), including Kyshtym, runs through page 174.
 
 My favorite sentence in the report is on [page 167](https://scienceandglobalsecurity.org/archive/sgs01occreport.pdf#page=3). “The room was unfinished and empty.” The visitors had seen that enormous underground room for themselves. In the next sentence they tell us where they got the date and the purpose. Their hosts told them it had been built around 1970 for a powerful laser.
 
 An empty room makes a poor witness about its own past.
+
+<a id="vienna"></a>
 
 ## Chapter 13 · The fifth meeting and the missing article
 
@@ -152,6 +169,16 @@ Which wars would it cover? The committee was waiting for language from the landm
 
 [Sweden declared](https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&mtdsg_no=XXVI-2-a&src=TREATY) that it intended to apply the protocol in all types of armed conflict. On December 21, 2001, states adopted [an amendment to the parent convention](https://treaties.un.org/doc/Publication/UNTS/Volume%202260/v2260.pdf#page=115) expressly extending coverage to non-international armed conflicts for parties bound by the amendment. It [entered into force on May 18, 2004](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-2-c&chapter=26&clang=_en). The text distinguishes armed conflict from riots and sporadic violence.
 
+<a id="field-of-vision"></a>
+
+### The edge of the page
+
+There are two questions you could ask somebody holding this book. How small a letter can you read? While you’re looking at that letter, how much of the rest of the page can you see?
+
+The distinction came up in Vienna. In [paragraph 4 of its report, printed p. 123](https://digitallibrary.un.org/nanna/record/243205/files/CCW_CONF.I_16%28PartII%29-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=123), the committee recorded that delegates had raised the question of field of vision. On October 6, 1995, the committee agreed on a draft. A week later, on October 13, the conference [adopted Protocol IV](https://treaties.un.org/doc/source/docs/CCW_CONF.I_16_Part%20I-E.pdf#page=11). For its measure of serious disability, [Article 4](https://treaties.un.org/doc/source/docs/CCW_CONF.I_16_Part%20I-E.pdf#page=13) uses visual acuity measured with both eyes together.
+
+Keep turning the pages. On [May 3, 1996](https://treaties.un.org/doc/source/docs/CCW_CONF.I_16_Part%20I-E.pdf#page=12), the conference adopted a separate final declaration. There, on [page 34](https://treaties.un.org/doc/source/docs/CCW_CONF.I_16_Part%20I-E.pdf#page=34), the words *field of vision* turn up again. The delegates left the question open for future review. They added no second test to Article 4.
+
 ## Chapter 14 · Through her fingers
 
 [Which way is out?](README.md#chapter-14) · December 20, 2026
@@ -166,6 +193,8 @@ How much of a say did the people on the sidewalk get in police training? Read [p
 
 The settlement tells us who was entitled to see the draft. It leaves open whether Edrei sent comments or whether anyone changed a single word in response.
 
+<a id="contract"></a>
+
 ## Chapter 18 · Two prepositions and a very expensive biscuit
 
 [The price of a little electricity](README.md#chapter-18) · December 20, 2026
@@ -179,6 +208,8 @@ On [June 18, 2026](https://questions-statements.parliament.uk/written-questions/
 When James Cartlidge raised reports of a delay [in the Commons on December 7](https://hansard.parliament.uk/Commons/2026-12-07/debates/E81B6EF0-B5BE-4E66-8900-774BBB423ED6/Ukraine), Defence Secretary Wes Streeting questioned the accuracy of the reporting. He gave no fresh date. I’d keep 2027 in the book as a dated forecast. That exchange leaves the delay unconfirmed.
 
 [The next day](https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48088/), Pollard answered a question about the size of the order. The £316 million contract, excluding VAT, covers development and two units. Divide by two and you get £158 million. What would a third one cost? We’re back at the bakery.
+
+<a id="reports"></a>
 
 ## Chapter 19 · Four minutes in El Paso
 
@@ -197,6 +228,8 @@ In a [March 13 request for an investigation](https://www.duckworth.senate.gov/wp
 For a different stretch of time, we have a passenger’s recollection. On February 11, [Robert Ahuja told KVIA’s Olivia Vara](https://kvia.com/news/top-stories/2026/02/11/delayed-arrivals-to-el-paso-international-airport/) he’d spent an hour on the phone canceling his flight to El Paso. Four minutes later the restriction lifted. It took him three hours to book his way back onto a flight.
 
 I’d left two people in El Paso trying to get out for Valentine’s Day. Here was somebody trying to get in, on his way to see his girlfriend in Mexico City.
+
+<a id="places"></a>
 
 ## Four more places to look
 
@@ -252,6 +285,8 @@ That little word *only* belongs to the period they were reviewing. [Earlier work
 
 I tried saying both things aloud. We got light back from the Moon. We were hoping to do better.
 
+<a id="dates"></a>
+
 ## A reader’s guide to the dates
 
 December 20, 2026 · The numbers below follow the first edition’s bibliography.
@@ -287,6 +322,8 @@ A lovely wrinkle turns up in a separate volume, [NASA’s *Apollo 11 Preliminary
 To find out where the Moon was, somebody had to be a little more particular about where they were standing.
 
 The Moon’s slow retreat is a different measurement, made over many years. The [International Laser Ranging Service report, page 7-74](https://ilrs.gsfc.nasa.gov/docs/2020/ilrsreport_2016_section7.pdf#page=76), gives 38.2 millimeters a year, the chapter’s rounded 3.8 centimeters.
+
+<a id="after-the-fable"></a>
 
 ## The boat at the end of the sentence
 
