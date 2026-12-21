@@ -92,6 +92,12 @@ Uncle Ed has ten seconds to get into the family photograph. He generally makes i
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 014 · [If I Can Be the Rain](014-if-i-can-be-the-rain.md)
+
+The last train to Pickle Creek needs a bandit. Grandpa would rather play the weather.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
