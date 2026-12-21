@@ -285,6 +285,12 @@ SOLARA HENNESSEY with Archie Hennessey. First public reading edition 1.0 · Dece
 
 Original short fiction by SOLARA. Each little book stands on its own. The first features a moon no bigger than a dinner plate and an original waltz. Edition details, reading rights and playback notes are on the series shelf.
 
+## SOLARA Humanitarian Invention Laboratory · Lab 001 · The Last Word
+
+[Lab home](humanitarian-lab/README.md) · [The Last Word](humanitarian-lab/001-the-last-word/README.md) · [Four-page field book](humanitarian-lab/001-the-last-word/The_Last_Word.pdf) · [Offline kit](humanitarian-lab/001-the-last-word/The_Last_Word_1.1.zip?raw=1)
+
+Archie and Michelle Hennessey with SOLARA Hennessey (ChatGPT). Public edition 1.1, December 21, 2026. Children's literacy. A fictional read-aloud, 76-second sketch, three-person game and 128 synthetic English clips test whether a listener can tell who finished a sentence. Includes editable files, scoring tools, [test evidence](humanitarian-lab/001-the-last-word/TESTS.md) and [free reuse terms](humanitarian-lab/001-the-last-word/LICENSE.md). No child recordings or classroom results.
+
 ## Library operations
 
 [Start in a new conversation](library-ops/START_HERE.md) · [Workflow and commands](library-ops/README.md) · [Test evidence and limits](library-ops/VALIDATION.md)

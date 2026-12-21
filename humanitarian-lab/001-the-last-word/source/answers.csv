@@ -1,0 +1,129 @@
+file,condition,opening_voice,partner,phrase,ending,gap_ms,end_start_sample,matched_set,spoken_text
+take_001.wav,reader,S,G,3,goat,350,37022,S20,My little brother traded his shoes for a goat
+take_002.wav,helper,A,N,3,goat,350,37581,A20,My little brother traded his shoes for a goat
+take_003.wav,reader,A,S,2,ride,1550,50884,A11,The mouse asked the cat for a ride
+take_004.wav,together,N,S,4,bathtub,1550,53252,N31,The moon fell asleep in the bathtub
+take_005.wav,reader,S,G,3,goat,1550,56222,S21,My little brother traded his shoes for a goat
+take_006.wav,reader,S,N,4,bathtub,1550,49242,S31,The moon fell asleep in the bathtub
+take_007.wav,reader,N,S,4,bathtub,1550,53252,N31,The moon fell asleep in the bathtub
+take_008.wav,helper,G,A,4,bathtub,350,38291,G30,The moon fell asleep in the bathtub
+take_009.wav,reader,N,S,1,roof,350,41063,N00,Grandma parked the school bus on the roof
+take_010.wav,helper,N,G,2,ride,350,37074,N10,The mouse asked the cat for a ride
+take_011.wav,unfinished,S,N,4,bathtub,1550,49242,S31,The moon fell asleep in the
+take_012.wav,unfinished,S,G,3,goat,1550,56222,S21,My little brother traded his shoes for a
+take_013.wav,reader,S,N,1,roof,1550,54195,S01,Grandma parked the school bus on the roof
+take_014.wav,unfinished,N,S,4,bathtub,350,34052,N30,The moon fell asleep in the
+take_015.wav,unfinished,N,A,3,goat,1550,62967,N21,My little brother traded his shoes for a
+take_016.wav,reader,N,S,4,bathtub,350,34052,N30,The moon fell asleep in the bathtub
+take_017.wav,unfinished,N,S,4,bathtub,1550,53252,N31,The moon fell asleep in the
+take_018.wav,unfinished,G,A,1,roof,1550,63500,G01,Grandma parked the school bus on the
+take_019.wav,unfinished,A,S,2,ride,350,31684,A10,The mouse asked the cat for a
+take_020.wav,reader,S,N,4,bathtub,350,30042,S30,The moon fell asleep in the bathtub
+take_021.wav,together,A,G,1,roof,1550,54209,A01,Grandma parked the school bus on the roof
+take_022.wav,together,G,S,3,goat,1550,64096,G21,My little brother traded his shoes for a goat
+take_023.wav,helper,N,A,3,goat,1550,62967,N21,My little brother traded his shoes for a goat
+take_024.wav,reader,N,A,3,goat,1550,62967,N21,My little brother traded his shoes for a goat
+take_025.wav,helper,S,N,4,bathtub,1550,49242,S31,The moon fell asleep in the bathtub
+take_026.wav,together,N,A,3,goat,350,43767,N20,My little brother traded his shoes for a goat
+take_027.wav,together,N,S,1,roof,1550,60263,N01,Grandma parked the school bus on the roof
+take_028.wav,helper,N,S,1,roof,1550,60263,N01,Grandma parked the school bus on the roof
+take_029.wav,helper,G,S,3,goat,350,44896,G20,My little brother traded his shoes for a goat
+take_030.wav,helper,N,G,2,ride,1550,56274,N11,The mouse asked the cat for a ride
+take_031.wav,reader,G,N,2,ride,1550,57192,G11,The mouse asked the cat for a ride
+take_032.wav,together,A,S,2,ride,350,31684,A10,The mouse asked the cat for a ride
+take_033.wav,together,G,N,2,ride,1550,57192,G11,The mouse asked the cat for a ride
+take_034.wav,reader,N,G,2,ride,350,37074,N10,The mouse asked the cat for a ride
+take_035.wav,unfinished,G,N,2,ride,350,37992,G10,The mouse asked the cat for a
+take_036.wav,together,A,N,3,goat,350,37581,A20,My little brother traded his shoes for a goat
+take_037.wav,helper,N,S,1,roof,350,41063,N00,Grandma parked the school bus on the roof
+take_038.wav,reader,A,S,2,ride,350,31684,A10,The mouse asked the cat for a ride
+take_039.wav,helper,S,A,2,ride,1550,50330,S11,The mouse asked the cat for a ride
+take_040.wav,reader,G,N,2,ride,350,37992,G10,The mouse asked the cat for a ride
+take_041.wav,helper,G,S,3,goat,1550,64096,G21,My little brother traded his shoes for a goat
+take_042.wav,unfinished,A,G,4,bathtub,1550,49450,A31,The moon fell asleep in the
+take_043.wav,unfinished,A,N,3,goat,1550,56781,A21,My little brother traded his shoes for a
+take_044.wav,unfinished,N,S,1,roof,1550,60263,N01,Grandma parked the school bus on the
+take_045.wav,helper,A,N,3,goat,1550,56781,A21,My little brother traded his shoes for a goat
+take_046.wav,reader,S,N,1,roof,350,34995,S00,Grandma parked the school bus on the roof
+take_047.wav,helper,G,N,2,ride,350,37992,G10,The mouse asked the cat for a ride
+take_048.wav,together,S,A,2,ride,350,31130,S10,The mouse asked the cat for a ride
+take_049.wav,reader,N,A,3,goat,350,43767,N20,My little brother traded his shoes for a goat
+take_050.wav,together,S,N,1,roof,1550,54195,S01,Grandma parked the school bus on the roof
+take_051.wav,unfinished,G,N,2,ride,1550,57192,G11,The mouse asked the cat for a
+take_052.wav,together,G,A,1,roof,350,44300,G00,Grandma parked the school bus on the roof
+take_053.wav,helper,N,A,3,goat,350,43767,N20,My little brother traded his shoes for a goat
+take_054.wav,together,S,G,3,goat,350,37022,S20,My little brother traded his shoes for a goat
+take_055.wav,reader,A,N,3,goat,1550,56781,A21,My little brother traded his shoes for a goat
+take_056.wav,reader,A,G,1,roof,1550,54209,A01,Grandma parked the school bus on the roof
+take_057.wav,unfinished,N,G,2,ride,1550,56274,N11,The mouse asked the cat for a
+take_058.wav,unfinished,S,N,1,roof,350,34995,S00,Grandma parked the school bus on the
+take_059.wav,together,A,G,4,bathtub,350,30250,A30,The moon fell asleep in the bathtub
+take_060.wav,together,N,S,4,bathtub,350,34052,N30,The moon fell asleep in the bathtub
+take_061.wav,reader,N,G,2,ride,1550,56274,N11,The mouse asked the cat for a ride
+take_062.wav,unfinished,N,G,2,ride,350,37074,N10,The mouse asked the cat for a
+take_063.wav,together,S,A,2,ride,1550,50330,S11,The mouse asked the cat for a ride
+take_064.wav,reader,G,A,4,bathtub,1550,57491,G31,The moon fell asleep in the bathtub
+take_065.wav,helper,G,A,1,roof,350,44300,G00,Grandma parked the school bus on the roof
+take_066.wav,unfinished,A,G,4,bathtub,350,30250,A30,The moon fell asleep in the
+take_067.wav,unfinished,S,N,1,roof,1550,54195,S01,Grandma parked the school bus on the
+take_068.wav,helper,A,G,1,roof,350,35009,A00,Grandma parked the school bus on the roof
+take_069.wav,together,A,G,4,bathtub,1550,49450,A31,The moon fell asleep in the bathtub
+take_070.wav,unfinished,G,A,4,bathtub,1550,57491,G31,The moon fell asleep in the
+take_071.wav,unfinished,A,G,1,roof,350,35009,A00,Grandma parked the school bus on the
+take_072.wav,together,G,A,4,bathtub,1550,57491,G31,The moon fell asleep in the bathtub
+take_073.wav,unfinished,S,N,4,bathtub,350,30042,S30,The moon fell asleep in the
+take_074.wav,together,N,S,1,roof,350,41063,N00,Grandma parked the school bus on the roof
+take_075.wav,reader,A,N,3,goat,350,37581,A20,My little brother traded his shoes for a goat
+take_076.wav,together,S,N,4,bathtub,1550,49242,S31,The moon fell asleep in the bathtub
+take_077.wav,helper,A,G,4,bathtub,1550,49450,A31,The moon fell asleep in the bathtub
+take_078.wav,together,S,G,3,goat,1550,56222,S21,My little brother traded his shoes for a goat
+take_079.wav,helper,S,G,3,goat,1550,56222,S21,My little brother traded his shoes for a goat
+take_080.wav,reader,G,S,3,goat,1550,64096,G21,My little brother traded his shoes for a goat
+take_081.wav,together,A,G,1,roof,350,35009,A00,Grandma parked the school bus on the roof
+take_082.wav,reader,G,S,3,goat,350,44896,G20,My little brother traded his shoes for a goat
+take_083.wav,together,N,A,3,goat,1550,62967,N21,My little brother traded his shoes for a goat
+take_084.wav,unfinished,A,N,3,goat,350,37581,A20,My little brother traded his shoes for a
+take_085.wav,unfinished,G,A,1,roof,350,44300,G00,Grandma parked the school bus on the
+take_086.wav,unfinished,S,A,2,ride,350,31130,S10,The mouse asked the cat for a
+take_087.wav,helper,A,G,1,roof,1550,54209,A01,Grandma parked the school bus on the roof
+take_088.wav,together,G,S,3,goat,350,44896,G20,My little brother traded his shoes for a goat
+take_089.wav,unfinished,S,A,2,ride,1550,50330,S11,The mouse asked the cat for a
+take_090.wav,unfinished,G,S,3,goat,1550,64096,G21,My little brother traded his shoes for a
+take_091.wav,helper,N,S,4,bathtub,1550,53252,N31,The moon fell asleep in the bathtub
+take_092.wav,unfinished,A,S,2,ride,1550,50884,A11,The mouse asked the cat for a
+take_093.wav,unfinished,N,A,3,goat,350,43767,N20,My little brother traded his shoes for a
+take_094.wav,reader,A,G,4,bathtub,1550,49450,A31,The moon fell asleep in the bathtub
+take_095.wav,helper,S,N,1,roof,1550,54195,S01,Grandma parked the school bus on the roof
+take_096.wav,helper,S,G,3,goat,350,37022,S20,My little brother traded his shoes for a goat
+take_097.wav,together,G,A,4,bathtub,350,38291,G30,The moon fell asleep in the bathtub
+take_098.wav,together,G,N,2,ride,350,37992,G10,The mouse asked the cat for a ride
+take_099.wav,reader,G,A,4,bathtub,350,38291,G30,The moon fell asleep in the bathtub
+take_100.wav,unfinished,G,S,3,goat,350,44896,G20,My little brother traded his shoes for a
+take_101.wav,together,S,N,1,roof,350,34995,S00,Grandma parked the school bus on the roof
+take_102.wav,unfinished,N,S,1,roof,350,41063,N00,Grandma parked the school bus on the
+take_103.wav,reader,G,A,1,roof,1550,63500,G01,Grandma parked the school bus on the roof
+take_104.wav,helper,G,A,1,roof,1550,63500,G01,Grandma parked the school bus on the roof
+take_105.wav,together,N,G,2,ride,350,37074,N10,The mouse asked the cat for a ride
+take_106.wav,unfinished,S,G,3,goat,350,37022,S20,My little brother traded his shoes for a
+take_107.wav,reader,G,A,1,roof,350,44300,G00,Grandma parked the school bus on the roof
+take_108.wav,helper,S,N,1,roof,350,34995,S00,Grandma parked the school bus on the roof
+take_109.wav,helper,G,N,2,ride,1550,57192,G11,The mouse asked the cat for a ride
+take_110.wav,together,A,N,3,goat,1550,56781,A21,My little brother traded his shoes for a goat
+take_111.wav,helper,S,N,4,bathtub,350,30042,S30,The moon fell asleep in the bathtub
+take_112.wav,reader,S,A,2,ride,1550,50330,S11,The mouse asked the cat for a ride
+take_113.wav,helper,A,S,2,ride,350,31684,A10,The mouse asked the cat for a ride
+take_114.wav,reader,A,G,1,roof,350,35009,A00,Grandma parked the school bus on the roof
+take_115.wav,helper,G,A,4,bathtub,1550,57491,G31,The moon fell asleep in the bathtub
+take_116.wav,unfinished,G,A,4,bathtub,350,38291,G30,The moon fell asleep in the
+take_117.wav,helper,N,S,4,bathtub,350,34052,N30,The moon fell asleep in the bathtub
+take_118.wav,reader,S,A,2,ride,350,31130,S10,The mouse asked the cat for a ride
+take_119.wav,reader,A,G,4,bathtub,350,30250,A30,The moon fell asleep in the bathtub
+take_120.wav,together,G,A,1,roof,1550,63500,G01,Grandma parked the school bus on the roof
+take_121.wav,together,A,S,2,ride,1550,50884,A11,The mouse asked the cat for a ride
+take_122.wav,helper,A,G,4,bathtub,350,30250,A30,The moon fell asleep in the bathtub
+take_123.wav,helper,A,S,2,ride,1550,50884,A11,The mouse asked the cat for a ride
+take_124.wav,unfinished,A,G,1,roof,1550,54209,A01,Grandma parked the school bus on the
+take_125.wav,reader,N,S,1,roof,1550,60263,N01,Grandma parked the school bus on the roof
+take_126.wav,together,S,N,4,bathtub,350,30042,S30,The moon fell asleep in the bathtub
+take_127.wav,together,N,G,2,ride,1550,56274,N11,The mouse asked the cat for a ride
+take_128.wav,helper,S,A,2,ride,350,31130,S10,The mouse asked the cat for a ride

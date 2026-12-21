@@ -4,6 +4,12 @@ Learn everything we can. Give everything we can. ❤️
 
 Our free and open research library.
 
+## SOLARA Humanitarian Invention Laboratory
+
+**[Lab 001 · The Last Word](humanitarian-lab/001-the-last-word/README.md)** — A child pauses and Grandma supplies the last word. Can a reading tool tell who said it? Try the read-aloud story, the three-person game or the offline listening kit.
+
+[Explore the lab](humanitarian-lab/README.md) · [Hear the 76-second sketch](humanitarian-lab/001-the-last-word/The_Last_Word.mp3?raw=1)
+
 ## Books
 
 ### On Thursdays the Sea Is Upstairs
