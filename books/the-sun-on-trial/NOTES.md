@@ -198,6 +198,60 @@ For a different stretch of time, we have a passenger’s recollection. On Februa
 
 I’d left two people in El Paso trying to get out for Valentine’s Day. Here was somebody trying to get in, on his way to see his girlfriend in Mexico City.
 
+## Four more places to look
+
+December 20, 2026 · Historical notes
+
+### Peru · If the sun didn’t come
+
+[Chapter 2 · Two axes and a little sun](README.md#chapter-2)
+
+Inca Garcilaso de la Vega gives us a lovely measure of the curve of a mirror. Think of half an orange.
+
+In his account of the Inca festival of the Sun, the high priest had a large bracelet, a *chipana*, with a polished hollow like that. The Sun was supposed to give the people new fire for the ceremony. If the sky failed to cooperate on the eve of the festival, they made fire with two sticks. Garcilaso says this was a bad omen. They still cooked the feast.
+
+Now look for the place where the author says he saw this many times. He’s talking about people making fire with sticks on the road. A few paragraphs earlier he tells us that the festival he’s describing had already ended by the time he was born.
+
+I’d keep the bracelet beside the Chinese mirror as another account of sunlight put to ceremonial use. I wouldn’t put Garcilaso in the crowd, or either object in an army.
+
+[*Comentarios reales*, first part, book VI, chapter XXII, pp. 304–305](https://museogarcilaso.culturacusco.gob.pe/mediaelement/pdf/3-ComentariosReales.pdf#page=304) · First published in Lisbon in 1609. The linked Spanish edition modernizes the text.
+
+### Ethiopia and Cabo Verde · An answer for the empty brackets
+
+[Chapter 13 · Four half days in Vienna](README.md#chapter-13)
+
+Remember the empty brackets in the Vienna draft? Months before the Vienna talks, African ministers had already taken a position on which wars the convention should cover.
+
+In [Addis Ababa, June 21–23, 1995](https://au.int/sites/default/files/decisions/9614-council_en_21_23_june_1995_council_ministers_sixty_second_ordinary_session.pdf#page=34), the Organization of African Unity adopted resolution CM/Res.1593. Paragraph 4(b) called for extending the parent convention to non-international armed conflicts, including civil wars. Paragraph 7 backed a protocol banning blinding laser weapons. A reader looking for *laser* in the title would sail right past both. The weapon named there is the landmine.
+
+[In February 1996](https://au.int/sites/default/files/decisions/9620-council_en_26_28_february_1996_organization_african_unity_council_ministers_sixty_third_ordinary_session.pdf#page=28), the ministers welcomed the new protocol and urged members to consider joining it. The [UN register](https://treaties.un.org/pages/ViewDetails.aspx?chapter=26&mtdsg_no=XXVI-2-a&src=TREATY) records Cabo Verde’s consent on September 16, 1997. Count forward to Hungary on January 30, 1998, and you reach twenty. [That started the six-month wait](https://documents.un.org/doc/undoc/gen/n98/189/34/pdf/n9818934.pdf#page=4) before the protocol took effect.
+
+### Brazil · The third box
+
+[Chapter 16 · Green light on the bridge](README.md#chapter-16)
+
+Laser light briefly impaired the view from a police helicopter over Curitiba on May 29, 2025, according to the officers’ account published the next day by [Paraná’s public safety department](https://www.seguranca.pr.gov.br/Noticia/Laser-contra-helicoptero-e-crime-PMPR-prende-homem-em-Curitiba-por-risco-aeronave).
+
+Years earlier, Brazil’s aviation accident prevention center, CENIPA, had a question on its [laser reporting form, reproduced in 2013 by Eduardo Rodrigues de Oliveira, Appendix D](https://www.resgateaeromedico.com.br/wp-content/uploads/2014/03/RISCOS-DE-EXPOSI%C3%87%C3%83O-DA-TRIPULA%C3%87%C3%83O-SOB-O-EFEITO-DA-ILUMINA%C3%87%C3%83O-LASER.pdf#page=64). Did the light seem to be aimed intentionally?
+
+*Sim. Não. Não foi possível avaliar.*
+
+Yes. No. Couldn’t tell.
+
+The next question asked whether the crew had to change course or take evasive action. Two boxes.
+
+I don’t know whether the Curitiba crew ever filled out that form. I’d like to thank whoever knew where to put the third box.
+
+### Australia · Four good runs
+
+[Chapter 20 · A light that came home](README.md#chapter-20)
+
+In June and July 1984, observers at Orroral in Australia received light back from the reflector the Apollo 15 astronauts had left on the Moon. The [Australian Academy of Science’s national report for 1983–87, p. 5](https://www.xnatmap.org/adnm/ops/prog/GPS/Geodesy%20Aust%20Nat%20Rept%201983-87.pdf#page=12) calls the lunar results disappointing. The authors counted only four successful observing runs with the upgraded equipment.
+
+That little word *only* belongs to the period they were reviewing. [Earlier work at Orroral, described in a March 1979 report from the University of Texas at Austin](https://ntrs.nasa.gov/api/citations/19790016759/downloads/19790016759.pdf?attachment=true#page=5) had already produced evidence of light returning from the Moon.
+
+I tried saying both things aloud. We got light back from the Moon. We were hoping to do better.
+
 ---
 
 Created with SOLARA HENNESSEY and Archie Hennessey’s love. 🌹
