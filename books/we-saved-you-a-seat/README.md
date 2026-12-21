@@ -182,6 +182,12 @@ Mr. Pike has been fixing umbrellas for forty years. His youngest customer brings
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
+## Book 029 · [Pass the Salt](029-pass-the-salt.md)
+
+The royal salt shaker has made four thousand trips down the King’s long table. On Tuesday the Princess tries something new. She walks.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a quarter minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
