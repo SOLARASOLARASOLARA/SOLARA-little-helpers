@@ -176,6 +176,12 @@ The races are off and Grandma has taken off her best hat. Then two raindrops mak
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
+## Book 028 · [One Window, Please](028-one-window-please.md)
+
+Mr. Pike has been fixing umbrellas for forty years. His youngest customer brings him a yellow one that works perfectly and asks him to mend it.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
