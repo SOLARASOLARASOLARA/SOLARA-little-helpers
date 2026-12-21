@@ -80,6 +80,12 @@ June leaves for the bakery before Benny wakes up. By Tuesday a fish is eating a 
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 012 · [The Mountain with a Hinge](012-the-mountain-with-a-hinge.md)
+
+Lou wants her teacher to have a little afternoon sunshine. All she has to do is persuade a mountain to move eleven miles to the left.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
