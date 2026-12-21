@@ -164,6 +164,12 @@ A young potter hides a dribbling jug behind a very broad pig. Mrs. Moss buys it 
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 026 · [The Great Marzipan](026-the-great-marzipan.md)
+
+A magician’s assistant has just two words to say. After the incident at the garden club, Dad would appreciate a little more warning.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
