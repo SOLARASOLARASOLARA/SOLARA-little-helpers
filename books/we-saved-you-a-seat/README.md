@@ -86,6 +86,12 @@ Lou wants her teacher to have a little afternoon sunshine. All she has to do is 
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 013 · [The Back of Uncle Ed](013-the-back-of-uncle-ed.md)
+
+Uncle Ed has ten seconds to get into the family photograph. He generally makes it in eleven. This Sunday, Rosie borrows the camera.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
