@@ -62,6 +62,12 @@ Twelve girls, thirteen nightgowns and a mill running backward. Dora thinks the a
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
+## Book 009 · [A Dog Across the Bay](009-a-dog-across-the-bay.md)
+
+Stretch is six inches long. The bay is considerably wider. Two cousins need a way to share the same dog by telephone.
+
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
