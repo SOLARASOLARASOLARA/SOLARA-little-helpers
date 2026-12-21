@@ -116,6 +116,12 @@ The Little Street News sells a record eleven copies. Then the bride writes in to
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 018 · [The Last Train to Bed](018-the-last-train-to-bed.md)
+
+A train runs through two bedroom walls. When Dad starts working nights, two children move a whole house so he can see its yellow window.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
