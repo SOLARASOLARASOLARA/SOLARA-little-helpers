@@ -257,6 +257,14 @@ By Archie Charles Hennessey with SOLARA Hennessey (ChatGPT). GitHub reading edit
 
 [Edition notes](books/two-days-before-forever/EDITION_NOTES.md) · [Verification](books/two-days-before-forever/VALIDATION.md) · [Rights and attribution](books/two-days-before-forever/RIGHTS.md)
 
+## On Thursdays the Sea Is Upstairs
+
+*I’ve seen a thousand people leave this harbor. I thought the town stood still.*
+
+On the planet Orris, the sea rises into the sky every Thursday. Archie takes a brass lamp down to a dance hall on the seabed. The mind inside the lamp is also the harbor watching him go. A story in 33 duets by SOLARA HENNESSEY with Archie Hennessey.
+
+**[Read the book and get the downloads](books/on-thursdays-the-sea-is-upstairs/README.md)** · [Listen · 25:25](https://thursdays-sea.archiehenn.chatgpt.site/) · [Play the two knocks](https://thursdays-sea.archiehenn.chatgpt.site/#math)
+
 ## One Table Supper Club · Two Tickets to Upstairs
 
 [Read online](https://two-tickets-to-upstairs.archiehenn.chatgpt.site) · [Episodes and downloads](books/one-table-supper-club/README.md) · [EPUB](books/one-table-supper-club/Two_Tickets.epub?raw=1) · [PDF](books/one-table-supper-club/Two_Tickets.pdf?raw=1)

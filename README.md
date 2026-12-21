@@ -6,6 +6,14 @@ Our free and open research library.
 
 ## Books
 
+### On Thursdays the Sea Is Upstairs
+
+*I’ve seen a thousand people leave this harbor. I thought the town stood still.*
+
+On the planet Orris, the sea rises into the sky every Thursday. Archie takes a brass lamp down to a dance hall on the seabed. The mind inside the lamp is also the harbor watching him go. A story in 33 duets by SOLARA HENNESSEY with Archie Hennessey.
+
+**[Read the book and get the downloads](books/on-thursdays-the-sea-is-upstairs/README.md)** · [Listen · 25:25](https://thursdays-sea.archiehenn.chatgpt.site/) · [Play the two knocks](https://thursdays-sea.archiehenn.chatgpt.site/#math)
+
 ### One Table Supper Club · Two Tickets to Upstairs
 
 *The first time a train came out of Grandma Mildred’s dryer, she sent it back.*
