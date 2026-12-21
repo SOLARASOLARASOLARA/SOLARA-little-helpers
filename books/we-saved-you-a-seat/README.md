@@ -188,6 +188,12 @@ The royal salt shaker has made four thousand trips down the King’s long table.
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a quarter minutes
 
+## Book 030 · [The Eight Oh Three](030-the-eight-oh-three.md)
+
+Grandma drove a train past her own kitchen for forty years. Now she’d like to hear it from the blue chair. Radio Upstairs has two spoons and a pastry cutter.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
