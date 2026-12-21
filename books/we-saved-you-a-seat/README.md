@@ -98,6 +98,12 @@ The last train to Pickle Creek needs a bandit. Grandpa would rather play the wea
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 015 · [The Belly of the Whale](015-the-belly-of-the-whale.md)
+
+Mum has to work through the kite festival. Her children have an old tent, a pot of yellow paint and a very small piece of sky to aim for.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
