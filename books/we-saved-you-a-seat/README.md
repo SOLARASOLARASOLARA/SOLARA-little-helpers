@@ -128,6 +128,12 @@ Lou brings three red mittens to the skating pond. The one he leaves behind needs
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 020 · [The Port Side of a Sandwich](020-the-port-side-of-a-sandwich.md)
+
+Gran retires from the ferry and leaves the new captain in charge of a family tradition. The instructions include diagrams. He still gets mustard on the compass.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
