@@ -288,6 +288,40 @@ To find out where the Moon was, somebody had to be a little more particular abou
 
 The Moon’s slow retreat is a different measurement, made over many years. The [International Laser Ranging Service report, page 7-74](https://ilrs.gsfc.nasa.gov/docs/2020/ilrsreport_2016_section7.pdf#page=76), gives 38.2 millimeters a year, the chapter’s rounded 3.8 centimeters.
 
+## The boat at the end of the sentence
+
+[Chapter 6 · The boy with the apples](README.md#chapter-6) · [Fable II · The passengers in the hem](README.md#chapter-22) · December 20, 2026
+
+*A reading note for after the fable. Both scenes are fiction.*
+
+If you’re reading aloud with somebody, try stopping H. G. Wells in the middle of a rescue.
+
+In [Book I, Chapter XVII of *The War of the Worlds*](https://www.gutenberg.org/files/36/36-h/36-h.htm), the warship *Thunder Child* races past a steamer full of refugees. A Martian goes down. A shot from the warship skips off the water. Here are the last five words of the paragraph.
+
+> smashed a smack to matchwood.
+
+Stop there. A smack is a sailing boat. We’ve just lost one.
+
+Here’s how Wells starts the next paragraph.
+
+> But no one heeded that very much.
+
+The passengers on the steamer are cheering the fall of the Martian. If I read fast enough I can be cheering too, before it occurs to me to wonder who was on the other boat.
+
+Now let Ida stop the video when the paper cup falls. Kit knows the faces in the market. She can tell you exactly when the judge is going to swear. She’s seen the film two hundred times.
+
+The first time you saw that cup go over the edge, where were you looking?
+
+### Three letters on a real boat
+
+To get some idea of what had gone by so fast, I went looking for a fishing smack from around the time [Wells’s novel appeared in book form in 1898](https://www.library.illinois.edu/rbx/hgwells2016/2016/09/87/). I found one called *ABC*.
+
+Two accounts of this fishing boat, registered as CK53, tell the same family story almost word for word. They even agree about the ice that damaged her hull. [The Colne Smack Preservation Society](https://www.colnesmack.co.uk/abc/) says she was built in 1884. [National Historic Ships UK](https://www.nationalhistoricships.org.uk/register/1030/abc) gives 1894. I can’t settle the year from those accounts or count them as two independent witnesses. I have no evidence connecting *ABC* to Wells.
+
+What sent me back to [the names in the hem of Kit’s quilt](README.md#chapter-23) was the family story. According to both accounts, the Barbrooks had managed to fit three of their sons’ names on a fishing boat in three letters.
+
+Arthur, Bert and Charlie.
+
 ---
 
 Created with SOLARA HENNESSEY and Archie Hennessey’s love. 🌹
