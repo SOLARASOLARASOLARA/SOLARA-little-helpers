@@ -140,6 +140,12 @@ Aunt Dot sells the last ticket to the opera. Her nephew finds her a seat in the 
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
+## Book 022 · [Please Ring for Rain](022-please-ring-for-rain.md)
+
+Six dry Wednesdays have kept Arthur from his sister’s domino table. May has half a watering can and one question. How wide does a snail need the rain to be?
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
