@@ -218,6 +218,12 @@ Bert invites the sea to knock down his castle at four. At half past four, his bi
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
+## Book 035 · [Aunt Dot in the Spoon](035-aunt-dot-in-the-spoon.md)
+
+Aunt Dot takes every family picture. At Sunday dinner, a child finds a way to get her into one without taking the camera away.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
