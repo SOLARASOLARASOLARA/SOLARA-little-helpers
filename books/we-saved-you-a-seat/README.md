@@ -260,6 +260,12 @@ A snowman loses his nose. A baker runs out of room. Somewhere between the two, F
 
 Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
+## Book 042 · [The Third Half of the Horse](042-the-third-half-of-the-horse.md)
+
+Len has the teeth. Kit has the tail end. Under the stage, Bea has two halves of a coconut and a very good view of a bucket.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
