@@ -230,6 +230,12 @@ Violet the centipede is a tap dancer. Her very last shoe has a question for the 
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
+## Book 037 · [The Independent State of Albert](037-the-independent-state-of-albert.md)
+
+Two children divide their bedroom into countries. Their dog lies down across the border.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
