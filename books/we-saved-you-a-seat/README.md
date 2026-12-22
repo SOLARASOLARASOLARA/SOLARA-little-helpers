@@ -290,6 +290,12 @@ A sheep has practiced the jump of a lifetime. The boy who counts the flock keeps
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
+## Book 047 · [Judging the Plums](047-judging-the-plums.md)
+
+May brings the whole summer’s crop to the county fair in one glass jar. Her brother has already sampled six of the plums.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
