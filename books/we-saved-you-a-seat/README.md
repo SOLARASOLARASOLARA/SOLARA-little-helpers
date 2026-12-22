@@ -272,6 +272,12 @@ Nell can see a whole lane where Grandpa sees only his slippers. A garden story b
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
 
+## Book 044 · [The Tallest Cowboy in Texas](044-the-tallest-cowboy-in-texas.md)
+
+A seven-year-old rounds up six hats at a square dance. Ma needs a seat, and Pa has a message to deliver with his heels.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
