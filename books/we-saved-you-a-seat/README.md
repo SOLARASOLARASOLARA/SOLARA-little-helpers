@@ -296,6 +296,12 @@ May brings the whole summer’s crop to the county fair in one glass jar. Her br
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
+## Book 048 · [An Elephant Is Due](048-an-elephant-is-due.md)
+
+A library date stamp loses its job on Friday. By Sunday, a boy with a very good entrance needs a pair of very big feet.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
