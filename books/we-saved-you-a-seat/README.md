@@ -212,6 +212,12 @@ At the fair, one child wants a tiger without a crowd. The face painter puts down
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and three-quarter minutes
 
+## Book 034 · [The Sea Is Late](034-the-sea-is-late.md)
+
+Bert invites the sea to knock down his castle at four. At half past four, his big sister has an idea and a fork.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
