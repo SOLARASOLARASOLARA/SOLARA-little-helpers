@@ -242,6 +242,12 @@ When the blackberry jam is done, one jar is still empty. Grandma has an idea for
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About two and a half minutes
 
+## Book 039 · [The Pocket Post](039-the-pocket-post.md)
+
+Mum bakes while the children sleep. Ben opens a post office behind the kitchen pail, with special rates for letters sent by canoe.
+
+Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About two minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
