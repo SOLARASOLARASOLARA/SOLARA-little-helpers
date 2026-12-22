@@ -266,6 +266,12 @@ Len has the teeth. Kit has the tail end. Under the stage, Bea has two halves of 
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
+## Book 043 · [Nine and a Half](043-nine-and-a-half.md)
+
+Nell can see a whole lane where Grandpa sees only his slippers. A garden story best read close to the ground.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
