@@ -224,6 +224,12 @@ Aunt Dot takes every family picture. At Sunday dinner, a child finds a way to ge
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
+## Book 036 · [The Last Shoe](036-the-last-shoe.md)
+
+Violet the centipede is a tap dancer. Her very last shoe has a question for the pianist.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
