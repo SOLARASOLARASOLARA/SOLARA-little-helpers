@@ -302,6 +302,12 @@ A library date stamp loses its job on Friday. By Sunday, a boy with a very good 
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
+## Book 049 · [The Blue Cow](049-the-blue-cow.md)
+
+A pea rolls under Aunt Lou’s kitchen table. The search turns up a farm, a mystery and a horse nobody wants to discuss.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
