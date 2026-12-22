@@ -236,6 +236,12 @@ Two children divide their bedroom into countries. Their dog lies down across the
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About two and a half minutes
 
+## Book 038 · [How to Put Up a Laugh](038-how-to-put-up-a-laugh.md)
+
+When the blackberry jam is done, one jar is still empty. Grandma has an idea for February.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
