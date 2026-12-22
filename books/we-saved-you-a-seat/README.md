@@ -200,6 +200,12 @@ Dot leads the band. Her dad sweeps up behind it. In twenty-three years he’s ne
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
+## Book 032 · [Snow by Request](032-snow-by-request.md)
+
+A woman inside a snow globe asks for clear skies until six. The boy in charge of Saturday’s weather would very much like to know why.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and three-quarter minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
