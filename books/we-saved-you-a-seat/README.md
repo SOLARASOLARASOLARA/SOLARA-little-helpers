@@ -248,6 +248,12 @@ Mum bakes while the children sleep. Ben opens a post office behind the kitchen p
 
 Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About two minutes
 
+## Book 040 · [The Grand Opening of Lunch](040-the-grand-opening-of-lunch.md)
+
+The mayor opens the park on Monday. Lou’s mum opens it on Tuesday. A pigeon reports on both ceremonies.
+
+Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
