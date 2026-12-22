@@ -254,6 +254,12 @@ The mayor opens the park on Monday. Lou’s mum opens it on Tuesday. A pigeon re
 
 Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
+## Book 041 · [Please Turn the Cake](041-please-turn-the-cake.md)
+
+A snowman loses his nose. A baker runs out of room. Somewhere between the two, Flo does something worth writing in blackberry icing.
+
+Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
