@@ -278,6 +278,12 @@ A seven-year-old rounds up six hats at a square dance. Ma needs a seat, and Pa h
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
+## Book 045 · [My Brother the Bell](045-my-brother-the-bell.md)
+
+Mum records a bedtime story in the linen cupboard. Her son has one line, a teaspoon and a whole kitchen full of mugs to audition.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
