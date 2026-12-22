@@ -206,6 +206,12 @@ A woman inside a snow globe asks for clear skies until six. The boy in charge of
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and three-quarter minutes
 
+## Book 033 · [Where to Put a Tiger](033-where-to-put-a-tiger.md)
+
+At the fair, one child wants a tiger without a crowd. The face painter puts down her brush and picks up a little round mirror.
+
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and three-quarter minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
