@@ -284,6 +284,12 @@ Mum records a bedtime story in the linen cupboard. Her son has one line, a teasp
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
+## Book 046 · [Sheep Number Thirty-Eight](046-sheep-number-thirty-eight.md)
+
+A sheep has practiced the jump of a lifetime. The boy who counts the flock keeps falling asleep before the big moment.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
