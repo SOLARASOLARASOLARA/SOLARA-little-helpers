@@ -320,6 +320,12 @@ A mail carrier, an old dog and a small round window. Rain is in the forecast for
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About two minutes
 
+## Book 052 · [Who Rocks the Sea?](052-who-rocks-the-sea.md)
+
+A four-year-old volunteers for a very big job. A bedtime poem for two voices, one bucket and a towel.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About two minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
