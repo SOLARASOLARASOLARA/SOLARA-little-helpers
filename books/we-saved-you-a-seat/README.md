@@ -332,6 +332,12 @@ Six squares of sidewalk, a monkey and a beautiful red hat. Dad gets the morning 
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 054 · [Where We Left the Rope](054-where-we-left-the-rope.md)
+
+A skipping song, a hungry parcel and a week to get to ten. There’s room in the rhyme for a different answer every time.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
