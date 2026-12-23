@@ -368,6 +368,12 @@ A barber borrows a bell from her bicycle. One ring for stop, two for go. Dad wou
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 060 · [The Star That Backed Up](060-the-star-that-backed-up.md)
+
+Kit can see shooting stars from the top bunk. Down below, the view is nine pine boards and a duck. A field guide for anyone who needs a little more time to make a wish.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
