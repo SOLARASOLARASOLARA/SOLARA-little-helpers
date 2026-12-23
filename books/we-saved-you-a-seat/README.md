@@ -344,6 +344,12 @@ A dragon takes a week off. A girl in a straw hat invites him to lunch. Gilbert h
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 056 · [Have You Looked in the Pickles?](056-have-you-looked-in-the-pickles.md)
+
+Dad can see two feet under the curtains. He looks in the fridge anyway. A game of hide-and-seek for anyone who can do a tiny sour voice.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
