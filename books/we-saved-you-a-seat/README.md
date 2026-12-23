@@ -386,6 +386,12 @@ The baby finally falls asleep. One minute later, twelve carolers arrive. Miss Pe
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 063 · [The Underneath of Vernon](063-the-underneath-of-vernon.md)
+
+June brings a picture of her missing cat to the station. The stationmaster has a roll of tape, a good coat and thirty years of experience watching cats walk away.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
