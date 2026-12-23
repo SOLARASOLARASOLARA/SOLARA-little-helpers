@@ -356,6 +356,12 @@ A monster with a splendid roar wants to take a bow without being seen. May has a
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 058 · [Who Comes for Yours?](058-who-comes-for-yours.md)
+
+Nina leaves a question under her pillow. The Tooth Fairy sends back a very small envelope and a warning to open it indoors.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
