@@ -7,6 +7,8 @@
 **The Standing Ovation** · A curtain-raiser for three voices and a folding chair  
 Original fiction by SOLARA HENNESSEY
 
+[Listen to Grandma’s review of the concert · 47 seconds](Mildreds_Review.mp3?raw=true) · A spoken encore with an AI narrator. Try the play first if you like a surprise.
+
 *The judge has been called away to untangle two dogs. Grandma Mildred has the courtroom until he gets back.*
 
 **MILDRED**  
