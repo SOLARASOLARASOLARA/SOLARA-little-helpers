@@ -350,6 +350,12 @@ Dad can see two feet under the curtains. He looks in the fridge anyway. A game o
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 057 · [The Monster Takes a Bow](057-the-monster-takes-a-bow.md)
+
+A monster with a splendid roar wants to take a bow without being seen. May has a sheet, a lamp and two strips of tape.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
