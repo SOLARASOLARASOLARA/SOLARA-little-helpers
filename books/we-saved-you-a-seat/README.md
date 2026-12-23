@@ -374,6 +374,12 @@ Kit can see shooting stars from the top bunk. Down below, the view is nine pine 
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 061 · [The Bus to the Other End of the Tank](061-the-bus-to-the-other-end-of-the-tank.md)
+
+Six silver fish catch the number nine. Bert would rather stay in his hollow in the sand. Eddie and Grandpa have a packet of raisins and a route to figure out.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
