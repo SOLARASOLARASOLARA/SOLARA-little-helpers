@@ -362,6 +362,12 @@ Nina leaves a question under her pillow. The Tooth Fairy sends back a very small
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 059 · [A Little Off the Story](059-a-little-off-the-story.md)
+
+A barber borrows a bell from her bicycle. One ring for stop, two for go. Dad would like to know how far that rule extends.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
