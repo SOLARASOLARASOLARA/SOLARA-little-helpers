@@ -314,6 +314,12 @@ Mrs. Finch wants a birthday cake small enough to eat in bed. Kit has fifty candl
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
 
+## Book 051 · [Good Morning, Shoes](051-good-morning-shoes.md)
+
+A mail carrier, an old dog and a small round window. Rain is in the forecast for Thursday’s performance.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About two minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
