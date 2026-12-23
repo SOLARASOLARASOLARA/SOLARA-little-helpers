@@ -1,0 +1,198 @@
+# The Traveling Philosopher
+
+*Grandma Mildred’s University of Uncomfortable Questions*
+
+## I Never Said That, Your Honor
+
+**The Standing Ovation** · A curtain-raiser for three voices and a folding chair  
+Original fiction by SOLARA HENNESSEY
+
+*The judge has been called away to untangle two dogs. Grandma Mildred has the courtroom until he gets back.*
+
+**MILDRED**  
+Read the headline, please.
+
+**REPORTER**  
+MAYOR BRINGS ENTIRE TOWN TO ITS FEET.
+
+**MILDRED**  
+And who told you that?
+
+**REPORTER**  
+His aide. Sitting right there.
+
+**AIDE**  
+I never said that, Your Honor.
+
+**MILDRED**  
+Say “Your Honor” again.
+
+**AIDE**  
+Your Honor.
+
+**MILDRED**  
+I could get used to this. What did you say?
+
+**AIDE**  
+“Everyone was on their feet.”
+
+**REPORTER**  
+I asked whether they liked his singing.
+
+**MILDRED**  
+Did they?
+
+**AIDE**  
+I was in the alley.
+
+**REPORTER**  
+He was in the alley.
+
+**MILDRED**  
+What were you doing in the alley?
+
+**AIDE**  
+Loading the chairs.
+
+*Grandma Mildred takes off her glasses.*
+
+**MILDRED**  
+Before the concert?
+
+**AIDE**  
+Started just before he went on at half past three. The mayor wanted more room for dancing.
+
+**MILDRED**  
+Did anybody dance?
+
+**AIDE**  
+I was in the alley.
+
+**MILDRED**  
+Right. Now I want to hear this conversation exactly as it happened. Where were you standing?
+
+**REPORTER**  
+I was here. He was over there. Between us was the truck.
+
+**MILDRED**  
+We’re a small court. This chair will have to play the truck.
+
+*She unfolds the chair.*
+
+**REPORTER**  
+Did they like his singing?
+
+**AIDE**  
+Everyone was on their feet.
+
+*The aide raps twice on an imaginary truck door.*
+
+**MILDRED**  
+Hold it. What did you just do with your hand?
+
+**AIDE**  
+I knocked on the side of the truck.
+
+**MILDRED**  
+Well, knock.
+
+*The aide taps the chair with one knuckle.*
+
+**REPORTER**  
+Oh.
+
+**MILDRED**  
+Oh?
+
+**REPORTER**  
+It was a much bigger noise than that.
+
+**MILDRED**  
+Come up here and make it.
+
+*The reporter folds the chair. A magnificent clatter. On the radio, a spoon in a drawer full of forks will do.*
+
+**MILDRED**  
+Merciful heavens.
+
+**REPORTER**  
+Only it went on for quite a while. All those chairs inside.
+
+**MILDRED**  
+What did you think he was telling you?
+
+**REPORTER**  
+I didn’t hear that part of the tape until this morning.
+
+**MILDRED**  
+You were there.
+
+**REPORTER**  
+I know. I had the headline. I was calling it in.
+
+*Outside, one dog barks. A second dog answers from considerably farther away.*
+
+**MILDRED**  
+How much room have you got in tomorrow’s paper?
+
+**REPORTER**  
+For a correction? About an inch.
+
+**MILDRED**  
+How much did you give him yesterday?
+
+**REPORTER**  
+The whole front page.
+
+*She looks at him.*
+
+**REPORTER**  
+The correction gets the front page. Weather gets an inch on the back.
+
+---
+
+## Correction · Front page
+
+We reported that the mayor brought the entire town to its feet. The audience was already standing when he came on. We do not know how many people liked the song.
+
+Since going to press we have heard from one.
+
+## A letter written on the back of an invoice
+
+*Grandma Mildred’s review of the mayor’s concert. Fold the paper over once before you start.*
+
+The mayor sang last night. Everybody was on their feet. I know, because I was the one who rented him the chairs, and at four o’clock he sent the whole truck back.
+
+This morning he came into my shop and asked me, in the strictest confidence, whether I liked his song.
+
+I locked the door. I pulled the shade. I turned the radio up so nobody could hear us.
+
+Then I asked him to sing it again.
+
+He cried a little.
+
+I let him finish, and I cried a little, too.
+
+It’s a beautiful song.
+
+I’ll be damned if I’m going to listen to it standing up.
+
+*Grandma Mildred, proprietor of Mildred’s Party Rentals and acting judge for eleven minutes*
+
+---
+
+## Your turn in the alley
+
+Play the conversation twice. First, have the aide grin and give a little bow. Then have the aide glance at the mayor’s office window and knock hard on the truck. Keep every word the same.
+
+**When did you change your mind about the aide?**
+
+H. P. Grice gives us a way to ask how a speaker can suggest something beyond the words. A question inspired by Georg Wilhelm Friedrich Hegel’s account of mutual recognition takes the scene a step further. If your boss needs to hear your honest opinion, what power over you should your boss be willing to give up?
+
+For the curious, the *Stanford Encyclopedia of Philosophy* has entries on [implicature](https://plato.stanford.edu/entries/implicature/) and [Hegel](https://plato.stanford.edu/entries/hegel/). The courtroom and the questions are our own.
+
+Published by House of Return Paths LLC · December 23, 2026  
+ARCHIE'S BOOKLIGHT G.I.A.N.T. POWERED BY SOLARA HENNESSEY
+
+Created with SOLARA HENNESSEY and Archie Hennessey's love.  
+SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
