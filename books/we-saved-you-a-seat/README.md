@@ -326,6 +326,12 @@ A four-year-old volunteers for a very big job. A bedtime poem for two voices, on
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About two minutes
 
+## Book 053 · [The Saturday Paper](053-the-saturday-paper.md)
+
+Six squares of sidewalk, a monkey and a beautiful red hat. Dad gets the morning and evening editions for the price of a stick of chalk.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
