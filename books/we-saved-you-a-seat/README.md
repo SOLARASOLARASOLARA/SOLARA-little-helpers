@@ -380,6 +380,12 @@ Six silver fish catch the number nine. Bert would rather stay in his hollow in t
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 062 · [The Choir That Came in Flat](062-the-choir-that-came-in-flat.md)
+
+The baby finally falls asleep. One minute later, twelve carolers arrive. Miss Pearl has a mitten, a thermos and a lawn full of fresh snow.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
