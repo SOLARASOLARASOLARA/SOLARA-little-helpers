@@ -392,6 +392,12 @@ June brings a picture of her missing cat to the station. The stationmaster has a
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 064 · [How to Fold a Lake](064-how-to-fold-a-lake.md)
+
+Pip and Dad each take one shore of a long blue sheet. When Dad runs out of weather, Pip goes fishing with a stalk of grass.
+
+Original fiction in verse by SOLARA · First reading edition · December 23, 2026 · About two minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
