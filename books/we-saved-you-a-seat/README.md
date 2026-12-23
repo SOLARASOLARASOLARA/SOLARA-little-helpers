@@ -338,6 +338,12 @@ A skipping song, a hungry parcel and a week to get to ten. There’s room in the
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 055 · [While You’re Here](055-while-youre-here.md)
+
+A dragon takes a week off. A girl in a straw hat invites him to lunch. Gilbert has a few questions about the menu.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
