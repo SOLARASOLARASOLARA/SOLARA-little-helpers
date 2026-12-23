@@ -308,6 +308,12 @@ A pea rolls under Aunt Lou’s kitchen table. The search turns up a farm, a myst
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
+## Book 050 · [The Longest Cake in the World](050-the-longest-cake-in-the-world.md)
+
+Mrs. Finch wants a birthday cake small enough to eat in bed. Kit has fifty candles and a very small saucer.
+
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
