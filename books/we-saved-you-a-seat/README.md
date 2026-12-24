@@ -410,6 +410,12 @@ Kit orders a left-handed cup for Gran. Miss Finch knows a very cheap trick for m
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 067 · [The Inch Between Us](067-the-inch-between-us.md)
+
+After six winters in the stands, Dad asks for a pair of beginner’s skates. Nell gives him his first lesson. A boy going backwards supplies lunch.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
