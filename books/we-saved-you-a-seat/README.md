@@ -488,6 +488,12 @@ Pip can walk as long as he takes the sofa with him. Outside, the best bit of wal
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
+## Book 080 · [The Penny Department](080-the-penny-department.md)
+
+A call comes in on the banana. Gran gets down on her hands and knees. The police dog has just one qualification.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
