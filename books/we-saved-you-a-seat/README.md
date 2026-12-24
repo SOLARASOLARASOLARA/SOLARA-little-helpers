@@ -440,6 +440,12 @@ One pancake for every letter in your name. Elizabeth likes the rule. Jo would li
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
 
+## Book 072 · [The Left Half of the Field](072-the-left-half-of-the-field.md)
+
+Two children make a treaty about the snow. Ned goes out at breakfast. The other child goes out at three. Somehow they manage to take a walk together.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
