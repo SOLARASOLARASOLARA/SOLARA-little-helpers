@@ -464,6 +464,12 @@ A baker wants a lie-in and the first word of the Sunday crossword. Her husband h
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
+## Book 076 · [Going Down, All Floors](076-going-down-all-floors.md)
+
+A letter from a snowflake who got as far as the roof of the Grand Hotel and had second thoughts.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
