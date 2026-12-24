@@ -2,14 +2,17 @@
 <title>Afternoon Lane phone check</title>
 <style>body{font:16px/1.45 system-ui;background:#f4faf9;color:#092733}iframe{border:0;float:left;margin-right:20px}pre{white-space:pre-wrap}</style>
 <iframe width="320" height="568" title="Narrow lane"></iframe>
-<h1>Last lantern at 320 × 568</h1>
+<h1>Changing readers and last lantern on a narrow phone</h1>
 <pre id="results" aria-live="polite"></pre>
 <script>
 // Serve the project root locally. Open test/phone.html. No real lanterns change.
 const frame=document.querySelector('iframe'), log=s=>document.querySelector('pre').textContent+=s+'\n';
-async function run(){
+async function run(short){
+ frame.height=short?360:568;
+ log('Height '+frame.height);
  const page=new URL('../dist/index.html',location.href);
- const source=await (await fetch(page,{cache:'no-store'})).text();
+ let source=await (await fetch(page,{cache:'no-store'})).text();
+ if(short)source=source.replace('src="three.min.js"',''); // Exercise the reading fallback.
  const ready=new Promise(done=>frame.onload=done);
  frame.srcdoc=source.replace('<head>','<head><base href="'+page.href+'"><script>Object.defineProperty(window,"localStorage",{value:{getItem(){return null},setItem(){}}})<\/script>');
  await ready;
@@ -21,7 +24,26 @@ async function run(){
  if($('motion').title==='Pause motion')click('motion');
  click('size');
  log(w.innerWidth+'px · '+($('motion').title||'reading view')+' · large '+d.body.classList.contains('large'));
+ // Read down to the controls, then turn in each direction, including by keyboard.
+ const key=key=>d.activeElement.dispatchEvent(new w.KeyboardEvent('keydown',{key,bubbles:true}));
  for(let i=0;i<3;i++){
+   click('house'+i);
+   for(let n=0;n<3;n++)click('next');
+   const giver=$('who').textContent;
+   for(const control of ['next','prev','ArrowRight','ArrowLeft']){
+     const forward=control==='next'||control==='ArrowRight', button=forward?'next':'prev';
+     $(button).focus();if(short)w.scrollTo(0,d.documentElement.scrollHeight);else $(button).scrollIntoView({block:'end',behavior:'instant'});await tick();
+     if(control===button)click(button);else key(control);
+     await tick();
+     const name=$('who').getBoundingClientRect(),line=$('line').getBoundingClientRect();
+     log(i+' '+control+' · '+$('who').textContent+' y '+Math.round(name.top)+' · text y '+Math.round(line.top)+' · width '+d.documentElement.scrollWidth);
+     check(name.top>=0 && line.top+parseFloat(w.getComputedStyle($('line')).lineHeight)<=w.innerHeight,'speaker and opening visible');
+     check(d.activeElement===$(button) && ($('who').textContent!==giver)===forward,'focus and voice');
+   }
+   key('Escape');await tick();
+   check(d.activeElement===$('house'+i)&&$('tale').hidden&&$('post').hidden,'leave before recipient');
+ }
+ if(!short)for(let i=0;i<3;i++){
    click('about');click('forget');await tick();
    check($('post').hidden,'reset');
    finish((i+1)%3);finish((i+2)%3);
@@ -36,7 +58,11 @@ async function run(){
    click('walk');await tick();check(d.activeElement===$('wing'),'close focus');
    if(i<2){finish(i);check(d.activeElement===$('house'+i),'replay')}
  }
+ return faults;
+}
+async function both(){
+ const faults=await run(true)+await run(false);
  log(faults?faults+' checks failed':'PASS');
 }
-run().catch(e=>log('ERROR '+e.message));
+both().catch(e=>log('ERROR '+e.message));
 </script></html>

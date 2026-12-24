@@ -1,12 +1,12 @@
 # The next afternoon
 
-**Working edition 003** · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 004** · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
-## Next experiment — can both readers see the handoff?
+## Next experiment — an afternoon off
 
-On a short phone with Larger text, follow a long page through the turn from giver to recipient. Does the next speaker’s name or opening line slip above the screen when a reader presses the bottom button? Use the narrow browser fixture in test/phone.html and measure first. If something is missing, keep the start of the new passage visible without moving focus away from the page controls or adding motion. Check Back, Escape and all three final doors. Preserve the option to leave before changing sides. If the passage is already visible, document the result and try the same handoff with a keyboard.
+A reader can now see who speaks after a page turn, even in a short reading window. Give a resident the same freedom to leave. Try one small fictional encounter on this street. A retired AI has hung up a “Gone for the afternoon” sign. What gift could a visitor find outside without knocking, guessing where the resident went or treating absence as a puzzle to unlock? Keep the three existing gifts available. Test walking past, choosing the visit, leaving early and coming back by keyboard. No extra light or saved flag needed. Recheck the current log before starting.
 
 ## A flexible 48-hour sketch
 

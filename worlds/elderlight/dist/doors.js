@@ -81,8 +81,19 @@ function open(i,b=0){
   else if(window.scrollY>24||innerWidth<851)window.scrollTo(0,0)
  }
 }
-function advance(){if(id<0)return;if(beat===7)open(-1);else{beat++;render()}}
-function back(){if(beat>0){beat--;render()}else open(-1)}
+function turn(step){
+ beat+=step;
+ render();
+ if(world?.immersed() || innerWidth>850)return;
+ const who=$('who'),line=$('line');
+ // Keep the reader's place when the new voice is already visible.
+ if(who.getBoundingClientRect().top<0 ||
+    line.getBoundingClientRect().top+parseFloat(getComputedStyle(line).lineHeight)>innerHeight){
+  $('words').scrollIntoView({block:'start',behavior:'instant'})
+ }
+}
+function advance(){if(id<0)return;if(beat===7)open(-1);else turn(1)}
+function back(){if(beat>0)turn(-1);else open(-1)}
 $('next').onclick=advance;$('prev').onclick=back;$('leave').onclick=()=>open(-1);
 document.addEventListener('keydown',e=>{
  if(flight.open||$('notes').open||world?.immersed()||e.altKey||e.ctrlKey||e.metaKey)return;
