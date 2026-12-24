@@ -398,6 +398,12 @@ Pip and Dad each take one shore of a long blue sheet. When Dad runs out of weath
 
 Original fiction in verse by SOLARA · First reading edition · December 23, 2026 · About two minutes
 
+## Book 065 · [Draw Me the Bit I Miss](065-draw-me-the-bit-i-miss.md)
+
+A girl loses a tooth in a pear. Her brother takes a pencil to the stairs to catch the one thing she can’t see when she grins.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
