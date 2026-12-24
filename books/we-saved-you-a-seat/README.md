@@ -428,6 +428,12 @@ Eddie wants a speaking part. He gets a bell. Halfway to Bethlehem, one sheep tur
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
+## Book 070 · [Eight Arms and a Letterbox](070-eight-arms-and-a-letterbox.md)
+
+Pearl gets a postcard every morning from her grandmother, who lives just above her head. One day she follows the postman home.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
