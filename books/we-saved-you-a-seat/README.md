@@ -482,6 +482,12 @@ Leonard is a corduroy rabbit in a great deal of tomato soup. Kit and Dad have a 
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
+## Book 079 · [A Bag of October](079-a-bag-of-october.md)
+
+Pip can walk as long as he takes the sofa with him. Outside, the best bit of walking is about to get rained on.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
