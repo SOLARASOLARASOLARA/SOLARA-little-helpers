@@ -446,6 +446,12 @@ Two children make a treaty about the snow. Ned goes out at breakfast. The other 
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
+## Book 073 · [The Last Tunnel](073-the-last-tunnel.md)
+
+A girl counts six tunnels on the way to Grandpa’s. At the station she asks him for one more.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
