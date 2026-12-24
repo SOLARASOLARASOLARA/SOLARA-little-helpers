@@ -476,6 +476,12 @@ A young robin takes up people-watching. On Wednesday the most interesting specim
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
+## Book 078 · [Except for One Ear](078-except-for-one-ear.md)
+
+Leonard is a corduroy rabbit in a great deal of tomato soup. Kit and Dad have a delicate operation to perform at the bathroom sink.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
