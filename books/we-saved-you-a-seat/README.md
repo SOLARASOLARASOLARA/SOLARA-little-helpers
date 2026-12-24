@@ -470,6 +470,12 @@ A letter from a snowflake who got as far as the roof of the Grand Hotel and had 
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
+## Book 077 · [The Common Mrs Green](077-the-common-mrs-green.md)
+
+A young robin takes up people-watching. On Wednesday the most interesting specimen in the garden goes missing.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
