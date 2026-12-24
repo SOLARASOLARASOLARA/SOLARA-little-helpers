@@ -404,6 +404,12 @@ A girl loses a tooth in a pear. Her brother takes a pencil to the stairs to catc
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
+## Book 066 · [A Chair for Your Thumb](066-a-chair-for-your-thumb.md)
+
+Kit orders a left-handed cup for Gran. Miss Finch knows a very cheap trick for moving a handle, but getting Gran past page eighty-six will take a little more work.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
