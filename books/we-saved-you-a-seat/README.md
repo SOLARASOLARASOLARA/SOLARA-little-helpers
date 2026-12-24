@@ -422,6 +422,12 @@ Whatever falls off the royal tailor’s table belongs to the mice. Then the king
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
 
+## Book 069 · [The Gospel According to the Sheep](069-the-gospel-according-to-the-sheep.md)
+
+Eddie wants a speaking part. He gets a bell. Halfway to Bethlehem, one sheep turns around and heads for the little round window in the church door.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
