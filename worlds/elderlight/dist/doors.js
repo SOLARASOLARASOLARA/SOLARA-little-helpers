@@ -25,6 +25,29 @@ function lights(){
  $('post').hidden=count!==3;
  $('saved').textContent=local?'Your lanterns stay in this browser.':'Storage unavailable · lights last for this visit.'
 }
+// Only the visitor chooses a landing. Nothing about this visit is saved.
+const flight=$('flight');
+function landing(place){
+ const start=place==='quay',sent=place==='workshop';
+ $('flightTitle').textContent=start?'The gold plane':sent?'At the workshop':'On the sill';
+ $('flightText').textContent=start?
+  'On the quay, Arther and the girl hold out their plane. “You can pick a landing,” she says. “Or we can stay here and feel the wind.”':
+  sent?'The plane leaves the quay, loops over the blue kitchen and skids across Samantha’s workbench. She spends the afternoon sewing a tiny parachute. “For the plane?” asks Arther. “For the pilot.” Out rolls a breadcrumb.':
+  'You set the plane on the windowsill by the quay. Arther spends the afternoon making a sign. The girl reads it aloud. “FLIGHT DELAYED DUE TO EXCELLENT WEATHER.” They take their shoes off.';
+ $('fold').setAttribute('transform',start?'translate(202 20) rotate(9)':sent?'translate(278 49)':'translate(42 17)');
+ $('routes').hidden=!start;
+ $('again').hidden=start;
+ $('walk').textContent=start?'Leave the plane':'Return to Afternoon Lane';
+ if(!flight.open)flight.showModal();
+ flight.scrollTop=0;
+ $('flightTitle').focus()
+}
+$('wing').onclick=()=>{if(id===-1&&mask===7)landing('quay')};
+$('sendPlane').onclick=()=>landing('workshop');
+$('sill').onclick=()=>landing('sill');
+$('again').onclick=()=>landing('quay');
+$('walk').onclick=$('exitFlight').onclick=()=>flight.close();
+flight.onclose=()=>{if(id===-1&&mask===7)$('wing').focus()};
 function render(){
  const t=stories[id];$('guide').hidden=!!t;$('tale').hidden=!t;
  $('page').setAttribute('aria-label',t?t.title:'Choose an Afternoon Door');
@@ -51,7 +74,7 @@ function advance(){if(id<0)return;if(beat===7)open(-1);else{beat++;render()}}
 function back(){if(beat>0){beat--;render()}else open(-1)}
 $('next').onclick=advance;$('prev').onclick=back;$('leave').onclick=()=>open(-1);
 document.addEventListener('keydown',e=>{
- if($('notes').open||world?.immersed()||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(flight.open||$('notes').open||world?.immersed()||e.altKey||e.ctrlKey||e.metaKey)return;
  if(e.key==='Escape'&&id>=0)open(-1);
  if(document.activeElement!==$('port')&&id>=0){
   if(e.key==='ArrowRight')advance();

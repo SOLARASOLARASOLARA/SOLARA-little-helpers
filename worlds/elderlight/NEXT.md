@@ -1,10 +1,12 @@
 # The next afternoon
 
-**Working edition 001** · [First record](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 002** · [Gold plane record](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
-## Next experiment — the fourth door belongs to the visitor
+After three lanterns, choose **Meet the paper plane**. Send it to the workshop, rest it on the sill or leave. The two endings share a stationary route drawing. Back to the quay lets you try again. Nothing about the choice is stored. The frozen first download predates this encounter.
 
-A paper plane arrives when all three lights are on. Let a visitor send it back, park it on the sill, or simply leave. Give it a real flight path from the proofreader’s quay to the workshop. No motion required to follow its journey. Test each choice, the back button, full keyboard navigation and the reduced-motion version. No new account or text collection. One first step could be a little folding animation triggered only by a tap, with the same note available at rest.
+## Next experiment — can you find the plane on a small phone?
+
+After the last page, the lane currently focuses the cottage and returns to the top. Test whether a reader at 320 CSS pixels with Larger text can discover the invitation below the cottages. Check all three possible last doors. If needed, bring the invitation into view on first completion and announce it without opening it. Respect Pause and reduced motion. Ensure that replay, reset and early exit still behave as expected. Optional 3D flight remains open.
 
 ## A flexible 48-hour sketch
 

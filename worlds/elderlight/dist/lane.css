@@ -47,3 +47,13 @@ main{display:block;max-width:660px}#land{height:clamp(240px,72vw,432px);border-r
 footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0 19px 20px}footer span{width:100%;border-top:1px solid var(--rim);padding-top:15px}}
 @media(max-width:370px){.brand svg,.harbor span{display:none}nav{gap:0}.choice strong{font-size:18px}.brand{font-size:22px}}
 [hidden]{display:none!important}
+#wing,#flight button:not(.dtop button){font:600 1rem/1.4 system-ui;border-radius:16px;width:100%;padding:11px 12px;margin-top:10px}
+#wing,#routes button,#again{color:var(--navy);background:var(--sun)}
+#wing:hover,#routes button:hover,#again:hover{background:var(--bone)}
+#flight{width:min(30rem,94vw)}
+#flight svg{display:block;width:100%;margin-top:16px}
+#flightTitle{font-size:clamp(1.45rem,6vw,2rem);overflow-wrap:anywhere}
+#flightText{font:1.22rem/1.48 Georgia,serif}
+.large #flightText{font-size:1.52rem}
+.large #flight button:not(.dtop button),.large #wing{font-size:1.2rem}
+#flight #again[hidden],#routes[hidden]{display:none}

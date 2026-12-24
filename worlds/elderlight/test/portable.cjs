@@ -5,19 +5,20 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const read=file=>fs.readFileSync(path.join(__dirname,'../dist',file),'utf8');
 const els={};
 function stub(){
- return {style:{},classList:{toggle(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),append(){},setAttribute(){},querySelector(){return{}},focus(){},click(){},showModal(){},close(){}}
+ return {style:{},classList:{toggle(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),append(){},setAttribute(){},querySelector(){return{}},focus(){focus=this},click(){},showModal(){this.open=true},close(){this.open=false;this.onclose?.()}}
 }
-let result,mask=null;
+let result,mask=null,focus,writes=0;
 const env={
  LaneBook:require('../dist/stories.js'),window:{scrollTo(){}},innerWidth:1300,
  document:{getElementById:id=>els[id]??=stub(),querySelector:stub,createElement:stub,addEventListener(){}},
- location:{protocol:'https:',hash:''},localStorage:{getItem:()=>mask,setItem:(k,x)=>{mask=x}},
+ location:{protocol:'https:',hash:''},localStorage:{getItem:()=>mask,setItem:(k,x)=>{mask=x;writes++}},
  fetch:async f=>({ok:true,text:()=>read(f)}),Blob,URL:{createObjectURL:blob=>{result=blob;return 'blob:mock'}},setTimeout(){},console:{warn(e){assert.match(String(e),/THREE is not defined/)}}
 };
 async function test(){
  vm.runInNewContext(read('doors.js'),env);
  assert(els.port.hidden);
  for(let i=0;i<3;i++){
+   assert(els.post.hidden);els.wing.onclick();assert(!els.flight.open);
    els['house'+i].onclick();
    for(let j=0;j<8;j++){
      assert.equal(els.line.textContent,env.LaneBook.stories[i].pages[j]);
@@ -25,16 +26,30 @@ async function test(){
    }
    assert.equal(Number(mask),(1<<(i+1))-1);
  }
- assert(!els.post.hidden);els.about.onclick();els.forget.onclick();assert.equal(Number(mask),0);
+ assert(!els.post.hidden);
+ const before=writes;
+ els.wing.onclick();assert(els.flight.open);assert.equal(focus,els.flightTitle);
+ els.walk.onclick();assert(!els.flight.open);assert.equal(focus,els.wing);
+ els.wing.onclick();
+ for(const [button,clue] of [['sendPlane',/breadcrumb/],['sill',/EXCELLENT WEATHER/]]){
+   assert(!els.routes.hidden && els.again.hidden);
+   els[button].onclick();assert.match(els.flightText.textContent,clue);
+   assert(els.routes.hidden && !els.again.hidden);
+   els.again.onclick();assert.match(els.flightText.textContent,/wind/);
+ }
+ els.exitFlight.onclick();assert(!els.flight.open);assert.equal(focus,els.wing);
+ assert.equal(writes,before);assert.equal(Number(mask),7);
+ els.about.onclick();els.forget.onclick();assert.equal(Number(mask),0);assert(els.post.hidden);
  await els.copy.onclick();
  const html=await result.text();
  const shell=html.split('<script>')[0];
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
  assert.equal(parts.length,7);
+ for(const id of ['wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
  for(const [,code] of parts)new vm.Script(code);
  assert(html.includes(read('LICENSE-three.txt')));
  if(process.argv[2])fs.writeFileSync(process.argv[2],html);
- console.log('PASS • reading fallback, lantern save, letter, reset, embedded offline HTML with license and seven parseable scripts');
+ console.log('PASS • reading fallback, lantern save, plane choices, back, exit, reset, embedded offline HTML with license and seven parseable scripts');
 }
 test().catch(e=>{console.error(String(e).slice(0,500));process.exitCode=1});
