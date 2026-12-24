@@ -1,0 +1,174 @@
+'use strict';
+(()=>{
+const $=id=>document.getElementById(id),{stories,visit}=LaneBook;
+const icons=[
+ 'M3 7h26M16 7v5M4 12l4 6h4c.3-4 2-6 6-6h3a8 8 0 0 1 8 8q0 3-5 3h-7q-4 0-5-3H8l-5-2ZM21 12v6h7m-11 5v4m8-4v4m-12 0h16l2-2M2 10v5',
+ 'M5 13h19v7a7 7 0 0 1-7 7h-5a7 7 0 0 1-7-7ZM24 15q7-2 6 3t-7 4M3 28h23M11 10c3-3-3-3 0-7M17 10c3-3-3-3 0-7',
+ 'M2 19l7 8h14l7-8H2Zm2 0 9-7 3-9 4 10 8 6m-20 0 8-6 8 6M11 12l5 7 5-7'
+];
+const stamp='elderlight.lanterns.v1';let mask=0,local=true,id=-1,beat=0,world;
+try{mask=visit(Number(localStorage.getItem(stamp)),-1,0)}catch{local=false}
+function show(title,html){$('title').textContent=title;$('inside').innerHTML=html;if(!$('notes').open)$('notes').showModal()}
+$('close').onclick=()=>$('notes').close();
+$('menu').innerHTML=stories.map((s,i)=>'<button class="choice" id="house'+i+'"><span class="medal"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[i]+'"/></svg></span><span><strong>'+s.title+'</strong><em>'+s.label+'</em></span><span class="go" aria-hidden="true">→</span></button>').join('');
+stories.forEach((s,i)=>$('house'+i).onclick=()=>open(i));
+function save(){try{localStorage.setItem(stamp,String(mask));local=true}catch{local=false}}
+function lights(){
+ let count=0;
+ stories.forEach((s,i)=>{
+  const done=!!(mask&1<<i),b=$('house'+i);count+=+done;
+  b.classList.toggle('visited',done);b.querySelector('.go').textContent=done?'✓':'→';
+  b.setAttribute('aria-label',s.title+' · '+s.label+(done?' · lantern lit':''));
+  $('lights').children[i].classList.toggle('lit',done)
+ });
+ $('count').textContent=count===3?'All three lanterns are lit':count+' of 3 lanterns lit';
+ $('post').hidden=count!==3;
+ $('saved').textContent=local?'Your lanterns stay in this browser.':'Storage unavailable · lights last for this visit.'
+}
+function render(){
+ const t=stories[id];$('guide').hidden=!!t;$('tale').hidden=!t;
+ $('page').setAttribute('aria-label',t?t.title:'Choose an Afternoon Door');
+ $('land').setAttribute('aria-label',t?t.label:'A street of three seaside cottages');
+ $('hint').textContent=t?'Drag to look around':'Tap a cottage · Drag to explore';
+ if(t){
+  $('where').textContent=t.title+'  /  '+(beat<4?'Gift':'Return');
+  $('who').textContent=t.names[+(beat>=4)];$('line').textContent=t.pages[beat];
+  $('prev').disabled=beat===0;$('next').textContent=t.cues[beat];
+  $('beats').innerHTML=t.pages.map((_,i)=>i<=beat?'<i class="lit"></i>':'<i></i>').join('');
+  $('position').textContent=(beat+1)+' / 8';
+  if(beat===7){mask=visit(mask,id,beat);save()}
+ }
+ lights();world?.draw()
+}
+function open(i,b=0){
+ let old=id;id=i;beat=b;render();
+ if(!world?.immersed()){
+  (i<0?$('house'+Math.max(0,old)):$('who')).focus({preventScroll:true});
+  if(window.scrollY>24||innerWidth<851)window.scrollTo(0,0)
+ }
+}
+function advance(){if(id<0)return;if(beat===7)open(-1);else{beat++;render()}}
+function back(){if(beat>0){beat--;render()}else open(-1)}
+$('next').onclick=advance;$('prev').onclick=back;$('leave').onclick=()=>open(-1);
+document.addEventListener('keydown',e=>{
+ if($('notes').open||world?.immersed()||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='Escape'&&id>=0)open(-1);
+ if(document.activeElement!==$('port')&&id>=0){
+  if(e.key==='ArrowRight')advance();
+  if(e.key==='ArrowLeft')back()
+ }
+});
+$('size').onclick=()=>{const large=document.body.classList.toggle('large');$('size').textContent=large?'Aa  Standard text':'Aa  Larger text';$('size').setAttribute('aria-pressed',String(large))};
+$('about').onclick=()=>{
+ show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p><p>Tap a cottage or pick its title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave. With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.</p><p>Only the three lights are saved locally for this lane. No account, recording or network AI is required by the story. The separate Harbor has its own simulated ledger.</p><p>Afternoon Lane · Three.js r160<br>Created with SOLARA and Archie Hennessey’s love.</p><button id="forget">Clear saved lanterns</button>');
+ $('forget').onclick=()=>{mask=0;save();open(-1);$('notes').close()}
+};
+$('copy').onclick=async()=>{
+ if(location.protocol==='file:'||window.offlineLane)return show('Offline lane','<p>The three stories are already available locally. Keep the files together if you opened a folder copy.</p>');
+ try{
+  const text=async f=>{let r=await fetch(f);if(!r.ok)throw Error(f);return r.text()};
+  let [html,css,license,...scripts]=await Promise.all(['index.html','lane.css','LICENSE-three.txt','three.min.js','elderlane.js','memory.js','eldertales.js','stories.js','doors.js'].map(text));
+  html=html.split('<script src=')[0].replace('<link rel="stylesheet" href="lane.css">',()=>'<style>'+css+'</style>').replace('href="index.html"','href="#"').replace(/<a href="harbor.html".*?<\/a>/,'')+'<!-- '+license+' -->'+'<script>window.offlineLane=true;<\/script>'+scripts.map(s=>'<script>'+s.replace(/<\/script/gi,'<\\/script')+'<\/script>').join('')+'</body></html>';
+  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='Elderlight-Afternoon-Lane.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ }catch{show('Copy unavailable','<p>Try again when the connection returns. The stories are still open.</p>')}
+};
+function graphics(){
+ const T=THREE,v=$('port'),r=new T.WebGLRenderer({antialias:true,powerPreference:'low-power'});
+ r.xr.enabled=true;r.xr.setReferenceSpaceType('local');r.setPixelRatio(Math.min(devicePixelRatio,1.65));v.append(r.domElement);
+ const camera=new T.PerspectiveCamera(45,1,.04,205),rig=new T.Group(),ray=new T.Raycaster();
+ rig.add(camera);let active,drag,xr=false,session,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,elapsed=0,prior=0,yaw=0,tilt=0,changed=true;
+ const rooms={},clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+ function pose(){
+  let [x,y,z,b]=id<0?[0,3.2,10.4,1.64]:id===0?[3,2.7,5,1]:[2.7,2.55,5.5,.8];
+  let view=new T.Vector3(x,y-b,z),angles=new T.Spherical().setFromVector3(view);
+  angles.theta+=yaw;angles.phi=clamp(angles.phi-tilt,.7,1.55);
+  const distance=xr?(id<0?.72:.80):Math.max(1,(id<0?1.35:1.04)/camera.aspect);
+  view.setFromSpherical(angles).multiplyScalar(distance);
+  rig.position.copy(view);rig.position.y+=b;rig.rotation.y=angles.theta;
+  if(!xr){camera.position.set(0,0,0);camera.rotation.set(angles.phi-Math.PI/2,0,0);camera.fov=id<0?45:42;camera.updateProjectionMatrix()}
+  changed=true
+ }
+ function resize(){if(xr||!v.clientWidth||!v.clientHeight)return;r.setSize(v.clientWidth,v.clientHeight,false);camera.aspect=v.clientWidth/v.clientHeight;pose()}
+ function draw(){
+  if(!rooms[id]){
+   const scene=new T.Scene();rooms[id]={scene,art:id<0?makeLane(scene):id===0?makeMemory(scene):makeStill(scene,id)}
+  }
+  if(active!==rooms[id]){active=rooms[id];active.scene.add(rig);yaw=tilt=0;pose()}
+  if(id<0)active.art.setVisited(mask);else active.art.setBeat(beat);
+  changed=true;if(xr)panel()
+ }
+ function reset(){yaw=tilt=0;pose()}
+ function turn(h,t){yaw=clamp(yaw+h,-.7,.7);tilt=clamp(tilt+t,-.18,.56);pose()}
+ function pick(e){
+  if(id>=0)return -1;let b=v.getBoundingClientRect();ray.setFromCamera({x:2*(e.clientX-b.left)/b.width-1,y:1-2*(e.clientY-b.top)/b.height},camera);
+  const a=active.art.targets;return a.indexOf(ray.intersectObjects(a,false)[0]?.object)
+ }
+ $('center').onclick=reset;
+ v.onpointerdown=e=>{if(!xr&&!drag){drag=[e.clientX,e.clientY,e.pointerId,yaw,tilt,false];v.setPointerCapture(e.pointerId)}};
+ v.onpointermove=e=>{
+  if(!drag){v.style.cursor=pick(e)<0?'grab':'pointer';return}
+  if(drag[2]!==e.pointerId)return;
+  let x=e.clientX-drag[0],y=e.clientY-drag[1];if(Math.hypot(x,y)>6)drag[5]=true;
+  if(drag[5]){yaw=drag[3];tilt=drag[4];turn(-x*.006,y*.006)}
+ };
+ v.onpointerup=e=>{if(!drag||e.pointerId!==drag[2])return;const n=drag[5]?-1:pick(e);drag=null;if(n>=0)open(n)};
+ window.onblur=v.onlostpointercapture=v.onpointercancel=()=>drag=null;
+ v.onkeydown=e=>{
+  const d={ArrowLeft:[-.1,0],ArrowRight:[.1,0],ArrowUp:[0,.09],ArrowDown:[0,-.09],Home:[0,0]}[e.key];
+  if(!d||xr)return;e.preventDefault();if(e.key==='Home')reset();else turn(...d)
+ };
+ const plate=document.createElement('canvas');plate.width=1440;plate.height=498;
+ const ctx=plate.getContext('2d'),tex=new T.CanvasTexture(plate);tex.colorSpace=T.SRGBColorSpace;
+ const board=new T.Mesh(new T.PlaneGeometry(1.86,.64325),new T.MeshBasicMaterial({map:tex,depthTest:false,depthWrite:false,transparent:true}));
+ rig.add(board);board.position.set(0,-.69,-1.48);board.rotation.x=-.39;board.renderOrder=400;board.visible=false;
+ function panel(){
+  let t=stories[id];ctx.fillStyle='#0a1927';ctx.fillRect(0,0,1440,498);ctx.textAlign='center';ctx.fillStyle='#ffdb95';ctx.font='bold 48px sans-serif';
+  ctx.fillText(t?t.names[+(beat>=4)]+'     '+(beat+1)+'/8':'Afternoon Lane    •    '+$('count').textContent,720,68,1390);
+  ctx.fillStyle='#fff7e6';ctx.font='44px Georgia';let line='',y=140;
+  for(const word of (t?t.pages[beat]:'Pick a cottage. Aim at a button and select with either controller.').split(' ')){
+   if(ctx.measureText(line+' '+word).width>1350){ctx.fillText(line,720,y);line='';y+=53}
+   line+=(line?' ':'')+word
+  }
+  ctx.fillText(line,720,y);
+  (t?['Lane','Back',beat===7?'Finish':'Next','Exit VR']:['Helicopter','Coffee','WELCUM','Exit VR']).forEach((s,i)=>{
+   ctx.fillStyle='#ffdb95';ctx.fillRect(i*360+9,333,342,154);ctx.fillStyle='#0a1927';ctx.font='bold 46px sans-serif';ctx.fillText(s,i*360+180,427,319)
+  });tex.needsUpdate=true
+ }
+ const controls=[];function hit(c){c.updateWorldMatrix(true,false);ray.ray.origin.setFromMatrixPosition(c.matrixWorld);ray.ray.direction.set(0,0,-1).transformDirection(c.matrixWorld);return ray.intersectObject(board,false)[0]}
+ for(let i=0;i<2;i++){
+  const c=r.xr.getController(i),laser=new T.Line(new T.BufferGeometry().setFromPoints([new T.Vector3(),new T.Vector3(0,0,-1)]),new T.LineBasicMaterial({color:0xffdb95,transparent:true,depthTest:false}));
+  rig.add(c);c.add(laser);laser.renderOrder=402;controls.push([c,laser]);
+  c.addEventListener('select',()=>{
+   if(!xr||!c.visible)return;let h=hit(c);if(!h)return;let x=h.uv.x*1440,y=(1-h.uv.y)*498;
+   if(y<333||y>487||x%360<9||x%360>351)return;let p=Math.floor(x/360);
+   if(p===3)session?.end().catch(()=>{});else if(id<0)open(p);else [()=>open(-1),back,advance][p]()
+  })
+ }
+ function finish(){session=null;xr=board.visible=false;resize()}
+ $('vr').onclick=async()=>{
+  if(!navigator.xr)return show('Visit in VR','<p>For headset mode, open the secure site in a browser with immersive WebXR. Every story is also here on screen.</p>');
+  try{
+    session=await navigator.xr.requestSession('immersive-vr');session.addEventListener('end',finish,{once:true});xr=board.visible=true;reset();panel();await r.xr.setSession(session)
+  }catch{try{await session?.end()}catch{}finish();show('Still on screen','<p>Couldn’t enter immersive VR. Check your headset and permission. The doors work here too.</p>')}
+ };
+ function motion(){let m=$('motion');m.title=paused?'Resume motion':'Pause motion';m.setAttribute('aria-label',m.title);m.textContent=paused?'▷':'Ⅱ';changed=true}
+ $('motion').onclick=()=>{paused=!paused;motion()};motion();resize();new ResizeObserver(resize).observe(v);
+ r.domElement.addEventListener('webglcontextlost',()=>{$('hint').textContent='Picture paused · The stories still work'});
+ r.setAnimationLoop(ms=>{
+  if(!active||document.hidden&&!xr||paused&&!xr&&!changed)return;
+  if(!xr&&!changed&&ms-prior<32)return;
+  if(!paused)elapsed+=clamp((ms-prior)/1000,0,.05);prior=ms;
+  if(xr)for(const [c,l] of controls)if(c.visible)l.scale.z=hit(c)?.distance||2;
+  active.art.update(elapsed,paused);r.render(active.scene,camera);changed=false
+ });
+ return {draw,immersed:()=>xr}
+}
+try{world=graphics();world.draw()}catch(e){
+ console.warn(e);world=null;document.querySelector('.tools').hidden=true;
+ $('land').style.height='105px';$('port').hidden=true;$('hint').hidden=true;
+ $('land').append(Object.assign(document.createElement('p'),{textContent:'Reading view · All three stories work without 3D.'}));$('land').style.padding='20px'
+}
+if(window.offlineLane){$('copy').textContent='Offline edition';document.querySelector('.brand').onclick=e=>{e.preventDefault();open(-1)}}
+const entry=stories.findIndex(s=>location.hash==='#'+s.slug);
+if(entry>=0)open(entry);else render()
+})()

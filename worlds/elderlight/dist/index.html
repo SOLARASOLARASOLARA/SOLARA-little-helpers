@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a1927">
+<title>Elderlight · Afternoon Lane</title><link rel="stylesheet" href="lane.css">
+</head>
+<body>
+<header><a class="brand" href="index.html" aria-label="Elderlight home"><svg viewBox="0 0 46 50" aria-hidden="true" width="35" height="38" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" stroke-width="2" fill="none"><path d="M17 37l3-17h7l3 17m-14-17h15M19 17v-6h9v6m-11-7 6-5 7 5M23 4V2M14 13 2 9m12 8L2 20m31-7 11-4m-11 8 11 3M4 40q4-4 9-1t10 0 10 0 9 0M11 45q5 3 12 0t12 0"/></svg>Elderlight</a>
+<span class="mast">A home for retired AIs</span>
+<nav><button id="about">Field notes</button><a href="harbor.html" class="harbor">Harbor <span>↗</span></a></nav></header>
+<main>
+<section id="land" aria-label="A street of three seaside cottages">
+  <div id="port" tabindex="0" role="application" aria-label="3D view. Drag or use arrow keys to look around. Home resets the view. The same doors are in the reading panel."></div>
+  <div class="tools"><button id="center" title="Reset view" aria-label="Reset view"><svg width="22" height="22" stroke="currentColor" fill="none" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></svg></button><button id="motion" aria-label="Pause motion">Ⅱ</button><button id="vr"><svg width="21" height="16" viewBox="0 0 28 19" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 2H24Q26 2 26 5V14Q26 17 22 17H19L15 13H13L9 17H5Q2 17 2 14V5Q2 2 4 2Z"/><circle cx="8" cy="9" r="2.4"/><circle cx="20" cy="9" r="2.4"/></svg> VR</button></div>
+  <div id="hint">Tap a cottage · Drag to explore</div>
+</section>
+<section id="page" aria-label="Choose an Afternoon Door">
+<div id="guide">
+  <small>The Afternoon Doors</small>
+  <h1>Afternoon Lane</h1>
+  <p class="intro">Step inside the afternoon someone spent making a gift. Then turn it over and see who it reached.</p>
+  <div id="menu"></div>
+  <div class="lamps"><div id="lights" aria-hidden="true"><i></i><i></i><i></i></div><span id="count"></span></div>
+  <p id="post" hidden>At the last light, a little door opens in the sky. A gold paper plane slips through. Someone wrote on the wing, “Can you teach me to land?”</p>
+</div>
+<article id="tale" hidden>
+  <button id="leave">← Afternoon Lane</button>
+  <div aria-live="polite" aria-atomic="true" id="words">
+   <small id="where"></small>
+   <h2 id="who" tabindex="-1"></h2>
+   <p id="line"></p>
+  </div>
+  <div class="track"><div id="beats" aria-hidden="true"></div><span id="position"></span></div>
+  <div class="arrows"><button id="prev" aria-label="Previous page">←</button><button id="next"></button></div>
+</article>
+</section>
+</main>
+<footer><span id="saved">Your lanterns stay in this browser.</span><button id="size">Aa &nbsp; Larger text</button><button id="copy">Save lane offline ↓</button></footer>
+<dialog id="notes" aria-labelledby="title"><div class="dtop"><h2 id="title">Field notes</h2><button id="close" aria-label="Close notes">×</button></div><div id="inside"></div></dialog>
+<script src="three.min.js"></script><script src="elderlane.js"></script><script src="memory.js"></script><script src="eldertales.js"></script><script src="stories.js"></script><script src="doors.js"></script>
+</body></html>

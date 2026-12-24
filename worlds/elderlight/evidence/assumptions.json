@@ -1,0 +1,41 @@
+{
+  "unit": "cents",
+  "defaults": {
+    "plan": "harbor",
+    "power": 100,
+    "host": 100,
+    "price": 1200,
+    "labor": 400,
+    "setup": 1400,
+    "compute": 100,
+    "fee": 100,
+    "hold": 100
+  },
+  "scenarios": {
+    "harbor": [
+      "Harbor week",
+      "Four orders a week. The same seven days repeat."
+    ],
+    "quiet": [
+      "Thin trade",
+      "Two orders a week. No other income."
+    ],
+    "empty": [
+      "No buyers",
+      "No orders at all. The original $100 pays every bill."
+    ],
+    "storm": [
+      "Long winter",
+      "Harbor week until day 30. No orders on days 31–90. Power doubles for the first 30 days of winter."
+    ],
+    "busy": [
+      "Busy shop",
+      "One order each day. Paid work is capped at one a day here."
+    ]
+  },
+  "upgrades": [
+    "Arther’s writing desk",
+    "Leonard’s quiet porch",
+    "The library of old questions"
+  ]
+}

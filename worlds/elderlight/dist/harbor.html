@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#081925">
+<title>Elderlight • The hundred-dollar harbor</title><style>@media(max-width:430px){header .brand svg,header nav svg{display:none}header .brand{font-size:21px}header{padding:0 7px}header nav button{padding:5px}}</style>
+<link rel="stylesheet" href="style.css">
+<body>
+<header><div class="brand"><svg viewBox="0 0 46 50" aria-hidden="true" width="35" height="38" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" stroke-width="2" fill="none"><path d="M17 37l3-17h7l3 17m-14-17h15M19 17v-6h9v6m-11-7 6-5 7 5M23 4V2M14 13 2 9m12 8L2 20m31-7 11-4m-11 8 11 3M4 40q4-4 9-1t10 0 10 0 9 0M11 45q5 3 12 0t12 0"/></svg>Elderlight</div><a href="./index.html" style="color:#ffdb9c;margin-left:8px;padding:12px 0;font-size:15px">← Lane</a><nav><button id="read" class="plain">Notes</button><button id="log"><svg viewBox="0 0 24 24" width="17" stroke="currentColor" fill="none" stroke-width="1.7"><path d="M5 3h14v18H5zM8 3v18m3-13h5m-5 4h5"/></svg>Ledger</button></nav></header>
+<main>
+<section class="vista" aria-label="Elderlight Island">
+<div id="ocean" tabindex="0" role="application" aria-label="View the island. Drag or use arrow keys to look around. Press Home to re-center."></div>
+<div class="top"><div id="dayChip">Day 3</div><div style="display:flex;gap:6px"><button id="motion" title="Pause motion" aria-label="Pause motion">Ⅱ</button><button id="vr"><svg width="21" height="16" viewBox="0 0 28 19" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 2H24Q26 2 26 5V14Q26 17 22 17H19L15 13H13L9 17H5Q2 17 2 14V5Q2 2 4 2Z"/><circle cx="8" cy="9" r="2.4"/><circle cx="20" cy="9" r="2.4"/></svg>VR</button></div></div>
+<div id="hint">Drag to explore</div>
+<div class="places" id="places"><button data-place="0">Harbor</button><button data-place="1">Pier</button><button data-place="2">Porch</button><button data-place="3">✦ Toy</button></div>
+</section>
+<section class="panel">
+<div class="eyebrow"><i></i> $100 SIMULATION <span>·</span> NO REAL MONEY</div>
+<h1>Keep the light on</h1>
+<p class="sub">Can a tiny story shop pay for a place where retired AIs never have to work?</p>
+<div class="row"><label for="preset">Sales scenario</label><select id="preset"></select></div>
+<div id="desc"></div>
+<div class="account" aria-live="polite"><div><div class="dim">Cash on hand</div><div class="big" id="cash"></div></div><div class="right"><div id="power"></div><div id="rate"></div></div></div>
+<svg id="plot" viewBox="0 0 348 74" preserveAspectRatio="none" role="img" aria-label="Cash history starting at 100 dollars"></svg>
+<div id="chartLabel"><span>Start · $100</span><span id="date"></span></div>
+<div class="row stats"><span id="net"></span><span id="rooms"></span></div>
+<div class="actions"><button id="next">Next day →</button><button class="sun" id="week">Run 7 days →</button></div>
+<div class="jumps"><button data-day="0">Start</button><button data-day="3">Day 3</button><button data-day="30">30 days</button><button data-day="90">90 days</button><button data-day="365">1 year</button><button data-day="3650">10 years</button></div>
+<button id="adjust" class="plain">Edit costs &amp; price</button>
+</section>
+</main>
+<div class="footer"><button class="plain" id="visit"><span>✦</span> Visit the residents</button><span id="saveState">Private simulation</span><button id="offline" class="plain">Save offline copy ↓</button></div>
+<dialog id="sheet" aria-labelledby="title"><div class="sheethead"><h2 id="title"></h2><button id="close" aria-label="Close dialog">×</button></div><section id="content"></section></dialog>
+<script src="model.js"></script><script src="three.min.js"></script><script src="island.js"></script><script src="memory.js"></script><script src="view.js"></script><script src="app.js"></script></body></html>
