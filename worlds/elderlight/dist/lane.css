@@ -72,3 +72,12 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 #pass{margin-top:8px}
 .large #stub{font-size:1.55rem}
 .large :is(#ticket,#sign,#flip,#pass){font-size:1.2rem}
+
+#shortcuts{display:none}
+@media(max-width:850px){
+ #shortcuts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+ #shortcuts button{flex:1 1 auto;border:1px solid #456076;border-radius:16px;background:var(--paper);color:var(--mint);font-size:1rem}
+ #shortcuts button:hover{color:var(--sun)}
+ .large #shortcuts button{font-size:1.2rem}
+ #menu,#booth{scroll-margin-top:12px}
+}

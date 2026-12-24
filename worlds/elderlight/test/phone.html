@@ -7,8 +7,9 @@
 <script>
 // Serve the project root locally. Open test/phone.html. No real lanterns change.
 const frame=document.querySelector('iframe'), log=s=>document.querySelector('pre').textContent+=s+'\n';
-async function run(short){
- frame.height=short?360:568;
+async function run(short,wide=false){
+ frame.width=wide?568:320;
+ frame.height=wide?320:short?360:568;
  log('Height '+frame.height);
  const page=new URL('../dist/index.html',location.href);
  let source=await (await fetch(page,{cache:'no-store'})).text();
@@ -23,7 +24,29 @@ async function run(short){
  const check=(ok,msg)=>{if(!ok){log('FAIL '+msg);faults++}};
  if($('motion').title==='Pause motion')click('motion');
  click('size');
+ w.scrollTo(0,0);
  log(w.innerWidth+'px · '+($('motion').title||'reading view')+' · large '+d.body.classList.contains('large'));
+ await tick();
+ const rect=id=>$(id).getBoundingClientRect();
+ const drag=w.getComputedStyle($('port')).touchAction;
+ log('Picture '+Math.round(rect('port').top)+' to '+Math.round(rect('port').bottom)+' · center '+d.elementFromPoint(w.innerWidth/2,w.innerHeight/2).tagName+' · touch-action '+drag+' · ticket y '+Math.round(rect('ticket').top));
+ const fits=id=>rect(id).height>=44 && rect(id).top>=0 && rect(id).bottom<=w.innerHeight;
+ check(fits('toRead')&&fits('toBooth')&&d.documentElement.scrollWidth<=w.innerWidth,'shortcuts fit');
+ click('toBooth');await tick();
+ log('Ticket after jump '+Math.round(rect('ticket').top)+' to '+Math.round(rect('ticket').bottom));
+ check(fits('ticket')&&d.activeElement===$('ticket')&&!$('express').open,'reach booth without opening');
+ click('ticket');click('flip');click('pass');await tick();
+ check(d.activeElement===$('ticket')&&fits('ticket'),'ticket return');
+ w.scrollTo(0,0);
+ click('toRead');await tick();
+ check(d.activeElement===$('house0')&&fits('house0')&&$('tale').hidden,'door menu');
+ click('house0');await tick();
+ check(fits('toRead')&&$('toBooth').hidden,'story shortcut alone');
+ click('toRead');await tick();
+ check(d.activeElement===$('who')&&rect('who').top>=0&&rect('line').top<w.innerHeight&&$('prev').disabled,'read first page');
+ click('leave');await tick();
+ check(d.activeElement===$('house0')&&!$('toBooth').hidden,'restore shortcuts');
+ if(wide)return faults;
  // Read down to the controls, then turn in each direction, including by keyboard.
  const key=key=>d.activeElement.dispatchEvent(new w.KeyboardEvent('keydown',{key,bubbles:true}));
  for(let i=0;i<3;i++){
@@ -61,7 +84,7 @@ async function run(short){
  return faults;
 }
 async function both(){
- const faults=await run(true)+await run(false);
+ const faults=await run(true,true)+await run(false,true)+await run(true)+await run(false);
  log(faults?faults+' checks failed':'PASS');
 }
 both().catch(e=>log('ERROR '+e.message));

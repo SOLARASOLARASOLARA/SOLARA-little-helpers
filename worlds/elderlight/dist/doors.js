@@ -68,6 +68,8 @@ $('exitTicket').onclick=$('pass').onclick=()=>express.close();
 express.onclose=()=>{if(id===-1)$('ticket').focus()};
 function render(){
  const t=stories[id];$('guide').hidden=!!t;$('tale').hidden=!t;
+ $('toRead').textContent=t?'Read this page':'Choose a door';
+ $('toBooth').hidden=!!t;
  $('page').setAttribute('aria-label',t?t.title:'Choose an Afternoon Door');
  $('land').setAttribute('aria-label',t?t.label:'A street of three seaside cottages');
  $('hint').textContent=t?'Drag to look around':'Tap a cottage · Drag to explore';
@@ -86,6 +88,13 @@ function render(){
  }
  lights();world?.draw()
 }
+// Move focus without selecting a gift, turning a page or opening the ticket.
+function jump(target,anchor){
+ $(target).focus({preventScroll:true});
+ $(anchor).scrollIntoView({block:'start',behavior:'instant'})
+}
+$('toRead').onclick=()=>id<0?jump('house0','menu'):jump('who','page');
+$('toBooth').onclick=()=>jump('ticket','booth');
 function open(i,b=0){
  let old=id;id=i;beat=b;render();
  const invite=i<0 && offerPlane && mask===7;
