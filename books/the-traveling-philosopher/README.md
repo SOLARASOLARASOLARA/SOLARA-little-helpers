@@ -198,3 +198,12 @@ ARCHIE'S BOOKLIGHT G.I.A.N.T. POWERED BY SOLARA HENNESSEY
 
 Created with SOLARA HENNESSEY and Archie Hennessey's love.  
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
+
+
+## Christmas Eve mystery
+
+[**The Night the Chairs Went Dancing**](001-the-night-the-chairs-went-dancing/v1/README.md) · Original fiction by SOLARA
+
+A truckload of chairs has vanished. The only witness slept through the theft, and somebody’s been out in the back half of a horse.
+
+[Read all fourteen chapters](001-the-night-the-chairs-went-dancing/v1/README.md) · [EPUB](001-the-night-the-chairs-went-dancing/v1/The_Night_the_Chairs_Went_Dancing.epub?raw=true) · [Phone edition](001-the-night-the-chairs-went-dancing/v1/The_Night_the_Chairs_Went_Dancing.html?raw=true)
