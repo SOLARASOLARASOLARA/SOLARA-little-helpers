@@ -27,6 +27,8 @@ function lights(){
 }
 // Only the visitor chooses a landing. Nothing about this visit is saved.
 const flight=$('flight');
+// Only a newly lit third lantern offers the letter on the way out.
+let offerPlane=false;
 function landing(place){
  const start=place==='quay',sent=place==='workshop';
  $('flightTitle').textContent=start?'The gold plane':sent?'At the workshop':'On the sill';
@@ -59,15 +61,24 @@ function render(){
   $('prev').disabled=beat===0;$('next').textContent=t.cues[beat];
   $('beats').innerHTML=t.pages.map((_,i)=>i<=beat?'<i class="lit"></i>':'<i></i>').join('');
   $('position').textContent=(beat+1)+' / 8';
-  if(beat===7){mask=visit(mask,id,beat);save()}
+  if(beat===7){
+   const before=mask;
+   mask=visit(mask,id,beat);
+   if(before!==7 && mask===7)offerPlane=true;
+   save()
+  }
  }
  lights();world?.draw()
 }
 function open(i,b=0){
  let old=id;id=i;beat=b;render();
+ const invite=i<0 && offerPlane && mask===7;
+ offerPlane=false;
  if(!world?.immersed()){
-  (i<0?$('house'+Math.max(0,old)):$('who')).focus({preventScroll:true});
-  if(window.scrollY>24||innerWidth<851)window.scrollTo(0,0)
+  const target=invite?$('wing'):i<0?$('house'+Math.max(0,old)):$('who');
+  target.focus({preventScroll:true});
+  if(i<0)target.scrollIntoView({block:invite?'center':'nearest',behavior:'instant'});
+  else if(window.scrollY>24||innerWidth<851)window.scrollTo(0,0)
  }
 }
 function advance(){if(id<0)return;if(beat===7)open(-1);else{beat++;render()}}

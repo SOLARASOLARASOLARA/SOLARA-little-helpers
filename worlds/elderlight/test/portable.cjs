@@ -5,9 +5,9 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
 const read=file=>fs.readFileSync(path.join(__dirname,'../dist',file),'utf8');
 const els={};
 function stub(){
- return {style:{},classList:{toggle(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),append(){},setAttribute(){},querySelector(){return{}},focus(){focus=this},click(){},showModal(){this.open=true},close(){this.open=false;this.onclose?.()}}
+ return {style:{},classList:{toggle(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),append(){},setAttribute(){},querySelector(){return{}},focus(){focus=this},scrollIntoView(opts){assert.equal(opts.behavior,'instant');scrolled=this},click(){},showModal(){this.open=true},close(){this.open=false;this.onclose?.()}}
 }
-let result,mask=null,focus,writes=0;
+let result,mask=null,focus,scrolled,writes=0;
 const env={
  LaneBook:require('../dist/stories.js'),window:{scrollTo(){}},innerWidth:1300,
  document:{getElementById:id=>els[id]??=stub(),querySelector:stub,createElement:stub,addEventListener(){}},
@@ -27,6 +27,10 @@ async function test(){
    assert.equal(Number(mask),(1<<(i+1))-1);
  }
  assert(!els.post.hidden);
+ assert.equal(focus,els.wing);assert.equal(scrolled,els.wing);assert(!els.flight.open);
+ els.house1.onclick();els.leave.onclick();assert.equal(focus,els.house1);
+ els.house2.onclick();for(let n=0;n<8;n++)els.next.onclick();
+ assert.equal(focus,els.house2);assert.equal(scrolled,els.house2);
  const before=writes;
  els.wing.onclick();assert(els.flight.open);assert.equal(focus,els.flightTitle);
  els.walk.onclick();assert(!els.flight.open);assert.equal(focus,els.wing);

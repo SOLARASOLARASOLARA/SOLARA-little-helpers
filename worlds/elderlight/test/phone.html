@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Afternoon Lane phone check</title>
+<style>body{font:16px/1.45 system-ui;background:#f4faf9;color:#092733}iframe{border:0;float:left;margin-right:20px}pre{white-space:pre-wrap}</style>
+<iframe width="320" height="568" title="Narrow lane"></iframe>
+<h1>Last lantern at 320 × 568</h1>
+<pre id="results" aria-live="polite"></pre>
+<script>
+// Serve the project root locally. Open test/phone.html. No real lanterns change.
+const frame=document.querySelector('iframe'), log=s=>document.querySelector('pre').textContent+=s+'\n';
+async function run(){
+ const page=new URL('../dist/index.html',location.href);
+ const source=await (await fetch(page,{cache:'no-store'})).text();
+ const ready=new Promise(done=>frame.onload=done);
+ frame.srcdoc=source.replace('<head>','<head><base href="'+page.href+'"><script>Object.defineProperty(window,"localStorage",{value:{getItem(){return null},setItem(){}}})<\/script>');
+ await ready;
+ const d=frame.contentDocument,w=frame.contentWindow,$=s=>d.getElementById(s);
+ const click=s=>{$(s).focus();$(s).click()},tick=()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+ const finish=i=>{click('house'+i);for(let n=0;n<8;n++)click('next')};
+ let faults=0;
+ const check=(ok,msg)=>{if(!ok){log('FAIL '+msg);faults++}};
+ if($('motion').title==='Pause motion')click('motion');
+ click('size');
+ log(w.innerWidth+'px · '+($('motion').title||'reading view')+' · large '+d.body.classList.contains('large'));
+ for(let i=0;i<3;i++){
+   click('about');click('forget');await tick();
+   check($('post').hidden,'reset');
+   finish((i+1)%3);finish((i+2)%3);
+   click('house'+i);click('next');click('leave');
+   check($('post').hidden && d.activeElement===$('house'+i),'early exit');
+   finish(i);await tick();
+   const wing=$('wing').getBoundingClientRect(),copy=$('post').getBoundingClientRect();
+   log($('house'+i).querySelector('strong').textContent+' last · '+d.activeElement.id+' focused · button y '+Math.round(wing.top)+'–'+Math.round(wing.bottom)+' · width '+d.documentElement.scrollWidth);
+   check(d.activeElement===$('wing')&&!$('flight').open,'invitation focus only');
+   check(copy.top>=0 && wing.bottom<=w.innerHeight && wing.height>=44 && d.documentElement.scrollWidth<=320,'invitation fits');
+   click('wing');check($('flight').open,'open on request');
+   click('walk');await tick();check(d.activeElement===$('wing'),'close focus');
+   if(i<2){finish(i);check(d.activeElement===$('house'+i),'replay')}
+ }
+ log(faults?faults+' checks failed':'PASS');
+}
+run().catch(e=>log('ERROR '+e.message));
+</script></html>

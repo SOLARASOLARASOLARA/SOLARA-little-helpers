@@ -1,12 +1,12 @@
 # The next afternoon
 
-**Working edition 002** · [Gold plane record](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 003** · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
-After three lanterns, choose **Meet the paper plane**. Send it to the workshop, rest it on the sill or leave. The two endings share a stationary route drawing. Back to the quay lets you try again. Nothing about the choice is stored. The frozen first download predates this encounter.
+When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
-## Next experiment — can you find the plane on a small phone?
+## Next experiment — can both readers see the handoff?
 
-After the last page, the lane currently focuses the cottage and returns to the top. Test whether a reader at 320 CSS pixels with Larger text can discover the invitation below the cottages. Check all three possible last doors. If needed, bring the invitation into view on first completion and announce it without opening it. Respect Pause and reduced motion. Ensure that replay, reset and early exit still behave as expected. Optional 3D flight remains open.
+On a short phone with Larger text, follow a long page through the turn from giver to recipient. Does the next speaker’s name or opening line slip above the screen when a reader presses the bottom button? Use the narrow browser fixture in test/phone.html and measure first. If something is missing, keep the start of the new passage visible without moving focus away from the page controls or adding motion. Check Back, Escape and all three final doors. Preserve the option to leave before changing sides. If the passage is already visible, document the result and try the same handoff with a keyboard.
 
 ## A flexible 48-hour sketch
 
