@@ -416,6 +416,12 @@ After six winters in the stands, Dad asks for a pair of beginner’s skates. Nel
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
 
+## Book 068 · [The King Goes Up an Inch](068-the-king-goes-up-an-inch.md)
+
+Whatever falls off the royal tailor’s table belongs to the mice. Then the king takes up swimming, and the scraps from a pair of trunks won’t go far among seven beds.
+
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
