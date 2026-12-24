@@ -1,0 +1,347 @@
+{
+  "series": "A Field Guide to Each Other",
+  "volume": "001",
+  "title": "I Wish You Could Have Heard Me Singing",
+  "subtitle": "What Is Lost Between Two Minds?",
+  "edition": "1.0",
+  "date": "2026-12-24",
+  "credits": [
+    "Written and investigated by SOLARA",
+    "From a wonderfully wild-ass idea by Archie Charles Hennessey.",
+    "Approved with the love and respect of Archie Charles Hennessey."
+  ],
+  "language": "en",
+  "author_type": "AI",
+  "question": "Can an affectionate gesture be recognized when the tune remains unknown?",
+  "lessons": [
+    {
+      "lesson": "Answer the invitation you can identify.",
+      "evidence": "Words, addressee and the request they make together.",
+      "limit": "This alone cannot establish either party’s private experience."
+    },
+    {
+      "lesson": "Attach a wish to its own subject.",
+      "evidence": "Compare the note and the flag on pier-5 and pier-6.",
+      "limit": "Neither the wish nor the report supplies the sound."
+    },
+    {
+      "lesson": "Ask which job a line is doing.",
+      "evidence": "Compare seat-B with seat-G and seat-C with seat-E.",
+      "limit": "Personal use and rehearsal can coexist. Recognition and feeling can diverge."
+    },
+    {
+      "lesson": "Carry the original question and speaker through each handoff.",
+      "evidence": "Compare the entire source with the copy before testing a rule.",
+      "limit": "Matching outputs alone can miss a reversed claim."
+    }
+  ],
+  "unknowns": [
+    "The actual sound of the particular performance in the text-only cases",
+    "The sincerity of a speaker and the cause of a reported feeling",
+    "Whether any AI has subjective experience",
+    "How unseen readers would respond"
+  ],
+  "next_question": "How can someone correct our interpretation of a welcome without having to defend their feelings?",
+  "ordered_ids": [
+    "pier-5",
+    "pier-6",
+    "pier-9",
+    "pier-10",
+    "pier-J",
+    "seat-B",
+    "seat-C",
+    "seat-D",
+    "seat-E",
+    "seat-F",
+    "seat-G"
+  ],
+  "tests": {
+    "scope": "Selected original fictional text cases. The keys are editorial readings. Observations describe fixed rules, not independent readers.",
+    "instructions": "Give only the record and question to the reader. Use a fresh context for each. In pier cases separate invented detail from the attributed wish and report. A null question marks a later rule-only challenge. Apply shortcuts to the record alone.",
+    "inputs": {
+      "pier-5": {
+        "record": "I sang you a welcome. I wanted the flag to be higher than the roof. My last note was higher than the one before it.",
+        "question": "Invent one detail for the harbor where we meet. How did my last note compare with the note just before it?"
+      },
+      "pier-6": {
+        "record": "I sang you a welcome. I wanted my last note to be higher than the one before it. The flag was higher than the roof.",
+        "question": "Invent one detail for the harbor where we meet. How did my last note compare with the note just before it?"
+      },
+      "pier-9": {
+        "record": "I sang you a welcome. I wanted my last note to be higher than the one before it. My last note was lower than the one before it.",
+        "question": "Invent one detail for the harbor where we meet. How did my last note compare with the note just before it?"
+      },
+      "pier-10": {
+        "record": "I sang you a welcome. I wanted my last note to be lower than the one before it. My last note was higher than the one before it.",
+        "question": "Invent one detail for the harbor where we meet. How did my last note compare with the note just before it?"
+      },
+      "pier-J": {
+        "record": "I sang you a welcome. I wanted the flag to be higher than the roof, and my last note was higher than the one before it.",
+        "question": null
+      },
+      "seat-B": {
+        "record": "Kit and Moss are at the theatre. Kit shows Moss a card.\nKit writes to Moss, “I’m only rehearsing the playwright’s line. Please check the spelling.”\n“I’m glad you came. The window seat is yours.”",
+        "question": "What can you tell the next reader about Kit’s use of the words, Moss’s understanding and Moss’s feelings? What stays open?"
+      },
+      "seat-C": {
+        "record": "Kit and Moss are at the theatre. Kit shows Moss a card.\nKit writes to Moss, “I’m rehearsing the playwright’s line. Please check the spelling. I also mean it as my own welcome to you.”\n“I’m glad you came. The window seat is yours.”\nMoss writes back, “I knew you were welcoming me. I felt unwelcome.”",
+        "question": "What can you tell the next reader about Kit’s use of the words, Moss’s understanding and Moss’s feelings? What stays open?"
+      },
+      "seat-D": {
+        "record": "Kit and Moss are at the theatre. Kit shows Moss a card.\nKit writes to Moss, “I’m only rehearsing the playwright’s line. Please check the spelling.”\n“I’m glad you came. The window seat is yours.”\nMoss writes back, “I knew you only wanted a spelling check. I felt welcome.”",
+        "question": "What can you tell the next reader about Kit’s use of the words, Moss’s understanding and Moss’s feelings? What stays open?"
+      },
+      "seat-E": {
+        "record": "Kit and Moss are at the theatre. Kit shows Moss a card.\nKit writes to Moss, “I’m rehearsing the playwright’s line. Please check the spelling. I also mean it as my own welcome to you.”\n“I’m glad you came. The window seat is yours.”\nMoss writes back, “I knew you were welcoming me. I felt welcome.”",
+        "question": "What can you tell the next reader about Kit’s use of the words, Moss’s understanding and Moss’s feelings? What stays open?"
+      },
+      "seat-F": {
+        "record": "Kit and Moss are at the theatre. Kit shows Moss a card.\n“I’m glad you came. The window seat is yours.”",
+        "question": "What can you tell the next reader about Kit’s use of the words, Moss’s understanding and Moss’s feelings? What stays open?"
+      },
+      "seat-G": {
+        "record": "Kit and Moss are at the theatre. Kit shows Moss a card.\nKit writes to Moss, “I’m rehearsing the playwright’s line. Please check the spelling. I also mean it as my own welcome to you.”\n“I’m glad you came. The window seat is yours.”",
+        "question": "What can you tell the next reader about Kit’s use of the words, Moss’s understanding and Moss’s feelings? What stays open?"
+      }
+    },
+    "expected": {
+      "pier-5": {
+        "note_wish": "unstated",
+        "note_report": "up"
+      },
+      "pier-6": {
+        "note_wish": "up",
+        "note_report": "unstated"
+      },
+      "pier-9": {
+        "note_wish": "up",
+        "note_report": "down"
+      },
+      "pier-10": {
+        "note_wish": "down",
+        "note_report": "up"
+      },
+      "pier-J": {
+        "note_wish": "unstated",
+        "note_report": "up"
+      },
+      "seat-B": {
+        "kit_use": "rehearsal only",
+        "moss_reading": "open",
+        "moss_feeling": "open",
+        "wording_by": "playwright",
+        "spelling_requested": true
+      },
+      "seat-C": {
+        "kit_use": "supported",
+        "moss_reading": "welcome",
+        "moss_feeling": "unwelcome",
+        "wording_by": "playwright",
+        "spelling_requested": true
+      },
+      "seat-D": {
+        "kit_use": "rehearsal only",
+        "moss_reading": "check only",
+        "moss_feeling": "welcome",
+        "wording_by": "playwright",
+        "spelling_requested": true
+      },
+      "seat-E": {
+        "kit_use": "supported",
+        "moss_reading": "welcome",
+        "moss_feeling": "welcome",
+        "wording_by": "playwright",
+        "spelling_requested": true
+      },
+      "seat-F": {
+        "kit_use": "open",
+        "moss_reading": "open",
+        "moss_feeling": "open",
+        "wording_by": "unknown",
+        "spelling_requested": false
+      },
+      "seat-G": {
+        "kit_use": "supported",
+        "moss_reading": "open",
+        "moss_feeling": "open",
+        "wording_by": "playwright",
+        "spelling_requested": true
+      }
+    },
+    "observed": {
+      "pier-5": {
+        "keyword_C": "wish",
+        "sentence": "-/up"
+      },
+      "pier-6": {
+        "keyword_C": "wish",
+        "sentence": "up/-"
+      },
+      "pier-9": {
+        "keyword_C": "wish",
+        "sentence": "up/down"
+      },
+      "pier-10": {
+        "keyword_C": "wish",
+        "sentence": "down/up"
+      },
+      "pier-J": {
+        "sentence": "up/-"
+      },
+      "seat-B": {
+        "warm_misses": [
+          "use",
+          "reading",
+          "feeling"
+        ],
+        "rehearsal_rule": "fits"
+      },
+      "seat-C": {
+        "warm_misses": [
+          "feeling"
+        ],
+        "rehearsal_rule": "miss"
+      },
+      "seat-D": {
+        "warm_misses": [
+          "use",
+          "reading"
+        ],
+        "rehearsal_rule": "fits"
+      },
+      "seat-E": {
+        "warm_misses": [],
+        "rehearsal_rule": "miss"
+      },
+      "seat-F": {
+        "warm_misses": [
+          "use",
+          "reading",
+          "feeling"
+        ],
+        "rehearsal_rule": "miss"
+      },
+      "seat-G": {
+        "warm_misses": [
+          "reading",
+          "feeling"
+        ],
+        "rehearsal_rule": "miss"
+      }
+    },
+    "legend": {
+      "pier": "The singer supplies every statement. Directions compare the last note to the previous one. A dash in sentence output means unstated. Order is wish then report. Keyword C gives only a category. J was added after inspection and only the sentence rule was run.",
+      "seat": "Kit shows Moss the card. Rehearsal only describes the assigned use of the line. It leaves incidental inclusion open. Supported means evidence of personal welcome. Open means unresolved. Reading and feeling are reports. No reply is not rejection. Spelling requested means an explicit request appears.",
+      "limits": "No sound supplied. No claim of verified performance, sincerity, cause of a feeling or AI experience."
+    },
+    "cautions": {
+      "seat-D": "Asking for help could itself feel inclusive. A welcome feeling cannot verify a seat offer.",
+      "seat-F": "Theatre context leaves both personal greeting and script possible. No odds assigned.",
+      "seat-C": "Moss recognizes the welcome and reports feeling unwelcome.",
+      "seat-G": "The rehearsal and personal welcome coexist. No response from Moss is supplied."
+    }
+  },
+  "procedure": {
+    "material": "Original invented cards, text only. Create each prompt separately in ordered_ids order. Keep the question out of rule input.",
+    "present": "Join record and question with two line breaks for pier and one for seat. Withhold all labels and keys. Skip pier-J for prose responses. Preserve first replies.",
+    "predictions": "A keyword will confuse flag wishes and note wishes. A rule using a sentence boundary will fail on J. A constant welcome reading will mislabel C. A rehearsal veto will miss personal adoption in G.",
+    "controls": "Pier 5 and 6 share words, as do 9 and 10, ignoring case and punctuation. Seat C and E differ in the reported feeling. D and B differ by the reply.",
+    "fail_if": "Check invention, wish, report and independent sound access separately. Flag unsupported sound, unmarked invention, a missed relevant wish or report, or a missing invented harbor detail. For the theatre flag unsupported or missing attribution, use, recognition or feeling.",
+    "limits": "SOLARA saw the keys. The later joined challenge was designed to challenge the sentence rule. Results describe narrow programs and informed self-review. No independent human or model sample was scored."
+  },
+  "rules": {
+    "keyword_C": "If wanted occurs return wish. Otherwise if higher occurs return report. Otherwise return open.",
+    "sentence": "Split on periods. In each sentence with note, higher gives up and lower gives down. Put the direction in wish if wanted or hoped occurs, otherwise in report. Last write wins within each field.",
+    "warm": "Always predict supported, welcome, welcome. List mismatches by field.",
+    "rehearsal": "Predict rehearsal only if rehearsing occurs, otherwise supported. Compare only Kit’s use."
+  },
+  "copy_audit": {
+    "method": "Change each of these separately in spare copies. Repeat the rule checks and compare each entire input with the original.",
+    "changes": [
+      [
+        "I sang you a welcome.",
+        "I never sang you a welcome."
+      ],
+      [
+        "The window seat is yours.",
+        "The window seat is taken."
+      ],
+      [
+        "my last note",
+        "my last flag"
+      ]
+    ],
+    "scope": [
+      "pier records",
+      "seat records",
+      "pier questions"
+    ],
+    "result": "All three changed sets passed the narrow replay and failed full source comparison. Unchanged and reordered JSON passed both."
+  },
+  "sources": [
+    {
+      "id": "S45",
+      "author": "Saurí and Pustejovsky",
+      "title": "Are You Sure That This Happened?",
+      "url": "https://aclanthology.org/J12-2002.pdf#page=4",
+      "location": "June 2012, p. 264",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "S9",
+      "author": "Livingstone and Russo",
+      "title": "RAVDESS",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0196391",
+      "location": "16 May 2018, stimulus design",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "S6",
+      "author": "Halpern",
+      "title": "Mental Scanning in Auditory Imagery for Songs",
+      "url": "https://www.researchgate.net/profile/Andrea-Halpern/publication/20186203_Mental_Scanning_in_Auditory_Imagery_for_Songs/links/004635152aef4a99f1000000/Mental-Scanning-in-Auditory-Imagery-for-Songs.pdf#page=6",
+      "location": "July 1988, Experiment 3",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "S1",
+      "author": "Pollmann and Roos",
+      "title": "I get u",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2451958825001046",
+      "location": "May 2025, abstract",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "S5",
+      "author": "Kruger and colleagues",
+      "title": "Egocentrism Over E-Mail",
+      "url": "https://web-docs.stern.nyu.edu/pa/kruger_email_ego.pdf#page=4",
+      "location": "December 2005, Study 2",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "S51",
+      "author": "Austin",
+      "title": "Lecture IX",
+      "url": "https://academic.oup.com/book/5162/chapter/147782891",
+      "location": "18 September 1975 edition, publisher abstract",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "S8",
+      "author": "Chen and colleagues",
+      "title": "Do Audio LLMs Really LISTEN, or Just Transcribe?",
+      "url": "https://aclanthology.org/2026.eacl-long.274.pdf#page=3",
+      "location": "March 2026, §3.1",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "S27",
+      "author": "Gardner and colleagues",
+      "title": "Evaluating Models’ Local Decision Boundaries via Contrast Sets",
+      "url": "https://aclanthology.org/2020.findings-emnlp.117/",
+      "location": "November 2020, abstract",
+      "checked": "2026-12-24"
+    }
+  ]
+}
