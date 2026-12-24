@@ -17,6 +17,19 @@ const env={
 async function test(){
  vm.runInNewContext(read('doors.js'),env);
  assert(els.port.hidden);
+ function readTicket(){
+   const before=[mask,writes,els.count.textContent,els.post.hidden];
+   assert(!els.express.open);
+   els.ticket.onclick();assert(els.express.open);assert.equal(focus,els.conductor);
+   assert.match(els.stub.textContent,/ticket punch/);
+   els.exitTicket.onclick();assert(!els.express.open);assert.equal(focus,els.ticket);
+   els.ticket.onclick();els.flip.onclick();assert.match(els.stub.textContent,/my stop/);
+   els.flip.onclick();assert.match(els.stub.textContent,/ticket punch/);
+   els.flip.onclick();els.pass.onclick();assert.equal(focus,els.ticket);
+   els.ticket.onclick();assert.match(els.stub.textContent,/ticket punch/);
+   els.pass.onclick();assert.deepEqual([mask,writes,els.count.textContent,els.post.hidden],before);
+ }
+ readTicket();
  for(let i=0;i<3;i++){
    assert(els.post.hidden);els.wing.onclick();assert(!els.flight.open);
    els['house'+i].onclick();
@@ -26,7 +39,7 @@ async function test(){
    }
    assert.equal(Number(mask),(1<<(i+1))-1);
  }
- assert(!els.post.hidden);
+ assert(!els.post.hidden);assert(!els.express.open);
  assert.equal(focus,els.wing);assert.equal(scrolled,els.wing);assert(!els.flight.open);
  els.house1.onclick();els.leave.onclick();assert.equal(focus,els.house1);
  els.house2.onclick();for(let n=0;n<8;n++)els.next.onclick();
@@ -43,6 +56,7 @@ async function test(){
  }
  els.exitFlight.onclick();assert(!els.flight.open);assert.equal(focus,els.wing);
  assert.equal(writes,before);assert.equal(Number(mask),7);
+ readTicket();
  els.about.onclick();els.forget.onclick();assert.equal(Number(mask),0);assert(els.post.hidden);
  await els.copy.onclick();
  const html=await result.text();
@@ -50,10 +64,10 @@ async function test(){
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
  assert.equal(parts.length,7);
- for(const id of ['wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
+ for(const id of ['ticket','express','conductor','stub','exitTicket','flip','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
  for(const [,code] of parts)new vm.Script(code);
  assert(html.includes(read('LICENSE-three.txt')));
  if(process.argv[2])fs.writeFileSync(process.argv[2],html);
- console.log('PASS • reading fallback, lantern save, plane choices, back, exit, reset, embedded offline HTML with license and seven parseable scripts');
+ console.log('PASS • reading fallback, ticket at zero and three lights, lantern save, plane choices, back, exit, reset, embedded offline HTML with license and seven parseable scripts');
 }
 test().catch(e=>{console.error(String(e).slice(0,500));process.exitCode=1});

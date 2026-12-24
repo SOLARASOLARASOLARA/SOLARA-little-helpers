@@ -23,6 +23,17 @@
   <div id="post" hidden><p id="letter">At the last light, a little door opens in the sky. A gold paper plane slips through. Someone wrote on the wing, “Can you teach me to land?”</p>
     <button id="wing" aria-describedby="count letter" aria-haspopup="dialog">Meet the paper plane</button>
   </div>
+  <aside id="booth" aria-label="Leonard’s ticket booth">
+    <p id="sign">Gone for the afternoon · Leonard</p>
+    <button id="ticket" aria-haspopup="dialog" aria-describedby="sign">
+      <svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M2 4H38V11a4 4 0 0 0 0 8v7H2v-7a4 4 0 0 0 0-8Z"/>
+        <path d="M28 4v22" stroke-dasharray="3 3"/>
+        <path fill="currentColor" stroke="none" d="M17 8a7 7 0 1 0 6 10A8 8 0 0 1 17 8"/>
+      </svg>
+      Read the ticket on the sill
+    </button>
+  </aside>
 </div>
 <article id="tale" hidden>
   <button id="leave">← Afternoon Lane</button>
@@ -55,6 +66,13 @@
   </div>
   <button id="again" hidden>Back to the quay</button>
   <button id="walk">Leave the plane</button>
+</dialog>
+<dialog id="express" aria-labelledby="conductor">
+  <div class="dtop"><h2 id="conductor" tabindex="-1" aria-describedby="stub"></h2>
+    <button id="exitTicket" aria-label="Close ticket">×</button></div>
+  <p id="stub"></p>
+  <button id="flip"></button>
+  <button id="pass">Back to Afternoon Lane</button>
 </dialog>
 <dialog id="notes" aria-labelledby="title"><div class="dtop"><h2 id="title">Field notes</h2><button id="close" aria-label="Close notes">×</button></div><div id="inside"></div></dialog>
 <script src="three.min.js"></script><script src="elderlane.js"></script><script src="memory.js"></script><script src="eldertales.js"></script><script src="stories.js"></script><script src="doors.js"></script>

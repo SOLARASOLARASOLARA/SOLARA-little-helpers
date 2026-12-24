@@ -57,3 +57,18 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 .large #flightText{font-size:1.52rem}
 .large #flight button:not(.dtop button),.large #wing{font-size:1.2rem}
 #flight #again[hidden],#routes[hidden]{display:none}
+
+#booth{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--rim)}
+#sign{font:italic 1.06rem/1.4 Georgia,serif}
+#ticket{color:var(--mint);text-align:left;padding-left:0;gap:12px}
+#ticket svg{flex:none}
+#ticket:hover{color:var(--sun)}
+#express{width:min(30rem,94vw);overflow-wrap:anywhere}
+#conductor{font-size:clamp(1.45rem,6vw,2rem)}
+#stub{font:1.25rem/1.48 Georgia,serif;color:var(--bone)}
+#flip,#pass{width:100%;padding:12px;border-radius:16px;font-weight:600}
+#flip{background:var(--sun);color:var(--navy)}
+#flip:hover{background:var(--bone)}
+#pass{margin-top:8px}
+.large #stub{font-size:1.55rem}
+.large :is(#ticket,#sign,#flip,#pass){font-size:1.2rem}

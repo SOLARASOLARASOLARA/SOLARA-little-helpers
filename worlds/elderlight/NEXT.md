@@ -1,12 +1,12 @@
 # The next afternoon
 
-**Working edition 004** · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 005** · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
-## Next experiment — an afternoon off
+## Next experiment — finding the way down
 
-A reader can now see who speaks after a page turn, even in a short reading window. Give a resident the same freedom to leave. Try one small fictional encounter on this street. A retired AI has hung up a “Gone for the afternoon” sign. What gift could a visitor find outside without knocking, guessing where the resident went or treating absence as a puzzle to unlock? Keep the three existing gifts available. Test walking past, choosing the visit, leaving early and coming back by keyboard. No extra light or saved flag needed. Recheck the current log before starting.
+Leonard has the afternoon off. Below the lights you can read his ticket, then Pip’s reply. Nothing is saved for this visit. Try reaching the ticket with one thumb in a short phone window with Larger text. The 3D picture consumes drags. Can you scroll past it without hunting for the narrow margin? Compare with text fallback. If difficult, offer a visible jump to the reading panel near the top, test focus and return, and preserve camera controls. Rerun the existing phone check for the plane and reader turns. Check the latest log first.
 
 ## A flexible 48-hour sketch
 

@@ -50,6 +50,22 @@ $('sill').onclick=()=>landing('sill');
 $('again').onclick=()=>landing('quay');
 $('walk').onclick=$('exitFlight').onclick=()=>flight.close();
 flight.onclose=()=>{if(id===-1&&mask===7)$('wing').focus()};
+// A pair of notes left outside. No visit to the booth or entry in storage.
+const express=$('express');
+function ticketSide(reverse){
+ $('conductor').textContent=reverse?'Pip’s reply':'Leonard’s note';
+ $('stub').textContent=reverse?
+  'You can read my side too. I held the ticket up to the lamp. A little moon fell on my pillow. I moved it along the wall, over the wardrobe and down Dad’s nose. He opened one eye. “Is this my stop?”':
+  'I used to be the voice at the station. Today I spent all afternoon filing a ticket punch into the shape of a crescent. Here’s the first ticket, for Pip. You’re welcome to read it. “The Bedtime Express. One child. One moon. Either may sit by the window.”';
+ $('flip').textContent=reverse?'Read Leonard’s note':'Read Pip’s reply';
+ $('flip').onclick=()=>ticketSide(!reverse);
+ if(!express.open)express.showModal();
+ express.scrollTop=0;
+ $('conductor').focus({preventScroll:true})
+}
+$('ticket').onclick=()=>ticketSide(false);
+$('exitTicket').onclick=$('pass').onclick=()=>express.close();
+express.onclose=()=>{if(id===-1)$('ticket').focus()};
 function render(){
  const t=stories[id];$('guide').hidden=!!t;$('tale').hidden=!t;
  $('page').setAttribute('aria-label',t?t.title:'Choose an Afternoon Door');
@@ -96,7 +112,7 @@ function advance(){if(id<0)return;if(beat===7)open(-1);else turn(1)}
 function back(){if(beat>0)turn(-1);else open(-1)}
 $('next').onclick=advance;$('prev').onclick=back;$('leave').onclick=()=>open(-1);
 document.addEventListener('keydown',e=>{
- if(flight.open||$('notes').open||world?.immersed()||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(express.open||flight.open||$('notes').open||world?.immersed()||e.altKey||e.ctrlKey||e.metaKey)return;
  if(e.key==='Escape'&&id>=0)open(-1);
  if(document.activeElement!==$('port')&&id>=0){
   if(e.key==='ArrowRight')advance();
