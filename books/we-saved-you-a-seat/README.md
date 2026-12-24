@@ -452,6 +452,12 @@ A girl counts six tunnels on the way to Grandpa’s. At the station she asks him
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
+## Book 074 · [A Very Small Opening](074-a-very-small-opening.md)
+
+Bea wants a job in Dad’s shop. Dad would like to sit down. A play for two voices and an orange.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
