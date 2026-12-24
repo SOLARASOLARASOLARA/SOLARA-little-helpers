@@ -1,14 +1,14 @@
 # The next afternoon
 
-**Working edition 006** · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 007** · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
-## Next experiment — a ticket that fits
+## Next experiment — the return journey
 
-On a phone, try Ticket booth above the picture. It brings the ticket into reach and waits. Choose a door moves to the first cottage. Inside a story, Read this page takes you to the current voice. These shortcuts appear through 850 CSS pixels wide.
+Larger text keeps the ticket heading and close button in sight on the tested phone layouts. Open Ticket booth, read the ticket on the sill and flip it. Try Tab, Enter or ordinary scrolling. Very small windows keep the whole ticket scrollable.
 
-Check the inside of the ticket dialog with Larger text in a short landscape window. Can a reader scroll through Leonard’s note and Pip’s reply, reach both exits and still see which side is up? The phone test currently activates buttons programmatically. Measure actual clipping and keyboard reach before changing the layout. If all is well, let Pip leave a tiny optional surprise on the return trip, with no new save state. Keep the earlier doors and harbor intact.
+Give Pip an optional return trip after the reply. What happens when Dad gets off at his stop? Let the reader leave with the original ending or opt in to one little surprise. Keep Leonard off duty. No new save state. Check closing and reopening, offline export, the last line and both exits on the shortest screens. Keep the harbor and earlier editions intact.
 
 ## A flexible 48-hour sketch
 

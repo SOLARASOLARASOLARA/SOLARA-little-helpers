@@ -35,7 +35,24 @@ async function run(short,wide=false){
  click('toBooth');await tick();
  log('Ticket after jump '+Math.round(rect('ticket').top)+' to '+Math.round(rect('ticket').bottom));
  check(fits('ticket')&&d.activeElement===$('ticket')&&!$('express').open,'reach booth without opening');
- click('ticket');click('flip');click('pass');await tick();
+ const dialog=$('express'),bar=dialog.querySelector('.dtop');
+ const inside=id=>rect(id).top>=rect('express').top && rect(id).bottom<=rect('express').bottom &&
+   rect(id).height>=44 && $(id).contains(d.elementFromPoint(rect(id).left+rect(id).width/2,rect(id).top+rect(id).height/2));
+ click('ticket');
+ for(const voice of ['Leonard’s note','Pip’s reply']){
+   await tick();
+   check(d.activeElement===$('conductor') && $('conductor').textContent===voice && dialog.scrollTop===0,'begin '+voice);
+   check(rect('stub').top>=bar.getBoundingClientRect().bottom && rect('stub').top+parseFloat(w.getComputedStyle($('stub')).lineHeight)<=rect('express').bottom,'opening line '+voice);
+   dialog.scrollTop=dialog.scrollHeight;await tick();
+   const top=bar.getBoundingClientRect().bottom;
+   log(voice+' · scroll '+dialog.scrollTop+' · heading y '+Math.round(rect('conductor').top)+' · flip y '+Math.round(rect('flip').top));
+   check(rect('conductor').top>=rect('express').top && inside('exitTicket') && dialog.scrollWidth<=dialog.clientWidth,'visible heading and exit '+voice);
+   check(rect('stub').bottom-parseFloat(w.getComputedStyle($('stub')).lineHeight)>=top && rect('flip').top>=top && inside('flip') && inside('pass'),'last line and controls '+voice);
+   if(voice==='Leonard’s note')click('flip');
+ }
+ click('pass');await tick();
+ check(!dialog.open && d.activeElement===$('ticket'),'bottom exit');
+ click('ticket');await tick();click('exitTicket');await tick();
  check(d.activeElement===$('ticket')&&fits('ticket'),'ticket return');
  w.scrollTo(0,0);
  click('toRead');await tick();

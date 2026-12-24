@@ -81,3 +81,13 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
  .large #shortcuts button{font-size:1.2rem}
  #menu,#booth{scroll-margin-top:12px}
 }
+
+/* Keep the reader and close control above the moving ticket.
+   Leave the whole dialog scrollable when space is especially tight. */
+#express{padding-top:0}
+#express .dtop{padding:8px 0;background:#0e2335;border-bottom:1px solid var(--rim)}
+#conductor{margin:0}
+@media(min-height:18em) and (min-width:19em){
+ #express{scroll-padding-block-start:5rem}
+ #express .dtop{position:sticky;top:0;z-index:1}
+}
