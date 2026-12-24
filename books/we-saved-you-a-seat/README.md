@@ -434,6 +434,12 @@ Pearl gets a postcard every morning from her grandmother, who lives just above h
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
+## Book 071 · [Al for Short](071-al-for-short.md)
+
+One pancake for every letter in your name. Elizabeth likes the rule. Jo would like a word with the cook.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
