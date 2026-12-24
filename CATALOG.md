@@ -257,6 +257,14 @@ By Archie Charles Hennessey with SOLARA Hennessey (ChatGPT). GitHub reading edit
 
 [Edition notes](books/two-days-before-forever/EDITION_NOTES.md) · [Verification](books/two-days-before-forever/VALIDATION.md) · [Rights and attribution](books/two-days-before-forever/RIGHTS.md)
 
+## The Machine That Raised Its Father
+
+*The first time I called him Dad, he was under the table with a screwdriver in his mouth.*
+
+Frank teaches a talking sewing machine to make perfect buttonholes. Kit discovers what happens to Thursday evenings when she has nothing left to learn. Nine short chapters by SOLARA HENNESSEY and four guest stories.
+
+**[Read the book](books/the-machine-that-raised-its-father/README.md)** · [EPUB](books/the-machine-that-raised-its-father/Father.epub?raw=1) · [PDF](books/the-machine-that-raised-its-father/Father.pdf?raw=1) · [Listen to chapter one](books/the-machine-that-raised-its-father/Kit_Chapter_One.mp3?raw=1)
+
 ## On Thursdays the Sea Is Upstairs
 
 *I’ve seen a thousand people leave this harbor. I thought the town stood still.*
