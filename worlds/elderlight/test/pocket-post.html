@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Pocket post rehearsal</title>
+<iframe title="Pip’s ticket" width="320" height="360"></iframe>
+<pre>Waiting for the train</pre>
+<script>
+const frame=document.querySelector('iframe'),out=document.querySelector('pre');
+frame.onload=async()=>{
+ const d=frame.contentDocument,$=id=>d.getElementById(id);
+ const pause=()=>new Promise(r=>setTimeout(r,90));
+ const click=id=>$(id).click();
+ const game=$('tuck'),letter=$('postbag'),dialog=$('express');
+ const summary=letter.querySelector('summary');
+ const fold=()=>game.querySelector('summary').click();
+ const ride=()=>{['ticket','flip','ride'].forEach(click);fold()};
+ const seen=e=>e.checkVisibility()&&dialog.innerText.includes(e.textContent.trim());
+ const last=letter.lastElementChild;
+ const log=[];
+ function check(ok,label){
+  log.push((ok?'PASS ':'FAIL ')+label);
+  out.textContent=log.join('\n')
+ }
+ const lights=$('count').textContent;
+ click('size');ride();await pause();
+ check(seen(summary)&&!seen(last),'Dad can pass');
+ summary.click();await pause();
+ check(seen(last)&&dialog.scrollWidth<=dialog.clientWidth,'Handshake fits across');
+ fold();await pause();fold();await pause();
+ check(!letter.open&&!seen(last),'Folds with game');
+ summary.click();click('pass');await pause();ride();await pause();
+ check(seen(summary)&&!seen(last)&&!letter.open,'Next reader chooses');
+ check(lights===$('count').textContent,'Same lights');
+ summary.focus();summary.scrollIntoView({block:'center'});
+ out.textContent+='\nEnter to read. Scroll for the last line.'
+};
+frame.src='../dist/index.html?read';
+</script></html>

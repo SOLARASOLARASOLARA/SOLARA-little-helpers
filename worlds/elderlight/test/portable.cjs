@@ -205,13 +205,17 @@ const env={
      assert.match(els.stub.textContent,/long way round the bed/);
      assert.equal(els.tuck.hidden,false);
      els.tuck.open=true;
-     reread();assert(els.tuck.open);
+     assert.equal(els.postbag.open,false);
+     els.postbag.open=true;
+     reread();assert(els.tuck.open && els.postbag.open);
+     els.tuck.open=false;els.tuck.ontoggle();assert.equal(els.postbag.open,false);
+     els.tuck.open=true;els.postbag.open=true;
      els.flip.onclick();assert.match(els.stub.textContent,/my stop/);
-     assert(els.tuck.hidden && !els.tuck.open);
+     assert(els.tuck.hidden && !els.tuck.open && !els.postbag.open);
      els.ride.onclick();assert(!els.tuck.open);
      els.tuck.open=true;els.flip.onclick();
-     els.ride.onclick();els.tuck.open=true;exit.onclick();assert.equal(focus,els.ticket);
-     els.ticket.onclick();assert(els.tuck.hidden && !els.tuck.open);assert(els.ride.hidden);assert.match(els.stub.textContent,/ticket punch/);
+     els.ride.onclick();els.tuck.open=true;els.postbag.open=true;exit.onclick();assert.equal(focus,els.ticket);
+     els.ticket.onclick();assert(!els.postbag.open);assert(els.tuck.hidden && !els.tuck.open);assert(els.ride.hidden);assert.match(els.stub.textContent,/ticket punch/);
    }
    els.pass.onclick();assert.deepEqual([mask,writes,els.count.textContent,els.post.hidden],before);
  }
@@ -303,6 +307,7 @@ const env={
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
  assert.equal(parts.length,quiet?3:7);assert(html.includes('long way round the bed'));
  for(const id of ['repair','repairLabel','toCat','moonMove','moonPlace','blanket','moonChip','ticket','express','tuck','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
+ assert.match(shell,/<details id="tuck" hidden>[\s\S]*Pip’s patch[\s\S]*<details id="postbag">\s*<summary>Dad’s side of the pocket<\/summary>[\s\S]*deliver that handshake/);
  for(const [,code] of parts)new vm.Script(code);
  if(quiet){
    assert.deepEqual(requests,['index.html','lane.css','stories.js','doors.js']);

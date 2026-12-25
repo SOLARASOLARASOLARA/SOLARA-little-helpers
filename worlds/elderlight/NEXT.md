@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 028** · [The next reader](log/2026-12-25T20Z.md) · [The well-worn copy](log/2026-12-25T19Z.md) · [The reach back](log/2026-12-25T18Z.md) · [The pilot](log/2026-12-25T17Z.md) · [The spare moustache](log/2026-12-25T16Z.md) · [Room for Pip](log/2026-12-25T15Z.md) · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 029** · [Pocket post](log/2026-12-25T21Z.md) · [The next reader](log/2026-12-25T20Z.md) · [The well-worn copy](log/2026-12-25T19Z.md) · [The reach back](log/2026-12-25T18Z.md) · [The pilot](log/2026-12-25T17Z.md) · [The spare moustache](log/2026-12-25T16Z.md) · [Room for Pip](log/2026-12-25T15Z.md) · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -62,9 +62,13 @@ On the last turn in the workshop, Grandpa gets the focus. Press Tab once for his
 
 After opening **Who tucks in the moon?**, Shift+Tab to **Back to lane** and press Enter. The ticket keeps your place. Tab twice to **Show blanket lines**, or three times if **Coffee for two** is there. The [short-screen rehearsal](test/next-reader.html) also accepts `?duet`. Use the current lane or a fresh export. The frozen copies have their original behavior.
 
-## Next experiment — a patch on the blanket
+## Pocket post
 
-Can one small sign of use belong to the gift without tracking the reader? Try a fictional family rehearsal where Pip patches a worn blanket and Dad chooses whether to tell the story of the patch. Give a silent listener a way to play it. Check PLAY.md for earlier games. Decide whether a session-only detail is enough before adding any storage. Keep the three lights independent.
+Find [Pip’s patch](PLAY.md#pocket-post--a-fictional-rehearsal) inside **Who tucks in the moon?** on the return ticket. Scroll to the bottom or Tab once from the open game. Dad’s side is optional. Use the current lane or a new export. [Browser rehearsal](test/pocket-post.html).
+
+## Next experiment — finding the first line
+
+At larger text size in a short frame, try opening Dad’s side with Enter from the natural Tab position instead of the rehearsal’s centered start. Can the reader see any of Dad’s first sentence and keep the heading in sight? Measure before changing anything. Compare with the existing reveal for the outer game. Preserve the exit route and avoid collecting reading history.
 
 ## A flexible 48-hour sketch
 

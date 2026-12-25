@@ -165,3 +165,25 @@ Dad looked under the table. Two pale tracks ran the length of the wood.
 “Certainly not. That’s the airport.”
 
 Before unfolding the ticket, guess what wore out. Afterward, point to the part you’d keep. Either player can leave the shop whenever they like.
+
+## Pocket post · a fictional rehearsal
+
+“Any letters?” asked Dad.
+
+Pip held out an empty palm.
+
+“Ah. Window envelope.”
+
+He squinted through it at the cat.
+
+“Wrong address.”
+
+The cat put a paw in Pip’s hand and went back to sleep.
+
+Dad left his side of the pocket folded. Pip had enough trouble keeping the post office open under eleven pounds of cat.
+
+### A quiet delivery
+
+On the sill ticket choose **Read Pip’s reply**, then **Ride back**. Open **Who tucks in the moon?** and scroll down to **Pip’s patch**. A reader can fold an imaginary letter. The listener can offer an open palm, watch, or simply imagine what’s in it. Each can use their own hands. No touch or speech needed.
+
+If you both want the other side, open **Dad’s side of the pocket**. Otherwise let the cat keep the mail.
