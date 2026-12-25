@@ -512,6 +512,12 @@ Dad polishes the station floor after dark. To show him who walks across it at fi
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
 
+## Book 084 · [Two on Tuesday](084-two-on-tuesday.md)
+
+Bea gets a duck, red boots and a stove for her birthday. Her big brother finds out what she really wanted under the kitchen table.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
