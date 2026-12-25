@@ -530,6 +530,12 @@ Jo’s big sister has moved three hundred miles away. On Sunday she wants to hea
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
+## Book 087 · [Studies of the Right Hand](087-studies-of-the-right-hand.md)
+
+Six artists, one sleepy baker and a dog who would like to go round again. A drawing lesson for anyone who stops at the cuffs.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
