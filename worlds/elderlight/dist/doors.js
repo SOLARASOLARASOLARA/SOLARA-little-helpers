@@ -106,6 +106,9 @@ function render(){
  $('page').setAttribute('aria-label',t?t.title:'Choose an Afternoon Door');
  $('land').setAttribute('aria-label',t?t.label:'A street of three seaside cottages');
  $('hint').textContent=t?'Drag to look around':'Tap a cottage · Drag to explore';
+ const cue=id===1 && beat===4 && cupChoice;
+ $('cupCue').hidden=!cue;
+ $('cupCue').textContent=cue?(cue===1?'Red cup · Clink!':'Red cup · Silence.'):'';
  if(t){
   $('where').textContent=t.title+'  /  '+(beat<4?'Gift':'Return');
   $('who').textContent=t.names[+(beat>=4)];$('line').textContent=t.pages[beat];
@@ -129,7 +132,9 @@ function jump(target,anchor){
 $('toRead').onclick=()=>id<0?jump('house0','menu'):jump('who','page');
 $('toBooth').onclick=()=>jump('ticket','booth');
 $('toCat').onclick=()=>jump('moonMove','moonMove');
-function open(i,b=0){
+let cupChoice=0;
+function open(i,b=0,choice=0){
+ cupChoice=choice;
  if(i<0 && id>=0)$('toCat').hidden=moonStop===0;
  if(i>=0)$('kitchen').hidden=true;
  let old=id;id=i;beat=b;render();
@@ -165,7 +170,7 @@ document.addEventListener('keydown',e=>{
  }
 });
 $('size').onclick=()=>{const large=document.body.classList.toggle('large');$('size').textContent=large?'Aa  Standard text':'Aa  Larger text';$('size').setAttribute('aria-pressed',String(large))};
-$('kitchen').onclick=()=>open(1);
+$('kitchen').onclick=()=>open(1,0,moonStop);
 $('about').onclick=()=>{
  const duet=id<0?`<section class="duet"><h3>The red cup · a game for two</h3>
  <p>Let your listener direct. Choose <b>Move the moon</b> until it’s in the milk dish for a clink, or on the cat for silence.</p>

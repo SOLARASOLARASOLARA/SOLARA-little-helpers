@@ -73,6 +73,29 @@ const env={
  els.close.onclick();
  els.leave.onclick();
  assert.deepEqual([writes,mask,els.count.textContent],beforeMoon);
+ // Only a directed visit carries the listener's choice across the invitation.
+ const cup=expected=>{
+   assert.equal(els.cupCue.hidden,!expected);
+   assert.equal(els.cupCue.textContent,expected);
+ };
+ const untilCup=expected=>{
+   for(let i=0;i<4;i++){cup('');els.next.onclick()}
+   assert.match(els.line.textContent,/red cup/);
+   cup(expected);
+   els.next.onclick();cup('');
+   els.prev.onclick();cup(expected);
+   els.prev.onclick();cup('');
+   els.leave.onclick();cup('');
+ };
+ for(const expected of ['Red cup · Clink!','Red cup · Silence.','']){
+   els.about.onclick();els.findMoon.onclick();els.moonMove.onclick();
+   els.kitchen.onclick();untilCup(expected);
+   els.house1.onclick();untilCup('');
+ }
+ els.about.onclick();els.findMoon.onclick();els.moonMove.onclick();
+ els.kitchen.onclick();els.leave.onclick();els.house1.onclick();untilCup('');
+ els.moonMove.onclick();els.moonMove.onclick();
+ assert.deepEqual([writes,mask,els.count.textContent],beforeMoon);
  els.moonMove.focus();
  for(const word of ['dish','smile','sill','dish','smile','sill']){
    els.moonMove.onclick();

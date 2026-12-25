@@ -41,6 +41,14 @@ async function run(short,wide=false){
  check(fits('kitchen') && !domOverflow() && $('moonPlace').textContent.includes('dish'),'kitchen after moon');
  click('kitchen');await tick();
  check(d.activeElement===$('who') && $('who').textContent==='The man in the kitchen','kitchen focus');
+ for(let n=0;n<4;n++){
+   check($('cupCue').hidden,'no early cue');
+   click('next');await tick()
+ }
+ const cue=rect('cupCue');
+ check($('cupCue').textContent==='Red cup · Clink!' && cue.top>=0 && cue.bottom<=w.innerHeight && cue.height>0 && !domOverflow(),'cup cue fits');
+ click('prev');await tick();
+ check($('cupCue').hidden && !$('cupCue').textContent,'back before invitation');
  click('leave');await tick();
  check($('kitchen').hidden && d.activeElement===$('house1'),'solo menu restored');
  click('toCat');click('moonMove');click('moonMove');await tick();

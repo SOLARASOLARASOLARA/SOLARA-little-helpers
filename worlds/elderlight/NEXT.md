@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 016** · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 017** · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -18,9 +18,13 @@ Leave the moon in the dish or on the cat. Visit a cottage, then look just below 
 
 [Play it together](PLAY.md#the-understudy--a-fictional-playtest). The listener can give the red cup a sound or silence. From the lane choose **Field notes**, then **Go to the moon**. Move it once from the sill for a clink or twice for silence. Tab once to **Coffee for two**. If both readers choose **Visit his brother**, play the cue at the red cup. Only the readers make sounds. The shortcut disappears on entering any cottage. Use the current dist or make a fresh offline copy.
 
-## Next experiment — a cue you can keep
+## The listener directs
 
-By the time the brother comes to the phone, the moon is out of sight. Try a tiny optional reminder for the reader who came through the kitchen shortcut. Can it help at the red cup without revealing the second voice before consent? Keep solo reading unchanged. Check early exit, going back a page, returning by the ordinary door and the short layout in larger text. Skip the cue if it spoils the listener’s joke.
+Enter through the moon shortcut with the moon in the dish or on the cat. On the first page after **Visit his brother**, the reader gets a small reminder. The sill leaves the page alone. Try stepping back, then returning. The cue follows the page. An ordinary visit leaves the choice behind.
+
+## Next experiment — a pocket theatre
+
+The linked reading file is six editions behind. Try a fresh, separately named single-file reading release with the duet. Check the actual saved file with network requests unavailable. Can a reader reach both cues and both plane endings from a cold start without the rest of dist? Keep the earlier releases and record precisely which environment ran the file.
 
 ## A flexible 48-hour sketch
 
