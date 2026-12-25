@@ -107,7 +107,9 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 #moonMove:hover{border-color:currentColor}
 #moonMove svg{width:49%;max-width:152px;flex:none;height:auto}
 #moonPlace{text-align:center;margin-top:4px}
-.large :is(#moonMove,#moonPlace){font-size:1.2rem}
+#blanket{width:100%;color:var(--mint);text-decoration:underline;text-underline-offset:.2em}
+#blanket:hover{color:var(--sun)}
+.large :is(#moonMove,#moonPlace,#blanket){font-size:1.2rem}
 
 #toCat{width:100%;margin-top:10px;border:1px solid #456076;border-radius:16px;color:var(--mint)}
 #toCat:hover{color:var(--sun)}

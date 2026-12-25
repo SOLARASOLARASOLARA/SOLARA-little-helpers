@@ -216,6 +216,25 @@ const env={
    els.pass.onclick();assert.deepEqual([mask,writes,els.count.textContent,els.post.hidden],before);
  }
  readTicket();
+ // Simulated fold geometry, real toggle and status updates.
+ assert.match(read('index.html'),/id="blanket" hidden/);
+ els.blanket.hidden=true;
+ els.ticket.onclick();els.flip.onclick();els.ride.onclick();
+ els.tuck.ontoggle();assert(els.blanket.hidden);
+ els.tuck.querySelector=()=>({getBoundingClientRect:()=>({bottom:100})});
+ els.express.getBoundingClientRect=()=>({bottom:300});
+ els.tuck.open=true;els.tuck.ontoggle();els.pass.onclick();
+ assert.equal(els.blanket.hidden,false);
+ assert.equal(focus,els.ticket);
+ const step=()=>{els.moonMove.focus();els.moonMove.onclick();assert.equal(focus,els.moonMove);return els.moonPlace.textContent};
+ assert.equal(step(),'Moon in the milk dish.');
+ els.blanket.onclick();assert.match(els.moonPlace.textContent,/pancake/);
+ assert.equal(els.blanket.textContent,'Hide blanket lines');
+ assert.match(step(),/smile.*moustache/);
+ assert.match(step(),/sill.*stars/);
+ els.blanket.onclick();assert.equal(els.blanket.textContent,'Show blanket lines');
+ assert.equal(els.moonPlace.textContent,'A crescent on the sill.');
+ assert.deepEqual([writes,mask,els.count.textContent],beforeMoon);
  for(let i=0;i<3;i++){
    assert(els.post.hidden);els.wing.onclick();assert(!els.flight.open);
    els['house'+i].onclick();
@@ -266,7 +285,7 @@ const env={
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
  assert.equal(parts.length,quiet?3:7);assert(html.includes('long way round the bed'));
- for(const id of ['toCat','moonMove','moonPlace','moonChip','ticket','express','tuck','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
+ for(const id of ['toCat','moonMove','moonPlace','blanket','moonChip','ticket','express','tuck','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
  for(const [,code] of parts)new vm.Script(code);
  if(quiet){
    assert.deepEqual(requests,['index.html','lane.css','stories.js','doors.js']);

@@ -127,3 +127,21 @@ Read the ticket on the sill. If you like, choose **Read Pip’s reply**, then **
 One reader chooses **Move the moon** or names a spot. The other invents a blanket. The milk dish gets a pancake, the cat gets a moustache. Say the line or play it silently with a hand. A partner can handle the controls. Watching from the sill is a whole part too.
 
 Switch places whenever you like. The best blanket we could think of for the sill was the dark.
+
+## The spare moustache · a fictional rehearsal
+
+Halfway through his bow Dad forgot what he was.
+
+“Do I pour the milk?”
+
+Pip found **Show blanket lines**. Dad read his part and floated down flat on the rug.
+
+“Pancake,” he said into the carpet.
+
+Pip moved the moon again. Dad curled one finger under his nose. Pip put hers under his nose too.
+
+“What’s that one for?”
+
+“In case you forget yours.”
+
+Open **Who tucks in the moon?** on the return ticket. Close the ticket. By the moon, choose **Show blanket lines** whenever you like. Move the moon to change the line. Choose **Hide blanket lines** for an improvised ending.

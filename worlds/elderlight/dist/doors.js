@@ -67,13 +67,22 @@ const moonStops=[
  ['translate(63 39)','Moon in the milk dish.'],
  ['translate(118 45) scale(.8)','The cat wears it as a smile.']
 ];
-let moonStop=0;
+let moonStop=0,showLines=false;
+const blankets=['Watch the stars together.','Float down. “I’m a pancake.”','Curl up. “I’m a moustache.”'];
+function describeMoon(){
+ $('moonPlace').textContent=moonStops[moonStop][1]+(showLines?' '+blankets[moonStop]:'')
+}
+$('blanket').onclick=()=>{
+ showLines=!showLines;
+ $('blanket').textContent=showLines?'Hide blanket lines':'Show blanket lines';
+ describeMoon()
+};
 $('moonMove').onclick=()=>{
  moonStop=(moonStop+1)%moonStops.length;
- const [pose,caption]=moonStops[moonStop];
+ const [pose]=moonStops[moonStop];
  $('moonChip').setAttribute('transform',pose);
  if(!moonStop)$('toCat').hidden=true;
- $('moonPlace').textContent=caption
+ describeMoon()
 };
 // A pair of notes left outside. No visit to the booth or entry in storage.
 const express=$('express');
@@ -100,6 +109,7 @@ function ticketTop(){
 $('tuck').ontoggle=()=>{
  const fold=$('tuck');
  if(!express.open||fold.hidden||!fold.open)return;
+ $('blanket').hidden=false;
  const first=fold.querySelector('p').getBoundingClientRect();
  const bottom=express.getBoundingClientRect().bottom;
  if(first.bottom>bottom-8){
