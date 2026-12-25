@@ -560,6 +560,12 @@ Dad’s zoo opens at breakfast. A crocodile has just eaten the cricket results. 
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
+## Book 092 · [The Missing Chimney](092-the-missing-chimney.md)
+
+For Grandad’s eightieth birthday the planetarium gives him the sky from the night he turned eight. He spots a problem. It will take a pair of scissors to put it right.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
