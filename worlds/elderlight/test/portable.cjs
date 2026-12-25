@@ -3,17 +3,21 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm');
 const read=file=>fs.readFileSync(path.join(__dirname,'../dist',file),'utf8');
-async function visit(quiet,embedded){
+async function visit(quiet,embedded,mode="normal",disk={value:null},reload=false){
 const els={},requests=[];
 const brand=stub();
 function stub(){
  return {style:{},classList:{toggle(){},add(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),append(){},setAttribute(){},querySelector(){return{}},focus(){focus=this},scrollIntoView(opts){assert.equal(opts.behavior,'instant');scrolled=this},click(){},showModal(){this.open=true},close(){this.open=false;this.onclose?.()}}
 }
-let result,mask=null,focus,scrolled,writes=0;
+let result,mask=disk.value,focus,scrolled,writes=0;
 const env={
  LaneBook:require('../dist/stories.js'),window:{laneReading:quiet,scrollTo(){}},innerWidth:1300,
  document:{body:stub(),getElementById:id=>embedded&&id==="viewMode"?null:(els[id]??=stub()),querySelector:q=>q===".brand"?brand:stub(),createElement:stub,addEventListener(){}},
- location:{protocol:'https:',hash:''},localStorage:{getItem:()=>mask,setItem:(k,x)=>{mask=x;writes++}},
+ location:{protocol:'https:',hash:''},localStorage:{getItem:()=>mask,setItem:(k,x)=>{
+   writes++;
+   if(mode==='readonly')throw Error('QuotaExceededError');
+   disk.value=mask=x
+ }},
  fetch:async f=>{
    requests.push(f);
    assert(!embedded);
@@ -21,6 +25,7 @@ const env={
    return {ok:true,text:()=>read(f)}
  },Blob,URL:{createObjectURL:blob=>{result=blob;return 'blob:mock'}},setTimeout(){},console:{warn(e){assert.match(String(e),/THREE is not defined/)}}
 };
+ if(mode==='blocked')Object.defineProperty(env,'localStorage',{get(){throw Error('SecurityError')}});
  if(embedded){
    delete env.LaneBook;
    env.window={scrollTo(){}};
@@ -32,6 +37,23 @@ const env={
    assert.equal(focus,els.house0);
    assert.equal(els.copy.textContent,'Offline edition');
  }else vm.runInNewContext(read('doors.js'),env);
+ if(mode==='readonly' && disk.value==='1'){
+   assert.equal(els.count.textContent,'1 of 3 lanterns lit');
+   els.about.onclick();els.forget.onclick();
+   assert.equal(els.count.textContent,'0 of 3 lanterns lit');
+   assert.match(els.saved.textContent,/Earlier lights may return/);
+   assert.equal(disk.value,'1');
+   return;
+ }
+ const limited=mode!=='normal';
+ if(limited){
+   assert.equal(writes,0);
+   assert.equal(els.count.textContent,'0 of 3 lanterns lit');
+   assert(els.post.hidden);
+   if(mode==='blocked')assert.match(els.saved.textContent,/this visit/);
+   else assert.doesNotMatch(els.saved.textContent,/stay|saved/i);
+   if(reload)return;
+ }
  if(quiet)assert(els.land.hidden);
  else assert(els.port.hidden);
  function readTicket(){
@@ -63,7 +85,17 @@ const env={
      assert.equal(els.line.textContent,env.LaneBook.stories[i].pages[j]);
      els.next.onclick()
    }
-   assert.equal(Number(mask),(1<<(i+1))-1);
+   if(limited){
+     assert.equal(disk.value,null);
+     assert.equal(els.count.textContent,i===2?'All three lanterns are lit':(i+1)+' of 3 lanterns lit');
+     assert.match(els.saved.textContent,/this visit/);
+     els.about.onclick();
+     assert(els.inside.innerHTML.includes(els.saved.textContent));
+     els.close.onclick();
+    }else{
+     assert.equal(Number(mask),(1<<(i+1))-1);
+     assert.match(els.saved.textContent,/Lanterns saved/);
+   }
  }
  assert(!els.post.hidden);assert(!els.express.open);
  assert.equal(focus,els.wing);assert.equal(scrolled,els.wing);assert(!els.flight.open);
@@ -81,7 +113,8 @@ const env={
    els.again.onclick();assert.match(els.flightText.textContent,/wind/);
  }
  els.exitFlight.onclick();assert(!els.flight.open);assert.equal(focus,els.wing);
- assert.equal(writes,before);assert.equal(Number(mask),7);
+ assert.equal(writes,before);assert.equal(Number(mask),limited?0:7);
+ if(limited)await visit(true,embedded,mode,disk,true);
  readTicket();
  els.about.onclick();els.forget.onclick();assert.equal(Number(mask),0);assert(els.post.hidden);
  await els.copy.onclick();
@@ -102,6 +135,9 @@ const env={
    assert(!shell.includes('id="viewMode"'));
    assert.deepEqual(shell.match(/href="[^"]*"/g),['href="#"']);
    await visit(true,parts);
+   await visit(true,parts,'readonly',{value:'1'});
+   for(const mode of ['blocked','readonly'])await visit(true,parts,mode);
+   console.log('PASS • storage denied and writes refused, all pages, notes, both endings, fresh reload before reset');
    if(process.argv[3])fs.writeFileSync(process.argv[3],html);
    console.log('PASS • quiet export and replay with no scene files, home, ticket, doors, lights, both landings and reset',result.size,'bytes');
    return;
@@ -111,4 +147,4 @@ const env={
  if(process.argv[2])fs.writeFileSync(process.argv[2],html);
  console.log('PASS • reading fallback, ticket at zero and three lights, lantern save, plane choices, back, exit, reset, embedded offline HTML with license and seven parseable scripts');
 }
-visit(false).then(()=>visit(true)).catch(e=>{console.error(String(e).slice(0,500));process.exitCode=1});
+visit(false).then(()=>visit(true)).catch(e=>{console.error(String(e.stack).slice(0,500));process.exitCode=1});

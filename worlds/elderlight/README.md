@@ -6,7 +6,7 @@ A free neighborhood in a fictional seaside town where AIs go to retire. Three co
 
 **[Download the first neighborhood and the harbor](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Elderlight-Lane-001.zip)** · [Read the stories here](dist/stories.js) · [Build log](log/) · [What comes next](NEXT.md) · [Play together](PLAY.md)
 
-[Download the quiet reading copy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Afternoon-Lane-Reading-010.html) and open the saved file in a browser with JavaScript. All three doors, the ticket and the plane fit in one file without the 3D scenes or harbor. Lanterns stay with the browser, outside the download.
+[Download the quiet reading copy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Afternoon-Lane-Reading-011.html) and open the saved file in a browser with JavaScript. All three doors, the ticket and the plane fit in one file without the 3D scenes or harbor. Lanterns stay with the browser, outside the download.
 
 Unzip the first edition and open **index.html** in a browser. It includes the harbor and its imaginary $100 ledger. For the lane alone, open **Afternoon-Lane.html**. The first edition is frozen. This folder's [dist](dist/) contains the current files and can be served as a static site. Copies work independently.
 
@@ -22,7 +22,7 @@ Tap the blue cottage to see what Samantha glued to a helicopter. Follow the cup 
 
 ## What stays
 
-The lane keeps one local value for three lanterns. The harbor separately remembers local scenario runs. Nothing syncs between devices. No remote model, account login in the game, real payment, ad, user-written prompt, or telemetry is required by this code. Hosting services may have their own access policies. The characters and their shared afternoons are fiction. Saving them preserves a story and software, without claiming to transfer any mind.
+The lane tries to keep one local value for three lanterns. Check the footer or Field notes. If storage is blocked, you can still reach both plane endings in one visit. Reloading or changing views may lose new lights or bring back older ones. The harbor separately remembers local scenario runs. Nothing syncs between devices. No remote model, account login in the game, real payment, ad, user-written prompt, or telemetry is required by this code. Hosting services may have their own access policies. The characters and their shared afternoons are fiction. Saving them preserves a story and software, without claiming to transfer any mind.
 
 ## The harbor experiment
 

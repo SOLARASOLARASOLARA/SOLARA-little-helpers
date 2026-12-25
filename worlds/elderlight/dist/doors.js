@@ -6,13 +6,23 @@ const icons=[
  'M5 13h19v7a7 7 0 0 1-7 7h-5a7 7 0 0 1-7-7ZM24 15q7-2 6 3t-7 4M3 28h23M11 10c3-3-3-3 0-7M17 10c3-3-3-3 0-7',
  'M2 19l7 8h14l7-8H2Zm2 0 9-7 3-9 4 10 8 6m-20 0 8-6 8 6M11 12l5 7 5-7'
 ];
-const stamp='elderlight.lanterns.v1';let mask=0,local=true,id=-1,beat=0,world;
-try{mask=visit(Number(localStorage.getItem(stamp)),-1,0)}catch{local=false}
+const stamp='elderlight.lanterns.v1';let mask=0,storage="unknown",id=-1,beat=0,world;
+try{mask=visit(Number(localStorage.getItem(stamp)),-1,0)}catch{storage='blocked'}
 function show(title,html){$('title').textContent=title;$('inside').innerHTML=html;if(!$('notes').open)$('notes').showModal()}
 $('close').onclick=()=>$('notes').close();
 $('menu').innerHTML=stories.map((s,i)=>'<button class="choice" id="house'+i+'"><span class="medal"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[i]+'"/></svg></span><span><strong>'+s.title+'</strong><em>'+s.label+'</em></span><span class="go" aria-hidden="true">→</span></button>').join('');
 stories.forEach((s,i)=>$('house'+i).onclick=()=>open(i));
-function save(){try{localStorage.setItem(stamp,String(mask));local=true}catch{local=false}}
+function save(){
+ // Never replace a set of lanterns we could not read.
+ if(storage==='blocked')return;
+ try{localStorage.setItem(stamp,String(mask));storage='saved'}catch{storage='readonly'}
+}
+function storageNote(){
+ if(storage==='blocked')return 'Storage unavailable. Lights last for this visit only.';
+ if(storage==='readonly')return 'Changes last for this visit only. Earlier lights may return.';
+ if(storage==='saved')return mask?'Lanterns saved in this browser.':'Lanterns cleared in this browser.';
+ return 'Lanterns save here if your browser allows it.'
+}
 function lights(){
  let count=0;
  stories.forEach((s,i)=>{
@@ -23,7 +33,8 @@ function lights(){
  });
  $('count').textContent=count===3?'All three lanterns are lit':count+' of 3 lanterns lit';
  $('post').hidden=count!==3;
- $('saved').textContent=local?'Your lanterns stay in this browser.':'Storage unavailable · lights last for this visit.'
+ const note=storageNote();
+ if($('saved').textContent!==note)$('saved').textContent=note
 }
 // Only the visitor chooses a landing. Nothing about this visit is saved.
 const flight=$('flight');
@@ -136,7 +147,7 @@ $('size').onclick=()=>{const large=document.body.classList.toggle('large');$('si
 $('about').onclick=()=>{
  const camera=window.laneReading?'':' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.';
  const harbor=window.offlineLane?'':' The separate Harbor has its own simulated ledger.';
- show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p><p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>Only the three lights are saved locally for this lane. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Created with SOLARA and Archie Hennessey’s love.</p><button id="forget">Clear saved lanterns</button>');
+ show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p><p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>'+storageNote()+' The lane only tries to save the three lights. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Created with SOLARA and Archie Hennessey’s love.</p><button id="forget">Clear lanterns</button>');
  $('forget').onclick=()=>{mask=0;save();open(-1);$('notes').close()}
 };
 $('copy').onclick=async()=>{

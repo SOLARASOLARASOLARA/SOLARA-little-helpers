@@ -1,16 +1,16 @@
 # The next afternoon
 
-**Working edition 010** · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 011** · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
 ## A seat without a view
 
-Open `index.html?read` to skip the scene or `index.html?read#coffee` to start in the blue kitchen. Back on the lane, look below the ticket for **Visit the 3D lane** or **Read without 3D**. Changing views reloads the menu. Bookmark your preferred entrance. Use **Save reading copy** here or **Save lane offline** from the illustrated lane. [Reading edition](releases/Afternoon-Lane-Reading-010.html) is a single file. Download it and open in a browser.
+Open `index.html?read` to skip the scene or `index.html?read#coffee` to start in the blue kitchen. Back on the lane, look below the ticket for **Visit the 3D lane** or **Read without 3D**. Changing views reloads the menu. Bookmark your preferred entrance. Use **Save reading copy** here or **Save lane offline** from the illustrated lane. [Reading edition](releases/Afternoon-Lane-Reading-011.html) is a single file. Download it and open in a browser.
 
 ## Next experiment — a ticket with no timetable
 
-Try the quiet copy with local storage denied. The visitor should see that lights last only for this visit, finish the stories, meet the plane, then return to a fresh street on reload. Check the wording before and after the first light. If that works, try a fictional reader and listener trading the ticket halfway through with no timer, saved roles or penalty for stopping.
+Storage checks passed in the exported reading simulation. Try a fictional reader and listener trading the ticket after the punch. Can the listener ask to hear the same side again without losing the place? Check the existing ticket controls and PLAY.md first. Keep both sides optional. No timer, stored roles or penalty for stopping.
 
 ## A flexible 48-hour sketch
 
