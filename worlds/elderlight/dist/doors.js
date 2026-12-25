@@ -96,6 +96,17 @@ function ticketTop(){
  express.scrollTop=0;
  $('conductor').focus({preventScroll:true})
 }
+// Reveal Pip’s opening line without moving focus or scrolling the lane.
+$('tuck').ontoggle=()=>{
+ const fold=$('tuck');
+ if(!express.open||fold.hidden||!fold.open)return;
+ const first=fold.querySelector('p').getBoundingClientRect();
+ const bottom=express.getBoundingClientRect().bottom;
+ if(first.bottom>bottom-8){
+  const room=fold.getBoundingClientRect().top-$('exitTicket').parentElement.getBoundingClientRect().bottom-6;
+  express.scrollTop+=Math.max(0,Math.min(room,first.bottom-bottom+12))
+ }
+};
 $('reread').onclick=ticketTop;
 $('ticket').onclick=()=>ticketSide(false);
 $('ride').onclick=()=>ticketSide(true,true);

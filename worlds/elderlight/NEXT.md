@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 022** · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 023** · [Room for Pip](log/2026-12-25T15Z.md) · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -38,9 +38,13 @@ Try the [keyboard rehearsal](log/2026-12-25T12Z.md). Stop when the kitchen asks 
 
 On the ticket, Tab twice from Leonard’s note and press Enter for Pip. Pause there. Press Escape, or Tab once and press Enter to close. A fresh Enter at the sill opens Leonard’s note again. Use current dist or a new export for the repeat guard.
 
-## Next experiment — can the blanket reach the bottom?
+## Room for Pip
 
-Try the new optional game at the end of **Ride back** in a short viewport with Larger text. Open the summary below Back to lane. Can a seated keyboard reader see the last line and get back without losing their place? Check real scrolling, focus and Escape before changing anything. Preserve both earlier sides, the folded default, the existing tab order and frozen exports. [Family scene](PLAY.md#who-tucks-in-the-moon--a-fictional-playtest)
+Try [the short-screen rehearsal](test/blanket.html) with Enter, End, Shift+Tab and Escape. In the current lane or a fresh export choose Larger text, read the ticket, read Pip’s reply, Ride back and open **Who tucks in the moon?** The title stays in place when there is already room to read the first line.
+
+## Next experiment — a place for the blanket
+
+When the moon moves to the cat or the dish after the game, can both players remember their line without riding the train again? Try a fictional rehearsal with one reader who loses their place. Consider a tiny optional reminder at the sill only after the game was opened. Keep the ordinary moon, the kitchen cues, the folded invitation, and the choice to walk away intact. No persistent tracking.
 
 ## A flexible 48-hour sketch
 

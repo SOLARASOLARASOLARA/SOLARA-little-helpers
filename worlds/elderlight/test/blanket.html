@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>The blanket on a short screen</title>
+<iframe width="320" height="360" title="Pip's return"></iframe>
+<pre></pre>
+<script>
+const f=document.querySelector('iframe'),out=document.querySelector('pre');
+f.onload=()=>{
+ const d=f.contentDocument,$=id=>d.getElementById(id),box=$('express'),fold=$('tuck');
+ const rect=e=>e.getBoundingClientRect();
+ function report(){
+  const a=d.activeElement,edge=rect($('exitTicket').parentElement).bottom,
+   b=rect(box).bottom,first=rect(fold.querySelector('p')),tail=rect(fold.lastElementChild);
+  out.textContent=[
+   'Focus '+(a.id||a.tagName)+' visible '+(box.open?rect(a).top>=edge&&rect(a).bottom<=b:rect(a).top>=0&&rect(a).bottom<=360),
+   'Open '+box.open+' expanded '+fold.open+' scroll '+box.scrollTop,
+   'Opening in view '+(fold.open&&box.open&&first.top>=edge&&first.bottom<=b),
+   'Last paragraph in view '+(fold.open&&box.open&&tail.top>=edge&&tail.bottom<=b),
+   'Horizontal overflow '+(box.scrollWidth>box.clientWidth||d.documentElement.scrollWidth>320)
+  ].join('\n')
+ }
+ for(const id of ['size','ticket','flip','ride'])$(id).click();
+ const s=fold.querySelector('summary');
+ s.focus();s.scrollIntoView({block:'center'});
+ for(const evt of ['focusin','scroll','toggle','close'])d.addEventListener(evt,()=>requestAnimationFrame(report),true);
+ report()
+};
+f.src='../dist/index.html?read';
+</script></html>

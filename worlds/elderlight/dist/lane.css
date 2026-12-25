@@ -60,7 +60,7 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 
 #booth{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--rim)}
 #sign{font:italic 1.06rem/1.4 Georgia,serif}
-#ticket{color:var(--mint);text-align:left;padding-left:0;gap:12px}
+#ticket{scroll-margin-block:8px;color:var(--mint);text-align:left;padding-left:0;gap:12px}
 #ticket svg{flex:none}
 #ticket:hover{color:var(--sun)}
 #express{width:min(30rem,94vw);overflow-wrap:anywhere}
