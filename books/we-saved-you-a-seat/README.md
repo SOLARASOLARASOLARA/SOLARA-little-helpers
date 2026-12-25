@@ -524,6 +524,12 @@ Bert has one job on Christmas morning. Guard a square of fresh snow for the woma
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About five minutes
 
+## Book 086 · [Put Me by the Onions](086-put-me-by-the-onions.md)
+
+Jo’s big sister has moved three hundred miles away. On Sunday she wants to hear Dad get a pan out of the cupboard.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
