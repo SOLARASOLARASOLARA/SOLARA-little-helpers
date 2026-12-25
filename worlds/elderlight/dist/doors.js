@@ -130,6 +130,7 @@ function jump(target,anchor){
  $(anchor).scrollIntoView({block:'start',behavior:'instant'})
 }
 $('toRead').onclick=()=>id<0?jump('house0','menu'):jump('who','page');
+$('pageStart').onclick=()=>jump('who','words');
 $('toBooth').onclick=()=>jump('ticket','booth');
 $('toCat').onclick=()=>jump('moonMove','moonMove');
 let cupChoice=0;
@@ -179,7 +180,7 @@ $('about').onclick=()=>{
 
  const camera=window.laneReading?'':' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.';
  const harbor=window.offlineLane?'':' The separate Harbor has its own simulated ledger.';
- show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p>'+duet+'<p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>'+storageNote()+' The lane only tries to save the three lights. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Created with SOLARA and Archie Hennessey’s love.</p><button id="forget">Clear lanterns</button>');
+ show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p>'+duet+'<p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>'+storageNote()+' The lane only tries to save the three lights. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Made with love in Elderlight.</p><button id="forget">Clear lanterns</button>');
  if(duet)$('findMoon').onclick=()=>{
    $('notes').close();
    $('kitchen').hidden=false;

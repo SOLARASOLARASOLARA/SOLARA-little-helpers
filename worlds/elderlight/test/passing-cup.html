@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Passing the cup</title>
+<pre role="status">Checking…</pre>
+<iframe width="320" height="360" title="A short reading screen"></iframe>
+<script>
+const frame=document.querySelector('iframe'),out=document.querySelector('pre');
+frame.onload=()=>{
+ const d=frame.contentDocument,$=id=>d.getElementById(id);
+ const log=s=>out.textContent+='\n'+s;
+ const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+ function click(id){
+  const b=$(id);
+  check(b && b.getClientRects().length && !b.disabled,id);
+  b.scrollIntoView({block:'center'});b.focus();b.click();
+ }
+ const top=id=>Math.round($(id).getBoundingClientRect().top);
+ function visible(){
+  log('speaker '+top('who')+', cue '+top('cupCue')+', line '+top('line'));
+  return top('who')>=0 && !$('cupCue').hidden && top('line')+parseFloat(frame.contentWindow.getComputedStyle($('line')).lineHeight)<=360;
+ }
+ try{
+  click('size');
+  check(d.body.classList.contains('large'),'larger type');
+  for(const cue of ['Clink!','Silence.']){
+   for(const id of ['about','findMoon','moonMove','kitchen','next','next','next'])click(id);
+   check($('cupCue').hidden && $('next').textContent.includes('Visit his brother'),'invitation');
+   click('next');
+   check(visible(),'on arrival');
+   $('next').scrollIntoView({block:'center'});
+   log('Opening in view at controls? '+visible());
+   const line=$('line').textContent;
+   click('pageStart');
+   check(d.activeElement===$('who') && visible(),'return to speaker');
+   check($('who').textContent==='His brother' && $('position').textContent==='5 / 8' &&
+    $('cupCue').textContent==='Red cup · '+cue && line.startsWith('I said') && $('line').textContent===line,'same moment');
+   check(d.documentElement.scrollWidth<=320,'page overflow');
+   click('next');check($('cupCue').hidden && $('position').textContent==='6 / 8','continue');
+   click('leave');
+   log('PASS '+cue);
+  }
+ }catch(e){log('FAIL '+e.message)}
+};
+frame.src='../dist/index.html?read';
+</script></html>

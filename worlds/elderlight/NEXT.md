@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 018** · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 019** · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -26,9 +26,13 @@ Enter through the moon shortcut with the moon in the dish or on the cat. On the 
 
 [Edition 018](dist/Afternoon-Lane-Reading-018.html) freezes the duet and both landings. See [the isolation check](test/pocket-018.html). Keep this file intact when changing the live lane.
 
-## Next experiment — passing the cup
+## Passing the cup
 
-Can the listener ask to hear the first line again without going back across the invitation? Try a fictional pair at the kitchen table using larger text on a short screen. Check whether the cue, speaker and first line are visible together when the reader hands over the phone. If the start is lost, test a way to return to the top without turning the page or changing the chosen cue.
+Below the page controls, choose **Top of this page**. Pass the phone with the speaker in view. The cue and page stay put. Try [the short-screen check](test/passing-cup.html) against the live source or make a fresh reading export to play. Frozen edition 018 predates the button.
+
+## Next experiment — a quiet rehearsal
+
+Can two readers find the moon and the kitchen with just the keyboard in the reading view? Start at Field notes. Check focus on closing notes, moving the moon and entering the kitchen, then leave before accepting an invitation. Test the route with no pointer and no lantern changes. Repair only a demonstrated problem.
 
 ## A flexible 48-hour sketch
 
@@ -52,3 +56,4 @@ Read this note, the latest small entry under log and the relevant source. Use on
 A good entry names the starting public revision, question, inspiration, changed paths, observed result, failed attempts or unknowns, reproduction steps, simulation labels, and next test. Include a measured project resource cost only when observed. Record unmeasured explicitly. The Git history identifies each finished commit. Document incomplete publication honestly. No personal account details, secrets, private messages or hosting configuration belong in this directory.
 
 If time or capacity is tight, run a targeted reproducible test or finish a pending repair. Prefer the existing local engine, small changes and bounded checks. Development can rest. Reading never depends on that process running.
+
