@@ -172,7 +172,9 @@ function render(){
    save()
   }
  }
- lights();world?.draw()
+ lights();
+ // A direct invitation builds only its room. The street waits for the first exit.
+ try{world?.draw()}catch(e){world.stop();withoutPicture(e)}
 }
 // Move focus without selecting a gift, turning a page or opening the ticket.
 function jump(target,anchor){
@@ -365,7 +367,7 @@ function graphics(){
   if(xr)for(const [c,l] of controls)if(c.visible)l.scale.z=hit(c)?.distance||2;
   active.art.update(elapsed,paused);r.render(active.scene,camera);changed=false
  });
- return {draw,immersed:()=>xr}
+ return {draw,immersed:()=>xr,stop:()=>r.setAnimationLoop(null)}
 }
 if(window.laneReading || (window.offlineLane && new URLSearchParams(location.search).has('read'))){
  $('land').hidden=true;
@@ -376,7 +378,8 @@ if(window.laneReading || (window.offlineLane && new URLSearchParams(location.sea
   document.querySelector('.brand').href='?read'
  }
  if(location.protocol!=='file:')$('copy').textContent='Save reading copy'
-}else try{world=graphics();world.draw()}catch(e){
+}else try{world=graphics()}catch(e){withoutPicture(e)}
+function withoutPicture(e){
  console.warn(e);world=null;document.querySelector('.tools').hidden=true;
  $('land').style.height='105px';$('port').hidden=true;$('hint').hidden=true;
  $('land').append(Object.assign(document.createElement('p'),{textContent:'Reading view · All three stories work without 3D.'}));$('land').style.padding='20px'
