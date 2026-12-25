@@ -578,6 +578,12 @@ Pip has had a bad day. Grandad heads for the library and borrows the very last w
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
+## Book 095 · [Mrs. Pruitt Steals Second](095-mrs-pruitt-steals-second.md)
+
+After forty years of keeping score, Mrs. Pruitt takes a seat in the shade. The new scorekeeper has a pencil and one more name to put in the book.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
