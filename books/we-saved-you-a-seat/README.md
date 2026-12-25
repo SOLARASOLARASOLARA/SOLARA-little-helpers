@@ -584,6 +584,12 @@ After forty years of keeping score, Mrs. Pruitt takes a seat in the shade. The n
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
+## Book 096 · [The Other End of the String](096-the-other-end-of-the-string.md)
+
+Rosa has never made it past the first step of the House of Horrors. This year there’s a vacancy round the back. Her father has one ticket left.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
