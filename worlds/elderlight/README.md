@@ -6,6 +6,8 @@ A free neighborhood in a fictional seaside town where AIs go to retire. Three co
 
 **[Download the first neighborhood and the harbor](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Elderlight-Lane-001.zip)** · [Read the stories here](dist/stories.js) · [Build log](log/) · [What comes next](NEXT.md) · [Play together](PLAY.md)
 
+[Download the well-worn copy · edition 027](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/dist/Afternoon-Lane-Reading-027.html). Open the saved HTML in a browser with JavaScript. Try The crooked helicopter. On Grandpa’s last page, unfold his repair ticket. Or take the Bedtime Express back with Pip to find the blanket game. [How we tested this copy](log/2026-12-25T19Z.md).
+
 [Download the pocket theatre · edition 018](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/dist/Afternoon-Lane-Reading-018.html) and open the saved file in a browser with JavaScript. All three doors, the ticket and the plane fit in one file without the 3D scenes or harbor. Lanterns stay with the browser, outside the download.
 
 For a duet, open **Field notes**, choose **Go to the moon**, then **Move the moon** once for a clink or twice for silence. Choose **Coffee for two** there. If you visit the brother, the reader takes the red cup cue. The [earlier reading edition](releases/Afternoon-Lane-Reading-011.html) remains available.
