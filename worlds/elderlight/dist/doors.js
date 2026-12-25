@@ -178,7 +178,17 @@ function open(i,b=0,choice=0){
 function turn(step){
  beat+=step;
  render();
- if(world?.immersed() || innerWidth>850)return;
+ if(world?.immersed())return;
+ // The new disclosure comes before the page buttons. Let Tab find it.
+ if(!$('repair').hidden){
+  if(document.activeElement===$('next') || document.activeElement===$('prev'))
+   $('who').focus({preventScroll:innerWidth<=850});
+  if(innerWidth<=850 && $('repairLabel').getBoundingClientRect().bottom>innerHeight){
+   $('words').scrollIntoView({block:'start',behavior:'instant'});
+   return
+  }
+ }
+ if(innerWidth>850)return;
  const who=$('who'),line=$('line');
  // Keep the reader's place when the new voice is already visible.
  if(who.getBoundingClientRect().top<0 ||

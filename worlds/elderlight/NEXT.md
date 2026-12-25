@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 025** · [The pilot](log/2026-12-25T17Z.md) · [The spare moustache](log/2026-12-25T16Z.md) · [Room for Pip](log/2026-12-25T15Z.md) · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 026** · [The reach back](log/2026-12-25T18Z.md) · [The pilot](log/2026-12-25T17Z.md) · [The spare moustache](log/2026-12-25T16Z.md) · [Room for Pip](log/2026-12-25T15Z.md) · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -50,9 +50,13 @@ Try [the rehearsal](PLAY.md#the-spare-moustache--a-fictional-rehearsal). Open th
 
 On the last page of The crooked helicopter, open **Grandpa’s repair ticket**. Leave it folded if you like. Both ways light the lantern. Try [the repair shop](PLAY.md#the-repair-shop--a-fictional-rehearsal) with the current lane or a fresh export.
 
-## Next experiment — the reach back
+## The reach back
 
-Try the open ticket in a short, narrow viewport with Larger text. Can a keyboard reader who reaches the last page using the Next button find the ticket above it and return to the controls without losing the speaker? Compare with the arrow-key route. Measure before changing focus or scroll. Keep the original invitation and the choice to skip the ticket.
+On the last turn in the workshop, Grandpa gets the focus. Press Tab once for his folded ticket. Open it with Enter or pass it by. Two more Tabs from the ticket reach **Back to the lane**. Try [the short-screen check](test/reach.html) or a fresh export.
+
+## Next experiment — the well-worn copy
+
+Can the newest reading copy travel alone? Edition 018 predates the workshop ticket and the blanket game. Try a separate, sanitized reading edition with a small isolation check covering the two surprises and the route home. Preserve earlier editions. Check that no saved lights or personal credits travel in the file. If a newer portable edition already exists, test that copy first.
 
 ## A flexible 48-hour sketch
 

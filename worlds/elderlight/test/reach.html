@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Grandpa’s repair ticket</title>
+<pre role="status">Checking…</pre>
+<iframe width="320" height="360" title="Workshop"></iframe>
+<script>
+const frame=document.querySelector('iframe'),out=document.querySelector('pre');
+frame.onload=()=>{
+ const w=frame.contentWindow,d=frame.contentDocument,$=id=>d.getElementById(id);
+ const log=s=>out.textContent+='\n'+s;
+ const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+ const rect=id=>$(id).getBoundingClientRect();
+ const visible=id=>rect(id).top>=0 && rect(id).bottom<=w.innerHeight;
+ function click(id){
+  $(id).scrollIntoView({block:'center'});$(id).focus();$(id).click()
+ }
+ function right(){d.dispatchEvent(new w.KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true}))}
+ function report(route){
+  log(route+' focus '+d.activeElement.id+' · speaker '+Math.round(rect('who').top)+' · ticket '+Math.round(rect('repairLabel').top)+' · return '+Math.round(rect('next').top))
+ }
+ try{
+  click('size');check(d.body.classList.contains('large'),'larger type');
+  for(const route of ['Button','Arrow']){
+   click('house0');
+   for(let i=0;i<7;i++){
+    if(i===3)check($('next').textContent.includes('Visit Grandpa'),'invitation');
+    if(route==='Button')click('next');else right()
+   }
+   report(route);
+   check(visible('who') && d.activeElement===$('who'),'focus on Grandpa');
+   check(visible('repairLabel'),'full ticket label');
+   check(!$('repair').hidden && !$('repair').open && $('position').textContent==='8 / 8','folded ticket');
+   click('repairLabel');report('Open');
+   click('pageStart');report('Top');
+   check($('repair').open && visible('who') && d.activeElement===$('who'),'return to speaker');
+   check(d.documentElement.scrollWidth<=320,'overflow');
+   click('next');check(d.activeElement===$('house0'),'back home');log('PASS '+route)
+  }
+ }catch(e){log('FAIL '+e.message)}
+};
+frame.src='../dist/index.html?read';
+</script></html>
