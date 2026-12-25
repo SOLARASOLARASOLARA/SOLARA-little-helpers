@@ -548,6 +548,12 @@ From the basement laundry, Gran can spot the mayor by his socks. At noon a pair 
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
+## Book 090 · [The Eleven O’Clock Volcano](090-the-eleven-oclock-volcano.md)
+
+The little blue boat takes visitors out to watch Gloria blow smoke rings. Today the volcano has a question for the captain. A passenger from Norway lends a hand and a beard.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
