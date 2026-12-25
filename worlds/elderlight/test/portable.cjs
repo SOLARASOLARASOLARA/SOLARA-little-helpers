@@ -57,6 +57,22 @@ const env={
  if(quiet)assert(els.land.hidden);
  else assert(els.port.hidden);
  const beforeMoon=[writes,mask,els.count.textContent];
+ els.about.onclick();
+ assert.match(els.inside.innerHTML,/Go to the moon/);
+ els.findMoon.onclick();
+ assert(!els.notes.open && !els.kitchen.hidden);
+ assert.equal(focus,els.moonMove);
+ assert.equal(scrolled,els.moonMove);
+ assert.match(els.moonPlace?.textContent??read('index.html'),/crescent on the sill/);
+ els.kitchen.onclick();
+ assert.equal(focus,els.who);
+ assert.equal(els.who.textContent,'The man in the kitchen');
+ assert(els.kitchen.hidden);
+ els.about.onclick();
+ assert(!els.inside.innerHTML.includes('findMoon'));
+ els.close.onclick();
+ els.leave.onclick();
+ assert.deepEqual([writes,mask,els.count.textContent],beforeMoon);
  els.moonMove.focus();
  for(const word of ['dish','smile','sill','dish','smile','sill']){
    els.moonMove.onclick();

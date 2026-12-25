@@ -113,3 +113,9 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 #toCat:hover{color:var(--sun)}
 .large #toCat{font-size:1.2rem}
 #moonMove{scroll-margin-top:12px}
+.duet{border-block:1px solid var(--rim);padding:1rem 0}
+.duet h3{margin:0;color:var(--mint)}
+#findMoon,#kitchen{width:100%;background:var(--mint);color:var(--navy);border-radius:16px;font-weight:650}
+#kitchen{margin-top:10px}
+.large :is(.duet,#kitchen){font-size:1.2rem}
+#notes{overflow:auto;overflow-wrap:anywhere}

@@ -8,7 +8,7 @@ const icons=[
 ];
 const stamp='elderlight.lanterns.v1';let mask=0,storage="unknown",id=-1,beat=0,world;
 try{mask=visit(Number(localStorage.getItem(stamp)),-1,0)}catch{storage='blocked'}
-function show(title,html){$('title').textContent=title;$('inside').innerHTML=html;if(!$('notes').open)$('notes').showModal()}
+function show(title,html){$('title').textContent=title;$('inside').innerHTML=html;if(!$('notes').open)$('notes').showModal();$('notes').scrollTop=0}
 $('close').onclick=()=>$('notes').close();
 $('menu').innerHTML=stories.map((s,i)=>'<button class="choice" id="house'+i+'"><span class="medal"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[i]+'"/></svg></span><span><strong>'+s.title+'</strong><em>'+s.label+'</em></span><span class="go" aria-hidden="true">→</span></button>').join('');
 stories.forEach((s,i)=>$('house'+i).onclick=()=>open(i));
@@ -131,6 +131,7 @@ $('toBooth').onclick=()=>jump('ticket','booth');
 $('toCat').onclick=()=>jump('moonMove','moonMove');
 function open(i,b=0){
  if(i<0 && id>=0)$('toCat').hidden=moonStop===0;
+ if(i>=0)$('kitchen').hidden=true;
  let old=id;id=i;beat=b;render();
  const invite=i<0 && offerPlane && mask===7;
  offerPlane=false;
@@ -164,10 +165,21 @@ document.addEventListener('keydown',e=>{
  }
 });
 $('size').onclick=()=>{const large=document.body.classList.toggle('large');$('size').textContent=large?'Aa  Standard text':'Aa  Larger text';$('size').setAttribute('aria-pressed',String(large))};
+$('kitchen').onclick=()=>open(1);
 $('about').onclick=()=>{
+ const duet=id<0?`<section class="duet"><h3>The red cup · a game for two</h3>
+ <p>Let your listener direct. Choose <b>Move the moon</b> until it’s in the milk dish for a clink, or on the cat for silence.</p>
+ <p>Open <b>Coffee for two</b>. If you both choose <b>Visit his brother</b>, the reader makes the sound (or doesn’t) at “I got the red cup down.”</p>
+ <button id="findMoon">Go to the moon</button></section>`:'';
+
  const camera=window.laneReading?'':' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.';
  const harbor=window.offlineLane?'':' The separate Harbor has its own simulated ledger.';
- show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p><p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>'+storageNote()+' The lane only tries to save the three lights. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Created with SOLARA and Archie Hennessey’s love.</p><button id="forget">Clear lanterns</button>');
+ show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p>'+duet+'<p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>'+storageNote()+' The lane only tries to save the three lights. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Created with SOLARA and Archie Hennessey’s love.</p><button id="forget">Clear lanterns</button>');
+ if(duet)$('findMoon').onclick=()=>{
+   $('notes').close();
+   $('kitchen').hidden=false;
+   jump('moonMove','moonMove')
+ };
  $('forget').onclick=()=>{mask=0;save();open(-1);$('notes').close()}
 };
 $('copy').onclick=async()=>{
