@@ -77,7 +77,7 @@ const env={
  const press=(key,repeat=false)=>{
    let stopped=false;
    keydown({key,repeat,preventDefault(){stopped=true}});
-   if(key==='Enter'&&!stopped)focus.onclick();
+   if(key==='Enter'&&!stopped&&focus!==els.conductor)focus.onclick();
  };
  for(const key of ['ArrowRight','Enter']){
    els.house1.onclick();
@@ -174,6 +174,23 @@ const env={
    }
    const before=[mask,writes,els.count.textContent,els.post.hidden];
    assert(!els.express.open);
+   // Model native Enter activation on the newly focused control.
+   for(const exit of [els.pass,els.exitTicket]){
+     els.ticket.focus();
+     press('Enter');
+     els.flip.focus();
+     press('Enter');
+     for(let i=0;i<3;i++)press('Enter',true);
+     assert.equal(focus,els.conductor);
+     assert.equal(els.conductor.textContent,'Pip’s reply');
+     exit.focus();
+     press('Enter');
+     assert.equal(focus,els.ticket);
+     press('Enter',true);
+     assert(!els.express.open,'held Enter reopened the ticket');
+     assert.equal(focus,els.ticket);
+     assert.deepEqual([mask,writes,els.count.textContent,els.post.hidden],before);
+   }
    els.ticket.onclick();assert(els.express.open);assert.equal(focus,els.conductor);
    assert.match(els.stub.textContent,/ticket punch/);
    reread();els.exitTicket.onclick();assert(!els.express.open);assert.equal(focus,els.ticket);

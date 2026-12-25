@@ -164,6 +164,11 @@ function back(){if(beat>0)turn(-1);else open(-1)}
 $('next').onclick=advance;$('prev').onclick=back;$('leave').onclick=()=>open(-1);
 document.addEventListener('keydown',e=>{
  if(express.open||flight.open||$('notes').open||world?.immersed()||e.altKey||e.ctrlKey||e.metaKey)return;
+ // Closing the ticket returns focus to its opener while Enter may still repeat.
+ if(e.key==='Enter'&&e.repeat&&document.activeElement===$('ticket')){
+  e.preventDefault();
+  return
+ }
  if(e.key==='Escape'&&id>=0)open(-1);
  if(document.activeElement!==$('port')&&id>=0){
   // Give each page, especially a second voice's invitation, a fresh press.
