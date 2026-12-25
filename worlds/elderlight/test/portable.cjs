@@ -56,6 +56,15 @@ const env={
  }
  if(quiet)assert(els.land.hidden);
  else assert(els.port.hidden);
+ const beforeMoon=[writes,mask,els.count.textContent];
+ els.moonMove.focus();
+ for(const word of ['dish','smile','sill','dish','smile','sill']){
+   els.moonMove.onclick();
+   assert(els.moonPlace.textContent.includes(word));
+   assert.equal(focus,els.moonMove);
+   assert(!els.express.open);
+   assert.deepEqual([writes,mask,els.count.textContent],beforeMoon)
+ }
  function readTicket(){
    function reread(){
      const state=()=>[els.conductor.textContent,els.stub.textContent,els.flip.textContent,els.ride.hidden];
@@ -141,7 +150,7 @@ const env={
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
  assert.equal(parts.length,quiet?3:7);assert(html.includes('long way round the bed'));
- for(const id of ['ticket','express','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
+ for(const id of ['moonMove','moonPlace','moonChip','ticket','express','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
  for(const [,code] of parts)new vm.Script(code);
  if(quiet){
    assert.deepEqual(requests,['index.html','lane.css','stories.js','doors.js']);

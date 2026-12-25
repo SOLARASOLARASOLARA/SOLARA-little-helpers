@@ -102,3 +102,9 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 #viewMode:hover{color:var(--sun)}
 .reading main{display:block;max-width:660px}
 .reading #page{padding:1rem 0}
+
+#moonMove{width:100%;padding:4px 10px;border:1px solid var(--rim);border-radius:16px;background:var(--paper);color:var(--sun);font-weight:600}
+#moonMove:hover{border-color:currentColor}
+#moonMove svg{width:49%;max-width:152px;flex:none;height:auto}
+#moonPlace{text-align:center;margin-top:4px}
+.large :is(#moonMove,#moonPlace){font-size:1.2rem}

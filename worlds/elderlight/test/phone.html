@@ -35,6 +35,15 @@ async function run(short,wide=false){
  click('toBooth');await tick();
  log('Ticket after jump '+Math.round(rect('ticket').top)+' to '+Math.round(rect('ticket').bottom));
  check(fits('ticket')&&d.activeElement===$('ticket')&&!$('express').open,'reach booth without opening');
+ const places=new Set();
+ for(const word of ['dish','smile','sill']){
+   click('moonMove');await tick();
+   places.add($('moonChip').getAttribute('transform'));
+   check(fits('moonMove') && d.activeElement===$('moonMove') && !domOverflow(),'moon target');
+   check($('moonPlace').textContent.includes(word) && !$('express').open && $('count').textContent.startsWith('0 of 3'),word);
+ }
+ function domOverflow(){return d.documentElement.scrollWidth>w.innerWidth}
+ check(places.size===3,'three moon positions');
  const dialog=$('express'),bar=dialog.querySelector('.dtop');
  const inside=id=>rect(id).top>=rect('express').top && rect(id).bottom<=rect('express').bottom &&
    rect(id).height>=44 && $(id).contains(d.elementFromPoint(rect(id).left+rect(id).width/2,rect(id).top+rect(id).height/2));

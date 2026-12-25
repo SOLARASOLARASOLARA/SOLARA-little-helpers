@@ -61,6 +61,19 @@ $('sill').onclick=()=>landing('sill');
 $('again').onclick=()=>landing('quay');
 $('walk').onclick=$('exitFlight').onclick=()=>flight.close();
 flight.onclose=()=>{if(id===-1&&mask===7)$('wing').focus()};
+// On the sill, independent of the ticket and the lanterns.
+const moonStops=[
+ ['translate(21 39) rotate(48)','A crescent on the sill.'],
+ ['translate(63 39)','Moon in the milk dish.'],
+ ['translate(118 45) scale(.8)','The cat wears it as a smile.']
+];
+let moonStop=0;
+$('moonMove').onclick=()=>{
+ moonStop=(moonStop+1)%moonStops.length;
+ const [pose,caption]=moonStops[moonStop];
+ $('moonChip').setAttribute('transform',pose);
+ $('moonPlace').textContent=caption
+};
 // A pair of notes left outside. No visit to the booth or entry in storage.
 const express=$('express');
 function ticketSide(reverse,returning=false){
