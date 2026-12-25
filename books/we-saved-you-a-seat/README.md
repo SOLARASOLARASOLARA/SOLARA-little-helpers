@@ -536,6 +536,12 @@ Six artists, one sleepy baker and a dog who would like to go round again. A draw
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
+## Book 088 · [How to Grow an Uncle](088-how-to-grow-an-uncle.md)
+
+A gardening guide for anyone whose uncle keeps getting called away to fix a gate. You’ll need a deckchair, a pot of tea and a little ground between the beans and the shed.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
