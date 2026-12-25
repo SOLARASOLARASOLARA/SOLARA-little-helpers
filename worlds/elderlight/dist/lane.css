@@ -95,3 +95,8 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
  #express{scroll-padding-block-start:5rem}
  #express .dtop{position:sticky;top:0;z-index:1}
 }
+
+#viewMode{padding-left:0;color:var(--mint);text-decoration:underline;text-underline-offset:.25em}
+#viewMode:hover{color:var(--sun)}
+.reading main{display:block;max-width:660px}
+.reading #page{padding:1rem 0}

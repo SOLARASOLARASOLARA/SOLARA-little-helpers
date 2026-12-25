@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Reading entrance check</title>
+<pre aria-live="polite"></pre>
+<iframe width="320" height="568" title="Reading entrance"></iframe>
+<script>
+// Serve the project root and open test/reading.html. Leave before the last page.
+const frame=document.querySelector('iframe'),out=document.querySelector('pre');
+const log=s=>out.textContent+=s+'\n';
+function check(ok,msg){if(!ok)throw Error(msg)}
+function loadPage(start){
+ const ready=new Promise(done=>frame.onload=done);
+ start();
+ return ready
+}
+async function run(){
+ await loadPage(()=>frame.src='../dist/index.html?read#coffee');
+ const w=frame.contentWindow,$=id=>w.document.getElementById(id);
+ const scripts=()=>w.performance.getEntriesByType('resource').map(r=>new URL(r.name).pathname.split('/').pop()).filter(name=>name.endsWith('.js')).sort();
+ const keys=key=>w.document.dispatchEvent(new w.KeyboardEvent('keydown',{key}));
+ log('Reading scripts: '+scripts());
+ check(scripts().join()==='doors.js,stories.js' && $('land').hidden && !w.document.querySelector('canvas'),'reading load');
+ check($('line').textContent===w.LaneBook.stories[1].pages[0] && w.document.activeElement===$('who'),'coffee shortcut');
+ keys('ArrowRight');check($('position').textContent==='2 / 8','turn');
+ keys('Escape');check(w.document.activeElement===$('house1'),'return');
+ check(w.document.documentElement.scrollWidth<=320 && $('viewMode').offsetHeight>=44,'fit');
+ await loadPage(()=>$('viewMode').click());
+ log('Picture scripts: '+scripts());
+ check(scripts().length===6 && !$('land').hidden && $('house0'),'picture load');
+ log('Canvas present: '+!!w.document.querySelector('canvas'));
+ await loadPage(()=>$('viewMode').click());
+ check(scripts().join()==='doors.js,stories.js' && $('land').hidden && !$('guide').hidden,'reading return');
+ log('PASS')
+}
+run().catch(e=>log('FAIL '+e));
+</script></html>

@@ -38,6 +38,7 @@
       Read the ticket on the sill
     </button>
   </aside>
+  <a id="viewMode" href="?read">Read without 3D</a>
 </div>
 <article id="tale" hidden>
   <button id="leave">← Afternoon Lane</button>
@@ -82,5 +83,16 @@
   <button id="pass">Back to Afternoon Lane</button>
 </dialog>
 <dialog id="notes" aria-labelledby="title"><div class="dtop"><h2 id="title">Field notes</h2><button id="close" aria-label="Close notes">×</button></div><div id="inside"></div></dialog>
-<script src="three.min.js"></script><script src="elderlane.js"></script><script src="memory.js"></script><script src="eldertales.js"></script><script src="stories.js"></script><script src="doors.js"></script>
+<script src="stories.js"></script>
+<script>
+// Keep the scene URLs out of the browser's preload scanner on reading visits.
+window.laneReading = new URLSearchParams(location.search).has('read');
+const files = window.laneReading ? [] : ['three.min.js','elderlane.js','memory.js','eldertales.js'];
+for (const file of [...files,'doors.js']) {
+  const script = document.createElement('script');
+  script.async = false;
+  script.src = file;
+  document.body.append(script);
+}
+</script>
 </body></html>

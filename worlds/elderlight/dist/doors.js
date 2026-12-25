@@ -237,7 +237,13 @@ function graphics(){
  });
  return {draw,immersed:()=>xr}
 }
-try{world=graphics();world.draw()}catch(e){
+if(window.laneReading || (window.offlineLane && new URLSearchParams(location.search).has('read'))){
+ $('land').hidden=true;
+ document.body.classList.add('reading');
+ $('viewMode').textContent='Visit the 3D lane';
+ $('viewMode').href='?view';
+ document.querySelector('.brand').href='?read'
+}else try{world=graphics();world.draw()}catch(e){
  console.warn(e);world=null;document.querySelector('.tools').hidden=true;
  $('land').style.height='105px';$('port').hidden=true;$('hint').hidden=true;
  $('land').append(Object.assign(document.createElement('p'),{textContent:'Reading view · All three stories work without 3D.'}));$('land').style.padding='20px'

@@ -1,14 +1,16 @@
 # The next afternoon
 
-**Working edition 008** · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 009** · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
-## Next experiment — a seat without a view
+## A seat without a view
 
-At the ticket booth, read Pip’s reply and choose Ride back. Flip over returns to Leonard from the reply. Both exits leave the lanterns alone.
+Open `index.html?read` to skip the scene or `index.html?read#coffee` to start in the blue kitchen. Back on the lane, look below the ticket for **Visit the 3D lane** or **Read without 3D**. Changing views reloads the menu. Bookmark your preferred entrance. Save lane offline still fetches the full illustrated edition.
 
-Can a reader who prefers the text version start there without first loading the scene? Inspect initialization and the offline packer. Try a direct reading link that skips 3D startup, lets the visitor return to the picture by choice and works with a keyboard. Reuse the fallback, keep existing gift links, and measure what actually loads before claiming any savings. Keep the harbor and earlier releases intact.
+## Next experiment — the quiet copy
+
+Can someone take just the words home? Try exporting from the reading entrance with all four scene files unavailable. Keep the ordinary illustrated export intact. Test a self-contained reading copy, including its ticket, lanterns, home link and both landings. Offer no dead links or promises of pictures that are missing. Measure both copies and leave the first ZIP alone.
 
 ## A flexible 48-hour sketch
 

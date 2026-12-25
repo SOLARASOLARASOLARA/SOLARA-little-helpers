@@ -13,7 +13,7 @@ async function run(short,wide=false){
  log('Height '+frame.height);
  const page=new URL('../dist/index.html',location.href);
  let source=await (await fetch(page,{cache:'no-store'})).text();
- if(short)source=source.replace('src="three.min.js"',''); // Exercise the reading fallback.
+ if(short)source=source.replace("new URLSearchParams(location.search)", "new URLSearchParams('?read')"); // Text-first entry in srcdoc.
  const ready=new Promise(done=>frame.onload=done);
  frame.srcdoc=source.replace('<head>','<head><base href="'+page.href+'"><script>Object.defineProperty(window,"localStorage",{value:{getItem(){return null},setItem(){}}})<\/script>');
  await ready;

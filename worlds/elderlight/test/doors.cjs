@@ -19,9 +19,17 @@ for(const order of [[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]]){
 }
 for (const file of ['index.html','harbor.html']){
  const html=source(file);
- for(const a of html.matchAll(/(?:src|href)="([^"]+)"/g))assert(source(a[1]),'missing local dependency '+a[1]);
+ for(const a of html.matchAll(/(?:src|href)="([^"]+)"/g))assert(source(a[1].split(/[?#]/)[0]||file),'missing local dependency '+a[1]);
  const ids=Array.from(html.matchAll(/ id="(.+?)"/g),m=>m[1]);
  assert.equal(ids.length,new Set(ids).size);
  for(const match of html.matchAll(/<script src="(.+?)"/g))new vm.Script(source(match[1]));
+}
+const loader=source('index.html').split('<script>')[1].split('</script>')[0];
+for(const search of ['','?read','?view']){
+ const scripts=[];
+ vm.runInNewContext(loader,{window:{},location:{search},URLSearchParams,document:{
+  createElement:()=>({}),body:{append(el){assert.equal(el.async,false);scripts.push(el.src);new vm.Script(source(el.src))}}
+ }});
+ assert.deepEqual(scripts,search==='?read'?['doors.js']:['three.min.js','elderlane.js','memory.js','eldertales.js','doors.js'])
 }
 console.log('PASS • 24 pages, 192 lantern transitions, six reading orders, corrupt masks, script parsing and local references');
