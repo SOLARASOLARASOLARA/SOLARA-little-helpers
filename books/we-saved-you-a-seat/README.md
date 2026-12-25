@@ -494,6 +494,12 @@ A call comes in on the banana. Gran gets down on her hands and knees. The police
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
+## Book 081 · [The High Dive](081-the-high-dive.md)
+
+A pair of jeans goes for gold in Dryer Six. Kit is on the microphone. The other commentator has fallen asleep.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
