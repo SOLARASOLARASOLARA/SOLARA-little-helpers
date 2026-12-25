@@ -124,3 +124,8 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 #pageStart{display:flex;margin:8px auto 0;color:var(--mint);border-radius:12px}
 #pageStart:hover{background:var(--paper);text-decoration:underline}
 .large #pageStart{font-size:1.2rem}
+
+#tuck{margin-top:1rem;border-top:1px solid var(--rim)}
+#tuck summary{cursor:pointer;color:var(--mint);min-height:44px;padding:.75rem 0;font-weight:600}
+#tuck p:last-child{color:var(--hint);margin-bottom:0}
+.large #tuck{font-size:1.25rem}

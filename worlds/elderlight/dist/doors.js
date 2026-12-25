@@ -84,6 +84,8 @@ function ticketSide(reverse,returning=false){
   reverse?
   'You can read my side too. I held the ticket up to the lamp. A little moon fell on my pillow. I moved it along the wall, over the wardrobe and down Dad’s nose. He opened one eye. “Is this my stop?”':
   'I used to be the voice at the station. Today I spent all afternoon filing a ticket punch into the shape of a crescent. Here’s the first ticket, for Pip. You’re welcome to read it. “The Bedtime Express. One child. One moon. Either may sit by the window.”';
+ $('tuck').open=false;
+ $('tuck').hidden=!returning;
  $('ride').hidden=!reverse||returning;
  $('flip').textContent=returning?'Back to Pip’s reply':reverse?'Flip over':'Read Pip’s reply';
  $('flip').onclick=()=>ticketSide(returning||!reverse);

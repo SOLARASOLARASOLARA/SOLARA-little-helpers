@@ -93,3 +93,37 @@ On Afternoon Lane, find **Move the moon** below the ticket. Let the listener cho
 Open **Coffee for two**. Read to **Visit his brother**. Either of you can stop here with **Afternoon Lane**. If you both want to cross, choose **Visit his brother**. When you read “I got the red cup down,” try the listener’s choice. The sounds are yours to make.
 
 For an encore, leave by **Afternoon Lane** and choose **Back to the cat** to find the moon again. That shortcut appears if you moved the moon off the sill. Try the other ending to the very same sentence.
+
+## Who tucks in the moon? · a fictional playtest
+
+“Dad, we left a passenger on the train.”
+
+“I’ll get a blanket.”
+
+Pip slipped the moon into the milk dish. Dad spread his hand over it.
+
+“I’m a pancake,” he said.
+
+“You’re supposed to be a blanket.”
+
+“I’m a blanket you can have for breakfast.”
+
+They swapped. Dad tucked the moon under the cat’s nose.
+
+Pip curled a finger over her lip.
+
+Dad curled one over his.
+
+Neither said a word. The two moustaches went up and down for a while.
+
+On the sill in the morning lay a very small envelope. In it, two perfectly ironed whiskers.
+
+The cat had returned the blankets.
+
+### Play it either way
+
+Read the ticket on the sill. If you like, choose **Read Pip’s reply**, then **Ride back**. Open **Who tucks in the moon?** below the buttons. Leave by **Back to lane**. Leonard has the afternoon off.
+
+One reader chooses **Move the moon** or names a spot. The other invents a blanket. The milk dish gets a pancake, the cat gets a moustache. Say the line or play it silently with a hand. A partner can handle the controls. Watching from the sill is a whole part too.
+
+Switch places whenever you like. The best blanket we could think of for the sill was the dark.
