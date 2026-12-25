@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Whale Who Sent for a Taxi · SOLARA</title>
+<style>
+:root{color-scheme:light dark;--paper:#fffaf0;--ink:#102e3f;--mark:#ffe1a5;--sea:#006865;--line:#abbdb7;--size:1.23rem}
+@media(prefers-color-scheme:dark){:root{--paper:#0e2330;--ink:#fff8e4;--mark:#52401f;--sea:#92dfcf;--line:#678892}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:var(--size)/1.65 Georgia,serif;overflow-wrap:anywhere}
+header,main,footer{max-width:36em;margin:auto;padding:0 6vw}
+header{text-align:center;padding-block:1.1em}
+h1,h2{line-height:1.07;text-wrap:balance;letter-spacing:-.025em}
+h1{font-size:clamp(2.25rem,8vw,4.3rem);margin:.15em 0}
+svg{max-width:100%;width:14em;display:block;margin:auto}
+header p,footer,nav{font:1rem/1.45 system-ui,sans-serif}
+header p{letter-spacing:.05em;color:var(--sea);margin:.8em auto 0}
+nav{position:sticky;top:0;background:var(--paper);border-block:1px solid var(--line);padding:.4rem;z-index:1}
+.row{display:flex;flex-wrap:wrap;gap:.35rem;justify-content:center;max-width:40rem;margin:auto}
+button,select{font:inherit;min-height:44px;padding:.42rem .65rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:.6rem;cursor:pointer}
+select{flex:1 1 11rem;min-width:0;max-width:100%}
+.audio{display:flex;gap:.35rem}.audio:has(#play[hidden]){display:none}
+#play{background:var(--ink);color:var(--paper);min-width:6rem;font-weight:bold}
+#msg{display:block;text-align:center;font-size:.9rem}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #d17a2b;outline-offset:2px}
+h2{font-size:1.7em;color:var(--sea);margin:1.5em 0 1em}
+p{margin:.88em 0}
+section+section{margin-top:3em;border-top:1px solid var(--line)}
+.current{background:var(--mark);box-shadow:0 0 0 .18em var(--mark);border-radius:.22em}
+footer{text-align:center;margin:4rem auto 6rem}
+a{color:var(--sea)}
+@media(min-width:800px){main,header,footer{padding-inline:2rem}}
+
+@media print{nav,footer{display:none}section{break-before:page}body{font-size:12pt}.current{background:none;box-shadow:none}}
+</style>
+<header id="top">
+<svg aria-hidden="true" viewBox="0 0 300 122" fill="none">
+<circle cx="150" cy="57" r="52" fill="#ffce74"/>
+<path fill="#12596b" d="M24 79Q28 30 85 34C136 36 158 93 227 73Q245 69 246 52Q217 51 216 24Q244 22 254 41Q262 16 292 18Q291 44 264 51Q261 85 215 98Q111 129 35 90Z"/>
+<path d="M27 75Q43 87 64 79M115 75Q130 100 157 94Q143 90 141 80" stroke="#ffedcc" stroke-width="3" stroke-linecap="round"/>
+<circle cx="76" cy="66" r="4" fill="#fffaf0"/>
+<path d="M91 34L93 13H132L134 36Z" fill="#ffca5c" stroke="#102e3f" stroke-width="2"/>
+<text x="113" y="29" text-anchor="middle" font-size="14" font-family="sans-serif" font-weight="bold" fill="#102e3f">TAXI</text>
+<path d="M7 94q25 -11 50 0t50 0t50 0t50 0t50 0q18 6 37 0M68 108q21 -8 42 0t42 0t42 0t42 0" stroke="var(--sea)" stroke-width="4" stroke-linecap="round"/>
+</svg>
+<h1>The Whale Who Sent for a Taxi</h1><p>A Little Wick tale by SOLARA</p></header>
+<nav aria-label="Reading controls" hidden>
+<div class="row"><select aria-label="Choose chapter" id="chapters"><option value="c1">1. A Dry One</option><option value="c2">2. A Small Tide</option><option value="c3">3. The Way Home</option><option value="c4">4. At the Kitchen Window</option><option value="c5">5. Who Does the Stones?</option><option value="c6">6. The Audience</option><option value="c7">7. Sundries</option><option value="c8">8. The Captain</option><option value="c9">9. A Room at the Back</option><option value="c10">10. The Bottom</option><option value="c11">11. Breakfast for Two</option><option value="c12">12. All the Way</option><option value="c13">13. The Back Seat</option><option value="again">Restart current chapter</option></select>
+<button id="size" aria-label="Large text" aria-pressed="false">A+</button>
+<span class="audio"><button id="play">Listen</button><button id="stop" disabled>Stop</button></span></div>
+<span role="status" id="msg"></span>
+</nav>
+<main><section id="c1"><h2 tabindex="-1">1. A Dry One</h2>
+<p>The whale rang just as I was taking the telephone in for the night.</p>
+<p>We kept it out on the end of the pier in a little hut, on account of the things people said to us when the boats were late.</p>
+<p>“Taxi, please.”</p>
+<p>“Where from?”</p>
+<p>“Underneath you.”</p>
+<p>I looked through the boards. An eye the size of our best dinner plate looked back.</p>
+<p>“You’ll want a big one,” I said.</p>
+<p>“I’ll want a dry one. It’s for a piano.”</p>
+<p>There was a cough behind me. Mr Pottle, who’d been waiting since tea, took the receiver out of my hand.</p>
+<p>“She can have my turn.”</p>
+<p>“You’ll miss the last boat home,” I said, which was what they paid me to say at this time of night.</p>
+<p>“I live here,” he said.</p>
+<p>I knew that. I could see his slippers on the sill across the street.</p>
+<p>“What were you going to take across?”</p>
+<p>“A piano stool.”</p>
+<p>Behind him stood the postmistress with a little brass pedal. Behind her stood the entire population of Little Wick, each holding a piece of piano.</p>
+<p>Mr Pottle handed me back the receiver. I put it to my ear.</p>
+<p>“Are you still there?”</p>
+<p>“Yes,” said the whale.</p>
+<p>“Have you got a pencil?”</p>
+<p>“Yes.”</p>
+<p>“Tap it on the mouthpiece.”</p>
+<p>Something went <em>tick, tick, tick</em>.</p>
+<p>All down the pier, inside a great many different pockets, something went <em>tick, tick, tick</em>.</p>
+<p>The postmistress put her hand over her pocket.</p>
+<p>“That’ll be the time,” she said.</p>
+<p>I put my hand out. The postmistress gave me a whelk.</p>
+<p>“Say something,” she said.</p>
+<p>“Something.”</p>
+<p>Out of all the pockets came my voice, considerably improved.</p>
+<p>“Oh,” I said. “Do you sell these?”</p>
+<p>“I did till you spoke.”</p>
+<p>At the very end of the queue stood a green front door. Somebody knocked on it from the other side.</p>
+<p>I tucked the receiver under my chin and went to open it. The telephone cord in Little Wick was a very good one. It went as far as Denmark.</p>
+<p>There was Miss Fly, our new lighthouse keeper, in her going-away hat.</p>
+<p>“Whose piano?” I asked Miss Fly.</p>
+<p>“Mine,” said the whale down the telephone.</p>
+<p>“I was asking Miss Fly.”</p>
+<p>“I know,” said the whale. “Hang on. Here she comes.”</p>
+<p>Miss Fly put a hand up to her mouth.</p>
+<p>“I’ve been keeping the whale’s piano in my front room,” said the whale, in a very good imitation of Miss Fly. “I asked them to take it to bits. It wouldn’t go through my front door.”</p>
+<p>“You could have taken the door off,” I said.</p>
+<p>Miss Fly shut it very slowly in my face.</p>
+<p>I stood there a minute.</p>
+<p>“You did take the door off.”</p>
+<p>A hand came out through the letter box and patted me on the shoulder.</p>
+<p>I went down on my knees and looked in. Miss Fly had a whelk to her lips. I could see her saying, “It went in through the roof.”</p>
+<p>“It went in through the roof,” said the whale in my ear.</p>
+<p>I looked down through the boards. The whale had a whelk too. Miss Fly was on my deaf side. The whale was putting her through to my good one.</p>
+<p>“How long have you two been doing this?” I asked.</p>
+<p>“Since you lost your ear trumpet,” said the whale.</p>
+<p>“I didn’t lose it. I lent it to you.”</p>
+<p>“You said it was a present,” said the whale.</p>
+<p>Miss Fly held her whelk out through the letter box.</p>
+<p>“That last bit was her,” she whispered straight into my good ear.</p>
+<p>“Well,” I said, getting up, “we’ll take the door too.”</p>
+<p>“The door’s staying here.”</p>
+<p>“Then what are you waiting for?”</p>
+<p>“A chance to kiss my husband goodbye.”</p>
+<p>From the very front of the queue Mr Pottle came running in his socks.</p>
+</section>
+<section id="c2"><h2 tabindex="-1">2. A Small Tide</h2>
+<p>They went in through the green door and shut it behind them.</p>
+<p>We all walked round to the other side to give them a little privacy.</p>
+<p>This was a mistake.</p>
+<p>By the time we’d got ourselves sorted out, the tide had left for home.</p>
+<p>My taxi lay on its side in the mud with a surprised flatfish stuck to the windscreen.</p>
+<p>Mr Pottle took his watch out.</p>
+<p>“I’d better get back. I’m due to light the lamp.”</p>
+<p>“She’s got the job,” I said.</p>
+<p>“Different lamp.”</p>
+<p>Across the street, between his slippers on the sill, stood a little china house with yellow glass in the windows.</p>
+<p>“First night I’m out there,” said Miss Fly, “I want to know which one’s ours.”</p>
+<p>He left the stool on the pier and went off carrying the door on his back.</p>
+<p>Just as he turned the corner she ran after him, lifted the flap of the letter box and posted him another kiss.</p>
+<p>“Right,” said the whale from well out in the bay. “Would a small tide do?”</p>
+<p>“How small?”</p>
+<p>“Well, how wide’s the boat?”</p>
+<p>I told her. I wound the cord back in, hung up the receiver and let the flatfish go.</p>
+<p>Out of the dark came a strip of sea the width of a carpet runner. It unrolled across the mud, picked up the taxi and went on up the steps of the post office.</p>
+<p>“You can stop now!” I shouted.</p>
+<p>“I can’t,” said the whale. “It’s addressed to somebody.”</p>
+<p>The postmistress turned her little brass pedal over. On the underside, in green ink, somebody had written</p>
+<p><em>Please collect the old lighthouse keeper.</em></p>
+<p>“How long’s he been waiting?” I asked.</p>
+<p>She looked at the ink.</p>
+<p>“Well, he was young when he sent it.”</p>
+<p>The postmistress opened the door. The sea went straight to the counter and rang the bell.</p>
+<p>She took a long brown envelope out of the drawer marked PERISHABLES.</p>
+<p>“Is that a fish?” I asked.</p>
+<p>“It’s Ernie’s letter of appointment. He went out one Monday to mind the light till Tuesday.”</p>
+<p>Clipped to the letter was a thick wad of little blue cards. I knew them. We sent one out with the groceries every Monday, tied to the milk.</p>
+<p><em>Still at the lighthouse?</em></p>
+<p>Every one had a tick beside <em>Yes</em>.</p>
+<p>“There you are,” said the postmistress. “Every week he signs on for another week.”</p>
+<p>Miss Fly turned a card over.</p>
+<p>“It says, ‘If you’ve moved, tell us where you want your milk.’”</p>
+<p>“Who’s been sending these to the appointments office?” I asked.</p>
+<p>“I have,” said the postmistress. “On Tuesdays.”</p>
+<p>The postmistress sat down in the sea.</p>
+<p>“Oh, Ernie,” she said.</p>
+<p>She took the top card off the pile and wrote on the back of it.</p>
+<p><em>Where would you like your milk tomorrow?</em></p>
+<p>She gave it to me to give to him.</p>
+<p>I slipped the card into my inside pocket. Miss Fly put the pedal in hers.</p>
+<p>We loaded the stool and every bit of piano, right down to the strip of red felt the butcher had been wearing as a moustache.</p>
+<p>I started to turn the taxi round. The sea took us out backwards, ringing the bell all the way.</p>
+<p>Halfway across the bay something white came down out of the sky and laid its chin on my shoulder.</p>
+<p>It was a kite. A very good likeness of me, except for the chin.</p>
+<p>Miss Fly caught the string. The tail was still paying out from the lantern room. Every bow in it was the return half of a taxi ticket.</p>
+<p>I took the tail. We hauled the boat along it, a bow at a time, till an old man in a blue jersey leaned out over the rail.</p>
+<p>“Mind the knots,” he called. “I’ve been saving those for the trip back.”</p>
+<p>“Evening, Ernie!” I called. “We’ve come to take you home!”</p>
+<p>“Oh, good,” he said. “Did you bring the piano?”</p>
+<p>“Yes.”</p>
+<p>“Still in bits?”</p>
+<p>“Yes.”</p>
+<p>“Thank heaven for that. I’ve just measured the stairs.”</p>
+</section>
+<section id="c3"><h2 tabindex="-1">3. The Way Home</h2>
+<p>Miss Fly wound the string round the kite and I handed the whole bundle up to Ernie.</p>
+<p>I carried the stool up to the kitchen. The stairs took most of the varnish off one leg.</p>
+<p>Coming down, I got stuck behind Ernie and his suitcase. Halfway down we met Miss Fly coming up with the left end of the piano.</p>
+<p>“Mind the turn,” he said.</p>
+<p>“Which turn?”</p>
+<p>There was a little shower of whitewash.</p>
+<p>“That’s the one.”</p>
+<p>We got everything upstairs except the big curved back. That wouldn’t go in the door at all.</p>
+<p>Ernie buttoned it into a pair of his old trousers and hitched the braces to the washing line.</p>
+<p>Ernie settled himself in the back of my taxi and put the kite on the seat beside him.</p>
+<p>We sat there, the three of us, looking remarkably like a family.</p>
+<p>“Why did you draw me on it?”</p>
+<p>“I missed you.”</p>
+<p>I had expected something about the chin. I bent down to straighten a perfectly straight bit of rope.</p>
+<p>“On a west wind,” he said, “I could get you to come in the kitchen window and have your tea.”</p>
+<p>“How did I take it?”</p>
+<p>“Badly. That’s your third chin.”</p>
+<p>Across the water a little yellow house lit up between Mr Pottle’s slippers.</p>
+<p>High above us Miss Fly gave a squeal of delight. It came out of my pocket just after it came out of the sky.</p>
+<p>“There,” I said. “Little Wick. Home.”</p>
+<p>Ernie shook his head.</p>
+<p>“I want to come home here.”</p>
+<p>“You’re already here.”</p>
+<p>“I’ve always been here when the light comes on. Just once I’d like to come round the point in the dark and see the light come looking for me.”</p>
+<p>I stowed his case under the seat and the kite beside it. “Enough sea to get us back?” I called down.</p>
+<p>“Plenty,” said the whale.</p>
+<p>I took him out to sea.</p>
+<p>We were well past the point when a pencil tapped on the bottom of the boat.</p>
+<p>“I’ve got a bit of a problem,” said the whale.</p>
+<p>“How big?”</p>
+<p>“Well, when you asked about getting back, I thought you meant straight back.”</p>
+<p>Ernie leaned over the side.</p>
+<p>“There’s a good deal of sea under your left flipper.”</p>
+<p>The whale tucked it in closer.</p>
+<p>“I’ve got plans for that.”</p>
+<p>From the whelk in my pocket came a bump, a scrape and a voice asking whether anybody had seen the other end of the piano.</p>
+<p>“Haul in the washing,” Ernie told it.</p>
+<p>I borrowed Ernie’s long glass. Up the outside of the lighthouse went a pair of trousers with the back of a piano in them.</p>
+<p>“Window’s about so high,” said the whale, lifting the tip of her tail. “Would you say?”</p>
+<p>“Near enough.”</p>
+<p>“Good.”</p>
+<p>“What have you got planned?” I asked.</p>
+<p>She came round to my good ear. I took the whelk out of my pocket and put it face down on the seat.</p>
+<p>“I’m going to knock on that window.”</p>
+<p>“You could have asked Ernie to have you to tea any night.”</p>
+<p>“I speak to him every evening. I tell him who’s coming to tea. I tell him who can’t come to tea.”</p>
+<p>She turned back a page on her pad.</p>
+<p>“Last Thursday I spent the whole afternoon telling him a lady was coming to tea provided it didn’t rain, and telling the lady it wasn’t raining.”</p>
+<p>She looked across at the square of warm yellow light.</p>
+<p>“Is your name in there anywhere?”</p>
+<p>“On every page.” She showed me the little box at the bottom. “Message delivered by.”</p>
+<p>She put her pencil away.</p>
+<p>“I’d like to see what happens if I knock,” she said.</p>
+<p>I took my hand off the tiller.</p>
+<p>At once the taxi stopped. The strip of sea behind us, which hadn’t been told, kept right on coming.</p>
+<p>It gathered up in lovely blue pleats against the stern.</p>
+<p>Ernie ran a finger down one of the folds.</p>
+<p>“How much of this,” he asked, “have we been leaving behind us?”</p>
+</section>
+<section id="c4"><h2 tabindex="-1">4. At the Kitchen Window</h2>
+<p>“Try pulling,” I said.</p>
+<p>Ernie took hold of a pleat and pulled. Somewhere round the point a great many pebbles rolled downhill.</p>
+<p>“Again.”</p>
+<p>A lobster pot came up behind us, followed by a second lobster pot and a very cross man in yellow boots.</p>
+<p>“Leave a bit round my ankles, will you?”</p>
+<p>We let a little out.</p>
+<p>Ernie hauled in sea at the stern. I paid it out over the bow. We got round the point without touching the bit under her flipper.</p>
+<p>The light came over the hill.</p>
+<p>I’d forgotten how fast it went. It had the whole of the bay to look through and it found Ernie before he could get his cap off.</p>
+<p>“Go round again,” he said.</p>
+<p>“It’ll be back in a minute.”</p>
+<p>“I know how long it takes.”</p>
+<p>I put the tiller over. Ernie hauled like fury.</p>
+<p>We slipped round the point into the dark. He had just time to sit down and put his cap in his lap.</p>
+<p>This time when the light found him he lifted his hand.</p>
+<p>A little way up the coast a man in yellow boots lifted his.</p>
+<p>We took the taxi in under the kitchen window. The whale shook out the bit of sea she’d saved and stood it on end. Up she went, very slowly, with her pencil in her mouth.</p>
+<p>The whelk was still face down on the seat. I put my cap over it.</p>
+<p><em>Tock.</em></p>
+<p>It was quite a small sound to spend all that sea on.</p>
+<p>Miss Fly pushed up the sash. She had flour up to her elbows.</p>
+<p>“Oh, it’s you! Would you mind asking somebody something for me?”</p>
+<p>The whale got her pencil ready.</p>
+<p>Miss Fly looked down at us. “A bit farther out, please, boys.”</p>
+<p>I backed water. Ernie helped by pulling on a fold.</p>
+<p>It took some time. When we came in again the whale was down beside the boat, rubbing out something on her pad so hard the taxi shook.</p>
+<p>“I’ve got to go,” she said. “Can you take the calls?”</p>
+<p>“For how long?”</p>
+<p>“I said I’d stay for tea. There’s just one thing.”</p>
+<p>She held up the pad.</p>
+<p>Through the middle of the page I could see the lighthouse.</p>
+<p>“I’ve rubbed a hole where it says whose turn it is to be the sea.”</p>
+</section>
+<section id="c5"><h2 tabindex="-1">5. Who Does the Stones?</h2>
+<p>My cap rang.</p>
+<p>Up went the whale for her tea. Down came a scone on the washing line. Ernie took it off the peg and broke it in half.</p>
+<p>I put the whelk to my good ear.</p>
+<p>“Could I have the sea, please?”</p>
+<p>“How much?”</p>
+<p>“Just till I go to sleep.”</p>
+<p>I looked at Ernie.</p>
+<p>“What did you think you heard when you put a shell to your ear?” he said.</p>
+<p>“The sea.”</p>
+<p>“Well, and when the tide’s gone home?”</p>
+<p>He took the whelk, put it up his jersey and rubbed it slowly across his tummy.</p>
+<p><em>Shhh. Shhh.</em></p>
+<p>“That’s nice,” said the little voice. “Could you do the bit with the stones?”</p>
+<p>Ernie tipped the crumbs into my cap and rolled them round in it. I shut my eyes. I could have walked barefoot up that beach.</p>
+<p>“Is Daddy there?”</p>
+<p>“Who’s Daddy?” I asked.</p>
+<p>“He’s the one that does the stones.”</p>
+<p>I looked up the coast. Far away in the sweep of the light a pair of yellow boots stood quite still.</p>
+<p>“How do you know it isn’t him?”</p>
+<p>“He’s got a squeak in his left stone.”</p>
+<p>We rolled our bit of sea along the coast and picked him up.</p>
+<p>Ernie hauled his suitcase out for the man to sit on. I held the whelk down by the water. The man rocked the heels of his yellow boots against the hull.</p>
+<p><em>Clop. Eek. Clop. Eek.</em></p>
+<p>“Night, Daddy.” The little voice gave a great long yawn. Presently he lifted his feet clear.</p>
+<p>“Do you go all the way out there every night to do that?” I whispered.</p>
+<p>“I tried doing it in the passage. She kept getting up to let me in.”</p>
+<p>We were just passing under the lighthouse window when he pulled off his left boot and emptied it.</p>
+<p>A little brass wheel rolled down the boat and dropped neatly into the hole where I kept my thumb in rough weather.</p>
+<p>“Where’d you get that?” said Ernie.</p>
+<p>“Been in there ever since I carried the bottom end of that piano down to the pier. Why?”</p>
+<p>High above us something heavy rolled the length of the lighthouse kitchen. It hit the wall and went <em>plonk</em>.</p>
+<p>“I do believe,” said Ernie, “I know which end of the piano’s downhill.”</p>
+<p>The man in the yellow boots put his left foot down.</p>
+<p><em>Eek.</em></p>
+<p>He was still holding the boot.</p>
+<p>“It’s the sock,” he said. “Her mother’s been trying to get me to throw it out for years.”</p>
+<p>He rolled the sock up, tucked it in his pocket and put his boot back on.</p>
+<p>We dropped him at the foot of his garden. He went up the path on tiptoe.</p>
+<p>Halfway up, he sneezed.</p>
+<p><em>Eek,</em> said his pocket.</p>
+<p>I tucked the case back under the seat. By the time we got back to the lighthouse Ernie had his key out. He looked at it a bit, put it away and rang the bell.</p>
+<p>“Come up!” called Miss Fly. “Quickly, while it’s at the other end!”</p>
+<p>We went up quickly.</p>
+<p>“Oh, Ernie,” she said. “Thank goodness. How do you get things to stay put in the kitchen?”</p>
+<p>“There’s a little wedge behind the flour bin.”</p>
+<p>Miss Fly had put the keys back in, black ones and all, and was standing on the stool with her skirts tucked up.</p>
+<p>Ernie tipped the kitchen table up and I slipped the wedge under the short leg.</p>
+<p>“Now,” he said, “we can have our tea.”</p>
+<p>The piano went past.</p>
+<p>We caught the piano on the return journey and fitted the wheel. Miss Fly got down off the stool and fetched a stack of saucers.</p>
+<p>By the open window we stood each wheel in its own saucer.</p>
+<p>Outside, the whale was blowing gently across the top of her cup. A skin of milk sailed out towards the point.</p>
+<p>“Why did you want it all the way up here?” I asked her.</p>
+<p>“Put your chin on the sill.”</p>
+<p>I did.</p>
+<p>“Now try the little white one at this end.”</p>
+<p>I could just reach it with my nose.</p>
+<p>“That,” she said, “is the first windowsill on this coast where I can do that without lying on somebody’s geraniums.”</p>
+<p>She took a pencil in the corner of her mouth and played a little bit. She got stuck. She went back to the beginning and got stuck in exactly the same place.</p>
+<p>From under the piano, where Ernie was straightening a saucer, a finger came up and played the next note.</p>
+<p>“Thank you,” said the whale.</p>
+<p>“You’re welcome,” said Ernie.</p>
+<p>“I was thanking you for the saucers.”</p>
+<p>The finger went away.</p>
+<p>She tried again. We waited. I could hear the clock in Ernie’s waistcoat going about its business.</p>
+<p>Very carefully she turned her pencil round and played the note with the rubber end.</p>
+<p>I felt it come up through the wood into my chin.</p>
+<p>All the way across the bay, every dog in Little Wick sat up and put its chin on a windowsill.</p>
+</section>
+<section id="c6"><h2 tabindex="-1">6. The Audience</h2>
+<p>Something drummed under my chin.</p>
+<p>It came in a great untidy rush, died away, started up again and ended with a single tremendous thump.</p>
+<p>“Loose slate,” said Miss Fly.</p>
+<p>I kept my chin where it was and watched the lit windows through Ernie’s long glass.</p>
+<p>“Tails,” I said.</p>
+<p>In the post office window a small brown dog was going round and round on the counter, trying to get his tail to start again.</p>
+<p>“Who did the big one?” asked Ernie.</p>
+<p>“I’ll tell you in a minute.”</p>
+<p>Up at the butcher’s, a very old sheepdog lifted his tail off the floor. It hung there awhile.</p>
+<p><em>THUMP.</em></p>
+<p>“Hamish.”</p>
+<p>“Did you feel that?” I asked the whale.</p>
+<p>“Feel what?”</p>
+<p>Her chin was a good foot below the sill. Water was running down the outside of the tower and the end of her pencil had just gone past the bathroom.</p>
+<p>“Play it again,” said Ernie, reaching up for the keys.</p>
+<p>“Hang on,” I said.</p>
+<p>I ran downstairs, got into the taxi and laid my cheek against the seat.</p>
+<p>There it was, very faint, the last little rattle of the post office dog.</p>
+<p>“Here,” I called.</p>
+<p>The whale rested her chin on the gunwale. The far side of the boat rose politely to meet it.</p>
+<p>We waited.</p>
+<p>“I think they’ve finished,” I said.</p>
+<p>Far up the hill Hamish managed one more.</p>
+<p>“Oh,” she said.</p>
+<p>“Did you get that one?”</p>
+<p>“Right down to my tail.”</p>
+<p>She stayed there a bit longer.</p>
+<p>Ernie came down with his coat on and took his suitcase out from under the seat. Inside, snug in an old blue jersey, lay a white china bowl with HAMISH on it.</p>
+<p>“Last spring they wrote to say they’d found me a relief keeper,” he said. “I sent Hamish ashore to the butcher till Tuesday.”</p>
+<p>“What happened to the relief keeper?”</p>
+<p>“They sent him a wire that Tuesday morning saying I’d decided to stay on. Funny. All I’d ordered was an extra pint.”</p>
+<p>He turned the bowl over. There was a bit of paper stuck on the bottom in his own handwriting.</p>
+<p><em>Collect Hamish on Tuesday.</em></p>
+<p>“Which Tuesday?” I asked.</p>
+<p>“Yes,” he said.</p>
+<p>We laid the last of the whale’s upright water flat. Ernie got a good grip on the wet end at the stern and we rolled our way home.</p>
+<p>At the butcher’s steps I turned the little sign round to HIRED.</p>
+<p>“I haven’t asked you to take me anywhere,” said Ernie.</p>
+<p>“I know.”</p>
+<p>I went up the steps. Hamish was standing in the doorway with his lead in his mouth.</p>
+<p>He walked straight past Ernie, climbed into the taxi and gave me the lead.</p>
+<p>Then he went back for Ernie.</p>
+</section>
+<section id="c7"><h2 tabindex="-1">7. Sundries</h2>
+<p>Ernie got in. Hamish got out.</p>
+<p>“He’s forgotten something,” said Ernie.</p>
+<p>Hamish came back with the butcher, who had his pinny on over his nightshirt and a kitchen chair under each arm.</p>
+<p>“I thought you might like to stay for the end,” he said to Ernie.</p>
+<p>“The end of what?”</p>
+<p>“I don’t know yet.”</p>
+<p>Hamish put a paw on the side of the boat nearest the pier.</p>
+<p>“Down to the very end, please,” said the butcher.</p>
+<p>We had just enough sea to do it if everybody kept their feet in. At the bottom of the hill Ernie had to lean out and free a corner from the teeth of a drain.</p>
+<p>I turned the sign back to FOR HIRE. The butcher set the chairs up outside my telephone hut.</p>
+<p>Hamish nosed the chairs apart till he fitted in the middle. He took the butcher’s cuff in his teeth and settled the hand on his own woolly head.</p>
+<p>Ernie watched him do it.</p>
+<p>“He used to put his head under,” he said.</p>
+<p>“Oh, I’d never notice,” said the butcher. “I get going, you see.”</p>
+<p>He took a little fat book out of his apron. It had a marbled cover and a label on the front.</p>
+<p><em>Sundries.</em></p>
+<p>“I’ll pay for his keep,” said Ernie, reaching for it.</p>
+<p>“You can pay for that chair if you like. You’re sitting on my glasses.”</p>
+<p>We straightened them up as best we could.</p>
+<p>“I started this the night Hamish came,” said the butcher. “He cried if I stopped talking.”</p>
+<p>He turned a few pages.</p>
+<p>“By breakfast I’d got a girl and her pony into a barrel going over a waterfall.”</p>
+<p>“And now?”</p>
+<p>“Well, she’s got a ship of her own and the pony’s gone into politics.”</p>
+<p>He turned to the last page. There was very little writing on it.</p>
+<p>“I’ve been saving the bottom bit,” he said.</p>
+<p>Hamish shut his eyes.</p>
+<p>“You’ll have to speak up on account of his ears,” said Ernie.</p>
+<p>“I know about his ears.”</p>
+<p>The butcher sat with his fingers working away in the thick wool behind them.</p>
+<p>“I was rather counting on having him tomorrow night,” he said.</p>
+<p>Ernie looked down at the little bit of paper left.</p>
+<p>“How small can you write?”</p>
+<p>Under the boards there was a noise like a bath emptying.</p>
+<p>“Oh, for pity’s sake,” said the whale. “I’ve spent every bedtime since April upside down under this pier. Did she get the ship off the rocks?”</p>
+</section>
+<section id="c8"><h2 tabindex="-1">8. The Captain</h2>
+<p>“Well?” said the whale.</p>
+<p>The butcher put the book on his knee. The wind turned it back to the bit about the election.</p>
+<p>“He won,” said the whale. “Go on.”</p>
+<p>Ernie took the book and held it open for him.</p>
+<p>“The captain,” read the butcher, “went down into the hold with a candle. The tip of the rock stuck up through the bottom of her ship.”</p>
+<p>Ernie lowered the book so Hamish could see the picture.</p>
+<p>“On the tip of the rock was a barnacle. The barnacle was fast asleep.”</p>
+<p>“Oh, good,” said the whale.</p>
+<p>“What’s good about that?”</p>
+<p>“He’s had a dreadful week.”</p>
+<p>The butcher peered down between his knees.</p>
+<p>“Have you been listening to the right story? I’ve only just put him in.”</p>
+<p>“I know. I put him in on Monday.”</p>
+<p>She rolled over. On the tip of her nose, in a patch of moonlight, sat a barnacle. A little pink corner curled up underneath him.</p>
+<p>“I do the story for my little nephew in the mornings,” she said. “He’s the captain. I’m the rock. We use a butter dish.”</p>
+<p>“And him?” asked Ernie.</p>
+<p>“He plays himself.”</p>
+<p>We all had a look at him. He shut his little doors.</p>
+<p>“We had a bit of a row this morning,” she said. “I told my nephew we’d have to prise the rock out with a crowbar.”</p>
+<p>“That’s what I’ve got here,” said the butcher.</p>
+<p>“Yes. Well. He gave me a kiss on the nose and took the butter dish home.”</p>
+<p>The butcher took his hand off Hamish to feel in his pocket for a pencil. Hamish put it back.</p>
+<p>“Would the captain happen to be up?” asked Ernie.</p>
+<p>“He’s been up for hours. He lives round the other side of the world. We generally meet halfway for breakfast.”</p>
+<p>I went into the hut and wound the handle of the telephone till my arm ached. Somewhere inside the box a bicycle bell went <em>tring</em>.</p>
+<p>I wound a little farther.</p>
+<p><em>Tring tring tring!</em></p>
+<p>“How far have you got?” called the whale.</p>
+<p>“Denmark.”</p>
+<p>“Give it here.”</p>
+<p>I held the telephone out of the window. The cord stretched tight. She took the handle very delicately between her lips and went round once herself.</p>
+<p>In the receiver I heard the scrape of a knife on toast.</p>
+<p>“Captain?” I said.</p>
+<p>“Speaking.”</p>
+<p>“We’re a bit stuck here. How did you get the ship off the rock?”</p>
+<p>“I didn’t. We’re going to sail the whole thing home. Has Auntie still got the hiccups?”</p>
+<p>“Have you still got the hiccups?” I asked her.</p>
+<p>The telephone hut came up off its foundations.</p>
+<p>When it came down I could see the butcher through the door where previously I’d had a very nice view of Denmark.</p>
+<p>“Yes,” I said.</p>
+<p>“Good. That’s the engine.”</p>
+</section>
+<section id="c9"><h2 tabindex="-1">9. A Room at the Back</h2>
+<p>“Good night, Captain,” I said.</p>
+<p>“Good morning,” he said, and hung up.</p>
+<p>Through the doorway I saw the butcher take a deep breath and say something to Ernie.</p>
+<p>Ernie went on looking at the book.</p>
+<p>The butcher tried again.</p>
+<p>I put my finger in my good ear and gave it a wiggle. I could hear the creak of the chair under him. I could hear a little fellow in Denmark asking for his money back.</p>
+<p>I couldn’t hear the butcher.</p>
+<p>“Try it on me,” I said.</p>
+<p>He jumped.</p>
+<p>“I didn’t know you could see me.”</p>
+<p>“I couldn’t till just now.”</p>
+<p>He looked down at Hamish. “Where are you staying tonight?”</p>
+<p>“I’ve got a room over the taxi office,” I said.</p>
+<p>“I know where you’re staying. How did it sound?”</p>
+<p>“Quite nice. A bit loud towards the end.”</p>
+<p>“Where are you staying tonight?” he said again, much more softly.</p>
+<p>Ernie closed the book on his finger.</p>
+<p>“I was hoping you’d ask,” he said.</p>
+<p>The butcher looked up.</p>
+<p>“Well, I’ve got a room. You’ll have to go through mine to get to it.”</p>
+<p>“Will that bother you?”</p>
+<p>“It hasn’t so far, has it, Hamish?”</p>
+<p>Hamish opened one eye.</p>
+<p>“What about tomorrow night?” said the butcher.</p>
+<p>“Tomorrow night,” said Ernie, “I thought you might come through to mine.”</p>
+<p>I remembered the milk card and handed it to Ernie. He borrowed the butcher’s pencil and wrote <em>Round the back of the butcher’s, please.</em></p>
+<p>“Make it a big one,” said the butcher.</p>
+<p>Ernie added <em>We’ve got company.</em> He laid the card aside and opened the book on his knee.</p>
+<p>“Don’t write in there,” said the butcher. “I’ve only got that much left.”</p>
+<p>Ernie gave the pencil back. He held the book up in the light from the hut. With his fingers he made a little rabbit on the last page.</p>
+<p>Hamish opened the other eye.</p>
+<p>The rabbit washed its ears. It sniffed the corner of the page.</p>
+<p>Then it stood up on its hind legs, took off its head and became a perfectly splendid pair of scissors.</p>
+<p>“I’m a bit rusty,” said Ernie.</p>
+<p>“Can you do a pony?”</p>
+<p>“Which end?”</p>
+<p>Hamish let the butcher have his hand back. The butcher tried the front. Ernie supplied the back.</p>
+<p>They got it going nicely along the bottom of the page till it trod on its own nose.</p>
+<p>“Sorry,” said the butcher.</p>
+<p>Hamish thumped the boards.</p>
+<p>They did it again. This time they had to practise.</p>
+<p>I’d have missed what happened next if the hut had been facing the old way.</p>
+<p>There was somebody standing at the very far end of the pier, up by the town, with a suitcase in each hand.</p>
+<p>Whenever the light came round I could see water coming out of the cases.</p>
+<p>“Are you waiting for a taxi?” I called.</p>
+<p>“No, thank you,” said the tide. “I’ve been waiting for somebody to get out of my house.”</p>
+</section>
+<section id="c10"><h2 tabindex="-1">10. The Bottom</h2>
+<p>“Which house?” I called.</p>
+<p>“The one you’re in.”</p>
+<p>I came out of the telephone hut.</p>
+<p>“Thank you,” said the tide.</p>
+<p>She came down the pier, stopping every few paces to change hands with the suitcases.</p>
+<p>“I could have given you a hand,” I said.</p>
+<p>“You could still.”</p>
+<p>I took the little one.</p>
+<p>When I’d got my chin off the boards I asked her what she had in it.</p>
+<p>“The bottom.”</p>
+<p>We carried it between us. At the door she felt along the top of the frame and took down a key.</p>
+<p>“That’s where I keep mine,” I said.</p>
+<p>“I know. You keep putting yours on top.”</p>
+<p>Inside, she undid a hook I’d always hung my coat on. A bed came down out of the wall.</p>
+<p>There was a hot-water bottle in it shaped like the Isle of Man.</p>
+<p>“So this is where you go when you go home.”</p>
+<p>“Usually I go straight to bed. Tonight I got as far as the step and the whole house jumped round. I went back up the pier to see if I’d come down the right one.”</p>
+<p>“That’ll be me,” said the whale.</p>
+<p>“Did you get what you wanted?”</p>
+<p>“I did, thank you.”</p>
+<p>“Good. Leave it this way round. I can see the pictures.”</p>
+<p>Ernie and the butcher were giving the pony a go at a small fence.</p>
+<p>The tide sat down on the edge of the bed and took off her shoes. Then she put them back on.</p>
+<p>“Where’s my rug?”</p>
+<p>I looked down through a gap in the boards.</p>
+<p>“I’m afraid I’ve parked on it.”</p>
+<p>We edged the taxi up against a pile and tied her fast. Ernie and I hauled in the wet blue folds.</p>
+<p>There was a fringe at one end.</p>
+<p>For the first time in my life I knew where all the little white bits went when a wave broke.</p>
+<p>The whale let go of the other end.</p>
+<p>“You’ll want that to get out past the mud,” I said.</p>
+<p>“I know.”</p>
+<p>“You’ll miss breakfast with the captain.”</p>
+<p>“I know that too.”</p>
+<p>She settled down in the deep pool under the pier. The little barnacle opened his doors a crack.</p>
+<p>I took the rug inside.</p>
+<p>“Could I book an early call?” I asked.</p>
+<p>“How early?”</p>
+<p>“When you get up.”</p>
+<p>The tide put her feet on the rug. Her toes worked their way in and out of the fringe.</p>
+<p>“I’ve only just got in,” she said.</p>
+<p>I went out and shut the door very quietly.</p>
+<p>Then I opened it again, tiptoed in and got the telephone.</p>
+<p>“Where are you going?” asked Ernie.</p>
+<p>“To wake up the Pacific.”</p>
+</section>
+<section id="c11"><h2 tabindex="-1">11. Breakfast for Two</h2>
+<p>I turned the handle. Out went the cord, down through a gap in the boards, past Denmark and away.</p>
+<p>The Pacific answered on the first ring.</p>
+<p>“Is that Little Wick? I’ve been trying to get through to—”</p>
+<p>“We’ve got a whale here who needs a lift.”</p>
+<p>“Yes, I know. If you’d just—”</p>
+<p>“Could you spare us a bit of water?”</p>
+<p>“I could spare you Japan if you’d let me finish a sentence.”</p>
+<p>I sat down on the pier and put my free hand over my mouth.</p>
+<p>“Thank you,” said the Pacific. “Is the little fellow in Denmark still there?”</p>
+<p>I took my hand away.</p>
+<p>“What little fellow?”</p>
+<p>“The one you wound up in the telephone.”</p>
+<p>I put my good ear to the box.</p>
+<p><em>I paid for a return.</em></p>
+<p>“Oh, lord,” I said.</p>
+<p>“Give the handle a little turn the other way.”</p>
+<p>I did. There was a whizz and a small wet bicycle bell went past my ear.</p>
+<p>“Is he all right?”</p>
+<p>“He’s pedalling,” said the Pacific. “Now, would you kindly put me on to the lady downstairs? I’ve been holding her breakfast for her and my arm’s going to sleep.”</p>
+<p>I lay down and passed the receiver through the boards.</p>
+<p>“Hello,” said the whale.</p>
+<p>She listened a bit.</p>
+<p>“You’re sure?”</p>
+<p>She listened a bit more.</p>
+<p>“Well, I should think the best place would be just under my chin.”</p>
+<p>She gave me back the receiver.</p>
+<p>“Wind in,” she said.</p>
+<p>“Which way?”</p>
+<p>“The way that brought the bicycle.”</p>
+<p>I wound. The wire came up out of the pool in great black shiny loops. Ernie took them off me and laid them down along the pier.</p>
+<p>Hamish stepped carefully into each one and had to be taken out.</p>
+<p>The moon came up again.</p>
+<p>At least, I thought it was the moon. Then a knife came over the rim of it and spread butter right out to the edge.</p>
+<p>Up through the water came a white plate. It settled just under the whale’s chin. There was toast on it, and an egg in a cup, and a little heap of salt well away from the wet bit.</p>
+<p>“I say,” I said into the phone. “She was hoping to have it with somebody.”</p>
+<p>“Would you mind very much,” said the Pacific, “winding in the other end of the table?”</p>
+<p>It was a long table.</p>
+<p>First we got a good deal of somebody’s washing. Then a party of flying fish still in their napkins.</p>
+<p>And at last, fast asleep with his cheek on the tablecloth, the captain.</p>
+<p>The butter dish had fetched up against the salt. There was a little dent in the butter the exact shape of his elbow.</p>
+<p>His aunt put her nose down beside his.</p>
+<p>Without opening his eyes he reached out a flipper and felt about on the tip of her nose.</p>
+<p>The barnacle opened his little doors.</p>
+<p>“Morning,” murmured the captain.</p>
+<p>He went back to sleep.</p>
+<p>We stood there like fools with the telephone between us, waiting for somebody to tell us we could let go.</p>
+<p>From well out in the dark came the Pacific’s voice, very small and rather anxious.</p>
+<p>“Have you got hold of your end?”</p>
+<p>I got both arms under the table.</p>
+<p>“Yes.”</p>
+<p>“Oh, thank goodness.”</p>
+<p>And for the first time in my life I felt the weight of the Pacific’s elbow.</p>
+</section>
+<section id="c12"><h2 tabindex="-1">12. All the Way</h2>
+<p>“Elbows,” said the captain in his sleep.</p>
+<p>The Pacific took its elbow off the table.</p>
+<p>Ernie slid a kitchen chair under my end and I sat down on the boards.</p>
+<p>“Sorry,” said the Pacific. “I thought that was the coast.”</p>
+<p>For a little while we all had breakfast. The butcher cut the toast up into soldiers with a knife he had about him.</p>
+<p>It was a pleasure to see the size of the egg he’d been practising for.</p>
+<p>“Now,” said the Pacific, “if the lady would care to come round to this end, I can take the lot of you back together.”</p>
+<p>The whale looked up through the boards.</p>
+<p>“Has anybody got plans for this pool tonight?”</p>
+<p>I shook my head.</p>
+<p>“Then I think I’ll sleep here. I’ve never heard my piano from this far away.”</p>
+<p>Out at the lighthouse a bright little run of notes went up and came down again a good deal more carefully.</p>
+<p>“She’s nearly got it,” said the whale.</p>
+<p>The captain opened his eyes. “Am I going home by myself?”</p>
+<p>“I’ll come if you like,” said his aunt.</p>
+<p>“I’d like to go by myself. I’d like you to watch.”</p>
+<p>“Shall I call out when it’s time to turn?”</p>
+<p>“No, thank you. If I do it right it’ll be a surprise.”</p>
+<p>He wriggled down the tablecloth to fetch the butter dish. On the way back he slid the last bit on his tummy.</p>
+<p>“Where do you want the rock?” asked his aunt.</p>
+<p>“Where does the rock sleep?”</p>
+<p>“Usually out past the point. Tonight, under the hut.”</p>
+<p>“Right. All aboard.”</p>
+<p>He balanced the butter dish upside down on the tip of her nose and sat astride the handle.</p>
+<p>“Full steam ahead!”</p>
+<p>“Oh, dear,” said his aunt. “I think my hiccups have gone.”</p>
+<p>We waited.</p>
+<p>“BOO,” said the butcher.</p>
+<p>The whale gave him a look.</p>
+<p>From under the butter dish came the tiniest, politest little <em>hic</em>.</p>
+<p>The whale sneezed.</p>
+<p>In one glorious rush of bubbles they went the whole length of the pool, captain, ship, rock and all.</p>
+<p>“Let go the anchor!” he cried.</p>
+<p>His aunt caught a pile between her flippers. Right over her head, through a crack in the floor of the hut, hung one little white thread of fringe.</p>
+<p>“Home,” said the captain.</p>
+<p>The Pacific edged the table over. The captain slid off the handle onto the cloth.</p>
+<p>“Now for me.”</p>
+<p><em>Hic.</em></p>
+<p>The dish jumped clear of her nose, turned over in the air and landed right side up in front of him.</p>
+<p>In it sat the barnacle, stuck to a strip of pink sticking plaster.</p>
+<p>“Ow,” said Auntie.</p>
+<p>“Oh, no,” said the captain.</p>
+<p>“It only stings a little. He came loose on Monday. We had to stick him back on for the rest of the week.”</p>
+<p>He kissed the place where the plaster had been. Then he climbed in beside the barnacle and off they went down the tablecloth.</p>
+<p><em>Hic.</em></p>
+<p>Past the salt.</p>
+<p><em>Hic.</em></p>
+<p>Past the flying fish, who stood up on their tails to see.</p>
+<p>The dish began to turn.</p>
+<p>His aunt opened her mouth.</p>
+<p><em>Hic.</em></p>
+<p>The dish went right round. He was coming back.</p>
+<p>Then he went right round the other way and shot off again into the morning.</p>
+<p>“Look!” he called.</p>
+<p>In the wet wake on the cloth I could make out a pair of great loops joined at the tips.</p>
+<p>His aunt laid her tail on the cloth.</p>
+<p>It fitted exactly.</p>
+<p><em>Hic.</em></p>
+<p>And a long way off in the sunshine a little white dish ran up a beach and somebody came down with a towel.</p>
+<p>“Did you see?” called the captain.</p>
+<p>“All the way!” she called back.</p>
+<p>“And did it fit?”</p>
+<p>She lifted her tail to show him.</p>
+<p>Ernie picked up the loops of telephone wire. The Pacific sucked them in like spaghetti.</p>
+<p>It whisked the table out from under the cloth. Then, just to show us it could, it whisked the cloth out from under the crumbs.</p>
+<p>They’re up there still, a long white streak right across the sky.</p>
+<p>“I didn’t know a barnacle could get the hiccups,” I said.</p>
+<p>“He’s been doing it all week,” said the whale. “He kept me awake half the night.”</p>
+<p>“How on earth did you hear him?”</p>
+<p>She put a flipper up behind her head and brought out my ear trumpet.</p>
+<p>“I wondered where that had got to,” I said.</p>
+<p>“You said I could have it.”</p>
+<p>“For the present.”</p>
+<p>“There, you see.”</p>
+<p>She rinsed it in the pool and handed it up to me. There was a little ring of sticking plaster round the small end where it used to rub.</p>
+<p>I fitted it to my ear.</p>
+<p>“Any better?” she asked.</p>
+<p>“A bit.”</p>
+<p>“Try it the other way round.”</p>
+<p>I put my mouth to the small end.</p>
+<p>“Taxi, please,” I said, very quietly indeed.</p>
+<p>All the way up the dark hill of Little Wick, bedroom windows flew open.</p>
+</section>
+<section id="c13"><h2 tabindex="-1">13. The Back Seat</h2>
+<p>“WHERE FROM?” shouted Little Wick.</p>
+<p>The tide banged on the wall.</p>
+<p>“Where from?” whispered Little Wick.</p>
+<p>“End of the pier.”</p>
+<p>“Who’s it for?”</p>
+<p>“Me.”</p>
+<p>There was a longish pause.</p>
+<p>“You’re there already,” said the postmistress.</p>
+<p>“I know.”</p>
+<p>“Well, get in.”</p>
+<p>I got in.</p>
+<p>“Other end,” said the whale.</p>
+<p>I turned the little sign to HIRED, stepped over the middle seat and sat down in the back.</p>
+<p>In all the years I’d had that boat I’d never sat there. There was a bit of a draught down the neck and a very good view of the back of my head.</p>
+<p>Ernie had got the kite out. He tied it to the tiller, put my cap on it and gave it a little push. It nodded.</p>
+<p>“Where to, sir?” he said.</p>
+<p>“Home, please.”</p>
+<p>“Short way or long way?”</p>
+<p>“I’d like to be asleep when I get there.”</p>
+<p>He looked up the hill at the taxi office.</p>
+<p>“How long do you usually take?”</p>
+<p>“I don’t know. I’m never up to see.”</p>
+<p>“Well,” he said, “we could go round by the allotments.”</p>
+<p>“At the fork you’ll want to keep well over to the—”</p>
+<p>Ernie waited.</p>
+<p>“Do you know,” I said, “I’d rather be surprised.”</p>
+<p>He took the return half of a ticket off the kite’s tail and tucked it in my top pocket.</p>
+<p>I heard the chairs being stacked. I heard the little click of Hamish’s nails on the boards.</p>
+<p>Then I heard a great many feet coming down the pier.</p>
+<p>“Here’s your post,” Ernie called. I heard the milk card go into the postmistress’s basket.</p>
+<p>“Don’t wake the tide,” I said.</p>
+<p>“We won’t.”</p>
+<p>“You’ll have to take the telephone in.”</p>
+<p>“It’s in my basket,” said the postmistress.</p>
+<p>“There’s a knack to getting her away from that pile. If you’ll just let me—”</p>
+<p>We were away.</p>
+<p>Very smooth it was, too. We rose a little, hung there for a moment and set off up the pier at shoulder height.</p>
+<p>I looked over the side.</p>
+<p>“Mind your fingers, Mr Pottle.”</p>
+<p>“Mind your own business,” said Mr Pottle.</p>
+<p>He’d got his slippers on at last.</p>
+<p>As we went by the hut I held the wide end of my ear trumpet over the side.</p>
+<p>“Good night,” I whispered.</p>
+<p>A very small voice came up the trumpet.</p>
+<p>“You’ll have to speak up. I’m under the pier.”</p>
+<p>“GOOD NIGHT.”</p>
+<p>The tide banged on the wall again.</p>
+<p>This time the whale tapped back, very gently, on the underside of the pier.</p>
+<p><em>Tick, tick, tick.</em></p>
+<p>All the way up the hill, in the pockets underneath me, I heard her getting comfortable.</p>
+<p>We put in at the post office to pick up a cushion and to give Mr Pottle a rest. Hamish came aboard with the cushion.</p>
+<p>The man in yellow boots sat down on the step to take them off. His little girl was there in her nightie, wide awake.</p>
+<p>“Was that you with the trumpet?” she asked me.</p>
+<p>“I’m afraid so.”</p>
+<p>“Good,” she said. “I nearly missed it.”</p>
+<p>She fished a sock out of her father’s pocket. He pulled it on his left foot and took Mr Pottle’s place.</p>
+<p>We went twice round the allotments. Somewhere among the runner beans I felt a warm chin come down on my knee.</p>
+<p>I put my hand on it.</p>
+<p>Hamish took my cuff between his teeth and moved my hand a bit further up.</p>
+<p>After that I missed quite a lot of Little Wick.</p>
+<p>When I came to, the butcher had me by the feet and Ernie had me under the arms.</p>
+<p>We were halfway up the stairs to my room.</p>
+<p>“Mind the turn,” whispered Ernie.</p>
+<p>“Which turn?”</p>
+<p>My feet knew.</p>
+<p>I kept my eyes shut. I hadn’t been carried up those stairs since I was a little boy and I wanted the rest of it.</p>
+<p>They got me round the corner. Somebody opened my door. Somebody else turned down the bed.</p>
+<p>They laid me in it and took my boots off, and the quilt came up and settled under my chin.</p>
+<p>“Did we get him here asleep?” whispered the butcher.</p>
+<p>“Nearly,” said Ernie.</p>
+<p>“How do you know?”</p>
+<p>“He steered us round the turn.”</p>
+<p>Through the open window I heard Mr Pottle turn the sign round. It gave its usual rusty squawk. I’d been meaning to oil it for years.</p>
+<p>I felt the bed go down a little at the foot.</p>
+<p>“Where to, sir?” said Ernie.</p>
+<p>I opened one eye.</p>
+<p>“Could we go round again?”</p>
+<p>Downstairs a little girl said, “I told you he’d want to.”</p>
+<p>There was a scramble. The quilt came off. The butcher got me by the feet.</p>
+<p>And away we went, down the stairs and out into the night. There was my taxi waiting, my cap lifting politely to me in the wind.</p>
+<p>“Back to the pier, please,” I said.</p>
+<p>“Fare?”</p>
+<p>I gave Ernie the bit of ticket out of my pocket. He tied it back on the tail and turned the sign to HIRED.</p>
+<p>They tucked me in on the back seat. Two small bare feet swung over the bow and vanished behind the middle seat.</p>
+<p>We took the long way back. This time I stayed awake for the whole trip.</p>
+<p>As we came down the pier I could hear Miss Fly picking out the tune again. She got to the bit where the whale had turned her pencil round.</p>
+<p>Miss Fly stopped.</p>
+<p>From under the boards the whale hummed the missing note.</p>
+<p>We went on a little way in the quiet.</p>
+<p>I laid my good ear against the side of the boat.</p>
+<p>Just under my left shoulder the sea went <em>eek</em>.</p>
+<p>“Who’s doing the stones?” I whispered.</p>
+<p>A little face popped up from behind the middle seat. She laid her ear against the wood beside mine.</p>
+<p>“Daddy,” we said together.</p>
+</section></main>
+<footer><a href="#top">Back to the beginning</a></footer>
+<script>
+(()=>{
+const $=id=>document.getElementById(id), menu=$('chapters'),play=$('play'),stop=$('stop'),size=$('size'),bar=document.querySelector('nav'),msg=$('msg');
+const items=Array.from(document.querySelectorAll('main h2,main p')), synth=window.speechSynthesis;
+let pos=0,token=0,state='off',active=null,spoken=null,timer;
+bar.hidden=false;
+function clear(){
+ token++;clearTimeout(timer);
+ if(spoken)synth.cancel();
+ spoken=null;
+ if(active)active.classList.remove('current');
+ active=null;
+}
+function reset(info=''){
+ clear();state='off';play.textContent='Listen';stop.disabled=true;msg.textContent=info;
+}
+function show(el){
+ const y=el.getBoundingClientRect().top,offset=bar.offsetHeight;
+ window.scrollBy(0,y-offset-24);
+}
+function speak(){
+ if(pos>=items.length){reset('The end.');return}
+ const my=++token;
+ if(active)active.classList.remove('current');
+ active=items[pos];active.classList.add('current');
+ menu.value=active.parentElement.id;
+ const r=active.getBoundingClientRect();
+ if(r.bottom>innerHeight-14||r.top<(bar.offsetHeight)+5)show(active);
+ spoken=new SpeechSynthesisUtterance(active.textContent);spoken.lang='en-GB';spoken.rate=.95;
+ spoken.onend=()=>{if(my===token){pos++;timer=setTimeout(speak,active.tagName==='H2'?440:180)}};
+ spoken.onerror=()=>{if(my===token)reset('Voice unavailable. Try your device’s read-aloud feature.')};
+ synth.speak(spoken);
+}
+function visible(){
+ const limit=bar.offsetHeight;
+ const n=items.findIndex(el=>el.getBoundingClientRect().bottom>limit+8);
+ return n<0?items.length-1:n;
+}
+menu.onchange=()=>{if(menu.value==='again')menu.value=items[visible()].parentElement.id;reset();let h=$(menu.value).firstElementChild;h.focus({preventScroll:true});show(h)};
+size.onclick=()=>{const large=size.getAttribute('aria-pressed')==='false',a=items[visible()],y=a.getBoundingClientRect().top;
+ document.documentElement.style.setProperty('--size',large?'1.58rem':'1.23rem');size.textContent=large?'A−':'A+';size.setAttribute('aria-pressed',String(large));window.scrollBy(0,a.getBoundingClientRect().top-y)};
+if(!synth||!window.SpeechSynthesisUtterance){play.hidden=stop.hidden=true;msg.textContent='Use your device’s read-aloud feature.'}
+play.onclick=()=>{
+ if(state==='on'){clear();state='paused';play.textContent='Resume';return}
+ if(state==='off')pos=visible();
+ state='on';play.textContent='Pause';stop.disabled=false;msg.textContent='';speak()
+};
+stop.onclick=()=>reset();
+window.addEventListener('pagehide',()=>reset());
+let queued=false;
+window.addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;if(state==='off')menu.value=items[visible()].parentElement.id})}},{passive:true});
+})();
+</script></html>

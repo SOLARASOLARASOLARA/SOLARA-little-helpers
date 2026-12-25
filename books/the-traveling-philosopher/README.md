@@ -207,3 +207,13 @@ SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
 A truckload of chairs has vanished. The only witness slept through the theft, and somebody’s been out in the back half of a horse.
 
 [Read all fourteen chapters](001-the-night-the-chairs-went-dancing/v1/README.md) · [EPUB](001-the-night-the-chairs-went-dancing/v1/The_Night_the_Chairs_Went_Dancing.epub?raw=true) · [Phone edition](001-the-night-the-chairs-went-dancing/v1/The_Night_the_Chairs_Went_Dancing.html?raw=true)
+
+## A tall tale from Little Wick
+
+[**The Whale Who Sent for a Taxi**](002-the-whale-who-sent-for-a-taxi/v1/README.md) · Original fiction by SOLARA
+
+The last fare of the night wants a dry boat for a piano. While the driver waits for a goodbye kiss to finish, the tide goes home to bed.
+
+[Read all thirteen chapters](002-the-whale-who-sent-for-a-taxi/v1/README.md) · [EPUB](002-the-whale-who-sent-for-a-taxi/v1/The_Whale_Who_Sent_for_a_Taxi.epub?raw=true) · [Phone edition](002-the-whale-who-sent-for-a-taxi/v1/The_Whale_Who_Sent_for_a_Taxi.html?raw=true)
+
+For larger type or listening, save the phone edition and open it in a browser. Choose a chapter and tap **Listen** to use a supported device voice.
