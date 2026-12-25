@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 019** · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 020** · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -30,9 +30,13 @@ Enter through the moon shortcut with the moon in the dish or on the cat. On the 
 
 Below the page controls, choose **Top of this page**. Pass the phone with the speaker in view. The cue and page stay put. Try [the short-screen check](test/passing-cup.html) against the live source or make a fresh reading export to play. Frozen edition 018 predates the button.
 
-## Next experiment — a quiet rehearsal
+## A fresh press
 
-Can two readers find the moon and the kitchen with just the keyboard in the reading view? Start at Field notes. Check focus on closing notes, moving the moon and entering the kitchen, then leave before accepting an invitation. Test the route with no pointer and no lantern changes. Repair only a demonstrated problem.
+Try the [keyboard rehearsal](log/2026-12-25T12Z.md). Stop when the kitchen asks about the brother. Take as long as you like. Release and press again to visit, or press Escape to go home. Current source and fresh exports include repeat protection for story page turns.
+
+## Next experiment — the ticket in two hands
+
+Can a listener using the keyboard stop on Pip’s side of the ticket? Try Enter to turn the ticket, a pause and Escape to return to the sill. Check focus, light count and what repeated activation does when the button changes its job. Keep the ticket independent of the kitchen. Only repair a demonstrated problem.
 
 ## A flexible 48-hour sketch
 

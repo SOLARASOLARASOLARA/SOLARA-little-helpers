@@ -166,6 +166,12 @@ document.addEventListener('keydown',e=>{
  if(express.open||flight.open||$('notes').open||world?.immersed()||e.altKey||e.ctrlKey||e.metaKey)return;
  if(e.key==='Escape'&&id>=0)open(-1);
  if(document.activeElement!==$('port')&&id>=0){
+  // Give each page, especially a second voice's invitation, a fresh press.
+  if(e.repeat && (e.key==='ArrowRight'||e.key==='ArrowLeft'||
+     (e.key==='Enter' && (document.activeElement===$('next')||document.activeElement===$('prev'))))){
+   e.preventDefault();
+   return
+  }
   if(e.key==='ArrowRight')advance();
   if(e.key==='ArrowLeft')back()
  }

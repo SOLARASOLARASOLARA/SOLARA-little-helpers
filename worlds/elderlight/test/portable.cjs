@@ -9,10 +9,10 @@ const brand=stub();
 function stub(){
  return {style:{},classList:{toggle(){},add(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),append(){},setAttribute(){},querySelector(){return{}},focus(){focus=this},scrollIntoView(opts){assert.equal(opts.behavior,'instant');scrolled=this},click(){},showModal(){this.open=true},close(){this.open=false;this.onclose?.()}}
 }
-let result,mask=disk.value,focus,scrolled,writes=0;
+let keydown,result,mask=disk.value,focus,scrolled,writes=0;
 const env={
  LaneBook:require('../dist/stories.js'),window:{laneReading:quiet,scrollTo(){}},innerWidth:1300,
- document:{body:stub(),getElementById:id=>embedded&&id==="viewMode"?null:(els[id]??=stub()),querySelector:q=>q===".brand"?brand:stub(),createElement:stub,addEventListener(){}},
+ document:{body:stub(),getElementById:id=>embedded&&id==="viewMode"?null:(els[id]??=stub()),querySelector:q=>q===".brand"?brand:stub(),createElement:stub,get activeElement(){return focus},addEventListener(type,fn){if(type==='keydown')keydown=fn}},
  location:{protocol:'https:',hash:''},localStorage:{getItem:()=>mask,setItem:(k,x)=>{
    writes++;
    if(mode==='readonly')throw Error('QuotaExceededError');
@@ -73,6 +73,29 @@ const env={
  els.close.onclick();
  els.leave.onclick();
  assert.deepEqual([writes,mask,els.count.textContent],beforeMoon);
+ // Simulate repeat events explicitly. A held key must not accept a second voice.
+ const press=(key,repeat=false)=>{
+   let stopped=false;
+   keydown({key,repeat,preventDefault(){stopped=true}});
+   if(key==='Enter'&&!stopped)focus.onclick();
+ };
+ for(const key of ['ArrowRight','Enter']){
+   els.house1.onclick();
+   if(key==='Enter')els.next.focus();
+   for(let n=0;n<3;n++)press(key);
+   assert.equal(els.position.textContent,'4 / 8');
+   for(let n=0;n<6;n++)press(key,true);
+   assert.equal(els.position.textContent,'4 / 8','repeat crossed invitation: '+key);
+   assert.equal(els.tale.hidden,false);
+   assert.deepEqual([writes,mask,els.count.textContent],beforeMoon);
+   press(key);
+   assert.equal(els.position.textContent,'5 / 8');
+   press('ArrowLeft');press('ArrowLeft',true);
+   assert.equal(els.position.textContent,'4 / 8');
+   press('Escape');
+   assert.equal(focus,els.house1);
+   assert.deepEqual([writes,mask,els.count.textContent],beforeMoon);
+ }
  // Only a directed visit carries the listener's choice across the invitation.
  const cup=expected=>{
    assert.equal(els.cupCue.hidden,!expected);
