@@ -518,6 +518,12 @@ Bea gets a duck, red boots and a stove for her birthday. Her big brother finds o
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
+## Book 085 · [One Angel, With Tail](085-one-angel-with-tail.md)
+
+Bert has one job on Christmas morning. Guard a square of fresh snow for the woman who drives the snowplough. Then somebody throws his ball.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About five minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
