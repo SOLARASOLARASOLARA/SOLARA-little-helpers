@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 014** · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 015** · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -14,9 +14,13 @@ Use **Move the moon** under the ticket. The third move puts it back. No need to 
 
 Leave the moon in the dish or on the cat. Visit a cottage, then look just below the lanterns for **Back to the cat**. Keyboard visitors can Tab past the last door or Shift+Tab from the paper plane. Reloading returns the moon to the sill.
 
-## Next experiment — the understudy
+## The understudy
 
-Try a little two-reader game with the moon and the blue kitchen. One reader lends a voice to a gift, the other chooses a sound from the room or simply listens. Can the listener take a turn without performing or reading aloud? Try this in fiction first, check the real page cues, then add one short playable invitation to PLAY.md if it works. Leave the solo path alone.
+[Play it together](PLAY.md#the-understudy--a-fictional-playtest). The listener can give the red cup a sound or silence. The game uses edition 014’s controls. The app and downloads have not changed.
+
+## Next experiment — a kitchen invitation
+
+A listener in the lane cannot find the new game without the play sheet. Try a short, optional invitation inside Field notes using the real button names. Keep the solo story untouched. Can a keyboard visitor close the notes, choose a moon and reach Coffee for two without losing focus? Check the reading copy and a short phone layout before shipping.
 
 ## A flexible 48-hour sketch
 

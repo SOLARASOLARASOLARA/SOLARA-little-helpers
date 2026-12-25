@@ -59,3 +59,37 @@ Pip took the ticket. This time she read Leonard’s part. At *crescent*, Mildred
 From under the quilt came the crisp little snap of a spectacle case.
 
 Try it together. Choose a sound or a silent gesture for the punch. Swap readers on the same side and let the new reader surprise you. **Back to lane** is a perfectly good ending. The sounds are yours to make.
+
+## The understudy · a fictional playtest
+
+Pip put the moon in the milk dish.
+
+“Right,” said Mildred. “I’ll be both brothers. You’re the cup.”
+
+Pip shook her head.
+
+“The cupboard?”
+
+Pip pointed at Mildred.
+
+By the time the red cup came down, Mildred was both brothers, the cupboard, a loose hinge and a teaspoon that took an awfully long time to settle.
+
+They went back to the cat. Pip gave it the moon for a smile.
+
+This time the red cup came down without a sound.
+
+Mildred waited.
+
+Pip waited.
+
+At last Mildred whispered, “How long do I hold it up here?”
+
+Pip slid a folded napkin under her hand.
+
+### Your turn
+
+On Afternoon Lane, find **Move the moon** below the ticket. Let the listener choose by moving it or pointing. **Milk dish** means the reader makes one little clink. **Cat’s smile** means the reader sets the cup down in silence. Just listening works too. Leave the moon on the sill and read as usual.
+
+Open **Coffee for two**. Read to **Visit his brother**. Either of you can stop here with **Afternoon Lane**. If you both want to cross, choose **Visit his brother**. When you read “I got the red cup down,” try the listener’s choice. The sounds are yours to make.
+
+For an encore, leave by **Afternoon Lane** and choose **Back to the cat** to find the moon again. That shortcut appears if you moved the moon off the sill. Try the other ending to the very same sentence.

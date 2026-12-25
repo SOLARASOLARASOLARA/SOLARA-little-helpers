@@ -62,6 +62,27 @@ const env={
    els.moonMove.onclick();
    assert(els.moonPlace.textContent.includes(word));
    assert.equal(focus,els.moonMove);
+   // PLAY.md, The understudy. Try both cues and both exits before the last page.
+   if(word!=='sill'){
+     for(const cross of [false,true]){
+       els.house1.onclick();
+       for(let i=0;i<3;i++)els.next.onclick();
+       assert.match(els.next.textContent,/Visit his brother/);
+       assert.equal(els.who.textContent,'The man in the kitchen');
+       if(cross){
+         els.next.onclick();
+         assert.equal(els.who.textContent,'His brother');
+         assert.match(els.line.textContent,/I got the red cup down/);
+       }
+       els.leave.onclick();
+       assert.equal(focus,els.house1);
+       assert.equal(els.toCat.hidden,false);
+       els.toCat.onclick();
+       assert.equal(focus,els.moonMove);
+       assert(els.moonPlace.textContent.includes(word));
+       assert.deepEqual([writes,mask,els.count.textContent],beforeMoon);
+     }
+   }
    if(word==='smile'){
      els.house0.onclick();els.leave.onclick();
      assert.equal(focus,els.house0);
