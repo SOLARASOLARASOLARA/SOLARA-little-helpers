@@ -72,6 +72,7 @@ $('moonMove').onclick=()=>{
  moonStop=(moonStop+1)%moonStops.length;
  const [pose,caption]=moonStops[moonStop];
  $('moonChip').setAttribute('transform',pose);
+ if(!moonStop)$('toCat').hidden=true;
  $('moonPlace').textContent=caption
 };
 // A pair of notes left outside. No visit to the booth or entry in storage.
@@ -127,7 +128,9 @@ function jump(target,anchor){
 }
 $('toRead').onclick=()=>id<0?jump('house0','menu'):jump('who','page');
 $('toBooth').onclick=()=>jump('ticket','booth');
+$('toCat').onclick=()=>jump('moonMove','moonMove');
 function open(i,b=0){
+ if(i<0 && id>=0)$('toCat').hidden=moonStop===0;
  let old=id;id=i;beat=b;render();
  const invite=i<0 && offerPlane && mask===7;
  offerPlane=false;

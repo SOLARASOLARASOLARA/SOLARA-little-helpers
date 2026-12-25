@@ -79,6 +79,17 @@ async function run(short,wide=false){
  check($('stub').textContent.includes('my stop'),'original ending');
  click('ride');click('exitTicket');await tick();
  check(d.activeElement===$('ticket')&&fits('ticket'),'ticket return');
+ check($('toCat').hidden,'no detour at rest');
+ click('moonMove');click('moonMove');
+ async function returnToCat(route){
+   const lights=$('count').textContent;
+   check(!$('toCat').hidden&&rect('toCat').height>=44,'cat shortcut');
+   click('toCat');await tick();
+   log(route+' · caption bottom '+Math.ceil(rect('moonPlace').bottom)+' of '+w.innerHeight);
+   check(fits('moonMove')&&rect('moonPlace').bottom<=w.innerHeight&&!domOverflow(),'moon and caption fit');
+   check(d.activeElement===$('moonMove')&&$('moonPlace').textContent.includes('smile'),'same smile');
+   check(!$('express').open&&!$('flight').open&&lights===$('count').textContent,'quiet return');
+ }
  w.scrollTo(0,0);
  click('toRead');await tick();
  check(d.activeElement===$('house0')&&fits('house0')&&$('tale').hidden,'door menu');
@@ -88,6 +99,9 @@ async function run(short,wide=false){
  check(d.activeElement===$('who')&&rect('who').top>=0&&rect('line').top<w.innerHeight&&$('prev').disabled,'read first page');
  click('leave');await tick();
  check(d.activeElement===$('house0')&&!$('toBooth').hidden,'restore shortcuts');
+ await returnToCat('Early exit');
+ click('moonMove');check($('toCat').hidden&&fits('moonMove'),'back on sill');
+ click('moonMove');click('moonMove');
  if(wide)return faults;
  // Read down to the controls, then turn in each direction, including by keyboard.
  const key=key=>d.activeElement.dispatchEvent(new w.KeyboardEvent('keydown',{key,bubbles:true}));
@@ -121,6 +135,7 @@ async function run(short,wide=false){
    check(copy.top>=0 && wing.bottom<=w.innerHeight && wing.height>=44 && d.documentElement.scrollWidth<=320,'invitation fits');
    click('wing');check($('flight').open,'open on request');
    click('walk');await tick();check(d.activeElement===$('wing'),'close focus');
+   await returnToCat('After plane');
    if(i<2){finish(i);check(d.activeElement===$('house'+i),'replay')}
  }
  return faults;

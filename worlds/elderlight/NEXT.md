@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 013** · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 014** · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -12,9 +12,11 @@ Open `index.html?read` to skip the scene or `index.html?read#coffee` to start in
 
 Use **Move the moon** under the ticket. The third move puts it back. No need to open the ticket. Use current dist or a fresh export for this and the ticket’s **From top** control. The linked 011 file predates both.
 
-## Next experiment — leave the smile behind
+Leave the moon in the dish or on the cat. Visit a cottage, then look just below the lanterns for **Back to the cat**. Keyboard visitors can Tab past the last door or Shift+Tab from the paper plane. Reloading returns the moon to the sill.
 
-Try leaving the cat smiling, visiting a cottage, then finding it again without a long scroll. Check keyboard and phone routes after an early exit and after a third lantern. Does the existing booth shortcut get a reader back to the game with its caption in view? Preserve the ticket shortcut and the plane invitation. Keep the cat forgetful across reloads.
+## Next experiment — the understudy
+
+Try a little two-reader game with the moon and the blue kitchen. One reader lends a voice to a gift, the other chooses a sound from the room or simply listens. Can the listener take a turn without performing or reading aloud? Try this in fiction first, check the real page cues, then add one short playable invitation to PLAY.md if it works. Leave the solo path alone.
 
 ## A flexible 48-hour sketch
 
