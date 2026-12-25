@@ -215,6 +215,7 @@ const env={
    }
    els.pass.onclick();assert.deepEqual([mask,writes,els.count.textContent,els.post.hidden],before);
  }
+ els.express.contains=e=>[els.conductor,els.exitTicket,els.flip,els.pass,els.reread,els.ride].includes(e);
  readTicket();
  // Simulated fold geometry, real toggle and status updates.
  assert.match(read('index.html'),/id="blanket" hidden/);
@@ -226,6 +227,8 @@ const env={
  els.tuck.open=true;els.tuck.ontoggle();els.pass.onclick();
  assert.equal(els.blanket.hidden,false);
  assert.equal(focus,els.ticket);
+ // A late close event must not pull a fast reader back from the moon.
+ els.moonMove.focus();els.express.onclose();assert.equal(focus,els.moonMove);
  const step=()=>{els.moonMove.focus();els.moonMove.onclick();assert.equal(focus,els.moonMove);return els.moonPlace.textContent};
  assert.equal(step(),'Moon in the milk dish.');
  els.blanket.onclick();assert.match(els.moonPlace.textContent,/pancake/);
@@ -285,6 +288,7 @@ const env={
  els.exitFlight.onclick();assert(!els.flight.open);assert.equal(focus,els.wing);
  assert.equal(writes,before);assert.equal(Number(mask),limited?0:7);
  if(limited)await visit(true,embedded,mode,disk,true);
+ els.express.contains=e=>[els.conductor,els.exitTicket,els.flip,els.pass,els.reread,els.ride].includes(e);
  readTicket();
  els.about.onclick();els.forget.onclick();assert.equal(Number(mask),0);assert(els.post.hidden);
  await els.copy.onclick();

@@ -75,7 +75,8 @@ function describeMoon(){
 $('blanket').onclick=()=>{
  showLines=!showLines;
  $('blanket').textContent=showLines?'Hide blanket lines':'Show blanket lines';
- describeMoon()
+ describeMoon();
+ keepBlanketInView($('blanket'))
 };
 $('moonMove').onclick=()=>{
  moonStop=(moonStop+1)%moonStops.length;
@@ -121,7 +122,20 @@ $('reread').onclick=ticketTop;
 $('ticket').onclick=()=>ticketSide(false);
 $('ride').onclick=()=>ticketSide(true,true);
 $('exitTicket').onclick=$('pass').onclick=()=>express.close();
-express.onclose=()=>{if(id===-1)$('ticket').focus()};
+// Keep the opener in sight first, then make room for the next reader.
+function keepBlanketInView(anchor){
+ const button=$('blanket');
+ if(button.hidden||!window.innerHeight)return;
+ const shift=button.getBoundingClientRect().bottom+6-window.innerHeight;
+ if(shift>0 && anchor.getBoundingClientRect().top-shift>=6)
+  window.scrollBy({top:Math.ceil(shift),behavior:'instant'})
+}
+express.onclose=()=>{
+ if(id!==-1||express.open)return;
+ const ticket=$('ticket');
+ if(document.activeElement===document.body||express.contains(document.activeElement))ticket.focus();
+ if(document.activeElement===ticket&&$('tuck').open)keepBlanketInView(ticket)
+};
 function render(){
  const t=stories[id];$('guide').hidden=!!t;$('tale').hidden=!t;
  $('toRead').textContent=t?'Read this page':'Choose a door';

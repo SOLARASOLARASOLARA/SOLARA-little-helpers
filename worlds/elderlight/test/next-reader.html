@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Passing Pip’s ticket</title>
+<iframe width="320" height="360" title="Hand the phone to the next reader"></iframe>
+<pre></pre>
+<script>
+const f=document.querySelector('iframe'),out=document.querySelector('pre');
+f.onload=()=>{
+ const d=f.contentDocument,$=id=>d.getElementById(id);
+ const band=e=>{
+  const {top,bottom,height}=e.getBoundingClientRect();
+  return height?Math.round(top)+'..'+Math.round(bottom)+(top>=0&&bottom<=360?' visible':' clipped'):'hidden'
+ };
+ function report(){
+  const a=d.activeElement;
+  out.textContent=['Focus '+(a.id||a.tagName)+' '+band(a),
+   'Ticket open '+$('express').open+' · game '+$('tuck').open,
+   ...['moonMove','moonPlace','kitchen','blanket'].map(id=>id+' '+band($(id))),
+   $('moonPlace').textContent,'Overflow '+(d.documentElement.scrollWidth>320)].join('\n')
+ }
+ $('size').click();
+ if(location.search.includes('duet')){$('about').click();$('findMoon').click()}
+ $('ticket').scrollIntoView({block:'center'});$('ticket').focus();$('ticket').click();
+ $('flip').click();$('ride').click();
+ const s=$('tuck').querySelector('summary');
+ s.focus();s.scrollIntoView({block:'center'});
+ for(const evt of ['focusin','scroll','toggle','close','click','keyup'])d.addEventListener(evt,()=>requestAnimationFrame(report),true);
+ report()
+};
+f.src='../dist/index.html?read';
+</script></html>
