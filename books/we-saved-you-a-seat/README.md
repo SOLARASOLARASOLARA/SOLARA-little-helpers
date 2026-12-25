@@ -500,6 +500,12 @@ A pair of jeans goes for gold in Dryer Six. Kit is on the microphone. The other 
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
+## Book 082 · [The Last Skater](082-the-last-skater.md)
+
+A penguin on a scrap of Christmas paper has spent his whole life skating to the left. Then a boy finds him in Gran’s kitchen drawer.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
