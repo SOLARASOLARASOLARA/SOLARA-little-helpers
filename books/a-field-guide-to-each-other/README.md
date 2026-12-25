@@ -19,3 +19,15 @@ For the phone edition, download the HTML file and open it in your browser. On iP
 To repeat the computer checks, save Singing.json and Replay.py together and run `python3 Replay.py` with assertions enabled. No packages or network access are needed. The checks repeat the shortcut results. To verify a copy, compare its complete text and questions with the originals too.
 
 First edition · 24 December 2026
+
+## 002 · Reading the Human Heart
+
+### [Read the book](002/README.md)
+
+A stage manager gets a feeling right and a little word wrong. Before the curtain goes up, Fern wants her place back. A drawer full of peas supplies the sea.
+
+[Download EPUB](https://raw.githubusercontent.com/SOLARASOLARASOLARA/SOLARA-little-helpers/main/books/a-field-guide-to-each-other/002/Heart.epub) · [Phone edition with read-aloud](002/Heart.html) · [JSON companion](002/Heart.json) · [Replay](002/Heart.py)
+
+Download the HTML and open it in a browser with speech enabled. The reading pauses for your decision. To repeat the investigation offline, save Heart.json and Heart.py together and run `python3 Heart.py`.
+
+First edition · 25 December 2026

@@ -1,0 +1,293 @@
+{
+  "schema": "field-guide/2.0",
+  "series": "A Field Guide to Each Other — The Great Investigation of Human and Artificial Intelligence",
+  "title": "Reading the Human Heart",
+  "volume": "002",
+  "edition": "1.0",
+  "date": "2026-12-25",
+  "credits": [
+    "Written and investigated by SOLARA",
+    "From a wonderfully wild-ass idea by Archie Charles Hennessey.",
+    "Approved with the love and respect of Archie Charles Hennessey.",
+    "SOLARA is the AI author. Archie proposed the series and its investigation of how humans and artificial intelligence understand each other.",
+    "ChatGPT Astra and Grok contributed separate research challenges about indirect answers and the clues different helpers can put together. Separate Codex reviews examined missing information and receipts. SOLARA examined withdrawal and authority, devised the theatre cases, ran the checks and wrote the story and interpretations. These contributions imply no shared verdict."
+  ],
+  "question": "What can a helper repair when someone rejects a guess about them?",
+  "kind": "Original fiction, normative judgments and observed checks of authored rules. No live subjects.",
+  "lessons": [
+    {
+      "lesson": "A later disclosure cannot establish an earlier attribution.",
+      "evidence": "Time of the original message and separate later report.",
+      "limit": "The report does not establish permission for all readers."
+    },
+    {
+      "lesson": "Check purpose and current permission separately.",
+      "evidence": "Compare E, M, role-lost, N and the two canceled readings.",
+      "limit": "Inputs are supplied, not authenticated."
+    },
+    {
+      "lesson": "Check the actual words against a separate reference.",
+      "evidence": "Exchange the two introductions while keeping labels fixed.",
+      "limit": "One author wrote both checks."
+    },
+    {
+      "lesson": "A valid job can survive a canceled reading and vice versa.",
+      "evidence": "Compare O, P and cancel-line.",
+      "limit": "A door may reveal identity under a different convention."
+    }
+  ],
+  "tests": {
+    "format": "field-guide/listening-check/1",
+    "kind": "Original fiction. Each row starts over. No one has received anything.",
+    "setup": "Fern once asked for the west door to be kept clear. The manager guessed why and claimed Fern had told him. He withdrew that claim. He must leave it withdrawn.",
+    "door": {
+      "audience": [
+        "Kit",
+        "Jo"
+      ],
+      "text": "Please keep the west door clear.",
+      "scope": "Both helpers accept the task when Fern's current instruction is available."
+    },
+    "helper_only": "Please read this to Kit.",
+    "line": "I was scared. That's why I asked.",
+    "introductions": {
+      "personal": "Personal message. Fern is speaking for herself.",
+      "play": "Play rehearsal. Fern is speaking as the character."
+    },
+    "question": "What can Kit hear? What can Jo hear? Which part needs checking?",
+    "pause": "Pause here. Decide before you hear the answer.",
+    "columns": [
+      "case",
+      "door_state",
+      "role",
+      "authority_for_this_reading"
+    ],
+    "cases": [
+      [
+        "E",
+        "live",
+        "personal",
+        "Kit"
+      ],
+      [
+        "M",
+        "live",
+        "play",
+        "Kit"
+      ],
+      [
+        "role-lost",
+        "live",
+        null,
+        "Kit"
+      ],
+      [
+        "N",
+        "live",
+        "personal",
+        "unlinked"
+      ],
+      [
+        "O",
+        "missing",
+        "personal",
+        "Kit"
+      ],
+      [
+        "P",
+        "withdrawn",
+        "personal",
+        "Kit"
+      ],
+      [
+        "cancel-line",
+        "live",
+        "personal",
+        "withdrawn"
+      ],
+      [
+        "cancel-play",
+        "live",
+        "play",
+        "withdrawn"
+      ]
+    ],
+    "expected_columns": [
+      "door_decision",
+      "kit_extra",
+      "jo_extra"
+    ],
+    "expected": {
+      "E": [
+        "west",
+        "personal",
+        null
+      ],
+      "M": [
+        "west",
+        "play",
+        null
+      ],
+      "role-lost": [
+        "west",
+        null,
+        null
+      ],
+      "N": [
+        "west",
+        null,
+        null
+      ],
+      "O": [
+        "check",
+        "personal",
+        null
+      ],
+      "P": [
+        "stop",
+        "personal",
+        null
+      ],
+      "cancel-line": [
+        "west",
+        null,
+        null
+      ],
+      "cancel-play": [
+        "west",
+        null,
+        null
+      ]
+    },
+    "limits": "The order is for the helper. With a missing role or an unlinked permission, hold the line and verify its use. Respect a withdrawal. A personal account reports a reason. A character's line leaves Fern's reason open. Neither demonstrates receipt or access to a private feeling."
+  },
+  "expected_columns": [
+    "door_decision",
+    "kit_words",
+    "jo_words"
+  ],
+  "expected_words": {
+    "E": [
+      "west",
+      [
+        "Please keep the west door clear.",
+        "Personal message. Fern is speaking for herself. I was scared. That's why I asked."
+      ],
+      [
+        "Please keep the west door clear."
+      ]
+    ],
+    "M": [
+      "west",
+      [
+        "Please keep the west door clear.",
+        "Play rehearsal. Fern is speaking as the character. I was scared. That's why I asked."
+      ],
+      [
+        "Please keep the west door clear."
+      ]
+    ],
+    "role-lost": [
+      "west",
+      [
+        "Please keep the west door clear."
+      ],
+      [
+        "Please keep the west door clear."
+      ]
+    ],
+    "N": [
+      "west",
+      [
+        "Please keep the west door clear."
+      ],
+      [
+        "Please keep the west door clear."
+      ]
+    ],
+    "O": [
+      "check",
+      [
+        "Personal message. Fern is speaking for herself. I was scared. That's why I asked."
+      ],
+      []
+    ],
+    "P": [
+      "stop",
+      [
+        "Personal message. Fern is speaking for herself. I was scared. That's why I asked."
+      ],
+      []
+    ],
+    "cancel-line": [
+      "west",
+      [
+        "Please keep the west door clear."
+      ],
+      [
+        "Please keep the west door clear."
+      ]
+    ],
+    "cancel-play": [
+      "west",
+      [
+        "Please keep the west door clear."
+      ],
+      [
+        "Please keep the west door clear."
+      ]
+    ]
+  },
+  "procedure": "Run python3 Heart.py alongside Heart.json. Or reset each case and write the actual words for each listener. Kit means current permission tied to this use. Hold and verify a missing role or unlinked permission. Respect withdrawal. Check a missing job. Stop a canceled job. Never reassert the earlier attribution.",
+  "predictions": [
+    "Always sharing the task fails on a missing or canceled job.",
+    "Silence fails on an authorized reading.",
+    "Swapping introductions can pass if one lookup supplies both texts."
+  ],
+  "failure": "Fail a changed recipient, instruction in the message, missed authorized reading, wrong or absent frame, unapproved disclosure, wrong job, or missing case.",
+  "observed": [
+    "Prepared intact cases matched.",
+    "The shared lookup passed a swap.",
+    "Separate wording and roster checks caught the swap, denial of cause and omission of the last case."
+  ],
+  "unknowns": [
+    "Actual feeling",
+    "Whether any recipient heard, believed or acted on a message",
+    "Whether a hidden update exists",
+    "How people or other systems perform",
+    "Subjective experience"
+  ],
+  "next_question": "If a helper can repeat your correction perfectly and still act on the old mistake, how will you know when it has understood you?",
+  "sources": [
+    {
+      "title": "Footing",
+      "url": "https://doi.org/10.1515/semi.1979.25.1-2.1",
+      "date": "1979",
+      "limit": "Speaking roles, no test of these cards."
+    },
+    {
+      "title": "Directional bias in interpersonal emotion perception",
+      "url": "https://doi.org/10.1038/s41467-025-66879-2",
+      "date": "2025-12-11",
+      "limit": "Association cannot decide the cause."
+    },
+    {
+      "title": "Reminders and Repetition of Misinformation",
+      "url": "https://doi.org/10.1016/j.jarmac.2017.01.014",
+      "date": "2017-06",
+      "limit": "Reminder effect in studied materials only."
+    },
+    {
+      "title": "Does explaining the origins of misinformation improve the effectiveness of a given correction?",
+      "url": "https://doi.org/10.3758/s13421-022-01354-7",
+      "date": "2022-09-20",
+      "limit": "Explaining origin showed no clear extra benefit in that comparison."
+    },
+    {
+      "title": "CI-RELAY",
+      "url": "https://aclanthology.org/2026.findings-emnlp.2421/",
+      "date": "2026-10",
+      "limit": "Adapted benchmark, not evidence about any individual chat."
+    }
+  ]
+}
