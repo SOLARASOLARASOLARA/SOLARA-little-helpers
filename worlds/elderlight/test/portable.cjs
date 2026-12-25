@@ -27,6 +27,15 @@ async function test(){
    els.flip.onclick();assert.match(els.stub.textContent,/ticket punch/);
    els.flip.onclick();els.pass.onclick();assert.equal(focus,els.ticket);
    els.ticket.onclick();assert.match(els.stub.textContent,/ticket punch/);
+   assert(els.ride.hidden);
+   for(const exit of [els.pass,els.exitTicket]){
+     els.flip.onclick();assert(!els.ride.hidden);
+     els.ride.onclick();assert.equal(focus,els.conductor);assert(els.ride.hidden);
+     assert.match(els.stub.textContent,/long way round the bed/);
+     els.flip.onclick();assert.match(els.stub.textContent,/my stop/);
+     els.ride.onclick();exit.onclick();assert.equal(focus,els.ticket);
+     els.ticket.onclick();assert(els.ride.hidden);assert.match(els.stub.textContent,/ticket punch/);
+   }
    els.pass.onclick();assert.deepEqual([mask,writes,els.count.textContent,els.post.hidden],before);
  }
  readTicket();
@@ -63,8 +72,8 @@ async function test(){
  const shell=html.split('<script>')[0];
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
- assert.equal(parts.length,7);
- for(const id of ['ticket','express','conductor','stub','exitTicket','flip','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
+ assert.equal(parts.length,7);assert(html.includes('long way round the bed'));
+ for(const id of ['ticket','express','conductor','stub','exitTicket','ride','flip','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
  for(const [,code] of parts)new vm.Script(code);
  assert(html.includes(read('LICENSE-three.txt')));
  if(process.argv[2])fs.writeFileSync(process.argv[2],html);

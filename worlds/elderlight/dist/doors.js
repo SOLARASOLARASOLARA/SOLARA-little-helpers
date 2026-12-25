@@ -52,18 +52,22 @@ $('walk').onclick=$('exitFlight').onclick=()=>flight.close();
 flight.onclose=()=>{if(id===-1&&mask===7)$('wing').focus()};
 // A pair of notes left outside. No visit to the booth or entry in storage.
 const express=$('express');
-function ticketSide(reverse){
- $('conductor').textContent=reverse?'Pip’s reply':'Leonard’s note';
- $('stub').textContent=reverse?
+function ticketSide(reverse,returning=false){
+ $('conductor').textContent=returning?'Pip’s return':reverse?'Pip’s reply':'Leonard’s note';
+ $('stub').textContent=returning?
+  '“Yes.” Dad got off at the rug. He stood there in his socks until I asked what he was waiting for. “My little girl drives the last train. I walk her home.” He took my hand. We went the long way round the bed.':
+  reverse?
   'You can read my side too. I held the ticket up to the lamp. A little moon fell on my pillow. I moved it along the wall, over the wardrobe and down Dad’s nose. He opened one eye. “Is this my stop?”':
   'I used to be the voice at the station. Today I spent all afternoon filing a ticket punch into the shape of a crescent. Here’s the first ticket, for Pip. You’re welcome to read it. “The Bedtime Express. One child. One moon. Either may sit by the window.”';
- $('flip').textContent=reverse?'Read Leonard’s note':'Read Pip’s reply';
- $('flip').onclick=()=>ticketSide(!reverse);
+ $('ride').hidden=!reverse||returning;
+ $('flip').textContent=returning?'Back to Pip’s reply':reverse?'Flip over':'Read Pip’s reply';
+ $('flip').onclick=()=>ticketSide(returning||!reverse);
  if(!express.open)express.showModal();
  express.scrollTop=0;
  $('conductor').focus({preventScroll:true})
 }
 $('ticket').onclick=()=>ticketSide(false);
+$('ride').onclick=()=>ticketSide(true,true);
 $('exitTicket').onclick=$('pass').onclick=()=>express.close();
 express.onclose=()=>{if(id===-1)$('ticket').focus()};
 function render(){

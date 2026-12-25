@@ -39,7 +39,7 @@ async function run(short,wide=false){
  const inside=id=>rect(id).top>=rect('express').top && rect(id).bottom<=rect('express').bottom &&
    rect(id).height>=44 && $(id).contains(d.elementFromPoint(rect(id).left+rect(id).width/2,rect(id).top+rect(id).height/2));
  click('ticket');
- for(const voice of ['Leonard’s note','Pip’s reply']){
+ for(const voice of ['Leonard’s note','Pip’s reply','Pip’s return']){
    await tick();
    check(d.activeElement===$('conductor') && $('conductor').textContent===voice && dialog.scrollTop===0,'begin '+voice);
    check(rect('stub').top>=bar.getBoundingClientRect().bottom && rect('stub').top+parseFloat(w.getComputedStyle($('stub')).lineHeight)<=rect('express').bottom,'opening line '+voice);
@@ -48,11 +48,21 @@ async function run(short,wide=false){
    log(voice+' · scroll '+dialog.scrollTop+' · heading y '+Math.round(rect('conductor').top)+' · flip y '+Math.round(rect('flip').top));
    check(rect('conductor').top>=rect('express').top && inside('exitTicket') && dialog.scrollWidth<=dialog.clientWidth,'visible heading and exit '+voice);
    check(rect('stub').bottom-parseFloat(w.getComputedStyle($('stub')).lineHeight)>=top && rect('flip').top>=top && inside('flip') && inside('pass'),'last line and controls '+voice);
-   if(voice==='Leonard’s note')click('flip');
+   if(voice==='Pip’s reply'){
+     check(inside('ride')&&rect('ride').top>=top,'return trip available');
+     click('ride');
+   }else{
+     check($('ride').hidden,'no extra ride button '+voice);
+     if(voice==='Leonard’s note')click('flip');
+   }
  }
  click('pass');await tick();
  check(!dialog.open && d.activeElement===$('ticket'),'bottom exit');
- click('ticket');await tick();click('exitTicket');await tick();
+ click('ticket');await tick();
+ check($('ride').hidden && $('conductor').textContent==='Leonard’s note','fresh ticket');
+ click('flip');click('ride');click('flip');
+ check($('stub').textContent.includes('my stop'),'original ending');
+ click('ride');click('exitTicket');await tick();
  check(d.activeElement===$('ticket')&&fits('ticket'),'ticket return');
  w.scrollTo(0,0);
  click('toRead');await tick();

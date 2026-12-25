@@ -66,12 +66,16 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 #express{width:min(30rem,94vw);overflow-wrap:anywhere}
 #conductor{font-size:clamp(1.45rem,6vw,2rem)}
 #stub{font:1.25rem/1.48 Georgia,serif;color:var(--bone)}
-#flip,#pass{width:100%;padding:12px;border-radius:16px;font-weight:600}
-#flip{background:var(--sun);color:var(--navy)}
-#flip:hover{background:var(--bone)}
+.ticketChoices{display:flex;gap:10px;flex-wrap:wrap}
+.ticketChoices button{flex:1 1 7rem;min-width:0}
+#ride,#flip,#pass{width:100%;padding:12px;border-radius:16px;font-weight:600}
+#express .ticketChoices button{padding:8px 4px}
+#ride,#flip{background:var(--sun);color:var(--navy)}
+#ride:hover,#flip:hover{background:var(--bone)}
+#ride:not([hidden])+#flip{background:transparent;border:1px solid #668098;color:var(--mint)}
 #pass{margin-top:8px}
 .large #stub{font-size:1.55rem}
-.large :is(#ticket,#sign,#flip,#pass){font-size:1.2rem}
+.large :is(#ticket,#sign,#ride,#flip,#pass){font-size:1.2rem}
 
 #shortcuts{display:none}
 @media(max-width:850px){
