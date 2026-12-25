@@ -107,16 +107,23 @@ function ticketTop(){
  express.scrollTop=0;
  $('conductor').focus({preventScroll:true})
 }
-// Reveal Pip’s opening line without moving focus or scrolling the lane.
+// Keep the focused heading above the opening words, inside the ticket.
 $('tuck').ontoggle=()=>{
  const fold=$('tuck');
  if(!fold.open)$('postbag').open=false;
  if(!express.open||fold.hidden||!fold.open)return;
  $('blanket').hidden=false;
+ revealOpening(fold)
+};
+$('postbag').ontoggle=()=>{
+ if(express.open&&$('tuck').open&&$('postbag').open)revealOpening($('postbag'))
+};
+function revealOpening(fold){
  const first=fold.querySelector('p').getBoundingClientRect();
  const bottom=express.getBoundingClientRect().bottom;
  if(first.bottom>bottom-8){
-  const room=fold.getBoundingClientRect().top-$('exitTicket').parentElement.getBoundingClientRect().bottom-6;
+  const edge=Math.max(express.getBoundingClientRect().top,$('exitTicket').parentElement.getBoundingClientRect().bottom);
+  const room=fold.getBoundingClientRect().top-edge-6;
   express.scrollTop+=Math.max(0,Math.min(room,first.bottom-bottom+12))
  }
 };

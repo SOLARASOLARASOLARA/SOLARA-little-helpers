@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>The ink stain · keyboard check</title>
+<iframe width="320" height="360" title="Return ticket"></iframe>
+<p>Tab from the open game. Press Enter. Look for Dad’s heading and opening together. Escape returns to the ticket.</p>
+<pre></pre>
+<script>
+const frame=document.querySelector('iframe'),out=document.querySelector('pre');
+frame.onload=()=>{
+ const d=frame.contentDocument,$=id=>d.getElementById(id);
+ const box=$('express'),letter=$('postbag'),head=letter.querySelector('summary'),first=letter.querySelector('p');
+ const bounds=e=>e.getBoundingClientRect();
+ function report(){
+  const top=Math.max(bounds(box).top,bounds($('exitTicket').parentElement).bottom),end=bounds(box).bottom;
+  const inside=e=>bounds(e).top>=top&&bounds(e).bottom<=end;
+  const range=d.createRange();range.selectNodeContents(first);
+  const line=letter.open&&range.getClientRects()[0];
+  out.textContent=[
+   'Focus '+(d.activeElement===head?'Dad':d.activeElement.id||d.activeElement.tagName),
+   'Ticket '+box.open+' letter '+letter.open+' scroll '+box.scrollTop,
+   'Reading area '+Math.ceil(top)+' to '+Math.floor(end),
+   'Heading '+Math.round(bounds(head).top)+' to '+Math.round(bounds(head).bottom),
+   line?'First line '+Math.round(line.top)+' to '+Math.round(line.bottom):'No line',
+   letter.open?'Opening ends '+Math.round(bounds(first).bottom):'Letter folded',
+   'Fits across '+(box.scrollWidth<=box.clientWidth),
+   !box.open||!letter.open?'Waiting':inside(head)&&inside(first)&&d.activeElement===head?'PASS together':'FAIL together'
+  ].join('\n')
+ }
+ for(const evt of ['focusin','scroll','toggle','close'])d.addEventListener(evt,()=>requestAnimationFrame(report),true);
+ for(const id of ['size','ticket','flip','ride'])$(id).click();
+ const game=$('tuck').querySelector('summary');
+ game.focus();game.click();report()
+};
+frame.src='../dist/index.html?read';
+</script></html>
