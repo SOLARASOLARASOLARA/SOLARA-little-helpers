@@ -554,6 +554,12 @@ The little blue boat takes visitors out to watch Gloria blow smoke rings. Today 
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
+## Book 091 · [The Zoo at Number Nine](091-the-zoo-at-number-nine.md)
+
+Dad’s zoo opens at breakfast. A crocodile has just eaten the cricket results. On Wednesday the keeper needs a day off.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
