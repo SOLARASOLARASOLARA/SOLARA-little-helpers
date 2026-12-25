@@ -145,3 +145,23 @@ Pip moved the moon again. Dad curled one finger under his nose. Pip put hers und
 “In case you forget yours.”
 
 Open **Who tucks in the moon?** on the return ticket. Close the ticket. By the moon, choose **Show blanket lines** whenever you like. Move the moon to change the line. Choose **Hide blanket lines** for an improvised ending.
+
+## The repair shop · a fictional rehearsal
+
+Pip ran a finger along the table.
+
+“Which part wears out first?”
+
+“The blades,” said Dad. “All that going round.”
+
+They opened **Grandpa’s repair ticket** on the last page of The crooked helicopter.
+
+“The feet!” said Pip.
+
+Dad looked under the table. Two pale tracks ran the length of the wood.
+
+“Shall we fix the table too?”
+
+“Certainly not. That’s the airport.”
+
+Before unfolding the ticket, guess what wore out. Afterward, point to the part you’d keep. Either player can leave the shop whenever they like.

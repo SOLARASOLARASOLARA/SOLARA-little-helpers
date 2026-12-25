@@ -240,6 +240,19 @@ const env={
    els['house'+i].onclick();
    for(let j=0;j<8;j++){
      assert.equal(els.line.textContent,env.LaneBook.stories[i].pages[j]);
+     assert.equal(els.repair.hidden,!(i===0 && j===7));
+     if(!els.repair.hidden){
+       assert.equal(els.repair.open,false);
+       const saved=[mask,writes];
+       els.repairLabel.focus();els.repair.open=true;
+       press('ArrowLeft');
+       assert.equal(focus,els.who);
+       assert(els.repair.hidden && !els.repair.open);
+       assert.deepEqual([mask,writes],saved);
+       press('ArrowRight');
+       assert(!els.repair.hidden && !els.repair.open);
+       els.repair.open=true;
+     }
      els.next.onclick()
    }
    if(limited){
@@ -285,7 +298,7 @@ const env={
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
  assert.equal(parts.length,quiet?3:7);assert(html.includes('long way round the bed'));
- for(const id of ['toCat','moonMove','moonPlace','blanket','moonChip','ticket','express','tuck','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
+ for(const id of ['repair','repairLabel','toCat','moonMove','moonPlace','blanket','moonChip','ticket','express','tuck','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
  for(const [,code] of parts)new vm.Script(code);
  if(quiet){
    assert.deepEqual(requests,['index.html','lane.css','stories.js','doors.js']);

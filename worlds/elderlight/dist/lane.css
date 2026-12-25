@@ -128,6 +128,9 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 .large #pageStart{font-size:1.2rem}
 
 #tuck{margin-top:1rem;border-top:1px solid var(--rim)}
-#tuck summary{cursor:pointer;color:var(--mint);min-height:44px;padding:.75rem 0;font-weight:600}
+#repair{border-top:1px dashed var(--rim);margin:1rem 0}
+#repair p{margin:0 0 .75em}
+#repair b{color:var(--sun)}
+#tuck summary,#repair summary{cursor:pointer;color:var(--mint);min-height:44px;padding:.75rem 0;font-weight:600}
 #tuck p:last-child{color:var(--hint);margin-bottom:0}
-.large #tuck{font-size:1.25rem}
+.large #tuck,.large #repair{font-size:1.25rem}

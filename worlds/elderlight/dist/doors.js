@@ -129,6 +129,10 @@ function render(){
  $('page').setAttribute('aria-label',t?t.title:'Choose an Afternoon Door');
  $('land').setAttribute('aria-label',t?t.label:'A street of three seaside cottages');
  $('hint').textContent=t?'Drag to look around':'Tap a cottage · Drag to explore';
+ const tag=$('repair');
+ if(id===0 && beat===6 && document.activeElement===$('repairLabel'))$('who').focus({preventScroll:true});
+ tag.open=false;
+ tag.hidden=!(id===0 && beat===7);
  const cue=id===1 && beat===4 && cupChoice;
  $('cupCue').hidden=!cue;
  $('cupCue').textContent=cue?(cue===1?'Red cup · Clink!':'Red cup · Silence.'):'';

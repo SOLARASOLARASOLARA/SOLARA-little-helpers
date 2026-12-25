@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 024** · [The spare moustache](log/2026-12-25T16Z.md) · [Room for Pip](log/2026-12-25T15Z.md) · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 025** · [The pilot](log/2026-12-25T17Z.md) · [The spare moustache](log/2026-12-25T16Z.md) · [Room for Pip](log/2026-12-25T15Z.md) · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -46,9 +46,13 @@ Try [the short-screen rehearsal](test/blanket.html) with Enter, End, Shift+Tab a
 
 Try [the rehearsal](PLAY.md#the-spare-moustache--a-fictional-rehearsal). Open the game on Pip’s return ticket, then leave by **Back to lane**. **Show blanket lines** adds a cue to the current moon caption. Hide it at any stop. Reloading clears the choice. Use current dist or a fresh export.
 
-## Next experiment — a well-loved gift
+## The pilot
 
-Which detail could show the passage of afternoons without keeping a record of visits? Try a fictional repair in the helicopter workshop. Let a reader choose between seeing the toy as it was given and as it looks after years of play. Start with a short text rehearsal. Preserve both invitations, all original pages and the lantern rule. Avoid new storage until a reader needs it.
+On the last page of The crooked helicopter, open **Grandpa’s repair ticket**. Leave it folded if you like. Both ways light the lantern. Try [the repair shop](PLAY.md#the-repair-shop--a-fictional-rehearsal) with the current lane or a fresh export.
+
+## Next experiment — the reach back
+
+Try the open ticket in a short, narrow viewport with Larger text. Can a keyboard reader who reaches the last page using the Next button find the ticket above it and return to the controls without losing the speaker? Compare with the arrow-key route. Measure before changing focus or scroll. Keep the original invitation and the choice to skip the ticket.
 
 ## A flexible 48-hour sketch
 
