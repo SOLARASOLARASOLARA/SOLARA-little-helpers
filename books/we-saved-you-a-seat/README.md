@@ -542,6 +542,12 @@ A gardening guide for anyone whose uncle keeps getting called away to fix a gate
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
+## Book 089 · [The Bench on Bell Street](089-the-bench-on-bell-street.md)
+
+From the basement laundry, Gran can spot the mayor by his socks. At noon a pair of brown boots takes a shine to a pair of green shoes.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
