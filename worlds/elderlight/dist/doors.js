@@ -134,16 +134,26 @@ document.addEventListener('keydown',e=>{
 });
 $('size').onclick=()=>{const large=document.body.classList.toggle('large');$('size').textContent=large?'Aa  Standard text':'Aa  Larger text';$('size').setAttribute('aria-pressed',String(large))};
 $('about').onclick=()=>{
- show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p><p>Tap a cottage or pick its title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave. With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.</p><p>Only the three lights are saved locally for this lane. No account, recording or network AI is required by the story. The separate Harbor has its own simulated ledger.</p><p>Afternoon Lane · Three.js r160<br>Created with SOLARA and Archie Hennessey’s love.</p><button id="forget">Clear saved lanterns</button>');
+ const camera=window.laneReading?'':' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.';
+ const harbor=window.offlineLane?'':' The separate Harbor has its own simulated ledger.';
+ show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p><p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>Only the three lights are saved locally for this lane. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Created with SOLARA and Archie Hennessey’s love.</p><button id="forget">Clear saved lanterns</button>');
  $('forget').onclick=()=>{mask=0;save();open(-1);$('notes').close()}
 };
 $('copy').onclick=async()=>{
  if(location.protocol==='file:'||window.offlineLane)return show('Offline lane','<p>The three stories are already available locally. Keep the files together if you opened a folder copy.</p>');
  try{
   const text=async f=>{let r=await fetch(f);if(!r.ok)throw Error(f);return r.text()};
-  let [html,css,license,...scripts]=await Promise.all(['index.html','lane.css','LICENSE-three.txt','three.min.js','elderlane.js','memory.js','eldertales.js','stories.js','doors.js'].map(text));
-  html=html.split('<script src=')[0].replace('<link rel="stylesheet" href="lane.css">',()=>'<style>'+css+'</style>').replace('href="index.html"','href="#"').replace(/<a href="harbor.html".*?<\/a>/,'')+'<!-- '+license+' -->'+'<script>window.offlineLane=true;<\/script>'+scripts.map(s=>'<script>'+s.replace(/<\/script/gi,'<\\/script')+'<\/script>').join('')+'</body></html>';
-  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='Elderlight-Afternoon-Lane.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+  const quiet=window.laneReading;
+  const scene=quiet?[]:['LICENSE-three.txt','three.min.js','elderlane.js','memory.js','eldertales.js'];
+  const [page,css,...scripts]=await Promise.all(['index.html','lane.css',...scene,'stories.js','doors.js'].map(text));
+  let html=page.split('<script src=')[0]
+   .replace('<link rel="stylesheet" href="lane.css">',()=>'<style>'+css+'</style>')
+   .replace('href="index.html"','href="#"').replace(/<a href="harbor.html".*?<\/a>/,'');
+  if(quiet)html=html.replace(/<a id="viewMode".*?<\/a>/,'');
+  else html+='<!-- '+scripts.shift()+' -->';
+  html+='<script>window.offlineLane=true;'+(quiet?'window.laneReading=true;':'')+'<\/script>';
+  html+=scripts.map(s=>'<script>'+s.replace(/<\/script/gi,'<\\/script')+'<\/script>').join('')+'</body></html>';
+  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download=quiet?'Elderlight-Reading.html':'Elderlight-Afternoon-Lane.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
  }catch{show('Copy unavailable','<p>Try again when the connection returns. The stories are still open.</p>')}
 };
 function graphics(){
@@ -240,9 +250,12 @@ function graphics(){
 if(window.laneReading || (window.offlineLane && new URLSearchParams(location.search).has('read'))){
  $('land').hidden=true;
  document.body.classList.add('reading');
- $('viewMode').textContent='Visit the 3D lane';
- $('viewMode').href='?view';
- document.querySelector('.brand').href='?read'
+ if($('viewMode')){
+  $('viewMode').textContent='Visit the 3D lane';
+  $('viewMode').href='?view';
+  document.querySelector('.brand').href='?read'
+ }
+ if(location.protocol!=='file:')$('copy').textContent='Save reading copy'
 }else try{world=graphics();world.draw()}catch(e){
  console.warn(e);world=null;document.querySelector('.tools').hidden=true;
  $('land').style.height='105px';$('port').hidden=true;$('hint').hidden=true;

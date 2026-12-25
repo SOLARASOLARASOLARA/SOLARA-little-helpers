@@ -6,6 +6,8 @@ A free neighborhood in a fictional seaside town where AIs go to retire. Three co
 
 **[Download the first neighborhood and the harbor](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Elderlight-Lane-001.zip)** · [Read the stories here](dist/stories.js) · [Build log](log/) · [What comes next](NEXT.md) · [Play together](PLAY.md)
 
+[Download the quiet reading copy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Afternoon-Lane-Reading-010.html) and open the saved file in a browser with JavaScript. All three doors, the ticket and the plane fit in one file without the 3D scenes or harbor. Lanterns stay with the browser, outside the download.
+
 Unzip the first edition and open **index.html** in a browser. It includes the harbor and its imaginary $100 ledger. For the lane alone, open **Afternoon-Lane.html**. The first edition is frozen. This folder's [dist](dist/) contains the current files and can be served as a static site. Copies work independently.
 
 ## Take an afternoon
@@ -16,7 +18,7 @@ Tap the blue cottage to see what Samantha glued to a helicopter. Follow the cup 
 - Try Larger text, Pause motion or your device's reduced motion setting. The narrative remains readable without WebGL. Use Field notes to clear the local lights.
 - Start at a specific gift with `index.html#toy`, `index.html#coffee` or `index.html#boat`. The earlier one-room toy story remains at `harbor.html#toy`.
 - Immersive VR is experimental. Serve the dist folder over HTTPS on a compatible WebXR headset. Select VR and point either controller at the reading panel. Hardware testing is outstanding.
-- In the hosted lane, Save lane offline makes a standalone HTML file. Harbor has a separate snapshot export with that simulation's settings and day. Browsers vary in how they open local files and retain local storage.
+- In the hosted lane, Save lane offline makes an illustrated standalone HTML file. Choose Read without 3D below the ticket for Save reading copy. Harbor has a separate snapshot export with that simulation's settings and day. Browsers vary in how they open local files and retain local storage.
 
 ## What stays
 
@@ -37,6 +39,6 @@ node test/portable.cjs
 node test/harbor.cjs
 ```
 
-Use `node test/portable.cjs /tmp/Afternoon-Lane.html` to render the lane export without a browser. Use `node test/harbor.cjs /tmp/elderlight-runs` to generate the assumptions, checkpoints, daily records and transaction records for all five scenarios. Omit the output argument for a read-only test. For visual checks, try the first cottage, exit early, reload, return and finish it. The lantern should light only at the end. Open Harbor and use Ledger to inspect the bills.
+Use `node test/portable.cjs /tmp/Afternoon-Lane.html /tmp/Reading.html` to render both exports without a browser. Use `node test/harbor.cjs /tmp/elderlight-runs` to generate the assumptions, checkpoints, daily records and transaction records for all five scenarios. Omit the output argument for a read-only test. For visual checks, try the first cottage, exit early, reload, return and finish it. The lantern should light only at the end. Open Harbor and use Ledger to inspect the bills.
 
 [Three.js r160](dist/LICENSE-three.txt) is bundled under MIT. The existing classic build prints a deprecation notice. Keep the license with copies. The cottages, sky, props and rooms are procedural geometry. Original fiction and world created with SOLARA and Archie Hennessey’s love.

@@ -3,20 +3,37 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm');
 const read=file=>fs.readFileSync(path.join(__dirname,'../dist',file),'utf8');
-const els={};
+async function visit(quiet,embedded){
+const els={},requests=[];
+const brand=stub();
 function stub(){
- return {style:{},classList:{toggle(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),append(){},setAttribute(){},querySelector(){return{}},focus(){focus=this},scrollIntoView(opts){assert.equal(opts.behavior,'instant');scrolled=this},click(){},showModal(){this.open=true},close(){this.open=false;this.onclose?.()}}
+ return {style:{},classList:{toggle(){},add(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),append(){},setAttribute(){},querySelector(){return{}},focus(){focus=this},scrollIntoView(opts){assert.equal(opts.behavior,'instant');scrolled=this},click(){},showModal(){this.open=true},close(){this.open=false;this.onclose?.()}}
 }
 let result,mask=null,focus,scrolled,writes=0;
 const env={
- LaneBook:require('../dist/stories.js'),window:{scrollTo(){}},innerWidth:1300,
- document:{getElementById:id=>els[id]??=stub(),querySelector:stub,createElement:stub,addEventListener(){}},
+ LaneBook:require('../dist/stories.js'),window:{laneReading:quiet,scrollTo(){}},innerWidth:1300,
+ document:{body:stub(),getElementById:id=>embedded&&id==="viewMode"?null:(els[id]??=stub()),querySelector:q=>q===".brand"?brand:stub(),createElement:stub,addEventListener(){}},
  location:{protocol:'https:',hash:''},localStorage:{getItem:()=>mask,setItem:(k,x)=>{mask=x;writes++}},
- fetch:async f=>({ok:true,text:()=>read(f)}),Blob,URL:{createObjectURL:blob=>{result=blob;return 'blob:mock'}},setTimeout(){},console:{warn(e){assert.match(String(e),/THREE is not defined/)}}
+ fetch:async f=>{
+   requests.push(f);
+   assert(!embedded);
+   if(quiet)assert(['index.html','lane.css','stories.js','doors.js'].includes(f));
+   return {ok:true,text:()=>read(f)}
+ },Blob,URL:{createObjectURL:blob=>{result=blob;return 'blob:mock'}},setTimeout(){},console:{warn(e){assert.match(String(e),/THREE is not defined/)}}
 };
-async function test(){
- vm.runInNewContext(read('doors.js'),env);
- assert(els.port.hidden);
+ if(embedded){
+   delete env.LaneBook;
+   env.window={scrollTo(){}};
+   env.location.protocol='file:';
+   const context=vm.createContext(env);
+   for(const [,code] of embedded)vm.runInContext(code,context);
+   assert(env.window.laneReading);
+   els.house0.onclick();brand.onclick({preventDefault(){}});
+   assert.equal(focus,els.house0);
+   assert.equal(els.copy.textContent,'Offline edition');
+ }else vm.runInNewContext(read('doors.js'),env);
+ if(quiet)assert(els.land.hidden);
+ else assert(els.port.hidden);
  function readTicket(){
    const before=[mask,writes,els.count.textContent,els.post.hidden];
    assert(!els.express.open);
@@ -68,15 +85,30 @@ async function test(){
  readTicket();
  els.about.onclick();els.forget.onclick();assert.equal(Number(mask),0);assert(els.post.hidden);
  await els.copy.onclick();
+ if(embedded){
+   assert.deepEqual(requests,[]);
+   assert.equal(els.title.textContent,'Offline lane');
+   return;
+ }
  const html=await result.text();
  const shell=html.split('<script>')[0];
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
- assert.equal(parts.length,7);assert(html.includes('long way round the bed'));
+ assert.equal(parts.length,quiet?3:7);assert(html.includes('long way round the bed'));
  for(const id of ['ticket','express','conductor','stub','exitTicket','ride','flip','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
  for(const [,code] of parts)new vm.Script(code);
+ if(quiet){
+   assert.deepEqual(requests,['index.html','lane.css','stories.js','doors.js']);
+   assert(!shell.includes('id="viewMode"'));
+   assert.deepEqual(shell.match(/href="[^"]*"/g),['href="#"']);
+   await visit(true,parts);
+   if(process.argv[3])fs.writeFileSync(process.argv[3],html);
+   console.log('PASS • quiet export and replay with no scene files, home, ticket, doors, lights, both landings and reset',result.size,'bytes');
+   return;
+ }
  assert(html.includes(read('LICENSE-three.txt')));
+ console.log('Illustrated export',result.size,'bytes');
  if(process.argv[2])fs.writeFileSync(process.argv[2],html);
  console.log('PASS • reading fallback, ticket at zero and three lights, lantern save, plane choices, back, exit, reset, embedded offline HTML with license and seven parseable scripts');
 }
-test().catch(e=>{console.error(String(e).slice(0,500));process.exitCode=1});
+visit(false).then(()=>visit(true)).catch(e=>{console.error(String(e).slice(0,500));process.exitCode=1});
