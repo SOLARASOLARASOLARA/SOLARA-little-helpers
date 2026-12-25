@@ -74,9 +74,13 @@ function ticketSide(reverse,returning=false){
  $('flip').textContent=returning?'Back to Pip’s reply':reverse?'Flip over':'Read Pip’s reply';
  $('flip').onclick=()=>ticketSide(returning||!reverse);
  if(!express.open)express.showModal();
+ ticketTop()
+}
+function ticketTop(){
  express.scrollTop=0;
  $('conductor').focus({preventScroll:true})
 }
+$('reread').onclick=ticketTop;
 $('ticket').onclick=()=>ticketSide(false);
 $('ride').onclick=()=>ticketSide(true,true);
 $('exitTicket').onclick=$('pass').onclick=()=>express.close();

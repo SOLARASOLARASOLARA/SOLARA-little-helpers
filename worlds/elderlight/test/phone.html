@@ -48,6 +48,12 @@ async function run(short,wide=false){
    log(voice+' · scroll '+dialog.scrollTop+' · heading y '+Math.round(rect('conductor').top)+' · flip y '+Math.round(rect('flip').top));
    check(rect('conductor').top>=rect('express').top && inside('exitTicket') && dialog.scrollWidth<=dialog.clientWidth,'visible heading and exit '+voice);
    check(rect('stub').bottom-parseFloat(w.getComputedStyle($('stub')).lineHeight)>=top && rect('flip').top>=top && inside('flip') && inside('pass'),'last line and controls '+voice);
+   check(inside('reread'),'reread reachable '+voice);
+   const same=$('stub').textContent;
+   click('reread');await tick();
+   check(dialog.open && dialog.scrollTop===0 && d.activeElement===$('conductor') &&
+     $('conductor').textContent===voice && $('stub').textContent===same,'same side '+voice);
+   dialog.scrollTop=dialog.scrollHeight;await tick();
    if(voice==='Pip’s reply'){
      check(inside('ride')&&rect('ride').top>=top,'return trip available');
      click('ride');

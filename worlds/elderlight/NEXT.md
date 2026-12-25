@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 011** · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 012** · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -8,9 +8,11 @@ When you return with the third light, the paper plane asks for a landing. Meet i
 
 Open `index.html?read` to skip the scene or `index.html?read#coffee` to start in the blue kitchen. Back on the lane, look below the ticket for **Visit the 3D lane** or **Read without 3D**. Changing views reloads the menu. Bookmark your preferred entrance. Use **Save reading copy** here or **Save lane offline** from the illustrated lane. [Reading edition](releases/Afternoon-Lane-Reading-011.html) is a single file. Download it and open in a browser.
 
-## Next experiment — a ticket with no timetable
+## Next experiment — the day off
 
-Storage checks passed in the exported reading simulation. Try a fictional reader and listener trading the ticket after the punch. Can the listener ask to hear the same side again without losing the place? Check the existing ticket controls and PLAY.md first. Keep both sides optional. No timer, stored roles or penalty for stopping.
+The ticket now has **From top** on all three passages. Use current dist or a fresh export for this feature. The linked reading edition 011 predates it.
+
+Leonard’s sign already says he is away and the ticket stays on the sill. Can a visitor give him the whole afternoon off, including his recorded voice? Try a tiny wordless game with the crescent on the sill that also works by touch, keyboard and text description. Check existing booth art first. Leave the ticket optional and the booth quiet. No timer or saved state needed.
 
 ## A flexible 48-hour sketch
 

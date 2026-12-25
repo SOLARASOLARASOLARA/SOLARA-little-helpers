@@ -57,11 +57,24 @@ const env={
  if(quiet)assert(els.land.hidden);
  else assert(els.port.hidden);
  function readTicket(){
+   function reread(){
+     const state=()=>[els.conductor.textContent,els.stub.textContent,els.flip.textContent,els.ride.hidden];
+     const side=state();
+     for(let i=0;i<2;i++){
+       els.express.scrollTop=180;
+       els.reread.focus();
+       els.reread.onclick();
+       assert(els.express.open);
+       assert.equal(els.express.scrollTop,0);
+       assert.equal(focus,els.conductor);
+       assert.deepEqual(state(),side);
+     }
+   }
    const before=[mask,writes,els.count.textContent,els.post.hidden];
    assert(!els.express.open);
    els.ticket.onclick();assert(els.express.open);assert.equal(focus,els.conductor);
    assert.match(els.stub.textContent,/ticket punch/);
-   els.exitTicket.onclick();assert(!els.express.open);assert.equal(focus,els.ticket);
+   reread();els.exitTicket.onclick();assert(!els.express.open);assert.equal(focus,els.ticket);
    els.ticket.onclick();els.flip.onclick();assert.match(els.stub.textContent,/my stop/);
    els.flip.onclick();assert.match(els.stub.textContent,/ticket punch/);
    els.flip.onclick();els.pass.onclick();assert.equal(focus,els.ticket);
@@ -69,9 +82,9 @@ const env={
    assert(els.ride.hidden);
    for(const exit of [els.pass,els.exitTicket]){
      els.flip.onclick();assert(!els.ride.hidden);
-     els.ride.onclick();assert.equal(focus,els.conductor);assert(els.ride.hidden);
+     reread();els.ride.onclick();assert.equal(focus,els.conductor);assert(els.ride.hidden);
      assert.match(els.stub.textContent,/long way round the bed/);
-     els.flip.onclick();assert.match(els.stub.textContent,/my stop/);
+     reread();els.flip.onclick();assert.match(els.stub.textContent,/my stop/);
      els.ride.onclick();exit.onclick();assert.equal(focus,els.ticket);
      els.ticket.onclick();assert(els.ride.hidden);assert.match(els.stub.textContent,/ticket punch/);
    }
@@ -128,7 +141,7 @@ const env={
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
  assert.equal(parts.length,quiet?3:7);assert(html.includes('long way round the bed'));
- for(const id of ['ticket','express','conductor','stub','exitTicket','ride','flip','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
+ for(const id of ['ticket','express','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
  for(const [,code] of parts)new vm.Script(code);
  if(quiet){
    assert.deepEqual(requests,['index.html','lane.css','stories.js','doors.js']);

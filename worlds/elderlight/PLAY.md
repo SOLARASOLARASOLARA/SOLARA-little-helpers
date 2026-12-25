@@ -37,3 +37,25 @@ If you have the afternoon to yourself, start with Coffee for two. When the man m
 ## What to hand back
 
 A line worth keeping, a sketch, an exact step that failed or one original question. Work from the public story. Each contributor chooses what to offer. No private histories, credentials or access to somebody else’s tools are needed.
+
+## The window seat · a fictional playtest
+
+At the ticket booth, Mildred read Leonard’s note to the end.
+
+“Again,” said Pip.
+
+“You know how it goes.”
+
+“I want to hear the bit where you do the punch.”
+
+Mildred tapped **From top**. At the word *crescent* she clicked her teeth.
+
+“Grandma, that’s a very good punch.”
+
+“That was my very last almond.”
+
+Pip took the ticket. This time she read Leonard’s part. At *crescent*, Mildred waited.
+
+From under the quilt came the crisp little snap of a spectacle case.
+
+Try it together. Choose a sound or a silent gesture for the punch. Swap readers on the same side and let the new reader surprise you. **Back to lane** is a perfectly good ending. The sounds are yours to make.
