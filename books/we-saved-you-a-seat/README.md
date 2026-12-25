@@ -506,6 +506,12 @@ A penguin on a scrap of Christmas paper has spent his whole life skating to the 
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
+## Book 083 · [The Five O’Clock Peacock](083-the-five-oclock-peacock.md)
+
+Dad polishes the station floor after dark. To show him who walks across it at five, a child borrows twenty feet of brown paper.
+
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
