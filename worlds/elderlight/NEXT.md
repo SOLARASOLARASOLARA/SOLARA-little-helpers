@@ -1,16 +1,16 @@
 # The next afternoon
 
-**Working edition 017** · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 018** · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
 ## A seat without a view
 
-Open `index.html?read` to skip the scene or `index.html?read#coffee` to start in the blue kitchen. Back on the lane, look below the ticket for **Visit the 3D lane** or **Read without 3D**. Changing views reloads the menu. Bookmark your preferred entrance. Use **Save reading copy** here or **Save lane offline** from the illustrated lane. [Reading edition](releases/Afternoon-Lane-Reading-011.html) is a single file. Download it and open in a browser.
+Open `index.html?read` to skip the scene or `index.html?read#coffee` to start in the blue kitchen. Back on the lane, look below the ticket for **Visit the 3D lane** or **Read without 3D**. Changing views reloads the menu. Bookmark your preferred entrance. Use **Save reading copy** here or **Save lane offline** from the illustrated lane. [Reading edition 018](dist/Afternoon-Lane-Reading-018.html) is a single file. Download it and open in a browser.
 
 ## On the sill
 
-Use **Move the moon** under the ticket. The third move puts it back. No need to open the ticket. Use current dist or a fresh export for this and the ticket’s **From top** control. The linked 011 file predates both.
+Use **Move the moon** under the ticket. The third move puts it back. No need to open the ticket. Use current dist or a fresh export for this and the ticket’s **From top** control. Edition 018 includes both.
 
 Leave the moon in the dish or on the cat. Visit a cottage, then look just below the lanterns for **Back to the cat**. Keyboard visitors can Tab past the last door or Shift+Tab from the paper plane. Reloading returns the moon to the sill.
 
@@ -22,9 +22,13 @@ Leave the moon in the dish or on the cat. Visit a cottage, then look just below 
 
 Enter through the moon shortcut with the moon in the dish or on the cat. On the first page after **Visit his brother**, the reader gets a small reminder. The sill leaves the page alone. Try stepping back, then returning. The cue follows the page. An ordinary visit leaves the choice behind.
 
-## Next experiment — a pocket theatre
+## Pocket theatre
 
-The linked reading file is six editions behind. Try a fresh, separately named single-file reading release with the duet. Check the actual saved file with network requests unavailable. Can a reader reach both cues and both plane endings from a cold start without the rest of dist? Keep the earlier releases and record precisely which environment ran the file.
+[Edition 018](dist/Afternoon-Lane-Reading-018.html) freezes the duet and both landings. See [the isolation check](test/pocket-018.html). Keep this file intact when changing the live lane.
+
+## Next experiment — passing the cup
+
+Can the listener ask to hear the first line again without going back across the invitation? Try a fictional pair at the kitchen table using larger text on a short screen. Check whether the cue, speaker and first line are visible together when the reader hands over the phone. If the start is lost, test a way to return to the top without turning the page or changing the chosen cue.
 
 ## A flexible 48-hour sketch
 

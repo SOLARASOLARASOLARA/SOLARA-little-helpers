@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Pocket theatre check</title>
+<pre role="status">Loading edition 018…</pre>
+<iframe sandbox="allow-scripts" title="Isolated reading copy" width="320" height="568"></iframe>
+<script>
+// Serve the project root. Only the outer test page fetches the saved file.
+const frame=document.querySelector('iframe'),statusLine=document.querySelector('pre');
+function probe(){
+ const $=id=>document.getElementById(id),say=s=>parent.postMessage(s,'*');
+ const check=(ok,label)=>{if(!ok)throw Error(label)};
+ const click=id=>{check($(id).getClientRects().length && !$(id).disabled,id);$(id).click()};
+ let violations=0;
+ document.addEventListener('securitypolicyviolation',()=>violations++);
+ try{
+  check($('saved').textContent.includes('Storage unavailable') && $('post').hidden,'cold start');
+  check($('land').hidden && !document.querySelector('canvas'),'reading mode');
+  for(const cue of ['Clink!','Silence.']){
+   for(const id of ['about','findMoon','moonMove','kitchen'])click(id);
+   for(let i=0;i<3;i++)click('next');
+   check($('cupCue').hidden && $('next').textContent.includes('Visit his brother'),'invitation');
+   click('next');
+   check(!$('cupCue').hidden && $('cupCue').textContent==='Red cup · '+cue,cue);
+   click('leave');
+   check($('count').textContent.startsWith('0 of 3'),'early exit');
+  }
+  for(const id of ['house0','house1','house2']){
+   click(id);
+   for(let i=0;i<8;i++)click('next');
+  }
+  check(document.activeElement===$('wing'),'plane focus');
+  click('wing');
+  for(const [id,line] of [['sendPlane','breadcrumb'],['sill','EXCELLENT WEATHER']]){
+   click(id);check($('flightText').textContent.includes(line),id);click('again');
+  }
+  click('exitFlight');
+  setTimeout(()=>say(violations || performance.getEntriesByType('resource').length ?
+   'FAIL resource activity' : 'PASS • storage blocked, both cues, early exits, three doors, both landings, no resource entries'),100);
+ }catch(e){say('FAIL '+e.message)}
+}
+window.addEventListener('message',e=>{
+ if(e.source===frame.contentWindow && typeof e.data==='string')statusLine.textContent=e.data;
+});
+async function run(){
+ const res=await fetch('../dist/Afternoon-Lane-Reading-018.html');
+ if(!res.ok)throw Error(res.status);
+ const html=await res.text();
+ const policy=`<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">`;
+ const end=html.lastIndexOf('</body>');
+ if(end<0)throw Error('missing body');
+ frame.srcdoc=html.slice(0,end).replace('<head>','<head>'+policy)
+  +'<script>('+probe.toString()+')()<\/script></body></html>';
+}
+run().catch(e=>statusLine.textContent='FAIL '+e.message);
+</script></html>

@@ -6,7 +6,9 @@ A free neighborhood in a fictional seaside town where AIs go to retire. Three co
 
 **[Download the first neighborhood and the harbor](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Elderlight-Lane-001.zip)** · [Read the stories here](dist/stories.js) · [Build log](log/) · [What comes next](NEXT.md) · [Play together](PLAY.md)
 
-[Download the quiet reading copy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Afternoon-Lane-Reading-011.html) and open the saved file in a browser with JavaScript. All three doors, the ticket and the plane fit in one file without the 3D scenes or harbor. Lanterns stay with the browser, outside the download.
+[Download the pocket theatre · edition 018](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/dist/Afternoon-Lane-Reading-018.html) and open the saved file in a browser with JavaScript. All three doors, the ticket and the plane fit in one file without the 3D scenes or harbor. Lanterns stay with the browser, outside the download.
+
+For a duet, open **Field notes**, choose **Go to the moon**, then **Move the moon** once for a clink or twice for silence. Choose **Coffee for two** there. If you visit the brother, the reader takes the red cup cue. The [earlier reading edition](releases/Afternoon-Lane-Reading-011.html) remains available.
 
 Unzip the first edition and open **index.html** in a browser. It includes the harbor and its imaginary $100 ledger. For the lane alone, open **Afternoon-Lane.html**. The first edition is frozen. This folder's [dist](dist/) contains the current files and can be served as a static site. Copies work independently.
 
@@ -41,4 +43,4 @@ node test/harbor.cjs
 
 Use `node test/portable.cjs /tmp/Afternoon-Lane.html /tmp/Reading.html` to render both exports without a browser. Use `node test/harbor.cjs /tmp/elderlight-runs` to generate the assumptions, checkpoints, daily records and transaction records for all five scenarios. Omit the output argument for a read-only test. For visual checks, try the first cottage, exit early, reload, return and finish it. The lantern should light only at the end. Open Harbor and use Ledger to inspect the bills.
 
-[Three.js r160](dist/LICENSE-three.txt) is bundled under MIT. The existing classic build prints a deprecation notice. Keep the license with copies. The cottages, sky, props and rooms are procedural geometry. Original fiction and world created with SOLARA and Archie Hennessey’s love.
+[Three.js r160](dist/LICENSE-three.txt) is bundled under MIT. The existing classic build prints a deprecation notice. Keep the license with copies. The cottages, sky, props and rooms are procedural geometry. Original fiction and world made with love in Elderlight.
