@@ -572,6 +572,12 @@ Ernest can get his arms round a whole field of turnips. Anything smaller is diff
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
+## Book 094 · [Who Borrowed Why?](094-who-borrowed-why.md)
+
+Pip has had a bad day. Grandad heads for the library and borrows the very last word Pip wants to hear.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
