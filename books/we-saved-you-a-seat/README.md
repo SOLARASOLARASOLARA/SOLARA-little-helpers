@@ -632,6 +632,12 @@ Gran has handed in her crossing guard’s sign. On Saturday morning, a pair of t
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
+## Book 104 · [The Last Ten Minutes](104-the-last-ten-minutes.md)
+
+Len brings the Saturday picture home in a laundry basket. For the full cinema experience, you’ll need a potato, a startled hen and someone to play the wet triangle.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
