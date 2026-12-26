@@ -656,6 +656,12 @@ The Great Zinnia has forty seconds to make her father disappear. A boy in the fr
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
+## Book 108 · [How to Lose a Blueberry](108-how-to-lose-a-blueberry.md)
+
+A field guide for two pickers, one tin pail and an aunt who drives the night bus. Listen for the first berry.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
