@@ -144,3 +144,6 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 
 /* Keep the page still while the picture recovers. */
 #pictureStatus:not(:empty){position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(90%,23rem);padding:1rem;border-radius:18px;background:var(--navy);color:var(--bone);font-size:1rem;line-height:1.5;text-align:center}
+#saucer{width:100%;border:1px solid #456076;color:var(--mint);border-radius:16px;margin-top:8px}
+#saucer:hover{color:var(--sun)}
+.large #saucer{font-size:1.2rem}

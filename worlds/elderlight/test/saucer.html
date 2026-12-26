@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>The saucer bookmark</title>
+<pre role="status">Quiet kitchen · 320 × 360 · larger text</pre>
+<iframe title="Reading together" width="320" height="360"></iframe>
+<script>
+const frame=document.querySelector('iframe'),out=document.querySelector('pre');
+const log=s=>out.textContent+='\n'+s;
+frame.onload=()=>{
+ const d=frame.contentDocument,$=id=>d.getElementById(id);
+ const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+ const shown=id=>!!$(id)?.getClientRects().length;
+ function click(id){
+  const b=$(id);
+  check(shown(id)&&!b.disabled,id);
+  b.scrollIntoView({block:'center'}); b.focus();
+  const r=b.getBoundingClientRect();
+  check(b.contains(d.elementFromPoint(r.x+r.width/2,r.y+r.height/2)),id+' hit');
+  b.click()
+ }
+ try{
+  click('size');
+  const lights=$('count').textContent;
+  for(const sound of ['Clink!','Silence.']){
+   for(const id of ['about','findMoon','moonMove','kitchen','next','next','next'])click(id);
+   const offer=$('line').textContent;
+   check(offer.includes('Do you want')&&$('cupCue').hidden,'offer');
+   click('leave'); click('house1');
+   log('Reopened '+$('position').textContent+' · shortcut '+shown('saucer'));
+   check($('position').textContent==='1 / 8'&&shown('saucer'),'choice');
+   check(d.documentElement.scrollWidth<=320,'overflow');
+   click('saucer');
+   check(d.activeElement===$('who')&&$('line').textContent===offer&&$('cupCue').hidden&&
+    $('next').textContent.includes('Visit his brother')&&$('who').getBoundingClientRect().top>=0&&
+    $('line').getBoundingClientRect().top<325,'stop at offer');
+   click('leave');click('house0');check(!shown('saucer'),'wrong door');
+   click('leave');click('house1');click('saucer');click('next');
+   check($('cupCue').textContent==='Red cup · '+sound,'sound');
+   click('leave');click('house1');
+   check(!shown('saucer')&&$('count').textContent===lights,'clear and lanterns');
+   click('leave');log('PASS decline, return, cross · '+sound)
+  }
+  for(const id of ['house1','next','next','next','leave','house1','saucer','next'])click(id);
+  check($('position').textContent==='5 / 8'&&$('cupCue').hidden,'solo');
+  log('PASS solo · no cue');
+ }catch(e){log('FAIL '+e.message)}
+};
+frame.src='../dist/index.html?read';
+</script></html>

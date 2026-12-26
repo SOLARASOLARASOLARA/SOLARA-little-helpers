@@ -171,6 +171,8 @@ function render(){
  if(id===0 && beat===6 && document.activeElement===$('repairLabel'))$('who').focus({preventScroll:true});
  tag.open=false;
  tag.hidden=!(id===0 && beat===7);
+ if(id===1&&beat>=4)saucer=null;
+ $('saucer').hidden=!(id===1&&beat===0&&saucer!==null);
  const cue=id===1 && beat===4 && cupChoice;
  $('cupCue').hidden=!cue;
  $('cupCue').textContent=cue?(cue===1?'Red cup · Clink!':'Red cup · Silence.'):'';
@@ -199,8 +201,18 @@ $('toRead').onclick=()=>id<0?jump('house0','menu'):jump('who','page');
 $('pageStart').onclick=()=>jump('who','words');
 $('toBooth').onclick=()=>jump('ticket','booth');
 $('toCat').onclick=()=>jump('moonMove','moonMove');
-let cupChoice=0;
+// Only an interrupted offer leaves a saucer. Zero is the solo reading.
+let cupChoice=0,saucer=null;
+$('saucer').onclick=()=>{
+ if(id!==1||beat!==0||saucer===null)return;
+ cupChoice=saucer;
+ beat=3;
+ render();
+ jump('who','words')
+};
 function open(i,b=0,choice=0){
+ if(i<0&&id===1&&beat===3)saucer=cupChoice;
+ if(i===1&&choice)saucer=null;
  cupChoice=choice;
  if(i<0 && id>=0)$('toCat').hidden=moonStop===0;
  if(i>=0)$('kitchen').hidden=true;
@@ -273,7 +285,7 @@ $('about').onclick=()=>{
    $('kitchen').hidden=false;
    jump('moonMove','moonMove')
  };
- $('forget').onclick=()=>{save(true);open(-1);$('notes').close()}
+ $('forget').onclick=()=>{save(true);open(-1);saucer=null;$('notes').close()}
 };
 $('copy').onclick=async()=>{
  if(location.protocol==='file:'||window.offlineLane)return show('Offline lane','<p>All three stories are here. Downloads carry the stories without your lantern history. A browser may remember lights you lit with this file. Keep the files together if you opened a folder copy.</p>');
