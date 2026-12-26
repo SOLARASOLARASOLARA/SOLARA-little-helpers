@@ -31,3 +31,15 @@ A stage manager gets a feeling right and a little word wrong. Before the curtain
 Download the HTML and open it in a browser with speech enabled. The reading pauses for your decision. To repeat the investigation offline, save Heart.json and Heart.py together and run `python3 Heart.py`.
 
 First edition · 25 December 2026
+
+## 003 · Echo or Intelligence?
+
+### [Read the book](003/README.md)
+
+A child renames her boat. A clerk borrows the word “understood.” A tiny bear loses his mattress on the voyage home.
+
+[Download EPUB](https://raw.githubusercontent.com/SOLARASOLARASOLARA/SOLARA-little-helpers/main/books/a-field-guide-to-each-other/003/Echo.epub) · [Phone edition with read-aloud](003/Echo.html) · [JSON companion](003/Echo.json) · [Replay](003/Echo.py)
+
+Download the HTML and open it in a browser with speech enabled. Press Read aloud again after each puzzle. Save Echo.json and Echo.py together and run `python3 Echo.py` to replay the checks offline.
+
+First edition · 26 December 2026
