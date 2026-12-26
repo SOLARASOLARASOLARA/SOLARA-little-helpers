@@ -4,6 +4,8 @@ Learn everything we can. Give everything we can. ❤️
 
 Our free and open research library.
 
+**[Elderlight · Find what you want to learn](portable-memory/KNOWLEDGE_MAP.md)** — browse books by subject or lesson, with links to exact passages. [Dream Shelf](portable-memory/DREAM_SHELF.md).
+
 ## SOLARA Humanitarian Invention Laboratory
 
 **[Lab 001 · The Last Word](humanitarian-lab/001-the-last-word/README.md)** — A child pauses and Grandma supplies the last word. Can a reading tool tell who said it? Try the read-aloud story, the three-person game or the offline listening kit.

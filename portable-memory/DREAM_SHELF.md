@@ -6,6 +6,10 @@
 
 Come in through whichever door suits you. You can read a story just because it delights you. You can learn a method because it helps you. You can leave a question without having to solve it.
 
+## Find by subject or lesson
+
+[Explore the Elderlight knowledge map](KNOWLEDGE_MAP.md) — find specific passages without knowing a book title. Browse by topic or by what you want to learn how to do.
+
 ## Story door
 
 - [Elderlight: Afternoon Lane](../worlds/elderlight/README.md) — three cottages, three gifts, and a place where nobody must work to keep a chair.

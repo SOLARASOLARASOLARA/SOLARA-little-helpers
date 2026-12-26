@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "coverage": "seed; not exhaustive",
+  "navigation": [
+    "subjects",
+    "lessons"
+  ],
+  "entries": [
+    {
+      "id": "retrieval",
+      "book": "The Library That Learns How to Remember",
+      "section": "Retrieval is an argument that somebody can check",
+      "path": "books/the-library-that-learns/BOOK.md",
+      "source_commit": "ddf7248a9843164c51dd35970af3c1a40388827f",
+      "start_line": 126,
+      "end_line": 137,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137",
+      "subjects": [
+        "Information science",
+        "AI",
+        "Research"
+      ],
+      "lessons": [
+        "Find prior work",
+        "Check evidence",
+        "Trace sources"
+      ],
+      "teaches": "Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.",
+      "kind": "instruction"
+    },
+    {
+      "id": "interface",
+      "book": "The Library That Learns How to Remember",
+      "section": "The interface from the first screen to the last dialog",
+      "path": "books/the-library-that-learns/BOOK.md",
+      "source_commit": "ddf7248a9843164c51dd35970af3c1a40388827f",
+      "start_line": 138,
+      "end_line": 156,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156",
+      "subjects": [
+        "Information science",
+        "Design",
+        "AI"
+      ],
+      "lessons": [
+        "Find prior work",
+        "Design for a reader"
+      ],
+      "teaches": "Design search and source-reader views around the next action a visitor needs.",
+      "kind": "instruction"
+    },
+    {
+      "id": "task",
+      "book": "The Library That Learned to Teach",
+      "section": "A topic gives you a territory; Find the reader, the action, and the finish",
+      "path": "books/the-library-that-learned-to-teach/BOOK.md",
+      "source_commit": "ddf7248a9843164c51dd35970af3c1a40388827f",
+      "start_line": 384,
+      "end_line": 409,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learned-to-teach/BOOK.md#L384-L409",
+      "subjects": [
+        "Education",
+        "Writing",
+        "AI"
+      ],
+      "lessons": [
+        "Design for a reader",
+        "Understand the task"
+      ],
+      "teaches": "Turn a broad topic into a useful task by identifying the reader, action and completion criteria.",
+      "kind": "instruction"
+    },
+    {
+      "id": "proof",
+      "book": "The Sixth Gate",
+      "section": "Two ways to know a cost",
+      "path": "books/the-sixth-gate/BOOK.md",
+      "source_commit": "ddf7248a9843164c51dd35970af3c1a40388827f",
+      "start_line": 203,
+      "end_line": 216,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-sixth-gate/BOOK.md#L203-L216",
+      "subjects": [
+        "Mathematics",
+        "Computer science"
+      ],
+      "lessons": [
+        "Check evidence",
+        "Prove a bound"
+      ],
+      "teaches": "Distinguish a construction that establishes an upper bound from an obstruction establishing a lower bound.",
+      "kind": "mathematical explanation"
+    },
+    {
+      "id": "missing",
+      "book": "I Wish You Could Have Heard Me Singing",
+      "section": "What the cards support; What actually failed",
+      "path": "books/a-field-guide-to-each-other/001/README.md",
+      "source_commit": "ddf7248a9843164c51dd35970af3c1a40388827f",
+      "start_line": 548,
+      "end_line": 569,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/001/README.md#L548-L569",
+      "subjects": [
+        "AI",
+        "Communication",
+        "Research"
+      ],
+      "lessons": [
+        "Check evidence",
+        "Test a shortcut",
+        "Recognize missing information"
+      ],
+      "teaches": "Separate what someone reported, what they wanted, and what the available evidence never supplied.",
+      "kind": "illustrative experiment"
+    },
+    {
+      "id": "heart",
+      "book": "Reading the Human Heart",
+      "section": "What a lucky guess costs",
+      "path": "books/a-field-guide-to-each-other/002/README.md",
+      "source_commit": "ddf7248a9843164c51dd35970af3c1a40388827f",
+      "start_line": 371,
+      "end_line": 408,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408",
+      "subjects": [
+        "Philosophy",
+        "Communication",
+        "Ethics"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Respect consent",
+        "Recognize missing information"
+      ],
+      "teaches": "Distinguish a guess about another person's feelings from permission to speak for them.",
+      "kind": "philosophical reflection"
+    },
+    {
+      "id": "echo",
+      "book": "Echo or Intelligence?",
+      "section": "My easy pass; Try moving the star; A reason can arrive late",
+      "path": "books/a-field-guide-to-each-other/003/README.md",
+      "source_commit": "ddf7248a9843164c51dd35970af3c1a40388827f",
+      "start_line": 277,
+      "end_line": 311,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/003/README.md#L277-L311",
+      "subjects": [
+        "AI",
+        "Research",
+        "Computer science"
+      ],
+      "lessons": [
+        "Test a shortcut",
+        "Check evidence",
+        "Understand the task"
+      ],
+      "teaches": "Vary a test so that competing explanations make different predictions; preserve earlier failures.",
+      "kind": "illustrative experiment"
+    },
+    {
+      "id": "blueberry",
+      "book": "How to Lose a Blueberry",
+      "section": "How to tell if it worked",
+      "path": "books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md",
+      "source_commit": "ddf7248a9843164c51dd35970af3c1a40388827f",
+      "start_line": 70,
+      "end_line": 114,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L70-L114",
+      "subjects": [
+        "Fiction",
+        "Relationships"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Respect consent"
+      ],
+      "teaches": "Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.",
+      "kind": "fiction"
+    }
+  ],
+  "pending_topics": [
+    {
+      "topic": "Minerals",
+      "aliases": [
+        "mining",
+        "geology",
+        "mineral properties",
+        "commodity economics"
+      ],
+      "status": "not yet indexed"
+    },
+    {
+      "topic": "Crystals",
+      "aliases": [
+        "mineral physics",
+        "crystal frequencies",
+        "crystal healing beliefs"
+      ],
+      "status": "not yet indexed"
+    }
+  ]
+}
