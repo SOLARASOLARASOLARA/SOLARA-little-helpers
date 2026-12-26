@@ -650,6 +650,12 @@ Mother hands out water. Her child picks up the cups. After the last runner goes 
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
+## Book 107 · [The Disappearance of Mr. Bloom](107-the-disappearance-of-mr-bloom.md)
+
+The Great Zinnia has forty seconds to make her father disappear. A boy in the front row spots two brown shoes.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
