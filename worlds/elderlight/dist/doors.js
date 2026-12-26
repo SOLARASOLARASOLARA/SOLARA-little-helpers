@@ -267,7 +267,7 @@ $('about').onclick=()=>{
 
  const camera=window.laneReading?'':' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.';
  const harbor=window.offlineLane?'':' The separate Harbor has its own simulated ledger.';
- show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p>'+duet+'<p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>'+storageNote()+' The lane only tries to save the three lights. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Made with love in Elderlight.</p><button id="forget">Clear lanterns</button>');
+ show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p>'+duet+'<p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>'+storageNote()+' Only the three lights are saved locally if possible. Downloads carry the stories without your lantern history. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Made with love in Elderlight.</p><button id="forget">Clear lanterns</button>');
  if(duet)$('findMoon').onclick=()=>{
    $('notes').close();
    $('kitchen').hidden=false;
@@ -276,7 +276,7 @@ $('about').onclick=()=>{
  $('forget').onclick=()=>{save(true);open(-1);$('notes').close()}
 };
 $('copy').onclick=async()=>{
- if(location.protocol==='file:'||window.offlineLane)return show('Offline lane','<p>The three stories are already available locally. Keep the files together if you opened a folder copy.</p>');
+ if(location.protocol==='file:'||window.offlineLane)return show('Offline lane','<p>All three stories are here. Downloads carry the stories without your lantern history. A browser may remember lights you lit with this file. Keep the files together if you opened a folder copy.</p>');
  try{
   const text=async f=>{let r=await fetch(f);if(!r.ok)throw Error(f);return r.text()};
   const quiet=window.laneReading;

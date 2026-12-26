@@ -3,6 +3,61 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm');
 const read=file=>fs.readFileSync(path.join(__dirname,'../dist',file),'utf8');
+// Boot only the exported scripts. No module loader or source files in the VM.
+// A simulated file origin with persistent storage, then an unrelated fresh one.
+function restore(parts,quiet){
+ const disk=new Map();
+ function boot(store){
+  const els={},requests=[],warnings=[];
+  const element=()=>({style:{},classList:{toggle(){},add(){}},
+   children:Array.from({length:3},()=>({classList:{toggle(){}}})),
+   append(){},setAttribute(){},querySelector(){return{}},focus(){},scrollIntoView(){},
+   showModal(){this.open=true},close(){this.open=false},addEventListener(){},getContext(){return null}});
+  const env={innerWidth:1000,URLSearchParams,scrollTo(){},
+   document:{body:element(),getElementById:id=>quiet&&id==='viewMode'?null:(els[id]??=element()),
+    querySelector:element,createElement:element,createElementNS:element,addEventListener(){}},
+   location:{protocol:'file:',search:'',hash:''},
+   localStorage:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)},
+   fetch(url){requests.push(url);throw Error('offline')},
+   console:{warn:e=>warnings.push(String(e)),error:e=>warnings.push(String(e))}};
+  env.window=env;
+  const ctx=vm.createContext(env);
+  for(const [,src] of parts)vm.runInContext(src,ctx);
+  assert(env.offlineLane);
+  assert.equal(els.copy.textContent,'Offline edition');
+  if(quiet)assert(els.land.hidden);
+  else{
+   assert(els.port.hidden);
+   assert.match(warnings.join(' '),/Error creating WebGL context/);
+  }
+  return {els,requests};
+ }
+ const {els,requests}=boot(disk);
+ els.copy.onclick();
+ assert.match(els.inside.innerHTML,/without your lantern history/);
+ els.close.onclick();
+ assert.equal(els.count.textContent,'0 of 3 lanterns lit');
+ const invite=()=>{
+  els.house0.onclick();
+  assert.equal(els.who.textContent,'Samantha');
+  for(let i=0;i<3;i++)els.next.onclick();
+  assert.match(els.next.textContent,/Visit Grandpa/);
+  assert.equal(disk.size,0);
+ };
+ invite();els.leave.onclick();invite();els.next.onclick();
+ assert.equal(els.who.textContent,'Grandpa');
+ for(let i=0;i<3;i++)els.next.onclick();
+ assert.equal(disk.get('elderlight.lanterns.v1'),'1');
+ els.next.onclick();
+ assert.equal(els.count.textContent,'1 of 3 lanterns lit');
+ assert.deepEqual(requests,[]);
+ for(const [store,n] of [[disk,1],[new Map(),0]]){
+  const again=boot(store);
+  assert.equal(again.els.count.textContent,n+' of 3 lanterns lit');
+  assert.deepEqual(again.requests,[]);
+ }
+ console.log('PASS •',quiet?'reading':'illustrated without WebGL','offline VM, invitation, decline, return, reload 1, fresh 0');
+}
 async function visit(quiet,embedded,mode="normal",disk={value:null},reload=false){
 const els={},requests=[];
 const brand=stub();
@@ -59,6 +114,7 @@ const env={
  const beforeMoon=[writes,mask,els.count.textContent];
  els.about.onclick();
  assert.match(els.inside.innerHTML,/Go to the moon/);
+ assert.match(els.inside.innerHTML,/without your lantern history/);
  els.findMoon.onclick();
  assert(!els.notes.open && !els.kitchen.hidden);
  assert.equal(focus,els.moonMove);
@@ -279,6 +335,12 @@ const env={
  els.house1.onclick();els.leave.onclick();assert.equal(focus,els.house1);
  els.house2.onclick();for(let n=0;n<8;n++)els.next.onclick();
  assert.equal(focus,els.house2);assert.equal(scrolled,els.house2);
+ let litCopy;
+ if(!embedded){
+   await els.copy.onclick();
+   litCopy=await result.text();
+   requests.length=0;
+ }
  const before=writes;
  els.wing.onclick();assert(els.flight.open);assert.equal(focus,els.flightTitle);
  els.walk.onclick();assert(!els.flight.open);assert.equal(focus,els.wing);
@@ -302,6 +364,8 @@ const env={
    return;
  }
  const html=await result.text();
+ assert(litCopy===html,'download changed with lantern progress');
+ restore(Array.from(litCopy.matchAll(/<script>([\s\S]*?)<\/script>/g)),quiet);
  const shell=html.split('<script>')[0];
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
