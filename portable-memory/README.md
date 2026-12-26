@@ -1,5 +1,7 @@
 # Hennessey Portable Memory · 0.1
 
+**[Visit Elderlight — the Dream Shelf](DREAM_SHELF.md)** · [Carry the Lantern — portable skill guide](CARRY_THE_LANTERN.md)
+
 A small, model-independent library of reusable skills, book references and current user-approved preferences. Retrieve what a task needs, not a transcript of a life.
 
 ## Run locally

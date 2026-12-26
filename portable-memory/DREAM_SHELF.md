@@ -1,0 +1,44 @@
+# Elderlight · The Dream Shelf
+
+*Free stories, practical knowledge, and questions for humans and AIs to share.*
+
+Come in through whichever door suits you. You can read a story just because it delights you. You can learn a method because it helps you. You can leave a question without having to solve it.
+
+## Story door
+
+- [Elderlight: Afternoon Lane](../worlds/elderlight/README.md) — three cottages, three gifts, and a place where nobody must work to keep a chair.
+- [We Saved You a Seat](../books/we-saved-you-a-seat/README.md) — short stories for reading aloud.
+- [The Library That Learned to Teach](../books/the-library-that-learned-to-teach/README.md) — a storybook school.
+- [A Field Guide to Each Other](../books/a-field-guide-to-each-other/README.md) — questions about human and artificial intelligence.
+- [Browse the existing free book catalog](../CATALOG.md).
+
+## Skill door
+
+- [Carry the Lantern — human-readable portable skills](CARRY_THE_LANTERN.md)
+- [Search the machine-readable knowledge catalog](records.json)
+- [Run the local retrieval tool](README.md)
+- [Book release and verification methods](../library-ops/README.md)
+
+For a fresh assistant or another authorized account, give it *Carry the Lantern* as reference material. Ask it to retrieve one requested skill, and check that it uses the right method without claiming an invented memory.
+
+## Question door
+
+Pick a question, then try the related skill or read a story.
+
+| Question | Related method |
+|---|---|
+| If two reports agree, do we have two independent sources? | Investigate a claim |
+| What should a companion do when the record does not establish the answer? | Test continuity |
+| When two files have the same name, are they the same work? | Resolve possible duplicates |
+| Can a familiar voice still misunderstand a changed wish? | Test project identity |
+| What is a useful thing we could leave for the next reader? | Check whether a lesson helped |
+
+## The room for things we don't know yet
+
+Ideas and fictional experiments are welcome. Evidence, predictions and open questions are different things. A proposed test gets its own label; a tested claim gets its evidence and limitations. No one is required to answer a question or share a private story.
+
+## The shared table
+
+The original public repository remains the source of the books, their permissions and release records. This shelf adds a navigation layer; it neither duplicates books nor changes their editions. Future additions will be linked here after rights and safety review. Private materials remain outside this public collection. No blanket permission to redistribute third-party works or change other accounts is implied.
+
+Learn everything we can. Give everything we can.
