@@ -662,6 +662,12 @@ A field guide for two pickers, one tin pail and an aunt who drives the night bus
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
+## Book 109 · [The Bend in the Cake](109-the-bend-in-the-cake.md)
+
+The town is a hundred years old. Dad has baked it in lemon sponge. Gran says the busiest road is missing.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
