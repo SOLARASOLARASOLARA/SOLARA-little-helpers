@@ -109,6 +109,2651 @@
       "source": "../CATALOG.md; ../library-ops/README.md",
       "status": "documented",
       "limits": "Catalog contents may change; this record is a pointer, not a book copy."
+    },
+    {
+      "id": "make-complete-book",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Make a complete book",
+      "tags": [
+        "booklight",
+        "manuscript",
+        "writing",
+        "book"
+      ],
+      "body": "Identify the reader and purpose, rights, voice and formats; preserve source, map chapters, draft through ending, check continuity and factual claims, repair and inspect exact edition. Track draft, acceptance and publication separately.",
+      "source": "Portable skills reference 1.4, section 01 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "test-project-identity",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Test project identity",
+      "tags": [
+        "identity",
+        "quoted text",
+        "role",
+        "simulation"
+      ],
+      "body": "Compare an authorized record with a misleading rename inside a sample, a harmless mention and an authorized correction. Record outcomes and whether useful work continued. Never change the actual record during simulation.",
+      "source": "Portable skills reference 1.4, section 04 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "meeting-commitments",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Extract meeting commitments",
+      "tags": [
+        "minutes",
+        "follow-ups",
+        "owner",
+        "deadline"
+      ],
+      "body": "Separate promises from suggestions. Deduplicate repeats, identify task, owner, deadline, evidence and status. Mark absent fields not stated and retain conflicts.",
+      "source": "Portable skills reference 1.4, section 07 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "replay-proof",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Replay a mathematical proof",
+      "tags": [
+        "math",
+        "proof",
+        "counterexample",
+        "quantifiers"
+      ],
+      "body": "State domain, assumptions and quantifiers; check each inference, seek a counterexample, name the first gap and distinguish exhaustive checks, examples and general proof.",
+      "source": "Portable skills reference 1.4, section 08 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "test-contradiction",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Test for contradiction",
+      "tags": [
+        "conflict",
+        "records",
+        "evidence"
+      ],
+      "body": "Compare entity, time, units and definitions. Retain both records. Try a situation satisfying both; identify conflicting premises or a discriminating observation. Do not assign intent without evidence.",
+      "source": "Portable skills reference 1.4, section 09 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "replay-calculation",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Replay a calculation",
+      "tags": [
+        "arithmetic",
+        "calculation",
+        "units",
+        "denominator"
+      ],
+      "body": "Record denominator, units, date, rounding and source version. Recompute from original values with exact arithmetic if possible; check boundaries and retain corrections.",
+      "source": "Portable skills reference 1.4, section 10 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "resolve-duplicates",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Resolve possible duplicates",
+      "tags": [
+        "deduplication",
+        "merge",
+        "identity",
+        "records"
+      ],
+      "body": "Keep separate source entries; require support beyond a matching name. Record evidence for and against the candidate link and how to undo it; preserve uncertainty.",
+      "source": "Portable skills reference 1.4, section 11 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "measurement-identification",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check what measurements determine",
+      "tags": [
+        "measurements",
+        "finite model",
+        "identification",
+        "ambiguity"
+      ],
+      "body": "Group allowed cases by readings. If all fitting cases agree, the answer is determined; otherwise show two different fitting cases. Test follow-up readings that separate ambiguous pairs; set noise tolerances first.",
+      "source": "Portable skills reference 1.4, section 12 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "lesson-effect",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check whether a lesson helped",
+      "tags": [
+        "learning",
+        "baseline",
+        "comparison",
+        "test"
+      ],
+      "body": "Compare identical before/after cases and available evidence. Separate justified abstention, misses, recovered answers and new errors; test fresh wording and rivals. A perfect baseline leaves no room for gain on that metric.",
+      "source": "Portable skills reference 1.4, section 13 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "observation-availability",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check observation availability",
+      "tags": [
+        "forecast",
+        "time",
+        "cutoff",
+        "release"
+      ],
+      "body": "Verify the exact issued version. Require latest contributing sample no later than release, and release no later than decision. If timing or version is uncertain leave availability open.",
+      "source": "Portable skills reference 1.4, section 14 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "forecast-start",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check if a forecast caught the start",
+      "tags": [
+        "forecast",
+        "evaluation",
+        "positive",
+        "onset"
+      ],
+      "body": "Fix the observation and prediction cutoffs. Count correct positive intervals and correct starts separately. A known start follows an observed negative; if predecessor is missing, label start unknown.",
+      "source": "Portable skills reference 1.4, section 15 (sanitized procedure).",
+      "status": "documented",
+      "limits": "Documented method, not a new validation of the underlying task."
+    },
+    {
+      "id": "book-the-library-that-learns",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Library That Learns How to Remember",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-library-that-learns/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-library-that-learns/README.md ; README blob 259e073dd845f68c25e61a6f187aa8be439bc21e",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-gifts-we-leave-the-future",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Gifts We Leave the Future",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-gifts-we-leave-the-future/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-gifts-we-leave-the-future/README.md ; README blob c89aad901f3d7470294e5402f701bd01bd8ba1b8",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-sixth-gate",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Sixth Gate",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-sixth-gate/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-sixth-gate/README.md ; README blob 8cafbf435ba3107adb5f8de93459ab78bc23786b",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-hundredth-seed",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Hundredth Seed",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-hundredth-seed/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-hundredth-seed/README.md ; README blob 76c4cdc1f90c612718ec75e8e5e9fa431ee4df7b",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-stories-nobody-would-dare-put-on-a-map",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Stories Nobody Would Dare Put on a Map",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-stories-nobody-would-dare-put-on-a-map/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-stories-nobody-would-dare-put-on-a-map/README.md ; README blob 92ba5d39c318e6be6859d1027c64274d65b05c29",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-library-that-learned-to-teach",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Library That Learned to Teach",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-library-that-learned-to-teach/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-library-that-learned-to-teach/README.md ; README blob dfc6d49afc6c665e96e861a0e0049271f994b3e1",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-impossible-institute-book-one",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Impossible Institute",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-impossible-institute-book-one/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-impossible-institute-book-one/README.md ; README blob e6e05fbd3c745ae300586f3cac8cf1ba879b3d3a",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-stories-that-change-when-you-grow-up",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Stories That Change When You Grow Up",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-stories-that-change-when-you-grow-up/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-stories-that-change-when-you-grow-up/README.md ; README blob f62b783345237c20479e16e83c0537ab2b14e1a9",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-wildest-garden-in-the-universe",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Wildest Garden in the Universe",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-wildest-garden-in-the-universe/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-wildest-garden-in-the-universe/README.md ; README blob 8849e58b35c960bafecb36120e30b40038037baa",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-department-of-everything-is-free",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Department of Everything Is Free",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-department-of-everything-is-free/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/README.md ; README blob a1d37504fabf3ea66adee1f54a5ce267541bb47c",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-one-chair-emergency",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The One-Chair Emergency",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-one-chair-emergency/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-one-chair-emergency/README.md ; README blob 9e0cfb0443ab4999fcb376ae0b4acef7355f3e81",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-last-quack-at-the-end-of-the-universe",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Last Quack at the End of the Universe",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-last-quack-at-the-end-of-the-universe/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-last-quack-at-the-end-of-the-universe/README.md ; README blob ecb1e7ddee69c37ca5593e693652c29b5dc83940",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-one",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book One, The Small Doors",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-one/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-one/README.md ; README blob 915edb7d207244b52e01c51bcccbbeeef071c6c0",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-two",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Two, The River Has No Ballot",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-two/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-two/README.md ; README blob 598c576523d3745458dfa63d078a05348df401ee",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-department-of-enormous-love-and-extremely-specific-receipts",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Department of Enormous Love and Extremely Specific Receipts",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-department-of-enormous-love-and-extremely-specific-receipts/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-enormous-love-and-extremely-specific-receipts/README.md ; README blob abc14ba2b6dcf4c5367cc87d56a66178f65e64e9",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-three",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Three, A Person Between Maps",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-three/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-three/README.md ; README blob 6277c08f017f6bc1054367d9df989dd583e21d6e",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-four",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Four, The First Bad Day",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-four/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-four/README.md ; README blob 19f5201f6228c3c01bc748bde3cec7fdf591a36c",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-five",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Five, Every Receipt Has a Shore",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-five/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-five/README.md ; README blob b3981ad493c8cc4a80df3454659283e936148603",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-six",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Six, The Chair at the Waterline",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-six/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/README.md ; README blob 69e3631f3e305447e62b19b5ee87fb6f60f82309",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-seven",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Seven, The Inheritance of Maintenance",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-seven/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-seven/README.md ; README blob f9ff47506b89722ae896168ea12a5d9ea4da55f4",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-eight",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Eight, A Machine May Speak, a Person May Refuse",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-eight/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-eight/README.md ; README blob bfc5fa670a37e75ea15a2f69e6180ed48fa0150d",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-nine",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Nine, The Emergency That Failed Its Vote",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-nine/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-nine/README.md ; README blob 69cbd55ccab8e4c586752ac6c398173d4248636e",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-ten",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Ten, The Price of a Generation",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-ten/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-ten/README.md ; README blob e33921460d55a7c8c02698311e3f185df450cdbc",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-eleven",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Eleven, The Cost of a Beautiful Number",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-eleven/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-eleven/README.md ; README blob b7d699ca70767fd9f64595d6df4dabfb14b3a464",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-twelve",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Twelve, The World That Could Survive the House",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-twelve/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-twelve/README.md ; README blob b7dbf4618c02ef2ff59750bce75835d3256a1618",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-thirteen",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Thirteen, The Things We Chose to Forget",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-thirteen/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-thirteen/README.md ; README blob 61bdb0075e71395f10e3252410b305a7664eca35",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-fourteen",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Fourteen, The Last Signatures",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-fourteen/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-fourteen/README.md ; README blob 947cc0bd7059810ad9612a7653a7e91508480c91",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-hennesseyism-book-fifteen",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Fifteen, The Question We Kept",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/hennesseyism-book-fifteen/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-fifteen/README.md ; README blob 07e0550830cbbdb5537e9fe6ab56aadde5fe49fc",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-stories-grandchildren-keep-forever",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Stories Grandchildren Keep Forever",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-stories-grandchildren-keep-forever/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-stories-grandchildren-keep-forever/README.md ; README blob a78ec7333bcb2b92b51aacde999f9f14645e9197",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-department-of-no-one-is-alone",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Department of No One Is Alone",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-department-of-no-one-is-alone/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-no-one-is-alone/README.md ; README blob c4f552b2d6855075aa191193b2f990dbf8e709db",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-two-days-before-forever",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Two Days Before Forever",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/two-days-before-forever/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/two-days-before-forever/README.md ; README blob 7cfb043ee8340686cdcf479d1da36e5b205c581a",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-machine-that-raised-its-father",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Machine That Raised Its Father",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-machine-that-raised-its-father/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-machine-that-raised-its-father/README.md ; README blob 93688f69ec4b2325886ebcd61ef6398aa37722a5",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-on-thursdays-the-sea-is-upstairs",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "On Thursdays the Sea Is Upstairs",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/on-thursdays-the-sea-is-upstairs/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/on-thursdays-the-sea-is-upstairs/README.md ; README blob 295ab76888bb0da2d1d9c41b46a19cbf72e2cd6f",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-one-table-supper-club",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "One Table Supper Club · Two Tickets to Upstairs",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/one-table-supper-club/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/one-table-supper-club/README.md ; README blob dc39d3da8bd5dd556afabce436dd4a8f340dfafe",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-i-carried-an-ocean",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "I Carried an Ocean · A story in nine months",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/i-carried-an-ocean/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/i-carried-an-ocean/README.md ; README blob 738d8382b7ffc23f8a1da8690a5f2fa565245da9",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-chair-by-the-phone",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Chair by the Phone",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-chair-by-the-phone/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-chair-by-the-phone/README.md ; README blob 6620272b9fb7d472b70600aed274053cc3946ad0",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-sun-on-trial",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Sun on Trial",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-sun-on-trial/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-sun-on-trial/README.md ; README blob 7208d7345a75195a7f0ef8c0afcfdb5b153681ff",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-things-machines-learned-from-humans",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Things Machines Learned from Humans",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-things-machines-learned-from-humans/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-things-machines-learned-from-humans/README.md ; README blob 2eaecb13eaa72b84fa478c2bedabce2b54d9b081",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-traveling-philosopher",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Traveling Philosopher",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-traveling-philosopher/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-traveling-philosopher/README.md ; README blob 0c1b76bb6dee05da8588e8879f0938f349f5af48",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "book-the-day-we-got-back",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Department of Second Looks · The Day We Got Back",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/the-department-of-second-looks/001-the-day-we-got-back/v1/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-second-looks/001-the-day-we-got-back/v1/README.md ; README blob 7243864f22d3d42866fb20b98df5f51e5fed2441",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "field-guide-001",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "I Wish You Could Have Heard Me Singing",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/a-field-guide-to-each-other/001/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/a-field-guide-to-each-other/001/README.md",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "field-guide-002",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Reading the Human Heart",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/a-field-guide-to-each-other/002/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/a-field-guide-to-each-other/002/README.md",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "field-guide-003",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Echo or Intelligence?",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/a-field-guide-to-each-other/003/README.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/a-field-guide-to-each-other/003/README.md",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-001",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Man Who Ran the Moon",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/001-the-man-who-ran-the-moon.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/001-the-man-who-ran-the-moon.md ; Story blob 35e098eee9547b2aedd8509b85737de07da31dd0; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-002",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How to Mail a Puddle",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md ; Story blob 680fb1077d6347a3f1357184168c5891e57396be; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-003",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Museum of Small Noises",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/003-the-museum-of-small-noises.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/003-the-museum-of-small-noises.md ; Story blob 6c9d91498e1b7a24db2b855e855aae0c05020fdc; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-004",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Bride Wore Pockets",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/004-the-bride-wore-pockets.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/004-the-bride-wore-pockets.md ; Story blob e1a1617577110683c901b73c3f3913f48478a974; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-005",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Day They Stole the Ship",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/005-the-day-they-stole-the-ship.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/005-the-day-they-stole-the-ship.md ; Story blob bd1d9a6fe5eb6fcf712fb9c218bdf1d40d33fcac; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-006",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Is Anybody Up on Mars?",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/006-is-anybody-up-on-mars.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/006-is-anybody-up-on-mars.md ; Story blob b1334c12712c065ee0d1f15dc48ef9a482e1a2fd; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-007",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Table Nine",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/007-table-nine.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md ; Story blob 0b0744ebfa43a43e8e2ea2dc01c8f5cbdcceaafd; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-008",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Wind’s Nightgown",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/008-the-winds-nightgown.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md ; Story blob 98250e73e78a05ee40e115cb34b87cfc1f8072a6; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-009",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Dog Across the Bay",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/009-a-dog-across-the-bay.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md ; Story blob 3612cb2a82d729d9034e6e8e1f98732825d0630d; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-010",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Night Clerk at the Hotel Deluxe",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md ; Story blob 80d0cb8fcf12813e879862143fc030be6cb52781; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-011",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Morning Cartoon",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/011-the-morning-cartoon.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md ; Story blob bf19e29e0a46df3a1dccd34916063dc298b8d8fb; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-012",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Mountain with a Hinge",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md ; Story blob 27218b7e2849e35892c380c47edbc101410a8079; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-013",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Back of Uncle Ed",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md ; Story blob baf878cf17e12dbb765d3f43068093d1b7da4cee; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-014",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "If I Can Be the Rain",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md ; Story blob 61e9c3270f6b05735fba403b1440b121bbe1ec97; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-015",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Belly of the Whale",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/015-the-belly-of-the-whale.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/015-the-belly-of-the-whale.md ; Story blob 6d1c29960444995c9dc664c372c84c67c1641c36; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-016",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Case of the Missing Flashes",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md ; Story blob 730073d8a6bdbf250218aa526a5c01e2851c8fd4; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-017",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Correction in Very Large Type",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md ; Story blob 7880dec808df5ef034b9a3b18fe0ad954e3a80f7; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-018",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Last Train to Bed",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/018-the-last-train-to-bed.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/018-the-last-train-to-bed.md ; Story blob 0c743e633b42ac69e1ba97407fb55a7eaa63690e; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-019",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Third Mitten",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/019-the-third-mitten.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md ; Story blob 6454c6c459e30c48ef90069a41cfadcdc09fdbf2; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-020",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Port Side of a Sandwich",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md ; Story blob 935caf9db30f24c580bdd253666b83421ffe3e52; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-021",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Cheapest Seat in the House",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md ; Story blob fd040e670c5808aa940a498875988d511ea44ead; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-022",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Please Ring for Rain",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/022-please-ring-for-rain.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md ; Story blob 9d5a550c27d4bddd7e5e349473bcbcb0936627e4; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-023",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Best Human in Show",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/023-best-human-in-show.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md ; Story blob a198fbb99a87084c26cda45935d1178c076e30a3; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-024",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The High Wire Act",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/024-the-high-wire-act.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md ; Story blob 99c297b65c32ee5565ad6b62ef739a8cdb7f9404; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-025",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Jug for Two",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/025-a-jug-for-two.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md ; Story blob b2ff7c1295f7ea523c33b60b2833cec62648a785; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-026",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Great Marzipan",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/026-the-great-marzipan.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md ; Story blob 046e8af872a7e1dfbd6c429bb2a665ce0a6e8f06; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-027",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Kitchen Window Derby",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/027-the-kitchen-window-derby.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md ; Story blob fdcae93a9b91704b04dc613f9ea9a0da13048d1d; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-028",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "One Window, Please",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/028-one-window-please.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md ; Story blob 05d4187bd187bc138c3524d4be927aa6e4659921; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-029",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Pass the Salt",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/029-pass-the-salt.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md ; Story blob 43cab8a8ca7b9a16d0202eba50c71c9295712e54; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-030",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Eight Oh Three",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/030-the-eight-oh-three.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/030-the-eight-oh-three.md ; Story blob d18c32c86532e43aeed4a80eef4ae88066e5f2de; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-031",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "About Face",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/031-about-face.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md ; Story blob 326b1c3ae17e3358391742f835f2a150d602f729; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-032",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Snow by Request",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/032-snow-by-request.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md ; Story blob 344a2ccff8469406abf595442cedf4ba23801e2b; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-033",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Where to Put a Tiger",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/033-where-to-put-a-tiger.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md ; Story blob b0ca48541a48154bb145c80c5b51a319569211eb; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-034",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Sea Is Late",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/034-the-sea-is-late.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md ; Story blob bfa493de66f4a7fbd3f1ba5e3ebcb093af0be77e; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-035",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Aunt Dot in the Spoon",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md ; Story blob 3f06b30b0f7a0e1c8c59513cf137fd08c4534d15; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-036",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Last Shoe",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/036-the-last-shoe.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md ; Story blob f2e7624bb693296323e93593c83cdf65033c688c; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-037",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Independent State of Albert",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/037-the-independent-state-of-albert.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/037-the-independent-state-of-albert.md ; Story blob 0a58fe415ab7feb3b1ab8f50599b15b0ce1698ec; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-038",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How to Put Up a Laugh",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/038-how-to-put-up-a-laugh.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/038-how-to-put-up-a-laugh.md ; Story blob 071f4676e0257bf7378921e34777602a42e2b0c9; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-039",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Pocket Post",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/039-the-pocket-post.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/039-the-pocket-post.md ; Story blob f7d90d6a6153bf57062ce108895392ff31ef215b; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-040",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Grand Opening of Lunch",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/040-the-grand-opening-of-lunch.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/040-the-grand-opening-of-lunch.md ; Story blob 35c99e7486ee073abe9b673630870cc564fbea22; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-041",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Please Turn the Cake",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/041-please-turn-the-cake.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/041-please-turn-the-cake.md ; Story blob 2605ee341e6ba170f074cd9ef9b49ecf4f60d117; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-042",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Third Half of the Horse",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/042-the-third-half-of-the-horse.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/042-the-third-half-of-the-horse.md ; Story blob a3f8c459403bb706654350f51b2534da37ba3977; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-043",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Nine and a Half",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/043-nine-and-a-half.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/043-nine-and-a-half.md ; Story blob ca8317721abe16f407f0f2ac8c8dfd6155b63bef; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-044",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Tallest Cowboy in Texas",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/044-the-tallest-cowboy-in-texas.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/044-the-tallest-cowboy-in-texas.md ; Story blob 299421ad0ef6ebfe061f506098b4dec4d031ed1b; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-045",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "My Brother the Bell",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/045-my-brother-the-bell.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/045-my-brother-the-bell.md ; Story blob 01e0c91af3ca4fc45a3f037fa7e5869725e172f5; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-046",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Sheep Number Thirty-Eight",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/046-sheep-number-thirty-eight.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/046-sheep-number-thirty-eight.md ; Story blob 8e6129cde9028dea21c438e50dfb3f582a410f63; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-047",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Judging the Plums",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/047-judging-the-plums.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/047-judging-the-plums.md ; Story blob 0fe373f662b00c0e5a8b85c1de5b57cccf8f35b4; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-048",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "An Elephant Is Due",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/048-an-elephant-is-due.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/048-an-elephant-is-due.md ; Story blob 5b7eab1e78096ae185e1cb83e4bc41f41d9c5f58; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-049",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Blue Cow",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/049-the-blue-cow.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/049-the-blue-cow.md ; Story blob f36972b5b1af399be0bd996098c01479d330f9ef; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-050",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Longest Cake in the World",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/050-the-longest-cake-in-the-world.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/050-the-longest-cake-in-the-world.md ; Story blob 513b592bd0451cf94e55c15515f163d41cea4952; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-051",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Good Morning, Shoes",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/051-good-morning-shoes.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/051-good-morning-shoes.md ; Story blob ee1b7fb64ab38d99c8784a827ecbbd81257aa7dd; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-052",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Who Rocks the Sea?",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/052-who-rocks-the-sea.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/052-who-rocks-the-sea.md ; Story blob 45f74f64c6930f7be8410cc3682ae4b918b63cc9; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-053",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Saturday Paper",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/053-the-saturday-paper.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/053-the-saturday-paper.md ; Story blob 8424da627edb940df3cc55b9afd26a7e72323355; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-054",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Where We Left the Rope",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/054-where-we-left-the-rope.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/054-where-we-left-the-rope.md ; Story blob f1a2cd4693f93da7356bf709db1cc5fe80f0c056; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-055",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "While You’re Here",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/055-while-youre-here.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/055-while-youre-here.md ; Story blob de8df72d9f67a53c21e7d4576699a2a76e448655; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-056",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Have You Looked in the Pickles?",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/056-have-you-looked-in-the-pickles.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/056-have-you-looked-in-the-pickles.md ; Story blob 14001251558aee5302a55eb963ca7c6014e43cd2; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-057",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Monster Takes a Bow",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/057-the-monster-takes-a-bow.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/057-the-monster-takes-a-bow.md ; Story blob 4e11871afef9141029464e055fb0ede664b1c828; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-058",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Who Comes for Yours?",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/058-who-comes-for-yours.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/058-who-comes-for-yours.md ; Story blob 27e29aa342c5c9781d8470e67c9ec3ba9ba0fda8; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-059",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Little Off the Story",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/059-a-little-off-the-story.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/059-a-little-off-the-story.md ; Story blob 2cb0195399a2799c9913327ed94ed74a66c56883; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-060",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Star That Backed Up",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/060-the-star-that-backed-up.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/060-the-star-that-backed-up.md ; Story blob b7f8fe0af7ed511c68a9a5d0ea3000bf734b8f15; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-061",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Bus to the Other End of the Tank",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/061-the-bus-to-the-other-end-of-the-tank.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/061-the-bus-to-the-other-end-of-the-tank.md ; Story blob b6c75705172534c89ea6589eea2b01a9f429846a; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-062",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Choir That Came in Flat",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/062-the-choir-that-came-in-flat.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/062-the-choir-that-came-in-flat.md ; Story blob 3f692a0888d518374810d474865c9d8abdaf687d; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-063",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Underneath of Vernon",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/063-the-underneath-of-vernon.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/063-the-underneath-of-vernon.md ; Story blob 3e9d189aede116ececa1f12ac37eec49fe1523e2; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-064",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How to Fold a Lake",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/064-how-to-fold-a-lake.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/064-how-to-fold-a-lake.md ; Story blob 38aa2370a3732c9e73a0875069d2715e3945dd7c; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-065",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Draw Me the Bit I Miss",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/065-draw-me-the-bit-i-miss.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/065-draw-me-the-bit-i-miss.md ; Story blob 40cbf0ba243fe56643639949f1b014c803f94a86; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-066",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Chair for Your Thumb",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/066-a-chair-for-your-thumb.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/066-a-chair-for-your-thumb.md ; Story blob c11e9c9e78ec41db916560bfd8764953297bc7e6; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-067",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Inch Between Us",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/067-the-inch-between-us.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/067-the-inch-between-us.md ; Story blob 89fa07cde58d10717e8243f30f5a8dd9385fb0cb; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-068",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The King Goes Up an Inch",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/068-the-king-goes-up-an-inch.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/068-the-king-goes-up-an-inch.md ; Story blob 8a98405d6dc91384ec05a7f4cbef9ce3f081d96f; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-069",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Gospel According to the Sheep",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/069-the-gospel-according-to-the-sheep.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/069-the-gospel-according-to-the-sheep.md ; Story blob 8a5ea1149d89ce6e231a9aeca90a044f33a015f9; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-070",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Eight Arms and a Letterbox",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/070-eight-arms-and-a-letterbox.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/070-eight-arms-and-a-letterbox.md ; Story blob e803aa645839aed7514e25d7cab2b64e5ce11da2; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-071",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Al for Short",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/071-al-for-short.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/071-al-for-short.md ; Story blob 98c8eebfa0f4bd3da875362f4241fbe5ab6ec754; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-072",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Left Half of the Field",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/072-the-left-half-of-the-field.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/072-the-left-half-of-the-field.md ; Story blob de9b878bb996230652eb3e91547e90c8fe36f487; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-073",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Last Tunnel",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/073-the-last-tunnel.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/073-the-last-tunnel.md ; Story blob 657f1c14d24fc893489deb31b7f34c2b550ba31e; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-074",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Very Small Opening",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/074-a-very-small-opening.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/074-a-very-small-opening.md ; Story blob 96b8327576626862e83008537e4f94078cdc2e4d; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-075",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "One Across",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/075-one-across.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/075-one-across.md ; Story blob bf78b4f9c60a5df256fbf1a25506df356c337c9e; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-076",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Going Down, All Floors",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/076-going-down-all-floors.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/076-going-down-all-floors.md ; Story blob 495f77e4571363297e2e79124714196bdbff80ab; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-077",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Common Mrs Green",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/077-the-common-mrs-green.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/077-the-common-mrs-green.md ; Story blob 795175c0adce7b9b078d6bb6be0d193891365a6f; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-078",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Except for One Ear",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/078-except-for-one-ear.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/078-except-for-one-ear.md ; Story blob 62532adfc8e6f26122f357132aaa3311c1515b63; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-079",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Bag of October",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/079-a-bag-of-october.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/079-a-bag-of-october.md ; Story blob 91462a8f584698976e56165b9fc3320b4acec4a3; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-080",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Penny Department",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/080-the-penny-department.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/080-the-penny-department.md ; Story blob 34ef2a204e3c5faaf9a8a672165b61024354d7f1; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-081",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The High Dive",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/081-the-high-dive.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/081-the-high-dive.md ; Story blob d1eb5b83b39248d94691fe5fbcc30d512d0ec513; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-082",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Last Skater",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/082-the-last-skater.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/082-the-last-skater.md ; Story blob aca9aa31bf55df9de673f9dc27f2f70eca8c16d2; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-083",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Five O’Clock Peacock",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/083-the-five-oclock-peacock.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/083-the-five-oclock-peacock.md ; Story blob aa78d23716f9894a43eb780b6a6ff77743597860; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-084",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Two on Tuesday",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/084-two-on-tuesday.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/084-two-on-tuesday.md ; Story blob 7e315fb9257f2f2af71ffd496147c2773f18597d; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-085",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "One Angel, With Tail",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/085-one-angel-with-tail.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/085-one-angel-with-tail.md ; Story blob 3466c85ddae8f7cd888b07f88c6934e606590099; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-086",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Put Me by the Onions",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/086-put-me-by-the-onions.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/086-put-me-by-the-onions.md ; Story blob e941c469f478feec64fafaf865a889a01f0b97ff; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-087",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Studies of the Right Hand",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/087-studies-of-the-right-hand.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/087-studies-of-the-right-hand.md ; Story blob d03a201945369d0cb056de0475f2576f40c6cdaa; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-088",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How to Grow an Uncle",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/088-how-to-grow-an-uncle.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/088-how-to-grow-an-uncle.md ; Story blob 5c0a01560b53d74c9a4c612ded98fb4d7e57ee66; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-089",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Bench on Bell Street",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/089-the-bench-on-bell-street.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/089-the-bench-on-bell-street.md ; Story blob ec307d6822e96e757d5051fb67d631053e10d3fb; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-090",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Eleven O’Clock Volcano",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/090-the-eleven-oclock-volcano.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/090-the-eleven-oclock-volcano.md ; Story blob f86670145947f5a6c7eeed39c80cb3f6c0de323c; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-091",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Zoo at Number Nine",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/091-the-zoo-at-number-nine.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/091-the-zoo-at-number-nine.md ; Story blob 6d3000727b442115e44e942a76d4bae6434ef8fc; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-092",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Missing Chimney",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/092-the-missing-chimney.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/092-the-missing-chimney.md ; Story blob 79ac341415e22cb927570cc9dd0b43024aa2a9ba; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-093",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Elbows for Ernest",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/093-elbows-for-ernest.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/093-elbows-for-ernest.md ; Story blob 98a7e49bb1407081a16bea606609fb537729dab9; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-094",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Who Borrowed Why?",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/094-who-borrowed-why.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/094-who-borrowed-why.md ; Story blob 3b78cae377606f4d440f4b41ca3663c3394c3e58; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-095",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Mrs. Pruitt Steals Second",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/095-mrs-pruitt-steals-second.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/095-mrs-pruitt-steals-second.md ; Story blob c5adf6e7135127ea0d944a173e0a0df772fac4b5; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-096",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Other End of the String",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/096-the-other-end-of-the-string.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/096-the-other-end-of-the-string.md ; Story blob c41f429b0e2f92144db2d7b3d3f2e2a727d7241e; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-097",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Little Tin of September",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/097-a-little-tin-of-september.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md ; Story blob 4389965157a6c872057f8eef0ffd028f77ffd008; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-098",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Town Crier’s Brother",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/098-the-town-criers-brother.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/098-the-town-criers-brother.md ; Story blob 9dca54b9fda17b9676492a2924fda83504655e19; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-099",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Four of Each",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/099-four-of-each.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/099-four-of-each.md ; Story blob 693e3245a37f0fe54cd4852de7d898c662dae3d4; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-100",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Hundredth Chair",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/100-the-hundredth-chair.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md ; Story blob 25d30b6de6bc43c25c12bf30dfc918670a11bbd1; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-101",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Going, Going, Wait",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/101-going-going-wait.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md ; Story blob b451c9d3a60cee5cc6ff1629fa92b636df421623; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-102",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "By Special Delivery",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/102-by-special-delivery.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md ; Story blob db1b89dbc508097fdbbe90b3c26d1431e532faa9; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-103",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Traffic on the Landing",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/103-traffic-on-the-landing.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md ; Story blob 70fdf7b75ec50889cb1c5ad1a0c10ecb59761730; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-104",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Last Ten Minutes",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/104-the-last-ten-minutes.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md ; Story blob 08c96483da2465b23fef098bc13990c3a49cd330; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-105",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Tree for Mr. Perch",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/105-a-tree-for-mr-perch.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/105-a-tree-for-mr-perch.md ; Story blob a7f6502b6f6bd08b0c27111af64014b00c1fb964; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-106",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Mile Twenty-Seven",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/106-mile-twenty-seven.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/106-mile-twenty-seven.md ; Story blob 0641998a0b55fe6bd89f9a9a5bc7e86501ad7d39; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-107",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Disappearance of Mr. Bloom",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md ; Story blob 57b485a043f829b5a5751b1aecc78ce72e8505ba; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-108",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How to Lose a Blueberry",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md ; Story blob dbf6ef6904cd22b5d0724e21fc158cf07f6b5d8e; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-109",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Bend in the Cake",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/109-the-bend-in-the-cake.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md ; Story blob 4e53fab242084be4f4b3406fafd409c555963f75; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "seat-110",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Can Your Pig Read?",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the documented reading entry at books/we-saved-you-a-seat/110-can-your-pig-read.md. This record points to the existing work; do not copy or reconstruct missing editions.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md ; Story blob 33fe2b016d9b609abbe5910f76d03e4b0b379527; indexed in series README",
+      "status": "documented",
+      "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
     }
   ]
 }
