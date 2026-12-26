@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>The round trip</title>
+<h1>Afternoon Lane · recovery check</h1>
+<p>Use a disposable local HTTP origin with the extracted dist folder beside test.
+The harbor may save simulation history in this browser.</p>
+<pre role="status">360 × 480</pre>
+<iframe title="Restored street" width="360" height="480"></iframe>
+<script>
+const frame=document.querySelector('iframe'), out=document.querySelector('pre');
+let stage=0;
+function pass(ok,label){
+ if(!ok)throw Error(label);
+ out.textContent+='\nPASS '+label;
+}
+const timer=setTimeout(()=>out.textContent+='\nFAIL timeout at '+stage,15000);
+frame.onload=()=>{
+ try{
+  const d=frame.contentDocument, $=id=>d.getElementById(id);
+  const click=id=>$(id).click();
+  if(stage===1){
+   pass(d.location.search==='?lane=read','Harbor knows the way back');
+   click('log');
+   const box=d.querySelector('#sheet .scroller');
+   pass($('sheet').open && box.tabIndex===0 &&
+    box.querySelector('th:last-child').textContent==='Pending' &&
+    box.querySelector('tbody tr:last-child td').textContent==='0','Ledger includes day zero and Pending');
+   box.focus();
+   box.scrollLeft=box.scrollWidth;
+   const edge=box.getBoundingClientRect().right;
+   pass(d.activeElement===box && box.querySelector('th:last-child').getBoundingClientRect().right<=edge+1,
+    'Pending within ledger width');
+   click('close');
+   stage=2;
+   d.querySelector('header a').click();
+   return;
+  }
+  pass(d.location.search==='?read' && $('viewMode').textContent==='Visit the 3D lane' &&
+   !frame.contentWindow.THREE,stage===0?'Quiet start':'Quiet return');
+  click('house1');
+  pass($('saucer').hidden && $('position').textContent==='1 / 8','Fresh kitchen');
+  for(const id of ['next','next','next','leave','house1'])click(id);
+  pass(!$('saucer').hidden,'Bookmark offered');
+  click('saucer');
+  pass($('position').textContent==='4 / 8' && $('cupCue').hidden &&
+   $('next').textContent.includes('Visit his brother'),'Invitation still undecided');
+  click('leave');
+  if(stage===0){
+   stage=1;
+   d.querySelector('a.harbor').click();
+  }else{
+   clearTimeout(timer);
+   out.textContent+='\nPASS round trip';
+   frame.onload=null;
+  }
+ }catch(e){
+  clearTimeout(timer);
+  out.textContent+='\nFAIL '+e.message;
+ }
+};
+frame.src='../dist/index.html?read';
+</script></html>
