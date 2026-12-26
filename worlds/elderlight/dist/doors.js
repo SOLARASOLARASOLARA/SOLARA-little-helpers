@@ -275,6 +275,7 @@ $('about').onclick=()=>{
  const duet=id<0?`<section class="duet"><h3>The red cup · a game for two</h3>
  <p>Let your listener direct. Choose <b>Move the moon</b> until it’s in the milk dish for a clink, or on the cat for silence.</p>
  <p>Open <b>Coffee for two</b>. If you both choose <b>Visit his brother</b>, the reader makes the sound (or doesn’t) at “I got the red cup down.”</p>
+ <p>Leave on page four and reopen Coffee for two to find your bookmark. Reloading clears the bookmark and the red cup cue.</p>
  <button id="findMoon">Go to the moon</button></section>`:'';
 
  const camera=world&&$('port').hidden?' The picture is paused. You can keep reading.':world?' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.':window.laneReading?'':' The picture is unavailable. All three stories work in reading view.';
@@ -288,7 +289,7 @@ $('about').onclick=()=>{
  $('forget').onclick=()=>{save(true);open(-1);saucer=null;$('notes').close()}
 };
 $('copy').onclick=async()=>{
- if(location.protocol==='file:'||window.offlineLane)return show('Offline lane','<p>All three stories are here. Downloads carry the stories without your lantern history. A browser may remember lights you lit with this file. Keep the files together if you opened a folder copy.</p>');
+ if(location.protocol==='file:'||window.offlineLane)return show('Offline lane','<p>All three stories are here. Downloads carry the stories without your lantern history. Your browser may remember your lanterns.</p><p>Reloading clears the bookmark and the red cup cue. Open Coffee for two and turn to page four for a fresh invitation.</p><p>Keep the files together if you opened a folder copy.</p>');
  try{
   const text=async f=>{let r=await fetch(f);if(!r.ok)throw Error(f);return r.text()};
   const quiet=window.laneReading;

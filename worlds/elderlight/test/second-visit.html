@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>One light, fresh coffee</title>
+<pre role="status">Use a disposable local origin with Reading.html beside this test.</pre>
+<iframe title="Reopened reading copy" width="320" height="360"></iframe>
+<script>
+const frame=document.querySelector('iframe'),out=document.querySelector('pre');
+const key='elderlight.lanterns.v1',log=s=>out.textContent+='\n'+s;
+const initial=localStorage.getItem(key);
+let phase=0;
+function check(ok,msg){if(!ok)throw Error(msg)}
+frame.onload=()=>{
+ const d=frame.contentDocument,$=id=>d.getElementById(id);
+ const click=id=>{check($(id)?.getClientRects().length&&!$(id).disabled,id);$(id).click()};
+ const turn=n=>{while(n--)click('next')};
+ try{
+  check(frame.contentWindow.offlineLane&&frame.contentWindow.laneReading,'need reading export');
+  if(!phase){
+   if(initial===null){click('house0');turn(8)}
+   check(localStorage.getItem(key)==='1','first light');
+   click('about');click('findMoon');click('moonMove');click('kitchen');turn(3);
+   click('leave');click('house1');
+   check(!$('saucer').hidden,'missing bookmark');
+   click('saucer');turn(1);
+   check($('cupCue').textContent==='Red cup · Clink!','missing cue');
+   click('prev');click('leave');click('house1');
+   check(!$('saucer').hidden,'second bookmark');
+   log('PASS · One light, Clink! and a waiting invitation');
+   phase=1;frame.contentWindow.location.reload();return
+  }
+  check($('count').textContent==='1 of 3 lanterns lit','light lost');
+  click('house1');
+  check($('position').textContent==='1 / 8'&&$('saucer').hidden,'bookmark survived');
+  turn(3);check($('next').textContent.includes('Visit his brother'),'offer lost');
+  turn(1);check($('cupCue').hidden&&!$('cupCue').textContent,'cue survived');
+  click('leave');click('copy');
+  check($('inside').textContent.includes('Reloading clears'),'offline help missing');
+  check(localStorage.getItem(key)==='1','storage changed');
+  if(initial===null)localStorage.removeItem(key);
+  log('PASS · Reload kept one light, reset Coffee, offered the choice again and cleared the cue. Help explains reset.')
+ }catch(e){log('FAIL · '+e.message)}
+};
+if(initial===null||initial==='1')frame.src='Reading.html';
+else log('Skipped · existing lantern data. Use a fresh test origin.');
+</script></html>
