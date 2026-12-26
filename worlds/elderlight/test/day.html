@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Day and Pending</title>
+<style>body{font:16px system-ui}pre{white-space:pre-wrap}iframe{display:block}</style>
+<p>Serve locally on a fresh test origin. This uses the Harbor's normal browser save.
+Use Right and Left in Daily balances, then Escape. Expect focus on Ledger.</p>
+<pre>Starting…</pre>
+<iframe title="Harbor check" width="360" height="480" src="../dist/harbor.html"></iframe>
+<script>
+const frame=document.querySelector('iframe'), out=document.querySelector('pre');
+const settle=()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done)));
+frame.onload=async()=>{
+ const d=frame.contentDocument;
+ if(!d){out.textContent='Serve locally.';return}
+ const find=s=>d.querySelector(s);
+ find('[data-day="90"]').click();
+ find('#log').focus();
+ find('#log').click();
+ const box=find('.scroller'), rows=find('tbody').rows;
+ const rect=e=>e.getBoundingClientRect();
+ out.textContent='';
+ for(const width of [900,360]){
+  frame.width=width;
+  await settle();
+  box.focus();
+  box.scrollIntoView({block:'center'});
+  box.scrollLeft=box.scrollWidth;
+  box.scrollTop=rows[8].offsetTop-rows[0].offsetTop;
+  await settle();
+  const visible=e=>{
+   const r=rect(e), b=rect(box);
+   return r.left>=b.left-1 && r.right<=b.left+box.clientWidth+1 &&
+    r.top>=Math.max(b.top,rect(find('.sheethead')).bottom)-1 &&
+    r.bottom<=Math.min(b.top+box.clientHeight,rect(find('dialog')).bottom)+1 &&
+    d.elementFromPoint(r.left+r.width/2,r.top+r.height/2)===e
+  };
+  const check=r=>[r.cells[0],r.cells[5]].map(e=>e.textContent+' '+(visible(e)?'visible':'hidden')).join(' / ');
+  out.textContent+=width+'px · '+rows.length+' rows · scroll '+box.scrollLeft+' · '+check(find('thead tr'))+' · '+check(rows[10])+'\n';
+ }
+ box.scrollLeft=0;
+ frame.focus();
+ box.focus();
+ box.onscroll=()=>out.dataset.offset=box.scrollLeft;
+ d.addEventListener('focusin',e=>{if(e.target.id==='log')out.textContent+='Returned to Ledger\n'});
+};
+</script></html>

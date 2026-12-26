@@ -16,3 +16,8 @@ dialog{padding:0;background:#0e2332;border:1px solid #466079;color:inherit;width
 #sheet .scroller:focus-visible{outline:3px solid #ffe092;outline-offset:2px}
 #balanceHelp{font-size:1rem;line-height:1.35}
 #sheet .scroller{scroll-margin-block-start:9rem}
+/* Keep Day beside the amounts as the ledger scrolls in both directions. */
+#sheet .scroller thead th{z-index:1}
+#sheet .scroller tr>:first-child{position:sticky;left:0;box-shadow:1px 0 var(--line)}
+#sheet .scroller thead th:first-child{z-index:2}
+#sheet .scroller tbody td:first-child{background:#10293b;color:var(--gold)}
