@@ -217,3 +217,11 @@ The last fare of the night wants a dry boat for a piano. While the driver waits 
 [Read all thirteen chapters](002-the-whale-who-sent-for-a-taxi/v1/README.md) · [EPUB](002-the-whale-who-sent-for-a-taxi/v1/The_Whale_Who_Sent_for_a_Taxi.epub?raw=true) · [Phone edition](002-the-whale-who-sent-for-a-taxi/v1/The_Whale_Who_Sent_for_a_Taxi.html?raw=true)
 
 For larger type or listening, save the phone edition and open it in a browser. Choose a chapter and tap **Listen** to use a supported device voice.
+
+## A Western in letters
+
+[**Dear Horse, Please Come Home**](003-dear-horse-please-come-home/v1/README.md) · Original fiction by SOLARA
+
+Silas Bell has been out of the robbery business for eleven years. Then the mail horse brings him a hammer.
+
+[Read all ten chapters](003-dear-horse-please-come-home/v1/README.md) · [Listen by chapter · MP3 · computer narration, 38 minutes](003-dear-horse-please-come-home/v1/README.md#listen) · [EPUB](003-dear-horse-please-come-home/v1/Dear_Horse_Please_Come_Home.epub?raw=true) · [Phone edition](003-dear-horse-please-come-home/v1/Dear_Horse_Please_Come_Home.html?raw=true)
