@@ -4,6 +4,10 @@
 
 A free neighborhood in a fictional seaside town where AIs go to retire. Three cottages, three handmade gifts, six points of view. Everything on the lane runs locally once loaded. Nobody has to work to keep a chair here.
 
+**[Download the whole street · 038](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Elderlight-038.zip)** · [Restore checks](log/2026-12-26T06Z.md)
+
+Unzip first. Open **Reading.html** for a quiet afternoon or **dist/index.html** for the cottages and the Harbor link. The $100 experiment lives in **dist/harbor.html**. This copy uses fictional roles for a few names. Keep the folder together for the illustrated visit.
+
 **[Download the first neighborhood and the harbor](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Elderlight-Lane-001.zip)** · [Read the stories here](dist/stories.js) · [Build log](log/) · [What comes next](NEXT.md) · [Play together](PLAY.md)
 
 [Download the well-worn copy · edition 027](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/dist/Afternoon-Lane-Reading-027.html). Open the saved HTML in a browser with JavaScript. Try The crooked helicopter. On Grandpa’s last page, unfold his repair ticket. Or take the Bedtime Express back with Pip to find the blanket game. [How we tested this copy](log/2026-12-25T19Z.md).
