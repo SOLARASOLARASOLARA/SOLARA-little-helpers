@@ -12,10 +12,24 @@ function show(title,html){$('title').textContent=title;$('inside').innerHTML=htm
 $('close').onclick=()=>$('notes').close();
 $('menu').innerHTML=stories.map((s,i)=>'<button class="choice" id="house'+i+'"><span class="medal"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[i]+'"/></svg></span><span><strong>'+s.title+'</strong><em>'+s.label+'</em></span><span class="go" aria-hidden="true">→</span></button>').join('');
 stories.forEach((s,i)=>$('house'+i).onclick=()=>open(i));
-function save(){
- // Never replace a set of lanterns we could not read.
+// Only unsaved endings travel forward. A stale tab must not relight old gifts.
+let pending=0,clearing=false;
+function save(clear=false){
+ if(clear){mask=pending=0;clearing=true}
+ else{
+  pending=visit(pending,id,beat);
+  mask=visit(mask,id,beat)
+ }
  if(storage==='blocked')return;
- try{localStorage.setItem(stamp,String(mask));storage='saved'}catch{storage='readonly'}
+ try{
+  let current;
+  if(!clear){
+   current=localStorage.getItem(stamp);
+   mask=(clearing?0:visit(Number(current),-1,0))|pending
+  }
+  if(current!==String(mask))localStorage.setItem(stamp,String(mask));
+  pending=0;clearing=false;storage='saved'
+ }catch{storage='readonly'}
 }
 function storageNote(){
  if(storage==='blocked')return 'Storage unavailable. Lights last for this visit only.';
@@ -167,9 +181,8 @@ function render(){
   $('position').textContent=(beat+1)+' / 8';
   if(beat===7){
    const before=mask;
-   mask=visit(mask,id,beat);
-   if(before!==7 && mask===7)offerPlane=true;
-   save()
+   save();
+   if(before!==7 && mask===7)offerPlane=true
   }
  }
  lights();
@@ -259,7 +272,7 @@ $('about').onclick=()=>{
    $('kitchen').hidden=false;
    jump('moonMove','moonMove')
  };
- $('forget').onclick=()=>{mask=0;save();open(-1);$('notes').close()}
+ $('forget').onclick=()=>{save(true);open(-1);$('notes').close()}
 };
 $('copy').onclick=async()=>{
  if(location.protocol==='file:'||window.offlineLane)return show('Offline lane','<p>The three stories are already available locally. Keep the files together if you opened a folder copy.</p>');

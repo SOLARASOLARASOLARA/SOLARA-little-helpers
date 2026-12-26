@@ -10,12 +10,12 @@ const book=require(file('stories.js'));
 global.window=global;
 const T=global.THREE=require(file('three.min.js'));
 for(const src of ['elderlane.js','memory.js','eldertales.js'])require(file(src));
-function visit(hash,quiet,fail=false,measure=false,reduced=false){
+function visit(hash,quiet,fail=false,measure=false,reduced=false,lanterns=false){
  const files=['index.html',...Array.from(page.matchAll(/(?:href="([^"]+\.css)"|src="([^"]+\.js)")/g),m=>m[1]||m[2])];
  const els={},built=[];
  let focused,frame,drawn,sceneNow,updates=0,draws=0;
  function element(){return {style:{},classList:{toggle(){},add(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),
-   append(){},setAttribute(){},querySelector(){return{}},getContext(){return{}},scrollIntoView(){},focus(){focused=this}}}
+   showModal(){this.open=true},close(){this.open=false},append(){},setAttribute(){},querySelector(){return{}},getContext(){return{}},scrollIntoView(){},focus(){focused=this}}}
  const env={window:{scrollTo(){}},location:{hash,search:quiet?'?read':'',protocol:'https:'},URLSearchParams,
    document:{getElementById:id=>els[id]??=element(),body:{...element(),append:s=>files.push(s.src)},createElement:element,querySelector:element,addEventListener(){}},
    innerWidth:1000,devicePixelRatio:1,ResizeObserver:class{observe(){}},matchMedia:()=>({matches:reduced}),
@@ -33,6 +33,16 @@ function visit(hash,quiet,fail=false,measure=false,reduced=false){
    art.update=(...args)=>{updates++;return update(...args)};
    return art
  };
+ const key='elderlight.lanterns.v1';
+ let disk=null,denyRead=false,deny=false,reads=0,writes=0,input=0,output=0;
+ if(lanterns)env.localStorage={
+   getItem(k){assert.equal(k,key);reads++;if(denyRead)throw Error("SecurityError");input+=Buffer.byteLength(disk??'');return disk},
+   setItem(k,v){
+     assert.equal(k,key);assert.match(v,/^[0-7]$/);writes++;output+=Buffer.byteLength(v);
+     if(deny)throw Error('QuotaExceededError');
+     disk=v
+   }
+ };
  vm.runInNewContext(loader,env);
  assert.equal(files.at(-1),'doors.js');
  if(quiet)assert.deepEqual(files,['index.html','lane.css','stories.js','doors.js']);
@@ -46,6 +56,43 @@ function visit(hash,quiet,fail=false,measure=false,reduced=false){
  if(fail)assert(els.port.hidden);
  else assert.deepEqual(built,visible?[first]:[]);
  assert.equal(drawn,visible?first:undefined);
+ if(lanterns){
+   function check(label,value,expected){
+     console.log(label,disk,'reads, writes, bytes in/out',reads,writes,input,output);
+     assert.equal(disk,value,label);
+     assert.deepEqual([reads,writes,input,output],expected,label);
+     reads=writes=input=output=0
+   }
+   function finish(i){
+     els['house'+i].onclick();
+     for(let j=0;j<7;j++)els.next.onclick();
+     assert.equal(els.position.textContent,'8 / 8');
+     els.leave.onclick()
+   }
+   function clear(){els.about.onclick();els.forget.onclick()}
+   check('entry',null,[1,0,0,0]);
+   finish(0);check('first','1',[1,1,0,1]);
+   finish(0);check('repeat','1',[1,0,1,0]);
+   finish(1);check('second','3',[1,1,1,1]);
+   finish(2);check('third','7',[1,1,1,1]);assert.equal(focused,els.wing);
+   clear();check('clear','0',[0,1,0,1]);
+   deny=true;finish(1);check('refused','0',[1,1,1,1]);
+   assert.match(els.saved.textContent,/this visit/);
+   deny=false;finish(1);check('retry','2',[1,1,1,1]);
+   assert.match(els.saved.textContent,/Lanterns saved/);
+   disk='0';finish(0);check('after another tab cleared','1',[1,1,1,1]);
+   assert.equal(els.count.textContent,'1 of 3 lanterns lit');
+   disk='5';finish(1);check('after another tab added','7',[1,1,1,1]);
+   assert.equal(focused,els.wing);
+   deny=true;clear();assert.equal(els.count.textContent,'0 of 3 lanterns lit');
+   deny=false;finish(2);check('retry after failed clear','4',[1,2,1,2]);
+   clear();deny=true;finish(0);deny=false;finish(2);
+   check('keep unsaved light','5',[2,3,2,3]);
+   denyRead=true;finish(1);check('read failed','5',[1,0,0,0]);
+   assert.match(els.saved.textContent,/this visit/);
+   denyRead=false;finish(1);check('read recovered','7',[1,1,1,1]);
+   return
+ }
  if(measure){
    // Synthetic 16 ms callbacks. Count calls into real scene updates and the renderer stub.
    let ms=100;
@@ -116,3 +163,5 @@ for(const s of book.stories)visit('#'+s.slug,false);
 visit('',false);visit('#missing',false);visit('#coffee',false,true);
 for(const hash of ['#toy','','#coffee','#boat'])visit(hash,false,false,true);
 visit('#toy',false,false,true,true);
+
+for(const quiet of [true,false])visit('',quiet,false,false,false,true);
