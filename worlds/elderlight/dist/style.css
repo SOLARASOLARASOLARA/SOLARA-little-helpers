@@ -12,3 +12,7 @@ dialog{padding:0;background:#0e2332;border:1px solid #466079;color:inherit;width
 }
 .footer{padding-bottom:95px;justify-content:center;column-gap:28px}
 @media(max-width:760px){.footer{column-gap:12px}.footer button{font-size:14px}}
+/* Match the Ledger's keyboard ring without covering the amounts. */
+#sheet .scroller:focus-visible{outline:3px solid #ffe092;outline-offset:2px}
+#balanceHelp{font-size:1rem;line-height:1.35}
+#sheet .scroller{scroll-margin-block-start:9rem}

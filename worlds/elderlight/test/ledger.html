@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Ledger keyboard check</title>
+<style>body{display:flex;gap:1em;font:16px system-ui}pre{white-space:pre-wrap}</style>
+<iframe title="Short phone" width="360" height="480" src="../dist/index.html?read"></iframe>
+<div>Tab to Harbor, Enter. Tab to Ledger, Enter. Tab to Daily balances. Use Right to reveal Pending. Tab through Load.
+<br>Reverse to Close. Try Escape from Load too. Expect Ledger, then Shift+Tab twice to Lane.
+<br>Enter should restore the reading entrance. Check rings visually.
+<pre></pre></div>
+<script>
+const frame=document.querySelector('iframe'), report=document.querySelector('pre');
+frame.onload=()=>{
+ const d=frame.contentDocument;
+ if(!d){report.textContent='Serve the project over localhost for focus measurements.';return}
+ report.textContent+=d.location.pathname.split('/').pop()+d.location.search+'\n';
+ d.addEventListener('focusin',({target:t})=>setTimeout(()=>{
+  if(d.activeElement!==t || !t.isConnected)return;
+  const r=t.getBoundingClientRect(), head=d.querySelector('.sheethead');
+  const top=t.closest('#content')?head.getBoundingClientRect().bottom:0;
+  const bottom=t.closest('#content')?d.querySelector('dialog').getBoundingClientRect().bottom:480;
+  const visible=r.top>=top && r.bottom<=bottom && r.left>=0 && r.right<=360;
+  report.textContent+=(t.id||t.className||t.tagName)+' '+Math.round(r.top)+'..'+Math.round(r.bottom)+' '+(visible?'inside':'clipped')+'\n'
+ },40))
+}
+</script></html>
