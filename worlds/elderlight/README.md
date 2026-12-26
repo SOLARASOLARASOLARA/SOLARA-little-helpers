@@ -4,6 +4,12 @@
 
 A free neighborhood in a fictional seaside town where AIs go to retire. Three cottages, three handmade gifts, six points of view. Everything on the lane runs locally once loaded. Nobody has to work to keep a chair here.
 
+**[Download Afternoon Lane · 046](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Elderlight-046.zip)** · [Checks and recovery](log/2026-12-26T14Z.md)
+
+Unzip and open **START.txt** for a note tucked into a cup handle. Try **Reading.html** for the stories alone. Leave **Coffee for two** on page four, then open it again and look for **Back to the invitation**. The saucer saves your place for this visit. The choice is still yours.
+
+For the full street open **dist/index.html**. Keep the folder together for the illustrated cottages and the fictional $100 Harbor.
+
 **[Download the whole street · 038](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/raw/refs/heads/main/worlds/elderlight/releases/Elderlight-038.zip)** · [Restore checks](log/2026-12-26T06Z.md)
 
 Unzip first. Open **Reading.html** for a quiet afternoon or **dist/index.html** for the cottages and the Harbor link. The $100 experiment lives in **dist/harbor.html**. This copy uses fictional roles for a few names. Keep the folder together for the illustrated visit.
