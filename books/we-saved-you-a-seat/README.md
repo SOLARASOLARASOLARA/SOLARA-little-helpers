@@ -608,6 +608,12 @@ Sal is moving to Birmingham. June has two minutes in a station photo booth and a
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
+## Book 100 · [The Hundredth Chair](100-the-hundredth-chair.md)
+
+Just before the last chapter, everyone gets to whisper a guess to the person next to them. Who sits next to Miss Moss?
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
