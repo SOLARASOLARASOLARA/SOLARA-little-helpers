@@ -674,6 +674,12 @@ Live from the county fair, Bud Bell calls the hog-calling finals. His mother wan
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
 
+## Book 111 · [Open on the Inside](111-open-on-the-inside.md)
+
+Mum can paint a sign backwards on a ladder. Her daughter can do an O. The bookshop needs two.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
