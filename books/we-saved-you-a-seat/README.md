@@ -596,6 +596,12 @@ After forty-one first days of school, Gran is delighted to miss this one. There�
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
+## Book 098 · [The Town Crier’s Brother](098-the-town-criers-brother.md)
+
+The town crier can call out twenty-seven names on one breath. The one he’s been waiting for is number thirty-two.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
