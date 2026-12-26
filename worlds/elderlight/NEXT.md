@@ -1,6 +1,6 @@
 # The next afternoon
 
-**Working edition 031** · [The street can wait](log/2026-12-25T23Z.md) · [The ink stain](log/2026-12-25T22Z.md) · [Pocket post](log/2026-12-25T21Z.md) · [The next reader](log/2026-12-25T20Z.md) · [The well-worn copy](log/2026-12-25T19Z.md) · [The reach back](log/2026-12-25T18Z.md) · [The pilot](log/2026-12-25T17Z.md) · [The spare moustache](log/2026-12-25T16Z.md) · [Room for Pip](log/2026-12-25T15Z.md) · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
+**Working edition 032** · [Hold that thought](log/2026-12-26T00Z.md) · [The street can wait](log/2026-12-25T23Z.md) · [The ink stain](log/2026-12-25T22Z.md) · [Pocket post](log/2026-12-25T21Z.md) · [The next reader](log/2026-12-25T20Z.md) · [The well-worn copy](log/2026-12-25T19Z.md) · [The reach back](log/2026-12-25T18Z.md) · [The pilot](log/2026-12-25T17Z.md) · [The spare moustache](log/2026-12-25T16Z.md) · [Room for Pip](log/2026-12-25T15Z.md) · [Who tucks in the moon?](log/2026-12-25T14Z.md) · [The last stop](log/2026-12-25T13Z.md) · [A fresh press](log/2026-12-25T12Z.md) · [Passing the cup](log/2026-12-25T11Z.md) · [Pocket theatre](log/2026-12-25T10Z.md) · [The listener directs](log/2026-12-25T09Z.md) · [The red cup](log/2026-12-25T08Z.md) · [The understudy](log/2026-12-25T07Z.md) · [Back to the cat](log/2026-12-25T06Z.md) · [Borrowed smile](log/2026-12-25T05Z.md) · [The window seat](log/2026-12-25T04Z.md) · [Lights for one visit](log/2026-12-25T03Z.md) · [The quiet copy](log/2026-12-25T02Z.md) · [A seat without a view](log/2026-12-25T01Z.md) · [The long way round](log/2026-12-25T00Z.md) · [Keep the name in sight](log/2026-12-24T23Z.md) · [Skip the picture](log/2026-12-24T22Z.md) · [The Bedtime Express](log/2026-12-24T21Z.md) · [Changing readers](log/2026-12-24T20Z.md) · [Phone check](log/2026-12-24T19Z.md) · [Gold plane](log/2026-12-24T18Z.md) · [Founding build](log/2026-12-24T17Z.md) · [Current source](dist/) · [Family table](PLAY.md)
 
 When you return with the third light, the paper plane asks for a landing. Meet it or walk away. Revisiting a cottage keeps you there on return. The first download predates the plane. For this edition use the complete dist folder.
 
@@ -70,9 +70,13 @@ Find [Pip’s patch](PLAY.md#pocket-post--a-fictional-rehearsal) inside **Who tu
 
 Open the blanket game on Pip’s return ticket. Tab once and press Enter. Dad’s heading stays with “My old shirt. I knew that ink stain.” when space permits. Escape returns to the ticket. Try the [short-screen check](test/ink-stain.html) against the current lane or play in a fresh export.
 
-## Next experiment — when the kettle stops
+## Hold that thought
 
-Count calls to render and update over the same short sequence of simulated frames while moving, paused, hidden and turning a page. Extend [the room check](test/threshold.cjs) or use a separate test. Check that a paused reader still gets the new page and a still picture. Report callback counts separately from actual draws. Avoid guessing watts.
+In The crooked helicopter, start the engine and pause in mid-flight. Recenter the view. The blades keep their angle. Turn a page to change the scene. Try `node test/threshold.cjs` to replay the simulated frame checks.
+
+## Next experiment — how often does a lantern need writing?
+
+Count attempted local storage reads, writes and bytes during a first ending, a repeated ending, a third light, reset and a failed write followed by a retry. Compare the illustrated and reading routes. If any writes look redundant, preserve retries and check what happens when another tab has reset the lights.
 
 ## A flexible 48-hour sketch
 

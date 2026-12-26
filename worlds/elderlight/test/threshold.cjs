@@ -10,26 +10,28 @@ const book=require(file('stories.js'));
 global.window=global;
 const T=global.THREE=require(file('three.min.js'));
 for(const src of ['elderlane.js','memory.js','eldertales.js'])require(file(src));
-function visit(hash,quiet,fail=false){
+function visit(hash,quiet,fail=false,measure=false,reduced=false){
  const files=['index.html',...Array.from(page.matchAll(/(?:href="([^"]+\.css)"|src="([^"]+\.js)")/g),m=>m[1]||m[2])];
  const els={},built=[];
- let focused,frame,drawn;
+ let focused,frame,drawn,sceneNow,updates=0,draws=0;
  function element(){return {style:{},classList:{toggle(){},add(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),
    append(){},setAttribute(){},querySelector(){return{}},getContext(){return{}},scrollIntoView(){},focus(){focused=this}}}
  const env={window:{scrollTo(){}},location:{hash,search:quiet?'?read':'',protocol:'https:'},URLSearchParams,
    document:{getElementById:id=>els[id]??=element(),body:{...element(),append:s=>files.push(s.src)},createElement:element,querySelector:element,addEventListener(){}},
-   innerWidth:1000,devicePixelRatio:1,ResizeObserver:class{observe(){}},matchMedia:()=>({matches:false}),
+   innerWidth:1000,devicePixelRatio:1,ResizeObserver:class{observe(){}},matchMedia:()=>({matches:reduced}),
    localStorage:{getItem:()=>null},LaneBook:book,console:{warn(e){if(!fail)throw e;assert.equal(e.message,'test fault')}},
    THREE:{...T,WebGLRenderer:class{
      domElement={addEventListener(){}};
      xr={setReferenceSpaceType(){},getController:()=>new T.Group()};
-     setAnimationLoop(cb){frame=cb}setPixelRatio(){}render(scene){drawn=scene.name}
+     setAnimationLoop(cb){frame=cb}setPixelRatio(){}render(scene){draws++;sceneNow=scene;drawn=scene.name}
    }}};
  for(const name of ['makeLane','makeStill','makeMemory'])env[name]=(scene,id)=>{
    scene.name=name==='makeLane'?'street':book.stories[id??0].slug;
    built.push(scene.name);
    if(fail)throw Error('test fault');
-   return global[name](scene,id)
+   const art=global[name](scene,id),update=art.update;
+   art.update=(...args)=>{updates++;return update(...args)};
+   return art
  };
  vm.runInNewContext(loader,env);
  assert.equal(files.at(-1),'doors.js');
@@ -44,6 +46,60 @@ function visit(hash,quiet,fail=false){
  if(fail)assert(els.port.hidden);
  else assert.deepEqual(built,visible?[first]:[]);
  assert.equal(drawn,visible?first:undefined);
+ if(measure){
+   // Synthetic 16 ms callbacks. Count calls into real scene updates and the renderer stub.
+   let ms=100;
+   function batch(label,expected){
+     const u=updates,d=draws;
+     for(let i=0;i<12;i++)frame(ms+=16);
+     console.log(label,'12 callbacks',updates-u,'updates',draws-d,'renders');
+     assert.deepEqual([updates-u,draws-d],[expected,expected],label)
+   }
+   if(reduced){
+     assert.equal(els.motion.title,'Resume motion');
+     batch('reduced motion on entry',0);
+     els.next.onclick();
+     batch('reduced motion page turn',1);
+     assert.equal(els.line.textContent,book.stories[n].pages[1]);
+     batch('reduced motion at rest',0);
+     return
+   }
+   batch('moving',6);
+   const pose=()=>{
+     const values=[];
+     sceneNow.traverse(o=>{
+       values.push(...o.position.toArray(),...o.quaternion.toArray());
+       if(o.isPoints)values.push(...o.position.toArray(),...o.geometry.attributes.position.array.slice(0,3))
+     });
+     assert(values.length>=6);
+     return values
+   };
+   const before=pose();
+   els.motion.onclick();
+   assert.equal(els.motion.title,'Resume motion');
+   batch('pause',0);
+   batch('at rest',0);
+   assert.deepEqual(pose(),before,'pause should hold the last pose');
+   els.center.onclick();
+   batch('recenter',1);
+   assert.deepEqual(pose(),before,'recenter should hold the last pose');
+   if(n>=0){
+     els.next.onclick();
+     batch('turn page',1);
+     assert.equal(els.line.textContent,book.stories[n].pages[1]);
+     assert.equal(drawn,first);
+     const still=pose();
+     batch('reading',0);
+     assert.deepEqual(pose(),still)
+   }
+   env.document.hidden=true;
+   els.motion.onclick();
+   batch('hidden',0);
+   env.document.hidden=false;
+   batch('visible again',6);
+   assert.notDeepEqual(pose(),before);
+   return
+ }
  if(n<0)return;
  assert.equal(focused,els.who);
  assert.equal(els.line.textContent,book.stories[n].pages[0]);
@@ -58,3 +114,5 @@ function visit(hash,quiet,fail=false){
 visit('#coffee',true);
 for(const s of book.stories)visit('#'+s.slug,false);
 visit('',false);visit('#missing',false);visit('#coffee',false,true);
+for(const hash of ['#toy','','#coffee','#boat'])visit(hash,false,false,true);
+visit('#toy',false,false,true,true);

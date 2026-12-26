@@ -357,7 +357,7 @@ function graphics(){
     session=await navigator.xr.requestSession('immersive-vr');session.addEventListener('end',finish,{once:true});xr=board.visible=true;reset();panel();await r.xr.setSession(session)
   }catch{try{await session?.end()}catch{}finish();show('Still on screen','<p>Couldn’t enter immersive VR. Check your headset and permission. The doors work here too.</p>')}
  };
- function motion(){let m=$('motion');m.title=paused?'Resume motion':'Pause motion';m.setAttribute('aria-label',m.title);m.textContent=paused?'▷':'Ⅱ';changed=true}
+ function motion(){let m=$('motion');m.title=paused?'Resume motion':'Pause motion';m.setAttribute('aria-label',m.title);m.textContent=paused?'▷':'Ⅱ';if(!paused)changed=true}
  $('motion').onclick=()=>{paused=!paused;motion()};motion();resize();new ResizeObserver(resize).observe(v);
  r.domElement.addEventListener('webglcontextlost',()=>{$('hint').textContent='Picture paused · The stories still work'});
  r.setAnimationLoop(ms=>{
@@ -365,7 +365,9 @@ function graphics(){
   if(!xr&&!changed&&ms-prior<32)return;
   if(!paused)elapsed+=clamp((ms-prior)/1000,0,.05);prior=ms;
   if(xr)for(const [c,l] of controls)if(c.visible)l.scale.z=hit(c)?.distance||2;
-  active.art.update(elapsed,paused);r.render(active.scene,camera);changed=false
+  // Hold this room's last frame through a page turn or a change of view.
+  if(!paused)active.sample=elapsed;
+  active.art.update(active.sample??0,active.sample===undefined);r.render(active.scene,camera);changed=false
  });
  return {draw,immersed:()=>xr,stop:()=>r.setAnimationLoop(null)}
 }
