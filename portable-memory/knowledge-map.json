@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "seed; not exhaustive",
+  "coverage": "11 verified passage pointers; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -175,6 +175,72 @@
       ],
       "teaches": "Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.",
       "kind": "fiction"
+    },
+    {
+      "id": "authenticity-relevance-sufficiency",
+      "book": "The Library That Learned to Teach",
+      "section": "Begin with the claim; A genuine document can answer the wrong question",
+      "path": "books/the-library-that-learned-to-teach/BOOK.md",
+      "source_commit": "0bc99ff13789ac855b892d05e57254578e3df7bb",
+      "start_line": 929,
+      "end_line": 949,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949",
+      "subjects": [
+        "Education",
+        "Research",
+        "Information science"
+      ],
+      "lessons": [
+        "Check evidence",
+        "Distinguish a promise from delivery",
+        "Trace sources"
+      ],
+      "teaches": "Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.",
+      "kind": "instruction"
+    },
+    {
+      "id": "learning-cycle",
+      "book": "The Library That Learns How to Remember",
+      "section": "The learning cycle",
+      "path": "books/the-library-that-learns/BOOK.md",
+      "source_commit": "0bc99ff13789ac855b892d05e57254578e3df7bb",
+      "start_line": 196,
+      "end_line": 206,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206",
+      "subjects": [
+        "AI",
+        "Education",
+        "Research"
+      ],
+      "lessons": [
+        "Learn from corrections",
+        "Test a shortcut",
+        "Preserve previous work"
+      ],
+      "teaches": "Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.",
+      "kind": "instruction"
+    },
+    {
+      "id": "replay-versus-independent-check",
+      "book": "The Sixth Gate",
+      "section": "A replay is valuable, and still a replay",
+      "path": "books/the-sixth-gate/BOOK.md",
+      "source_commit": "0bc99ff13789ac855b892d05e57254578e3df7bb",
+      "start_line": 912,
+      "end_line": 924,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924",
+      "subjects": [
+        "Mathematics",
+        "Computer science",
+        "Research"
+      ],
+      "lessons": [
+        "Check evidence",
+        "Distinguish reproducibility from independent verification",
+        "Recognize missing information"
+      ],
+      "teaches": "A reproduced search, validation of found objects, and independent completeness checks answer different questions.",
+      "kind": "mathematical explanation"
     }
   ],
   "pending_topics": [

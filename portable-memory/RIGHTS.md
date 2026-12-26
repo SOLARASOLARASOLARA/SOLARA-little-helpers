@@ -3,7 +3,7 @@
 The following newly created original source and teaching materials in this directory are made available, to the extent the publishers have rights to license them, under the licenses below.
 
 - `memory.py` and `test_memory.py`: [MIT](LICENSE-MIT.txt).
-- `README.md`, `DREAM_SHELF.md`, `CARRY_THE_LANTERN.md`, `RECOVERY_001.md`, `TEST_RESULTS.md` and the original catalog annotations in `records.json`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- `README.md`, `DREAM_SHELF.md`, `CARRY_THE_LANTERN.md`, `RECOVERY_001.md`, `RECOVERY_002.md`, `TEST_RESULTS.md`, `KNOWLEDGE_MAP.md`, the original annotations in `knowledge-map.json`, and the original catalog annotations in `records.json`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Suggested credit for the original educational text: Elderlight / SOLARA Little Helpers, created with Archie Hennessey. Link to the source and license and indicate any changes. References, quoted third-party content, book titles and links are not grants of rights over the referenced works. In particular, the books to which the catalog points retain their own rights notices.
 

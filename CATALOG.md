@@ -1,5 +1,7 @@
 # SOLARA Library catalog
 
+**Find by idea:** [Elderlight knowledge map](portable-memory/KNOWLEDGE_MAP.md) · [Carry the Lantern — free portable teaching guide](portable-memory/CARRY_THE_LANTERN.md) · [Dream Shelf](portable-memory/DREAM_SHELF.md). The map links exact passages in existing editions; the guide includes independently versioned methods, fictional exercises and checks. Neither changes the reading editions' rights notices.
+
 ## Book 001 — The Library That Learns How to Remember
 
 [Open the book and downloads](books/the-library-that-learns/README.md) · [Read online](books/the-library-that-learns/BOOK.md) · [Full EPUB](books/the-library-that-learns/The_Library_That_Learns.epub?raw=1)

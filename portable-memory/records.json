@@ -2754,6 +2754,26 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md ; Story blob 33fe2b016d9b609abbe5910f76d03e4b0b379527; indexed in series README",
       "status": "documented",
       "limits": "Public path observed at the pinned revision; no fresh whole-book editorial or rights review. Other versions may exist."
+    },
+    {
+      "id": "write-answer-receipt",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Write a checkable answer receipt",
+      "tags": [
+        "answer receipt",
+        "retrieval",
+        "citation",
+        "source version",
+        "search scope",
+        "stale answer"
+      ],
+      "body": "When reporting retrieved evidence, state the question and interpretation, authorized search boundary, exact source edition and as-of time, finding, evidence locators, confidence basis and important gaps. Group repeated copies by origin. If a source changes, mark the old receipt stale and link the corrected version; do not hide old failures. Example: a fictional inventory v2 says six jars; v3 says seven. The v2 receipt stays historical; check v3 before reporting a current count.",
+      "source": "The Library That Learns How to Remember, chapter 6, public edition: https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L126-L137 ; original teaching exercise in CARRY_THE_LANTERN.md#write-a-checkable-answer-receipt",
+      "status": "documented",
+      "limits": "A receipt supports auditability, not truth on its own. It does not prove completeness, grant access to other sources, or establish delivery or model installation."
     }
   ]
 }

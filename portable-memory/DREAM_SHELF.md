@@ -38,6 +38,7 @@ Pick a question, then try the related skill or read a story.
 | When two files have the same name, are they the same work? | Resolve possible duplicates |
 | Can a familiar voice still misunderstand a changed wish? | Test project identity |
 | What is a useful thing we could leave for the next reader? | Check whether a lesson helped |
+| How can another reader check an answer from a changing source? | [Write a checkable answer receipt](CARRY_THE_LANTERN.md#write-a-checkable-answer-receipt) |
 
 ## The room for things we don't know yet
 

@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 16 portable methods
+## 17 portable methods
 
 ### Investigate a claim
 
@@ -188,6 +188,24 @@ Fix the observation and prediction cutoffs. Count correct positive intervals and
 
 **Provenance:** Portable skills reference 1.4, section 15 (sanitized procedure).  
 **Limits:** Documented method, not a new validation of the underlying task.
+
+### Write a checkable answer receipt
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `write-answer-receipt`, revision 1).
+
+**Use when:** You are reporting a fact found in a book, a search, or a record that may change.
+
+An answer is easier to check if it tells the next reader where it came from. Write down the question, what you meant by it, the permitted search boundary, the exact source edition and date of the check. State the answer, pinpoint the supporting passage, explain why the evidence is sufficient (or not), and name the gaps. If several copies repeat one original, count them as one origin. Preserve earlier receipts; flag an outdated one and link a new check.
+
+**Original fictional example:** At a school pantry, version 2 of a dated stock card lists six jars. Your receipt cites that version and its entry, says you checked only the card, and leaves the number of jars physically on the shelf unknown. A later version lists seven. Keep the older receipt as history rather than silently rewriting it; inspect version 3 before answering a current question.
+
+**Try it:** A fictional museum catalogue dated Tuesday lists four lanterns. A Wednesday edition lists five, and two worksheets repeat the Tuesday entry. What does your Wednesday receipt say? How many independent origins support four? What is still unknown?
+
+**Answer/check:** Cite Wednesday's edition and the precise entry: five catalogued lanterns, as of the Wednesday edition; the earlier copies share one origin for four. Note that neither catalogue alone proves the physical count or the date when a lantern was added. Preserve Tuesday's receipt and link it to Wednesday's correction. If Wednesday's edition cannot be opened, report the current count as unknown.
+
+**Provenance:** [The Library That Learns How to Remember, chapter 6](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L126-L137) — source for this new paraphrased lesson; the original fictional exercise is new.
+
+**Limits:** The receipt makes the answer inspectable, not automatically true or complete. It grants no additional access and does not establish that a handoff was received. This is a documented procedure, not a completed cross-model experiment.
 
 ## Return a small gift
 
