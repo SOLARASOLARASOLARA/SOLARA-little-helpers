@@ -32,6 +32,30 @@ function restore(parts,quiet){
   }
   return {els,requests};
  }
+ // A different reader receives the story while the sender's duet is paused.
+ const fresh=new Map(),guest=boot(fresh),g=guest.els;
+ assert.equal(g.count.textContent,'0 of 3 lanterns lit');
+ g.house1.onclick();
+ assert.equal(g.position.textContent,'1 / 8');
+ assert.equal(g.saucer.hidden,true);
+ for(let i=0;i<3;i++)g.next.onclick();
+ g.leave.onclick();g.house1.onclick();
+ assert.equal(g.saucer.hidden,false);
+ g.saucer.onclick();
+ assert.equal(g.position.textContent,'4 / 8');
+ assert.match(g.next.textContent,/Visit his brother/);
+ assert.equal(g.cupCue.hidden,true);
+ const reload=boot(fresh);
+ reload.els.house1.onclick();
+ assert.equal(reload.els.saucer.hidden,true);
+ g.next.onclick();
+ assert.equal(g.who.textContent,'His brother');
+ assert.equal(g.cupCue.textContent,'');
+ g.leave.onclick();g.house1.onclick();
+ assert.equal(g.saucer.hidden,true);
+ assert.equal(fresh.size,0);
+ assert.deepEqual([...guest.requests,...reload.requests],[]);
+ console.log('PASS • fresh recipient, own bookmark, reload clears, solo crossing without inherited cue');
  const {els,requests}=boot(disk);
  els.copy.onclick();
  assert.match(els.inside.innerHTML,/without your lantern history/);
@@ -111,6 +135,12 @@ const env={
  }
  if(quiet)assert(els.land.hidden);
  else assert(els.port.hidden);
+ let cleanCopy;
+ if(!embedded){
+   await els.copy.onclick();
+   cleanCopy=await result.text();
+   requests.length=0;
+ }
  const beforeMoon=[writes,mask,els.count.textContent];
  els.about.onclick();
  assert.match(els.inside.innerHTML,/Go to the moon/);
@@ -337,8 +367,20 @@ const env={
  assert.equal(focus,els.house2);assert.equal(scrolled,els.house2);
  let litCopy;
  if(!embedded){
+   // Hand over a copy while three lights and a Clink! invitation are waiting.
+   els.about.onclick();els.findMoon.onclick();els.moonMove.onclick();
+   els.kitchen.onclick();
+   for(let i=0;i<3;i++)els.next.onclick();
+   els.leave.onclick();
+   assert.equal(els.count.textContent,'All three lanterns are lit');
    await els.copy.onclick();
    litCopy=await result.text();
+   els.house1.onclick();
+   assert.equal(els.saucer.hidden,false);
+   els.saucer.onclick();
+   assert.equal(els.position.textContent,'4 / 8');
+   cup('');els.next.onclick();cup('Red cup · Clink!');
+   els.leave.onclick();
    requests.length=0;
  }
  const before=writes;
@@ -364,13 +406,13 @@ const env={
    return;
  }
  const html=await result.text();
- assert(litCopy===html,'download changed with lantern progress');
+ assert(cleanCopy===litCopy && litCopy===html,'download changed with lanterns or paused duet');
  restore(Array.from(litCopy.matchAll(/<script>([\s\S]*?)<\/script>/g)),quiet);
  const shell=html.split('<script>')[0];
  assert(!shell.includes('<script src=')&&!shell.includes('<link rel="stylesheet"')&&!shell.includes('href="harbor.html"'));
  const parts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g));
  assert.equal(parts.length,quiet?3:7);assert(html.includes('long way round the bed'));
- for(const id of ['repair','repairLabel','toCat','moonMove','moonPlace','blanket','moonChip','ticket','express','tuck','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
+ for(const id of ['saucer','cupCue','repair','repairLabel','toCat','moonMove','moonPlace','blanket','moonChip','ticket','express','tuck','conductor','stub','exitTicket','ride','flip','reread','pass','wing','flight','sendPlane','sill','again','walk'])assert(shell.includes('id="'+id+'"'));
  assert.match(shell,/<details id="tuck" hidden>[\s\S]*Pip’s patch[\s\S]*<details id="postbag">\s*<summary>Dad’s side of the pocket<\/summary>[\s\S]*deliver that handshake/);
  for(const [,code] of parts)new vm.Script(code);
  if(quiet){
