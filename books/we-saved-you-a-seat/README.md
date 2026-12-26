@@ -614,6 +614,12 @@ Just before the last chapter, everyone gets to whisper a guess to the person nex
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
+## Book 101 · [Going, Going, Wait](101-going-going-wait.md)
+
+At Gran’s auction you bid with a memory. Kit has his eye on a blue colander. This is his first visit.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
