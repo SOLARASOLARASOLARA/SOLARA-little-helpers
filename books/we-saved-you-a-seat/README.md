@@ -590,6 +590,12 @@ Rosa has never made it past the first step of the House of Horrors. This year th
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
+## Book 097 · [A Little Tin of September](097-a-little-tin-of-september.md)
+
+After forty-one first days of school, Gran is delighted to miss this one. There’s just one thing she’d like brought home on the bus.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
