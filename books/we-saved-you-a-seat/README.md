@@ -620,6 +620,12 @@ At Gran’s auction you bid with a memory. Kit has his eye on a blue colander. T
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
+## Book 102 · [By Special Delivery](102-by-special-delivery.md)
+
+A yawn sets off from the palace laundry at nine o’clock. Nine minutes later it’s still on the second stair. The King is waiting.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
