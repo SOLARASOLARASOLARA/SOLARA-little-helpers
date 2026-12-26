@@ -131,6 +131,11 @@
 <script>
 // Keep the scene URLs out of the browser's preload scanner on reading visits.
 window.laneReading = new URLSearchParams(location.search).has('read');
+if (window.laneReading) {
+  const harbor = document.querySelector('a.harbor');
+  harbor.href = 'harbor.html?lane=read';
+  harbor.ariaLabel = 'Harbor with 3D scene, return to Lane without 3D';
+}
 const files = window.laneReading ? [] : ['three.min.js','elderlane.js','memory.js','eldertales.js'];
 for (const file of [...files,'doors.js']) {
   const script = document.createElement('script');

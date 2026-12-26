@@ -27,9 +27,23 @@ for (const file of ['index.html','harbor.html']){
 const loader=source('index.html').split('<script>')[1].split('</script>')[0];
 for(const search of ['','?read','?view']){
  const scripts=[];
+ const harbor={href:'harbor.html'};
+ const lane={href:'./index.html'};
  vm.runInNewContext(loader,{window:{},location:{search},URLSearchParams,document:{
+  querySelector:q=>{assert.equal(q,'a.harbor');return harbor},
   createElement:()=>({}),body:{append(el){assert.equal(el.async,false);scripts.push(el.src);new vm.Script(source(el.src))}}
  }});
+ const quiet=search==='?read';
+ assert.equal(harbor.href,quiet?'harbor.html?lane=read':'harbor.html');
+ if(quiet)assert.match(harbor.ariaLabel,/Harbor with 3D/);
+ const back=source('harbor.html').split('<script>')[1].split('</script>')[0];
+ for(const query of ['','?lane=other',new URL(harbor.href,'https://example.invalid/').search]){
+  lane.href='./index.html';
+  vm.runInNewContext(back,{location:{search:query},URLSearchParams,document:{
+    querySelector:q=>{assert.equal(q,'header a');return lane}
+  }});
+  assert.equal(lane.href,query==='?lane=read'?'./index.html?read':'./index.html');
+ }
  assert.deepEqual(scripts,search==='?read'?['doors.js']:['three.min.js','elderlane.js','memory.js','eldertales.js','doors.js'])
 }
 console.log('PASS • 24 pages, 192 lantern transitions, six reading orders, corrupt masks, script parsing and local references');
