@@ -644,6 +644,12 @@ Dad’s new Saturday job leaves a fish at the aquarium without his favorite fore
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
+## Book 106 · [Mile Twenty-Seven](106-mile-twenty-seven.md)
+
+Mother hands out water. Her child picks up the cups. After the last runner goes home, there’s still the matter of the stairs.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
