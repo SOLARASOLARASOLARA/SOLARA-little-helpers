@@ -265,7 +265,7 @@ $('about').onclick=()=>{
  <p>Open <b>Coffee for two</b>. If you both choose <b>Visit his brother</b>, the reader makes the sound (or doesn’t) at “I got the red cup down.”</p>
  <button id="findMoon">Go to the moon</button></section>`:'';
 
- const camera=world?' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.':window.laneReading?'':' The picture is unavailable. All three stories work in reading view.';
+ const camera=world&&$('port').hidden?' The picture is paused. You can keep reading.':world?' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.':window.laneReading?'':' The picture is unavailable. All three stories work in reading view.';
  const harbor=window.offlineLane?'':' The separate Harbor has its own simulated ledger.';
  show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p>'+duet+'<p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>'+storageNote()+' Only the three lights are saved locally if possible. Downloads carry the stories without your lantern history. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Made with love in Elderlight.</p><button id="forget">Clear lanterns</button>');
  if(duet)$('findMoon').onclick=()=>{
@@ -359,7 +359,7 @@ function graphics(){
   const c=r.xr.getController(i),laser=new T.Line(new T.BufferGeometry().setFromPoints([new T.Vector3(),new T.Vector3(0,0,-1)]),new T.LineBasicMaterial({color:0xffdb95,transparent:true,depthTest:false}));
   rig.add(c);c.add(laser);laser.renderOrder=402;controls.push([c,laser]);
   c.addEventListener('select',()=>{
-   if(!xr||!c.visible)return;let h=hit(c);if(!h)return;let x=h.uv.x*1440,y=(1-h.uv.y)*498;
+   if(lost||!xr||!c.visible)return;let h=hit(c);if(!h)return;let x=h.uv.x*1440,y=(1-h.uv.y)*498;
    if(y<333||y>487||x%360<9||x%360>351)return;let p=Math.floor(x/360);
    if(p===3)session?.end().catch(()=>{});else if(id<0)open(p);else [()=>open(-1),back,advance][p]()
   })
@@ -373,9 +373,29 @@ function graphics(){
  };
  function motion(){let m=$('motion');m.title=paused?'Resume motion':'Pause motion';m.setAttribute('aria-label',m.title);m.textContent=paused?'▷':'Ⅱ';if(!paused)changed=true}
  $('motion').onclick=()=>{paused=!paused;motion()};motion();resize();new ResizeObserver(resize).observe(v);
- r.domElement.addEventListener('webglcontextlost',()=>{$('hint').textContent='Picture paused · The stories still work'});
+ let lost=false;
+ const tools=document.querySelector('.tools');
+ r.domElement.addEventListener('webglcontextlost',e=>{
+  e.preventDefault();
+  if(!world||lost)return;
+  lost=true;drag=null;
+  const focused=document.activeElement;
+  if([v,$('center'),$('motion'),$('vr')].includes(focused))
+   $(id<0?'house0':'who').focus();
+  v.hidden=tools.hidden=$('hint').hidden=true;
+  $('pictureStatus').textContent='Picture paused. You can keep reading.';
+  session?.end().catch(()=>{})
+ });
+ r.domElement.addEventListener('webglcontextrestored',()=>{
+  if(!lost||!world)return;
+  lost=false;
+  v.hidden=tools.hidden=$('hint').hidden=false;
+  $('pictureStatus').textContent='';
+  // Refresh the current scene even at rest. Never replay a story or a save.
+  resize();changed=true
+ });
  r.setAnimationLoop(ms=>{
-  if(!active||document.hidden&&!xr||paused&&!xr&&!changed)return;
+  if(lost||!active||document.hidden&&!xr||paused&&!xr&&!changed)return;
   if(!xr&&!changed&&ms-prior<32)return;
   if(!paused)elapsed+=clamp((ms-prior)/1000,0,.05);prior=ms;
   if(xr)for(const [c,l] of controls)if(c.visible)l.scale.z=hit(c)?.distance||2;

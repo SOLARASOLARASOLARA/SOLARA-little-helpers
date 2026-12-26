@@ -141,3 +141,6 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
  #tuck{margin-top:.5rem}
  #tuck summary{padding-block:.375rem}
 }
+
+/* Keep the page still while the picture recovers. */
+#pictureStatus:not(:empty){position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(90%,23rem);padding:1rem;border-radius:18px;background:var(--navy);color:var(--bone);font-size:1rem;line-height:1.5;text-align:center}

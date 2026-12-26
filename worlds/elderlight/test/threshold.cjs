@@ -10,18 +10,19 @@ const book=require(file('stories.js'));
 global.window=global;
 const T=global.THREE=require(file('three.min.js'));
 for(const src of ['elderlane.js','memory.js','eldertales.js'])require(file(src));
-function visit(hash,quiet,fail=false,measure=false,reduced=false,lanterns=false){
+function visit(hash,quiet,fail=false,measure=false,reduced=false,lanterns=false,outage=false){
+ const events={},tools={};let keydown;
  const files=['index.html',...Array.from(page.matchAll(/(?:href="([^"]+\.css)"|src="([^"]+\.js)")/g),m=>m[1]||m[2])];
  const els={},built=[];
  let focused,frame,drawn,sceneNow,updates=0,draws=0;
  function element(){return {style:{},classList:{toggle(){},add(){}},children:[{},{},{}].map(()=>({classList:{toggle(){}}})),
    showModal(){this.open=true},close(){this.open=false},append(){},setAttribute(){},querySelector(){return{}},getContext(){return{}},scrollIntoView(){},focus(){focused=this}}}
  const env={window:{scrollTo(){}},location:{hash,search:quiet?'?read':'',protocol:'https:'},URLSearchParams,
-   document:{getElementById:id=>els[id]??=element(),body:{...element(),append:s=>files.push(s.src)},createElement:element,querySelector:element,addEventListener(){}},
+   document:{getElementById:id=>els[id]??=element(),body:{...element(),append:s=>files.push(s.src)},createElement:element,querySelector:q=>q===".tools"?tools:element,get activeElement(){return focused},addEventListener(k,cb){if(k==="keydown")keydown=cb}},
    innerWidth:1000,devicePixelRatio:1,ResizeObserver:class{observe(){}},matchMedia:()=>({matches:reduced}),
    localStorage:{getItem:()=>null},LaneBook:book,console:{warn(e){if(!fail)throw e;assert.equal(e.message,'test fault')}},
    THREE:{...T,WebGLRenderer:class{
-     domElement={addEventListener(){}};
+     domElement={addEventListener(k,cb){events[k]=cb}};
      xr={setReferenceSpaceType(){},getController:()=>new T.Group()};
      setAnimationLoop(cb){frame=cb}setPixelRatio(){}render(scene){draws++;sceneNow=scene;drawn=scene.name}
    }}};
@@ -56,6 +57,47 @@ function visit(hash,quiet,fail=false,measure=false,reduced=false,lanterns=false)
  if(fail)assert(els.port.hidden);
  else assert.deepEqual(built,visible?[first]:[]);
  assert.equal(drawn,visible?first:undefined);
+ if(outage){
+   const keypress=key=>keydown({key});
+   const lose=()=>events.webglcontextlost({preventDefault(){}});
+   const restore=()=>events.webglcontextrestored();
+   const right=()=>keypress('ArrowRight');
+   right();right();right();frame(150);
+   const line=els.line.textContent;
+   els.port.focus();lose();
+   assert.equal(els.line.textContent,line);
+   assert.equal(els.position.textContent,'4 / 8');
+   assert.equal(writes,0);
+   const start=draws;
+   frame(200);
+   console.log('during outage',els.pictureStatus.textContent,'focus on speaker',focused===els.who);
+   right();frame(250);
+   console.log('after arrow',els.position.textContent,els.pictureStatus.textContent,'draws',draws-start);
+   assert.equal(focused,els.who);
+   assert.equal(els.position.textContent,'5 / 8');
+   assert.equal(els.line.textContent,book.stories[n].pages[4]);
+   assert(els.port.hidden&&tools.hidden&&els.hint.hidden);
+   assert.match(els.pictureStatus.textContent,/Picture paused/);
+   assert.equal(draws,start);
+   assert.equal(writes,0);
+   restore();frame(300);
+   assert.equal(draws,start+1);
+   assert.equal(els.pictureStatus.textContent,'');
+   assert(!els.port.hidden&&!tools.hidden&&!els.hint.hidden);
+   assert.match(els.hint.textContent,/Drag/);
+   assert.equal(els.position.textContent,'5 / 8');
+   frame(350);assert.equal(draws,start+(reduced?1:2));
+   els.next.focus();lose();
+   assert.equal(focused,els.next);
+   right();right();assert.equal(writes,0);
+   right();assert.equal(disk,'2');assert.equal(writes,1);
+   keypress('Escape');assert.equal(focused,els.house1);
+   restore();frame(400);
+   assert.equal(drawn,'street');assert.equal(writes,1);
+   assert.match(els.hint.textContent,/Tap a cottage/);
+   console.log('PASS picture returns, coffee light, street, reduced motion',reduced);
+   return
+ }
  if(lanterns){
    function check(label,value,expected){
      console.log(label,disk,'reads, writes, bytes in/out',reads,writes,input,output);
@@ -174,6 +216,7 @@ function visit(hash,quiet,fail=false,measure=false,reduced=false,lanterns=false)
  if(!fail)assert.deepEqual(built,visible?[first,'street']:[]);
  assert.equal(drawn,visible?first:undefined);
 }
+for(const reduced of [false,true])visit('#coffee',false,false,false,reduced,true,true);
 visit('#coffee',true);
 for(const s of book.stories)visit('#'+s.slug,false);
 visit('',false);visit('#missing',false);visit('#coffee',false,true);
