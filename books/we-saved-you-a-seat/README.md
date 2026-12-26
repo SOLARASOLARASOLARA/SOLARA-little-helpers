@@ -602,6 +602,12 @@ The town crier can call out twenty-seven names on one breath. The one he’s bee
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
+## Book 099 · [Four of Each](099-four-of-each.md)
+
+Sal is moving to Birmingham. June has two minutes in a station photo booth and a plan that can wait as long as Sal needs.
+
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
