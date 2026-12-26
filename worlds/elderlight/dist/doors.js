@@ -265,7 +265,7 @@ $('about').onclick=()=>{
  <p>Open <b>Coffee for two</b>. If you both choose <b>Visit his brother</b>, the reader makes the sound (or doesn’t) at “I got the red cup down.”</p>
  <button id="findMoon">Go to the moon</button></section>`:'';
 
- const camera=window.laneReading?'':' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.';
+ const camera=world?' With the picture focused, arrows move the camera and Home resets it. Pause stills the scene.':window.laneReading?'':' The picture is unavailable. All three stories work in reading view.';
  const harbor=window.offlineLane?'':' The separate Harbor has its own simulated ledger.';
  show('Afternoon Doors','<p><b>“May I show you what happened after you went home?”</b></p><p>In this fictional neighborhood, each person chooses which part of an afternoon to share. You can leave at any page. No resident has to earn a place here.</p>'+duet+'<p>Choose a story by title. Read each person’s four pages. A lantern lights on the last page. Light all three for a letter from the sky.</p><p>Use Tab and Enter to choose, left and right to turn pages and Escape to leave.'+camera+'</p><p>'+storageNote()+' Only the three lights are saved locally if possible. Downloads carry the stories without your lantern history. No account, recording or network AI is required by the story.'+harbor+'</p><p>Afternoon Lane'+(window.laneReading?' · Reading edition':' · Three.js r160')+'<br>Made with love in Elderlight.</p><button id="forget">Clear lanterns</button>');
  if(duet)$('findMoon').onclick=()=>{
@@ -397,8 +397,10 @@ if(window.laneReading || (window.offlineLane && new URLSearchParams(location.sea
 }else try{world=graphics()}catch(e){withoutPicture(e)}
 function withoutPicture(e){
  console.warn(e);world=null;document.querySelector('.tools').hidden=true;
- $('land').style.height='105px';$('port').hidden=true;$('hint').hidden=true;
- $('land').append(Object.assign(document.createElement('p'),{textContent:'Reading view · All three stories work without 3D.'}));$('land').style.padding='20px'
+ $('port').hidden=true;$('hint').hidden=true;
+ $('land').hidden=true;
+ document.body.classList.add('reading');
+ if($('viewMode'))$('viewMode').textContent='Reload without 3D';
 }
 if(window.offlineLane){$('copy').textContent='Offline edition';document.querySelector('.brand').onclick=e=>{e.preventDefault();open(-1)}}
 const entry=stories.findIndex(s=>location.hash==='#'+s.slug);

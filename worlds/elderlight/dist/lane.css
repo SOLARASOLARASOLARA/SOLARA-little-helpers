@@ -134,3 +134,10 @@ footer{gap:10px 20px;font-size:14px;margin:23px auto 0;max-width:660px;padding:0
 #tuck summary,#repair summary{cursor:pointer;color:var(--mint);min-height:44px;padding:.75rem 0;font-weight:600}
 #tuck p:last-child{color:var(--hint);margin-bottom:0}
 .large #tuck,.large #repair{font-size:1.25rem}
+
+/* Keep Pip’s last line above the folded play on short screens. */
+@media(max-height:26em){
+ #express{max-height:94svh;padding-bottom:12px}
+ #tuck{margin-top:.5rem}
+ #tuck summary{padding-block:.375rem}
+}

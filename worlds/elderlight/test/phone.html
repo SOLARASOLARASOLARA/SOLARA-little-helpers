@@ -15,7 +15,7 @@ async function run(short,wide=false){
  let source=await (await fetch(page,{cache:'no-store'})).text();
  if(short)source=source.replace("new URLSearchParams(location.search)", "new URLSearchParams('?read')"); // Text-first entry in srcdoc.
  const ready=new Promise(done=>frame.onload=done);
- frame.srcdoc=source.replace('<head>','<head><base href="'+page.href+'"><script>Object.defineProperty(window,"localStorage",{value:{getItem(){return null},setItem(){}}})<\/script>');
+ frame.srcdoc=source.replace('<head>','<head><base href="'+page.href+'"><script>Object.defineProperty(window,"localStorage",{value:{data:new Map(),getItem(k){return this.data.get(k)??null},setItem(k,v){this.data.set(k,String(v))}}})<\/script>');
  await ready;
  const d=frame.contentDocument,w=frame.contentWindow,$=s=>d.getElementById(s);
  const click=s=>{$(s).focus();$(s).click()},tick=()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));

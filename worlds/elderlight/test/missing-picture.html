@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Afternoon Lane · A missing picture</title>
+<iframe width="320" height="568" title="Narrow phone"></iframe>
+<pre aria-live="polite"></pre>
+<script>
+// Serve the repository root. Compare voluntary reading with simulated WebGL refusal.
+const frame=document.querySelector('iframe'), log=s=>document.querySelector('pre').textContent+=s+'\n';
+async function run(){
+ const base=new URL('../dist/index.html',location.href);
+ const page=await (await fetch(base,{cache:'no-store'})).text();
+ const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+ for(const zoom of [100,150]){
+  let first;
+  for(const read of [true,false]){
+   const ready=new Promise(resolve=>frame.onload=resolve);
+   const setup=`Object.defineProperty(window,'localStorage',{value:{getItem(){return null},setItem(){}}});
+   const context=HTMLCanvasElement.prototype.getContext;
+   HTMLCanvasElement.prototype.getContext=function(name,...args){
+    if(name.includes('webgl')){window.refused=true;return null}
+    return context.call(this,name,...args)
+   }`;
+   frame.srcdoc=page.replace('<head>',`<head><base href="${base.href}"><script>${setup}<\/script>`)
+    .replace('new URLSearchParams(location.search)',"new URLSearchParams('"+(read?'?read':'')+"')");
+   await ready;
+   const w=frame.contentWindow,d=w.document,$=id=>d.getElementById(id);
+   d.documentElement.style.fontSize=zoom+'%';
+   $('size').click();w.scrollTo(0,0);
+   const top=$('house0').getBoundingClientRect().top;
+   if(read)first=top;
+   $('about').click();
+   const camera=$('inside').textContent.includes('camera');
+   log(zoom+'% large '+(read?'reading':'fallback')+' · first door y '+top+' · camera '+camera+' · picture height '+$('land').offsetHeight);
+   check(!!w.refused===!read,'wrong route');
+   check(!camera&&top===first&&!$('land').offsetHeight,'unexpected picture space or camera help');
+   $('close').click();$('toRead').click();$('house0').click();
+   for(let n=0;n<3;n++)$('next').click();
+   check($('next').textContent.includes('Visit Grandpa')&&d.documentElement.scrollWidth<=w.innerWidth,'invitation');
+   $('leave').click();
+   check(d.activeElement===$('house0')&&$('count').textContent.startsWith('0 of 3'),'return');
+  }
+ }
+ log('PASS');
+}
+run().catch(e=>log('FAIL '+e.message));
+</script></html>
