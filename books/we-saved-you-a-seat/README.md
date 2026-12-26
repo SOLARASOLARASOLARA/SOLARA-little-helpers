@@ -668,6 +668,12 @@ The town is a hundred years old. Dad has baked it in lemon sponge. Gran says the
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
+## Book 110 · [Can Your Pig Read?](110-can-your-pig-read.md)
+
+Live from the county fair, Bud Bell calls the hog-calling finals. His mother wants a chair. His daughter needs nine feet of paper.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
