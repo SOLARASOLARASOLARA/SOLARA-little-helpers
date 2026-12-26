@@ -13,9 +13,10 @@ $('close').onclick=()=>$('notes').close();
 $('menu').innerHTML=stories.map((s,i)=>'<button class="choice" id="house'+i+'"><span class="medal"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[i]+'"/></svg></span><span><strong>'+s.title+'</strong><em>'+s.label+'</em></span><span class="go" aria-hidden="true">→</span></button>').join('');
 stories.forEach((s,i)=>$('house'+i).onclick=()=>open(i));
 // Only unsaved endings travel forward. A stale tab must not relight old gifts.
-let pending=0,clearing=false;
+// A delayed clear can remove only the lights this reader saw when clearing.
+let pending=0,clearing=0;
 function save(clear=false){
- if(clear){mask=pending=0;clearing=true}
+ if(clear){clearing|=mask;mask=pending=0}
  else{
   pending=visit(pending,id,beat);
   mask=visit(mask,id,beat)
@@ -25,10 +26,10 @@ function save(clear=false){
   let current;
   if(!clear){
    current=localStorage.getItem(stamp);
-   mask=(clearing?0:visit(Number(current),-1,0))|pending
+   mask=(visit(Number(current),-1,0)&~clearing)|pending
   }
   if(current!==String(mask))localStorage.setItem(stamp,String(mask));
-  pending=0;clearing=false;storage='saved'
+  pending=clearing=0;storage='saved'
  }catch{storage='readonly'}
 }
 function storageNote(){

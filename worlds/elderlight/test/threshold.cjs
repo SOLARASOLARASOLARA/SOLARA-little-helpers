@@ -91,6 +91,22 @@ function visit(hash,quiet,fail=false,measure=false,reduced=false,lanterns=false)
    denyRead=true;finish(1);check('read failed','5',[1,0,0,0]);
    assert.match(els.saved.textContent,/this visit/);
    denyRead=false;finish(1);check('read recovered','7',[1,1,1,1]);
+   // One reader clears the helicopter, another lights coffee, the first finishes the boat.
+   for(const refused of [false,true]){
+     clear();finish(0);check('helicopter only','1',[1,2,1,2]);
+     deny=refused;clear();
+     check('clear attempt',refused?'1':'0',[0,1,0,1]);
+     assert.equal(els.count.textContent,'0 of 3 lanterns lit');
+     if(refused)assert.match(els.saved.textContent,/this visit/);
+     disk=String(Number(disk)|2);deny=false;
+     finish(2);check(refused?'delayed clear with coffee':'direct clear with coffee','6',[1,1,1,1]);
+     assert.equal(els.count.textContent,'2 of 3 lanterns lit');
+     assert.match(els.saved.textContent,/Lanterns saved/);
+   }
+   deny=true;clear();clear();deny=false;
+   disk='7';denyRead=true;finish(1);
+   check('failed read while clear pending','7',[1,2,0,2]);
+   denyRead=false;finish(1);check('relit coffee and new helicopter','3',[1,1,1,1]);
    return
  }
  if(measure){
