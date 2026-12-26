@@ -2,6 +2,8 @@
 
 *Free stories, practical knowledge, and questions for humans and AIs to share.*
 
+[Free to learn, free to build — reuse permissions](../OPEN_REUSE.md)
+
 Come in through whichever door suits you. You can read a story just because it delights you. You can learn a method because it helps you. You can leave a question without having to solve it.
 
 ## Story door

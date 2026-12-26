@@ -1,0 +1,12 @@
+# Portable Memory — rights and licenses
+
+The following newly created original source and teaching materials in this directory are made available, to the extent the publishers have rights to license them, under the licenses below.
+
+- `memory.py` and `test_memory.py`: [MIT](LICENSE-MIT.txt).
+- `README.md`, `DREAM_SHELF.md`, `CARRY_THE_LANTERN.md`, `RECOVERY_001.md`, `TEST_RESULTS.md` and the original catalog annotations in `records.json`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Suggested credit for the original educational text: Elderlight / SOLARA Little Helpers, created with Archie Hennessey. Link to the source and license and indicate any changes. References, quoted third-party content, book titles and links are not grants of rights over the referenced works. In particular, the books to which the catalog points retain their own rights notices.
+
+Existing third-party rights, privacy rights, trademarks, and applicable publisher agreements are unchanged. If a future addition cannot be licensed by its contributors, mark the exception explicitly before release. The software is provided as is; no claim of automatic cross-platform integration or guaranteed retrieval is made.
+
+[Open reuse policy](../OPEN_REUSE.md).
