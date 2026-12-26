@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 11 passages from 7 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 15 passages from 10 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -30,15 +30,32 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Echo or Intelligence? — My easy pass; Try moving the star; A reason can arrive late](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/003/README.md#L277-L311) · illustrative experiment. Vary a test so that competing explanations make different predictions; preserve earlier failures.
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
 
+### Creativity
+
+- [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
+
 ### Design
 
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
+
+### Economics
+
+- [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 
 ### Education
 
 - [The Library That Learned to Teach — A topic gives you a territory; Find the reader, the action, and the finish](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learned-to-teach/BOOK.md#L384-L409) · instruction. Turn a broad topic into a useful task by identifying the reader, action and completion criteria.
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
+- [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
+
+### Environmental monitoring
+
+- [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
+
+### Environmental restoration
+
+- [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 
 ### Ethics
 
@@ -47,12 +64,18 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Fiction
 
 - [How to Lose a Blueberry — How to tell if it worked](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L70-L114) · fiction. Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.
+- [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
+- [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
 
 ### Information science
 
 - [The Library That Learns How to Remember — Retrieval is an argument that somebody can check](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137) · instruction. Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
+
+### Maps
+
+- [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
 
 ### Mathematics
 
@@ -63,9 +86,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.
 
+### Public finance
+
+- [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
+
 ### Relationships
 
 - [How to Lose a Blueberry — How to tell if it worked](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L70-L114) · fiction. Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.
+- [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
 
 ### Research
 
@@ -75,12 +103,21 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
+- [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
 
 ### Writing
 
 - [The Library That Learned to Teach — A topic gives you a territory; Find the reader, the action, and the finish](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learned-to-teach/BOOK.md#L384-L409) · instruction. Turn a broad topic into a useful task by identifying the reader, action and completion criteria.
 
 ## What do you want to learn how to do?
+
+### Adapt to different abilities
+
+- [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
+
+### Check coverage before generalizing
+
+- [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
 
 ### Check evidence
 
@@ -90,6 +127,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Echo or Intelligence? — My easy pass; Try moving the star; A reason can arrive late](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/003/README.md#L277-L311) · illustrative experiment. Vary a test so that competing explanations make different predictions; preserve earlier failures.
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
+- [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 
 ### Design for a reader
 
@@ -113,10 +151,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
 
+### Practice independently
+
+- [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
+
 ### Practice kindness
 
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.
 - [How to Lose a Blueberry — How to tell if it worked](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L70-L114) · fiction. Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.
+- [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
 
 ### Preserve previous work
 
@@ -131,11 +174,17 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [I Wish You Could Have Heard Me Singing — What the cards support; What actually failed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/001/README.md#L548-L569) · illustrative experiment. Separate what someone reported, what they wanted, and what the available evidence never supplied.
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
+- [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
 
 ### Respect consent
 
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.
 - [How to Lose a Blueberry — How to tell if it worked](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L70-L114) · fiction. Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.
+- [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
+
+### Separate budgets
+
+- [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 
 ### Test a shortcut
 
@@ -157,7 +206,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - Minerals: geology, mineral properties, mining history, trade and commodity economics.
 - Crystals: mineral physics, measurable properties, and historical or cultural beliefs about healing, kept separate from evidence of medical benefit.
-- These are requested discovery paths, not verified matches. Earlier books and research may be missing from the present public archive. No claim of absence is made, and private research is not indexed here.
+- These are requested discovery paths, not verified matches. The indexed fictional environmental-monitoring and public-finance passages are adjacent learning material, not sources for mineral geology, mining history, commodity prices, or medical claims. Earlier books and research may be missing from the present public archive. No claim of absence is made, and private research is not indexed here.
 
 ## How the map grows
 

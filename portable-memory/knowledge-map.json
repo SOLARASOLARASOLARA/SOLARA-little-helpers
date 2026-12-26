@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "11 verified passage pointers; not exhaustive",
+  "coverage": "15 verified passage pointers; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -241,6 +241,89 @@
       ],
       "teaches": "A reproduced search, validation of found objects, and independent completeness checks answer different questions.",
       "kind": "mathematical explanation"
+    },
+    {
+      "id": "coast-survey-coverage",
+      "book": "The Cost of a Beautiful Number",
+      "section": "An Empty Place in a Good Plan",
+      "path": "books/hennesseyism-book-eleven/BOOK.md",
+      "source_commit": "c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7",
+      "start_line": 67,
+      "end_line": 87,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87",
+      "subjects": [
+        "Environmental monitoring",
+        "Research",
+        "Maps"
+      ],
+      "lessons": [
+        "Check coverage before generalizing",
+        "Recognize missing information"
+      ],
+      "teaches": "A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.",
+      "kind": "fiction"
+    },
+    {
+      "id": "restoration-cost-scope",
+      "book": "The Cost of a Beautiful Number",
+      "section": "Who Restores the Other Shore",
+      "path": "books/hennesseyism-book-eleven/BOOK.md",
+      "source_commit": "c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7",
+      "start_line": 239,
+      "end_line": 257,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257",
+      "subjects": [
+        "Economics",
+        "Environmental restoration",
+        "Public finance"
+      ],
+      "lessons": [
+        "Separate budgets",
+        "Check evidence"
+      ],
+      "teaches": "An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.",
+      "kind": "fiction"
+    },
+    {
+      "id": "inside-practice",
+      "book": "Open on the Inside",
+      "section": "How to do an O",
+      "path": "books/we-saved-you-a-seat/111-open-on-the-inside.md",
+      "source_commit": "c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7",
+      "start_line": 26,
+      "end_line": 46,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46",
+      "subjects": [
+        "Education",
+        "Fiction",
+        "Creativity"
+      ],
+      "lessons": [
+        "Practice independently",
+        "Respect consent"
+      ],
+      "teaches": "A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.",
+      "kind": "fiction"
+    },
+    {
+      "id": "walter-rehearsal",
+      "book": "When Walter Came Home",
+      "section": "The rehearsal",
+      "path": "books/we-saved-you-a-seat/112-when-walter-came-home.md",
+      "source_commit": "c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7",
+      "start_line": 68,
+      "end_line": 92,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92",
+      "subjects": [
+        "Fiction",
+        "Relationships"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Adapt to different abilities"
+      ],
+      "teaches": "The twins change one participant's role so he can contribute in a way that suits him.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [

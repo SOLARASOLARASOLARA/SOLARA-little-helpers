@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 17 portable methods
+## 18 portable methods
 
 ### Investigate a claim
 
@@ -206,6 +206,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Library That Learns How to Remember, chapter 6](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L126-L137) — source for this new paraphrased lesson; the original fictional exercise is new.
 
 **Limits:** The receipt makes the answer inspectable, not automatically true or complete. It grants no additional access and does not establish that a handoff was received. This is a documented procedure, not a completed cross-model experiment.
+
+### Check coverage before generalizing
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `check-sampling-coverage`, revision 1).
+
+**Use when:** A survey, count, map or summary is being used to make a claim about a larger place, period or group.
+
+1. Write the full claim, including the area, time and population it describes.
+2. List the observations the claim actually uses: sites or items, dates, units, omissions and any changed conditions.
+3. Compare the claimed scope with the observed scope. Keep the supported result; mark uncovered areas or periods unknown, not automatically positive or negative.
+4. If the wider claim matters, ask for an appropriate coverage review and new independent observations. Preserve the earlier result and record the revision.
+
+**Original fictional example:** A school club checks four library shelves. Three are tidy. Two other shelves were added last week and have not been checked. The correct result is three of four checked shelves, not three of six or a statement that the entire room is tidy.
+
+**Try it:** At a fictional paper-airplane fair, a team records successful flights at two tables: 8 of 10 and 6 of 10. A third table opens after the study and no flights there are recorded. The sign says 70% of all flights at the fair succeeded. What can you support, what is unknown, and what change would help?
+
+**Answer/check:** The recorded rate is 14 of 20, or 70%, at the two observed tables during the study. The third table is unobserved; the whole-fair rate is unknown. A suitable plan would record the third table and relevant comparable periods, not replace an absence with zero successes. If the published claim explicitly covered only those two tables, this scope objection would not apply.
+
+**Provenance:** [The Cost of a Beautiful Number, chapter 2](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) and [chapter 4](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L113-L139) are fictional illustrations of the problem. This is an original, general-purpose teaching exercise, not a reproduction of the story or a claim of a real survey.
+
+**Limits:** Coverage is one condition of a useful study, not proof that the sample is representative. The exercise is not a sampling protocol or empirical finding about environmental health or geology. No independent-reader transfer has been tested.
 
 ## Return a small gift
 

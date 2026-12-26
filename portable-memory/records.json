@@ -2774,6 +2774,58 @@
       "source": "The Library That Learns How to Remember, chapter 6, public edition: https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L126-L137 ; original teaching exercise in CARRY_THE_LANTERN.md#write-a-checkable-answer-receipt",
       "status": "documented",
       "limits": "A receipt supports auditability, not truth on its own. It does not prove completeness, grant access to other sources, or establish delivery or model installation."
+    },
+    {
+      "id": "seat-111",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Open on the Inside",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/111-open-on-the-inside.md. This is a pointer; preserve the reading rights and original edition.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md ; Story blob 05dae88c5466c420a19c2a87bb747b92e13feda0; first reading edition v1 indexed in series README",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "seat-112",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "When Walter Came Home",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/112-when-walter-came-home.md. This is a pointer; preserve the reading rights and original edition.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md ; Story blob 96fb719a90246ecdaa03364e9fceda11f2fc0719; first reading edition v1 indexed in series README",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "check-sampling-coverage",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check coverage before generalizing",
+      "tags": [
+        "sampling coverage",
+        "boundary",
+        "survey",
+        "scope",
+        "representativeness",
+        "missing observations"
+      ],
+      "body": "When a reported finding describes a whole area or population, identify its actual sampled sites, dates, units and exclusions. Compare the sample boundary to the claim boundary and check whether conditions changed. Keep valid within-scope results; label unsampled parts unknown, neither confirmed nor disproved. Request a suitable coverage review or new independent observations if needed. Example: three of four checked classroom shelves are tidy; two additional shelves were not inspected. Report three of four inspected shelves, not three of six or a whole-room conclusion.",
+      "source": "Original paraphrased teaching method from the fictional scenario in The Cost of a Beautiful Number (authorized public reading edition): https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87 ; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L113-L139 ; exercise in CARRY_THE_LANTERN.md#check-coverage-before-generalizing",
+      "status": "documented",
+      "limits": "A coverage check is not a field protocol, a proof of representativeness, or real environmental or mineral evidence. Unknown sites cannot be classified from an omission alone."
     }
   ]
 }
