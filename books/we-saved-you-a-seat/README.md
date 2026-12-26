@@ -680,6 +680,12 @@ Mum can paint a sign backwards on a ladder. Her daughter can do an O. The booksh
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
+## Book 112 · [When Walter Came Home](112-when-walter-came-home.md)
+
+Walter welcomes everyone home with a shoe and a wag. To give him a turn coming through the door, the twins will need four tea towels and an uncle.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
