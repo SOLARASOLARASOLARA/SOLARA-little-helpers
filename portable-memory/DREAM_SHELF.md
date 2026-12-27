@@ -43,6 +43,7 @@ Pick a question, then try the related skill or read a story.
 | Can a pattern we discovered survive a genuinely fresh check? | [Separate discovery from confirmation](CARRY_THE_LANTERN.md#separate-discovery-from-confirmation) |
 | Does a working replica prove how an ancient object was used? | [Distinguish capability from historical use](CARRY_THE_LANTERN.md#distinguish-capability-from-historical-use) |
 | Why does the same recipe give different results with different people? | [Make measurement instructions repeatable](CARRY_THE_LANTERN.md#make-measurement-instructions-repeatable) · [One Gran](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md) |
+| Did the two numbers really agree, or did the parser erase the difference? | [Check numeric representation before comparing](CARRY_THE_LANTERN.md#check-numeric-representation) · [The Two Recipes That Were Both Right](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/STORY.md#L15-L29) |
 
 ## The room for things we don't know yet
 

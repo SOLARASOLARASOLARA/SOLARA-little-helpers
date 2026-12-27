@@ -2921,6 +2921,29 @@
       "source": "Original teaching method from the public fictional story One Gran, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60 and https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122; exercise in CARRY_THE_LANTERN.md#make-measurement-instructions-repeatable",
       "status": "documented",
       "limits": "A rough reference is not a calibrated scientific instrument. A single observation does not establish repeatability; material variation, precision and task tolerances matter. Do not generalize this fictional exercise to regulated or safety-critical measurements. No independent reader transfer tested."
+    },
+    {
+      "id": "check-numeric-representation",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check numeric representation before comparing",
+      "tags": [
+        "numeric representation",
+        "numeric precision",
+        "data comparison",
+        "decimal",
+        "floating point",
+        "round trip",
+        "units",
+        "measurement",
+        "boundary tests"
+      ],
+      "body": "When two records appear equal, contradictory or unchanged after data conversion, first specify equality for the task: identity, mathematical value, units, precision, tolerances and meaningful order. Preserve raw inputs and their units. Identify how each parser or storage system represents quantities; compare exact values before lossy conversion if exactness is required, using a suitable decimal or integer representation under a declared schema. Use positive controls (permitted equivalent representations), negative controls (a real change), and boundary cases (nearby large numbers, decimals, duplicate keys, and out-of-range values). Run the same inputs through actual runtimes, check both parsing and comparison results, and retain failed cases. Label unsupported or lossy conversions; never infer agreement from a rounded display. Example: two exact decimal strings differ in the last digit but collapse to the same binary float; preserve the original strings and compare according to the declared precision policy.",
+      "source": "Original teaching synthesis from MIT-licensed educational expedition 017: https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/README.md#L13-L41; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/lab017.py#L15-L60; related story https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/STORY.md#L15-L29; earlier catalog qualification https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/CATALOG.md#L326-L334. Fresh replay of the pinned nine-file lab: 24/24 local tests, eight manifest members matched; verified original float-collision warning and one new synthetic close-decimal collision. See portable-memory/RECOVERY_007.md and CARRY_THE_LANTERN.md#check-numeric-representation.",
+      "status": "documented",
+      "limits": "The tested educational comparator is deliberately scoped and not lossless. Its integer-only safe-profile guard does not reject every problematic decimal or exponent. Exact decimal comparison does not validate units, measurement precision, uncertainty, input identity, data integrity or application semantics. No production, Lattice target, cross-provider or full method transfer tested."
     }
   ]
 }

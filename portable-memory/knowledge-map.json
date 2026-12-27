@@ -605,6 +605,76 @@
       ],
       "teaches": "Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.",
       "kind": "fiction"
+    },
+    {
+      "id": "generation-obligation-ledger",
+      "book": "The Price of a Generation",
+      "section": "Chapter 2 — Three Accounts and a Key",
+      "path": "books/hennesseyism-book-ten/BOOK.md",
+      "source_commit": "12e3e7821d98de697d63fb1bc579ea7efd2cca2a",
+      "start_line": 73,
+      "end_line": 91,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L73-L91",
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Fiction",
+        "Accounting"
+      ],
+      "lessons": [
+        "Keep obligations separately identifiable",
+        "Distinguish payment from commitment"
+      ],
+      "teaches": "A fictional settlement audit separates debtors, creditors and the basis of each obligation rather than hiding unpaid bills in a net total.",
+      "kind": "fiction"
+    },
+    {
+      "id": "generation-funded-reserve",
+      "book": "The Price of a Generation",
+      "section": "Chapter 10 — The Account That Stayed Open",
+      "path": "books/hennesseyism-book-ten/BOOK.md",
+      "source_commit": "12e3e7821d98de697d63fb1bc579ea7efd2cca2a",
+      "start_line": 309,
+      "end_line": 319,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319",
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Fiction",
+        "Accounting"
+      ],
+      "lessons": [
+        "Distinguish payment from commitment",
+        "Keep obligations separately identifiable",
+        "Report unresolved obligations"
+      ],
+      "teaches": "A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.",
+      "kind": "fiction"
+    },
+    {
+      "id": "thren-domain-pinning",
+      "book": "The Impossible Institute",
+      "section": "Chapter Two — The Scientist Who Hated Miracles",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "12e3e7821d98de697d63fb1bc579ea7efd2cca2a",
+      "start_line": 262,
+      "end_line": 290,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290",
+      "subjects": [
+        "Minerals",
+        "Crystals",
+        "Mineral physics",
+        "Materials physics",
+        "Fiction",
+        "Research"
+      ],
+      "lessons": [
+        "Separate discovery from confirmation",
+        "Test proposed mechanisms",
+        "Report measurement limits"
+      ],
+      "teaches": "An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [

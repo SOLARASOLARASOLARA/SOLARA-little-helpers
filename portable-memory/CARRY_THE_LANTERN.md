@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 21 portable methods
+## 22 portable methods
 
 ### Investigate a claim
 
@@ -290,6 +290,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [One Gran, Saturday afternoon](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60) and [The amendment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122) are an original public fictional story about transferring an informal measure and noticing a hidden step. The method and practice example above are newly written teaching material, not evidence of a physical experiment.
 
 **Limits:** A marked container is not necessarily a calibrated scientific instrument. Precision, materials, conditions and safety requirements dictate whether a reference is adequate. This lesson is not a laboratory calibration protocol, a mineral-property measurement or proof of model-to-model transfer.
+
+### Check numeric representation before comparing
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `check-numeric-representation`, revision 1).
+
+**Use when:** Numbers look identical after import, conversion, rounding or a round trip, or two readers disagree about whether records match.
+
+1. Decide what equality means for this task. Is the question exact numerical value, identifier, units, recorded precision, a tolerance, or something else? For example, a trailing zero may matter to reported precision even when the numerical values agree.
+2. Preserve the original input text, units and declared type. Find out how the actual parser, display and storage represent the values. If exact value equality is required, use a suitable exact decimal or integer representation from the original input, with a declared scale and range; do not convert a rounded float back to text and call it the original.
+3. Check positive controls that ought to agree and negative controls that ought to differ. Include values near representation boundaries, high-precision decimals, missing or duplicate fields, and out-of-range values. Run the relevant input and output paths, rather than trusting an example in only one runtime.
+4. Keep the failed cases and the original records. Report what was lost, whether comparison is meaningful and which conclusion is supported. Do not silently normalize an unexplained difference or assign precision the measurement never had.
+
+**Original fictional example:** A town's archive keeps two exact decimal calibration tokens. Its display rounds both to the same displayed value. The archivist keeps the original tokens, verifies their exact numerical difference, and asks the laboratory whether that difference is meaningful at its stated measurement uncertainty. Numerical difference alone does not prove a physical change.
+
+**Try it (synthetic data, no instrument):** Compare the input strings `100.000000000000001` and `100.000000000000002` as exact decimal quantities, and then as the binary floating-point values returned by the original educational lab.
+
+**Answer/check:** The exact decimal values differ by 0.000000000000001. On the pinned lab's fresh local replay both parsed into the same float, and its comparator returned equal. Python's `Decimal` constructed from the original strings distinguished them. The parser accepted both with its optional integer-focused safe profile. That is a representation collision, not proof of physical change. If exact comparison matters, retain the inputs and use an appropriate exact representation; if tolerance matters, define it separately and test it.
+
+**Provenance:** [Expedition 017 technical notes](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/README.md#L13-L41), [original parser and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/lab017.py#L15-L60), and the companion fiction [Grandma Mildred and the Two Recipes That Were Both Right](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/STORY.md#L15-L29). The [catalog's editorial qualification](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/CATALOG.md#L326-L334) already documented a loss of distinctions in large decimal-form numbers. Fresh replay and an additional synthetic counterexample are recorded in [Recovery 007](RECOVERY_007.md). No upstream code was copied.
+
+**Limits:** This is a portable checking procedure, not a lossless serializer, financial system, laboratory calibration method or proven cross-runtime compatibility result. Precision, units, uncertainty, range and intentional equality rules require their own checks. The lab's tests do not establish that the procedure works in another AI account.
 
 ## Return a small gift
 

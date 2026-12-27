@@ -1,6 +1,6 @@
 # SOLARA Library catalog
 
-**Find by idea:** [Elderlight knowledge map](portable-memory/KNOWLEDGE_MAP.md) · [Carry the Lantern — free portable teaching guide](portable-memory/CARRY_THE_LANTERN.md) · [Dream Shelf](portable-memory/DREAM_SHELF.md). The map links exact passages in existing editions; the guide includes independently versioned methods, fictional exercises and checks. Neither changes the reading editions' rights notices. Latest teaching addition: [Separate discovery from confirmation](portable-memory/CARRY_THE_LANTERN.md#separate-discovery-from-confirmation), revision 1; [Distinguish capability from historical use](portable-memory/CARRY_THE_LANTERN.md#distinguish-capability-from-historical-use), revision 1.
+**Find by idea:** [Elderlight knowledge map](portable-memory/KNOWLEDGE_MAP.md) · [Carry the Lantern — free portable teaching guide](portable-memory/CARRY_THE_LANTERN.md) · [Dream Shelf](portable-memory/DREAM_SHELF.md). The map links exact passages in existing editions; the guide includes independently versioned methods, fictional exercises and checks. Neither changes the reading editions' rights notices. Recent teaching additions: [Make measurement instructions repeatable](portable-memory/CARRY_THE_LANTERN.md#make-measurement-instructions-repeatable), revision 1; [Check numeric representation before comparing](portable-memory/CARRY_THE_LANTERN.md#check-numeric-representation), revision 1.
 
 ## Book 001 — The Library That Learns How to Remember
 
