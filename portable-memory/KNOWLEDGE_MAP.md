@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 95 passages from 42 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 97 passages from 43 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -22,6 +22,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Oak Is a Witness — Wednesday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L36-L56) · fiction. A fictional stage prop is adjusted after its builder tests the occupant’s view, showing how an observer's access can depend on viewpoint.
 - [The Back of Mr Bell — The sitting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d/books/we-saved-you-a-seat/123-the-back-of-mr-bell.md#L22-L46) · fiction. A fictional artist learns why a sitter shifts position by checking the child’s view rather than treating movement as an unexplained distraction.
 - [The Back of Mr Bell — A little to the left](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d/books/we-saved-you-a-seat/123-the-back-of-mr-bell.md#L74-L98) · fiction. A fictional gallery scene reverses the chair and connects the depicted viewer with the picture behind him, making two viewpoints visible.
+- [A Pleat in the High Street — Alterations / A fitting / Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92) · fiction. A fictional fold shortens a tired worker’s journey without cutting the map, letting him restore the longer route when he chooses a different purpose.
 
 ### Accounting
 
@@ -99,6 +100,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Design
 
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
+- [A Pleat in the High Street — Alterations / A fitting / Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92) · fiction. A fictional fold shortens a tired worker’s journey without cutting the map, letting him restore the longer route when he chooses a different purpose.
 
 ### Digital preservation
 
@@ -257,6 +259,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Elbows for Ernest — From inside the coat / The inspector](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/093-elbows-for-ernest.md#L18-L46) · fiction. A fictional scarecrow and crow separate what the outstretched sleeves seem able to do from what direct inspection and a movement test establish.
 - [How Tall Is Saturday? — The beekeeper / The investigation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74) · fiction. A fictional height record distinguishes a seated shared moment from an ordinary standing measurement, so a repeated difference alone does not establish growth.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: accession tag and report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L332-L356) · fiction. A fictional mineral specimen’s accession tag reconnects it with an earlier disputed engineering report, showing that initial success and evidence against a later risk answer different questions.
+- [A Pleat in the High Street — Alterations / A fitting / Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92) · fiction. A fictional fold shortens a tired worker’s journey without cutting the map, letting him restore the longer route when he chooses a different purpose.
+- [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Frequency response
 
@@ -354,6 +358,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
 - [The Hundredth Seed — 092. Radio Station 7½: Broadcasting from the Stone Age](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-hundredth-seed/BOOK.md#L132-L156) · fiction. A fictional time-crossing encounter compares a rock feature and changed river channel, and leaves the identity of a later archaeological image uncertain.
+- [A Pleat in the High Street — Alterations / A fitting / Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92) · fiction. A fictional fold shortens a tired worker’s journey without cutting the map, letting him restore the longer route when he chooses a different purpose.
 
 ### Materials history
 
@@ -402,6 +407,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: blind identification scope](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252) · fiction. A fictional mineral experiment hides treatment labels, includes controls, and limits scoring to a defined pattern library rather than claiming to recover arbitrary histories.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: preserve the failed sample's neighbor](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L302-L310) · fiction. Fictional researchers retain a failed specimen and its neighbor with their mounting order so later tests can investigate handling and apparatus effects.
+- [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Minerals
 
@@ -413,6 +419,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: accession tag and report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L332-L356) · fiction. A fictional mineral specimen’s accession tag reconnects it with an earlier disputed engineering report, showing that initial success and evidence against a later risk answer different questions.
+- [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Oceanography
 
@@ -517,6 +524,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Cost of a Beautiful Number — Reality and the imagined coast](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L309-L313) · research note. The nonfiction back matter identifies the EPA guide to volunteer quality assurance as real background for distinguishing sample splits, replicates and quality controls; the coastal results are explicitly invented.
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
+- [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Resource planning
 
@@ -806,6 +814,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Keep evidence aligned with the claim
 
 - [Every Receipt Has a Shore — Chapter 4 — The Office at the End of the Road](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L145-L159) · fiction. In a fictional purchasing trial, accepted invoice lines are separated from contested replacements and the later waiting-cost question is left for its own evidence.
+- [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Keep missing evidence visible
 
@@ -868,6 +877,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
+- [A Pleat in the High Street — Alterations / A fitting / Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92) · fiction. A fictional fold shortens a tired worker’s journey without cutting the map, letting him restore the longer route when he chooses a different purpose.
 
 ### Preserve source lineage
 
@@ -917,6 +927,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Respect agency
 
 - [You Go First — Friday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/we-saved-you-a-seat/113-you-go-first.md#L46-L102) · fiction. A sister offers the other a turn, waits for her to choose the words, and responds in her own voice rather than merely echoing.
+- [A Pleat in the High Street — Alterations / A fitting / Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92) · fiction. A fictional fold shortens a tired worker’s journey without cutting the map, letting him restore the longer route when he chooses a different purpose.
 
 ### Respect another person's choice
 
@@ -956,6 +967,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 - [The Cost of a Beautiful Number — Chapter 5 — The Child’s Stone — a stain as a lead](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L145-L151) · fiction. A fictional observation of a stained stone suggests a question for qualified investigation, but a photograph alone neither identifies a material source nor establishes conditions across a coast.
+- [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Separate obligations from spending
 
@@ -1070,6 +1082,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Which Way Is Home? — The long way and Moving day](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md#L48-L104) · fiction. A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.
 - [The Shop With One Blank Ticket — 4. A new sort of Saturday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L122-L164) · fiction. A fictional friend proposes optional blank tickets alongside existing suggested plans, enabling a concrete choice without removing the useful option others prefer.
 - [Good Morning, Maurice — Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9e97cd43551a524ce3f3164853cf30dd582f1020/books/we-saved-you-a-seat/124-good-morning-maurice.md#L80-L116) · fiction. A fictional farmer re-creates a morning greeting after the retiring rooster wakes later, showing how an important shared ritual can be preserved independently of the original routine.
+- [A Pleat in the High Street — Alterations / A fitting / Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92) · fiction. A fictional fold shortens a tired worker’s journey without cutting the map, letting him restore the longer route when he chooses a different purpose.
 
 ### Check what the observer can actually see
 

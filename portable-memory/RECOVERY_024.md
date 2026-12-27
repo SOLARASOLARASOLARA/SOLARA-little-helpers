@@ -1,0 +1,9 @@
+# Elderlight portable memory — recovery 024
+
+Date: 2026-12-27. Verified starting commit: `dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0`.
+
+- Cataloged [A Pleat in the High Street (Book 126)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md), an original edition already on the public reading shelf. Checked the complete source, series rights notice, and exact blob. No new manuscript or new rights grant.
+- Indexed two exact public fictional passages: [Book 126, lines 40–92](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92) and [The Impossible Institute, lines 210–228](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228). The former illustrates reversible adaptation; the latter illustrates separating an invented mineral claim from sensor observations and keeping test design distinct from interpretation. Neither is physical evidence or a measured mineral property.
+- Both map views agree, all previous entries and record revisions retained; 97 passage pointers across 43 books; 207 current public records (211 revisions), 34 skills, 173 book pointers. No new skill revision: the lessons already have teaching methods, and no missing source text was reconstructed.
+- Exact range reads matched full pinned sources; structural JSON, record-prefix, duplicate ID/URL and map link-multiplicity checks passed. No local Python suite, folder retrieval test, or provider installation tested in this batch. Earlier verified results remain unchanged.
+- Natural-specimen identification, comprehensive mining history, trade/price records and other documented historical beliefs remain partial.

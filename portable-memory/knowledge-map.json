@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "95 verified passage pointers from 42 books; not exhaustive",
+  "coverage": "97 verified passage pointers from 43 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -2117,6 +2117,51 @@
       ],
       "teaches": "A fictional mineral specimen’s accession tag reconnects it with an earlier disputed engineering report, showing that initial success and evidence against a later risk answer different questions.",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L332-L356"
+    },
+    {
+      "id": "pleat-reversible-shortcut",
+      "book": "A Pleat in the High Street",
+      "path": "books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md",
+      "source_commit": "dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0",
+      "kind": "fiction",
+      "section": "Alterations / A fitting / Sunday",
+      "start_line": 40,
+      "end_line": 92,
+      "subjects": [
+        "Fiction",
+        "Design",
+        "Accessibility",
+        "Maps"
+      ],
+      "lessons": [
+        "Preserve previous work",
+        "Preserve the purpose while changing the method",
+        "Respect agency"
+      ],
+      "teaches": "A fictional fold shortens a tired worker’s journey without cutting the map, letting him restore the longer route when he chooses a different purpose.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92"
+    },
+    {
+      "id": "thren-blind-test-separation",
+      "book": "The Impossible Institute",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "b2a96038787466c47cdf0c2bca4d3a53a1c6887c",
+      "kind": "fiction",
+      "section": "Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding",
+      "start_line": 210,
+      "end_line": 228,
+      "subjects": [
+        "Fiction",
+        "Minerals",
+        "Mineral physics",
+        "Research methods"
+      ],
+      "lessons": [
+        "Separate discovery from confirmation",
+        "Keep evidence aligned with the claim"
+      ],
+      "teaches": "Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228"
     }
   ],
   "pending_topics": [
