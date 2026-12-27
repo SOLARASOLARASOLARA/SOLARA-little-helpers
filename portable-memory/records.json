@@ -3440,6 +3440,54 @@
       "source": "Original public-source teaching synthesis from USGS Mineral Commodity Summaries 2026, version 1.2, copper table, printed p. 72: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76 ; fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239 ; original classroom exercise in CARRY_THE_LANTERN.md#distinguish-material-production-stages.",
       "status": "documented",
       "limits": "Reviewed selected 2024 and estimated 2025 U.S. copper table cells, not raw survey data or the complete historical workbook. Six original synthetic classification cases passed locally; no actual material-flow reconciliation, mine-specific revenues, trade forecast or independent learner test. Conversion and non-overlap require evidence; compatible headings do not prove additivity."
+    },
+    {
+      "id": "distinguish-material-production-stages",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Distinguish material production stages",
+      "tags": [
+        "minerals",
+        "copper",
+        "mining",
+        "refining",
+        "economics",
+        "commodity",
+        "units",
+        "double counting",
+        "price basis",
+        "estimates",
+        "historical statistics",
+        "source vintage",
+        "conflicting estimates",
+        "transcription"
+      ],
+      "body": "When a commodity table describes mine output, refined production, recycling, trade or prices, identify each row's production stage, material basis, unit, geography, period, source edition and estimate/revision status before comparing or combining it. Compare compatible rows; convert units deliberately and preserve estimate labels. Do not add successive stages as if they were independent production. Sum within a stage only when the source establishes non-overlap and a common basis. Do not infer a material balance without stocks, losses, imports and exports; a refined-product price is not automatically a mine's realized price or revenue. Example: an invented district produces 120 t recoverable mine metal and 90 t primary plus 10 t secondary refined metal. The refinery subtotal is 100 t if the categories are disjoint; 220 t is not a total of independent metal. When using historical statistics, also distinguish reported period from publication vintage. Preserve conflicting same-period values with exact table or narrative locators, source notes and extraction status. Recompute table totals from the rows, compare definitions and footnotes, and seek a verified revision or original scan before treating one value as canonical. An internally consistent total checks arithmetic only; it does not resolve rival estimates or verify source accuracy. If an explicit same-basis revision is documented, use it for the current value while retaining the prior estimate. A different period or basis is not a numerical correction.",
+      "source": "Original public-source teaching synthesis from USGS Mineral Commodity Summaries 2026, version 1.2, copper table, printed p. 72: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76 ; fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239 ; original classroom exercise in CARRY_THE_LANTERN.md#distinguish-material-production-stages. ; revision 2 historical case: Walter Harvey Weed, The Copper Mines of the United States in 1905, USGS Bulletin 285 (1906), pp. 93 and 121, https://pubs.usgs.gov/bul/0285b/report.pdf#page=1 and https://pubs.usgs.gov/bul/0285b/report.pdf#page=30; metadata https://www.usgs.gov/publications/contributions-economic-geology-1905. Indexed document text checked; visual scan not independently inspected. Fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696.",
+      "status": "documented",
+      "limits": "Reviewed selected 2024 and estimated 2025 U.S. copper table cells, not raw survey data or the complete historical workbook. Six original synthetic classification cases passed locally; no actual material-flow reconciliation, mine-specific revenues, trade forecast or independent learner test. Conversion and non-overlap require evidence; compatible headings do not prove additivity. Revision 2 adds six synthetic historical-record classifications and arithmetic from extracted 1905 table cells; the two Utah figures remain unreconciled, and visual verification of the historic scan was unavailable. No original historical workbook or independent production measurements were acquired."
+    },
+    {
+      "id": "seat-124",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Good Morning, Maurice",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "communication",
+        "acknowledgment",
+        "handoff"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/124-good-morning-maurice.md. Its series reading and link-sharing notice stays intact.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9e97cd43551a524ce3f3164853cf30dd582f1020/books/we-saved-you-a-seat/124-good-morning-maurice.md ; story blob 8717fa6e56ba50e7858ae3717e79bc0925f4acce; series listing and reading notice checked.",
+      "status": "documented",
+      "limits": "Pointer only; no new licensing grant or independently verified other edition."
     }
   ]
 }

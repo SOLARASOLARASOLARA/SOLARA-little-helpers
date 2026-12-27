@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "84 verified passage pointers from 39 books; not exhaustive",
+  "coverage": "88 verified passage pointers from 40 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1881,6 +1881,92 @@
       ],
       "teaches": "A fictional gallery scene reverses the chair and connects the depicted viewer with the picture behind him, making two viewpoints visible.",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d/books/we-saved-you-a-seat/123-the-back-of-mr-bell.md#L74-L98"
+    },
+    {
+      "book": "The Impossible Institute",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "b2a96038787466c47cdf0c2bca4d3a53a1c6887c",
+      "kind": "fiction",
+      "id": "thren-season-mismatch-survey",
+      "section": "Chapter Five — How To Be Wrong In Public: sample season and coverage",
+      "start_line": 568,
+      "end_line": 590,
+      "subjects": [
+        "Fiction",
+        "Sediment science",
+        "Geology",
+        "Environmental monitoring",
+        "Research"
+      ],
+      "lessons": [
+        "Check coverage before generalizing",
+        "Check what measurements determine",
+        "Report measurement limits"
+      ],
+      "teaches": "An imagined harbor study observes changed sediment biology after an earlier seasonal survey, distinguishing a reason to investigate from a measured foundation or damping coefficient.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L568-L590"
+    },
+    {
+      "book": "The Impossible Institute",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "b2a96038787466c47cdf0c2bca4d3a53a1c6887c",
+      "kind": "fiction",
+      "id": "thren-preserve-review-disagreement",
+      "section": "Chapter Five — How To Be Wrong In Public: competing reviews",
+      "start_line": 676,
+      "end_line": 696,
+      "subjects": [
+        "Fiction",
+        "Research",
+        "Evidence",
+        "Sediment science"
+      ],
+      "lessons": [
+        "Preserve disagreement",
+        "Report measurement limits",
+        "Separate observation from conclusion"
+      ],
+      "teaches": "Three fictional teams disagree about system stability and sediment uncertainty; a cautious report preserves the unsettled findings rather than declaring either failure or safety.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696"
+    },
+    {
+      "book": "Good Morning, Maurice",
+      "path": "books/we-saved-you-a-seat/124-good-morning-maurice.md",
+      "source_commit": "9e97cd43551a524ce3f3164853cf30dd582f1020",
+      "kind": "fiction",
+      "id": "maurice-wait-for-answer",
+      "section": "A question",
+      "start_line": 14,
+      "end_line": 30,
+      "subjects": [
+        "Fiction",
+        "Communication"
+      ],
+      "lessons": [
+        "Distinguish receipt from result",
+        "Understand the task"
+      ],
+      "teaches": "A fictional rooster adds a fourth instruction to a handoff: the successor should wait for a response rather than assuming the outgoing call alone completes the task.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9e97cd43551a524ce3f3164853cf30dd582f1020/books/we-saved-you-a-seat/124-good-morning-maurice.md#L14-L30"
+    },
+    {
+      "book": "Good Morning, Maurice",
+      "path": "books/we-saved-you-a-seat/124-good-morning-maurice.md",
+      "source_commit": "9e97cd43551a524ce3f3164853cf30dd582f1020",
+      "kind": "fiction",
+      "id": "maurice-purpose-of-answer",
+      "section": "Half past ten",
+      "start_line": 80,
+      "end_line": 116,
+      "subjects": [
+        "Fiction",
+        "Communication"
+      ],
+      "lessons": [
+        "Preserve the purpose while changing the method"
+      ],
+      "teaches": "A fictional farmer re-creates a morning greeting after the retiring rooster wakes later, showing how an important shared ritual can be preserved independently of the original routine.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9e97cd43551a524ce3f3164853cf30dd582f1020/books/we-saved-you-a-seat/124-good-morning-maurice.md#L80-L116"
     }
   ],
   "pending_topics": [
@@ -1892,7 +1978,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices and mining chronology not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells, complete trade series and mining history still open"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified"
     },
     {
       "topic": "Crystals",
@@ -1928,6 +2014,24 @@
       "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76",
       "verified": "Opened the original copper table, printed p. 72. U.S. recoverable mine output: 1,050 thousand metric tons (2024) and 1,000 (2025 estimated); primary refinery output: 882 and 790; secondary refinery output: 39 and 60 (same unit/year labels). U.S. producer cathode annual average price: 431.8 and 490 cents per pound (2025 estimated).",
       "scope": "Selected actual table cells, not mine-specific receipts. Stages may represent the same metal; do not add mine and refinery output. Cathode price is not a mine revenue measure. Historical workbooks, trade series, mineral-specific measurements and mining chronology remain to be reviewed."
+    },
+    {
+      "title": "USGS Bulletin 285 (1906), Walter Harvey Weed, copper mine statistics, printed page 93",
+      "url": "https://pubs.usgs.gov/bul/0285b/report.pdf#page=1",
+      "verified": "Opened indexed text of the 1904–1905 table and source notes. The 1904 column uses earlier published Geological Survey figures; 1905 uses estimates from several authorities. The 14 listed 1905 rows sum to the displayed 879,015,652 pounds; Utah is listed as 51,950,789 pounds.",
+      "scope": "Contemporaneous historical reporting, not a modern revised series. Arithmetic checks extracted cells only. The Utah narrative on page 121 gives a different figure; scan image could not be inspected, so no error in the printed report or canonical value asserted."
+    },
+    {
+      "title": "USGS Bulletin 285 (1906), same copper report, Utah narrative, printed page 121",
+      "url": "https://pubs.usgs.gov/bul/0285b/report.pdf#page=30",
+      "verified": "Opened indexed text of the Utah section. It reports an estimated 57,267,000 pounds for 1905, with a footnote to a January 1906 trade journal article, versus 51,950,789 in the introductory table (p. 93). The two extracted values differ by 5,316,211 pounds.",
+      "scope": "Same historical report, not independent confirmation. Different source estimates or extraction issues may explain the difference; no reconciliation or selection of either as final. Source imagery, later revisions and original underlying returns remain unverified."
+    },
+    {
+      "title": "National Park Service, Keweenaw copper mining timeline through 1850",
+      "url": "https://www.nps.gov/kewe/learn/historyculture/copper-mining-timeline.htm",
+      "verified": "Opened the park's historical synthesis (updated May 7, 2025). It describes Indigenous copper extraction at least 8,000 years ago, an 1840 Michigan geological report, the Cliff Mine opening in 1845, Quincy Mining Company's creation in 1846 and first shaft in 1848.",
+      "scope": "Particular regional mining chronology; NPS secondary historical account, not a direct archaeological dating report, contemporary mine ledger, or complete global mining history."
     }
   ]
 }

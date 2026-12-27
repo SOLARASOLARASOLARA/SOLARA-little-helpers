@@ -545,14 +545,15 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 
 ### Distinguish material production stages
 
-**Version:** 1 · [Machine-readable companion](records.json) (ID `distinguish-material-production-stages`, revision 1).
+**Version:** 1 · [Machine-readable companion](records.json) (ID `distinguish-material-production-stages`, revision 2; [previous edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/portable-memory/CARRY_THE_LANTERN.md#distinguish-material-production-stages)).
 
 **Use when:** You read commodity tables, compare mining or refining quantities, plan a material balance, or encounter a claim about commodity price or production.
 
 1. Write down the source edition, exact row and year, whether estimated or revised, geography, unit, material basis and stage (for example recoverable mine metal versus refined cathode).
 2. Compare compatible observations; if a unit differs, document the conversion first. Keep estimates explicitly labeled. Do not add the same material at successive processing stages. Sum categories within one stage only after verifying common bases and non-overlap.
 3. A production gap is not itself lost metal: reconcile inventories, trade, process recovery and other flows before claiming a balance. Likewise, a refined-product price is not automatically a miner's actual sale price or revenue.
-4. Return the quantities and their labels, the exact source, the basis for any calculation, and the remaining unknowns.
+4. For historical tables, record the reporting period separately from publication date and edition. If two values disagree, compare source notes and definitions, recalculate totals, and check the original scan or a documented correction. Preserve both; do not silently select the more convenient value or treat a later observation as a revision. Agreement in arithmetic does not settle accuracy.
+5. Return the quantities and their labels, the exact source, the basis for any calculation, and the remaining unknowns.
 
 **Original fictional example:** Lantern District's invented data show 120 t of recoverable mine metal, 90 t of primary refinery output and 10 t of secondary refinery output. If the refinery categories are disjoint and use the same metal basis, the refinery subtotal is 100 t. Adding 120 and 100 to report 220 t of unique metal counts production at successive stages. Without trade, inventory and losses, the apparent 20 t gap cannot establish where material went.
 
@@ -562,7 +563,13 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 
 **Provenance:** In [USGS Mineral Commodity Summaries 2026, version 1.2, copper table, printed p. 72](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76), 2024 U.S. recoverable mine production is 1,050 thousand metric tons and estimated 2025 is 1,000. The primary refinery figures are 882 and 790; secondary 39 and 60, with the same years, units and estimate convention. U.S. producer cathode annual average price is 431.8 and an estimated 490 cents per pound respectively. These selected actual source cells demonstrate why stage, units and price basis belong beside the number. [Every Receipt Has a Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) provides a fictional analogy about not paying an already-priced service twice; it is not mineral data.
 
-**Limits:** No historical workbook cells, mine-specific sales, full material-flow balance, live market forecast or independent learner were tested by this exercise. It is not a mining accounting standard. Consult actual table definitions and footnotes, including revisions and material forms, before applying it.
+**Historical extension (revision 2):** [Walter Harvey Weed, The Copper Mines of the United States in 1905, USGS Bulletin 285 (1906), printed p. 93](https://pubs.usgs.gov/bul/0285b/report.pdf#page=1) identifies its 1904 numbers as previously published and its 1905 column as compiled estimates. The indexed text's 14 listed 1905 values add to 879,015,652 lb, matching the displayed total. Yet Utah's entry is 51,950,789 lb and the [Utah narrative, printed p. 121](https://pubs.usgs.gov/bul/0285b/report.pdf#page=30), reports an estimate of 57,267,000 lb, linked to a separate trade journal source. The difference is 5,316,211 lb. Both are reported values for the same year; the discrepancy remains unresolved. We could inspect the text extraction, not the page image or underlying source returns. A correct sum does not establish which estimate is right. [Bulletin publication metadata](https://www.usgs.gov/publications/contributions-economic-geology-1905) identifies 1906 as publication year, not the year of every observation. [The Impossible Institute](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696) illustrates preserving disagreement in fictional reviews rather than concealing it.
+
+**Try the historical extension:** An invented valley's draft says 75 t and a bulletin says 81 t for the same year and output type. What changes if (A) both say 75 but common origin is unknown; (B) no information reconciles 75 and 81; (C) the second covers another year; (D) it measures refined rather than mine metal; (E) the original producer explicitly replaces the draft in a same-basis new edition; (F) one number is an unverified scan extraction?
+
+**Answer/check:** A agreement as reported, not confirmed independence; B retain both unresolved; C different period; D different basis; E use documented replacement, keep both; F verify extraction. The [original six-case fixture](examples/historical_estimate_fixture.py) passed all six synthetic classifications locally. It tests stated labels, not whether a historical claim is true. The 1905 numeric replay above was a separate arithmetic check, not a historical validation.
+
+**Limits:** No historical workbook cells, mine-specific sales, full material-flow balance, live market forecast or independent learner were tested. The historical scans and underlying returns were not visually verified or reconciled; do not cite a corrected Utah total. This is not a mining accounting standard. Consult actual table definitions and footnotes, including revisions and material forms, before applying it.
 
 ## Return a small gift
 
