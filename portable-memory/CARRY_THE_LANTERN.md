@@ -574,7 +574,7 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 
 ### Distinguish material production stages
 
-**Version:** 1 · [Machine-readable companion](records.json) (ID `distinguish-material-production-stages`, revision 2; [previous edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/portable-memory/CARRY_THE_LANTERN.md#distinguish-material-production-stages)).
+**Version:** 3 · [Machine-readable companion](records.json) (ID `distinguish-material-production-stages`, revision 3; [revision 2 teaching text](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b0918c36ae22054bd6e6cbba969a1d0b1ffbd35b/portable-memory/CARRY_THE_LANTERN.md#distinguish-material-production-stages); [previous edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/portable-memory/CARRY_THE_LANTERN.md#distinguish-material-production-stages)).
 
 **Use when:** You read commodity tables, compare mining or refining quantities, plan a material balance, or encounter a claim about commodity price or production.
 
@@ -598,7 +598,17 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 
 **Answer/check:** A agreement as reported, not confirmed independence; B retain both unresolved; C different period; D different basis; E use documented replacement, keep both; F verify extraction. The [original six-case fixture](examples/historical_estimate_fixture.py) passed all six synthetic classifications locally. It tests stated labels, not whether a historical claim is true. The 1905 numeric replay above was a separate arithmetic check, not a historical validation.
 
-**Limits:** No historical workbook cells, mine-specific sales, full material-flow balance, live market forecast or independent learner were tested. The historical scans and underlying returns were not visually verified or reconciled; do not cite a corrected Utah total. This is not a mining accounting standard. Consult actual table definitions and footnotes, including revisions and material forms, before applying it.
+**Balance extension (revision 3):** A mismatch is a lead, not a license to repair the source. Write the balance in original units and the stated inventory sign convention. Record the printed mismatch. Check earlier same-period records, including beginning and ending stock, and compare another representation such as a figure. Preserve both versions; even a plausible candidate that balances remains a candidate unless an authoritative correction explicitly supports it.
+
+**Original example:** A fictional tin market prints 37 t imported, 18 t exported, a 10 t increase in warehouse stocks, and 344 t net addition. The printed inputs give 9 t. An earlier same-basis return lists 372 t imported; that would give 344 t. Keep both and label 372 a supported candidate, not a confirmed correction.
+
+**Try it:** A: only the misprinted-looking row is available. B: the earlier same-basis 372 t return is found. C: the 372 t value is for a different material stage. D: the authority explicitly issues a same-basis replacement of 37 by 372. Which can you use as a correction?
+
+**Answer/check:** A unreconciled; B candidate only; C unreconciled (different basis); D documented replacement, preserving both. Four synthetic classifications compared with these expected labels in a local integer-arithmetic fixture; all matched. This is a scoped classroom example, not validation of a market.
+
+**Provenance and actual check:** [USGS 2016, Table 1](https://pubs.usgs.gov/sir/2016/5075/sir20165075.pdf#page=11) prints 1998 imports 0.068 Mt, exports 0.086 Mt, stock increase 0.214 Mt and net addition 0.383 Mt. [Copper in 1998, Table 1](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/240498.pdf#page=10) confirms 683,000 t imported and 86,200 t exported in the earlier report's text and page image. Exchange stocks rose 214,200 t from the two years' warehouse figures. Exact replay gives 382,600 t, which rounds to 0.383 Mt. Fig. 1 in the 2016 report depicts imports near 0.68 Mt. For 2007, the [USGS 2008 survey](https://apps.usgs.gov/minerals-information-archives/copper/mis/mis-200801_02_03_04_05_06-coppe.pdf#page=2) gives imports 829,000 t and exports 51,100 t; using rounded inputs in the 2016 table's units and sign convention gives 0.810 Mt. These are supporting leads, not formal errata. For a fictional analogy about retaining evidence, see [The Impossible Institute](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696).
+
+**Limits:** No historical workbook cells, mine-specific sales, full material-flow balance, live market forecast or independent learner were tested. The 1905 scan and underlying returns were not visually verified or reconciled; do not cite a corrected Utah total. The 1998 rendered table was checked; 2007 earlier survey text only. Neither candidate has a formal erratum. This is not a mining accounting standard. Consult actual table definitions and footnotes, including revisions and material forms, before applying it.
 
 ### Verify that validation actually runs
 

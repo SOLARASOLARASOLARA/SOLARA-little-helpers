@@ -3683,6 +3683,76 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md ; reading text blob 3e78239a41e96efe7592af2e9499bffa4697d9f8; series listing and existing rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only; listed optional formats not independently rendered or played. No broader licensing or sales rights inferred."
+    },
+    {
+      "id": "seat-128",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "We Say Goodbye at Three",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "family",
+        "rest",
+        "choice"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/128-we-say-goodbye-at-three.md. Its existing series free reading, download and link-sharing notice remains intact.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b0918c36ae22054bd6e6cbba969a1d0b1ffbd35b/books/we-saved-you-a-seat/128-we-say-goodbye-at-three.md ; story blob 6ff47eba738c0d372bc1d71256d25a5b68febfe8; original story and series reading notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; no broader reuse license or other independently verified edition."
+    },
+    {
+      "id": "book-traveling-philosopher-004",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Crowd Goes Mild",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "evidence",
+        "communication",
+        "credit"
+      ],
+      "body": "Read the complete original fifteen-chapter radio ballgame fiction by SOLARA at books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md. Its series lists EPUB and phone reading editions. Existing noncommercial reading aloud and sharing with credit remain unchanged. Existing chapter narration now has a separate listening index (15 MP3 links).",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md ; reading text blob 3e78239a41e96efe7592af2e9499bffa4697d9f8; series listing and existing rights notice reviewed. ; listening index https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b0918c36ae22054bd6e6cbba969a1d0b1ffbd35b/books/the-traveling-philosopher/004-the-crowd-goes-mild/listen-v1/README.md ; listening index blob b4d3f957b30506fc7d31280e5f04e30a8d3b7e02; series listing and index checked.",
+      "status": "documented",
+      "limits": "Pointer only; audio index and series link inspected, not audio playback or individual track bytes; title remains one book. Original rights retained."
+    },
+    {
+      "id": "distinguish-material-production-stages",
+      "revision": 3,
+      "supersedes": 2,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Distinguish material production stages",
+      "tags": [
+        "minerals",
+        "copper",
+        "mining",
+        "refining",
+        "economics",
+        "commodity",
+        "units",
+        "double counting",
+        "price basis",
+        "estimates",
+        "historical statistics",
+        "source vintage",
+        "conflicting estimates",
+        "transcription",
+        "inventory change",
+        "candidate correction"
+      ],
+      "body": "When a commodity table describes mine output, refined production, recycling, trade or prices, identify each row's production stage, material basis, unit, geography, period, source edition and estimate/revision status before comparing or combining it. Compare compatible rows; convert units deliberately and preserve estimate labels. Do not add successive stages as if they were independent production. Sum within a stage only when the source establishes non-overlap and a common basis. Do not infer a material balance without stocks, losses, imports and exports; a refined-product price is not automatically a mine's realized price or revenue. Example: an invented district produces 120 t recoverable mine metal and 90 t primary plus 10 t secondary refined metal. The refinery subtotal is 100 t if the categories are disjoint; 220 t is not a total of independent metal. When using historical statistics, also distinguish reported period from publication vintage. Preserve conflicting same-period values with exact table or narrative locators, source notes and extraction status. Recompute table totals from the rows, compare definitions and footnotes, and seek a verified revision or original scan before treating one value as canonical. An internally consistent total checks arithmetic only; it does not resolve rival estimates or verify source accuracy. If an explicit same-basis revision is documented, use it for the current value while retaining the prior estimate. A different period or basis is not a numerical correction. If a table fails its own stated balance, record the printed row and calculate the residual under the declared sign convention. Seek earlier same-period, same-basis figures including opening/closing stocks, and compare an alternate representation. Test whether an evidence-backed candidate restores the balance. A matching sum is not by itself a correction; label a candidate unless an explicit authoritative revision identifies the replacement. Keep source values and distinguish published rounding from unexplained differences.",
+      "source": "Original public-source teaching synthesis from USGS Mineral Commodity Summaries 2026, version 1.2, copper table, printed p. 72: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76 ; fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239 ; original classroom exercise in CARRY_THE_LANTERN.md#distinguish-material-production-stages. ; revision 2 historical case: Walter Harvey Weed, The Copper Mines of the United States in 1905, USGS Bulletin 285 (1906), pp. 93 and 121, https://pubs.usgs.gov/bul/0285b/report.pdf#page=1 and https://pubs.usgs.gov/bul/0285b/report.pdf#page=30; metadata https://www.usgs.gov/publications/contributions-economic-geology-1905. Indexed document text checked; visual scan not independently inspected. Fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696. ; revision 3 balance candidate: USGS SIR 2016–5075 Table 1 and Fig. 1 https://pubs.usgs.gov/sir/2016/5075/sir20165075.pdf#page=11 ; USGS Copper in 1998 Table 1 https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/240498.pdf#page=10 ; USGS 2008 survey https://apps.usgs.gov/minerals-information-archives/copper/mis/mis-200801_02_03_04_05_06-coppe.pdf#page=2 ; original exercise and check in CARRY_THE_LANTERN.md.",
+      "status": "documented",
+      "limits": "Reviewed selected 2024 and estimated 2025 U.S. copper table cells, not raw survey data or the complete historical workbook. Six original synthetic classification cases passed locally; no actual material-flow reconciliation, mine-specific revenues, trade forecast or independent learner test. Conversion and non-overlap require evidence; compatible headings do not prove additivity. Revision 2 adds six synthetic historical-record classifications and arithmetic from extracted 1905 table cells; the two Utah figures remain unreconciled, and visual verification of the historic scan was unavailable. No original historical workbook or independent production measurements were acquired. Revision 3 adds rendered 1998 source cells and exact integer-ton replay (382,600 t, rounded 0.383 Mt), plus four synthetic classifications executed locally. The official 2008 survey was text-checked in recovery 026, visual page unverified. No formal erratum, underlying returns, complete series or independent learner test."
     }
   ]
 }

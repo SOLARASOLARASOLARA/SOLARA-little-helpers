@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "101 verified passage pointers from 46 books; not exhaustive",
+  "coverage": "103 verified passage pointers from 47 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -2252,6 +2252,50 @@
       "teaches": "A fictional audio edit removes a voice but retains an erroneous claim of unanimous agreement; a witness and the uncut recording expose what the edited result cannot establish.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md#L331-L399"
+    },
+    {
+      "id": "seat-128-respect-quiet-goodbye",
+      "book": "We Say Goodbye at Three",
+      "section": "Four o'clock",
+      "path": "books/we-saved-you-a-seat/128-we-say-goodbye-at-three.md",
+      "source_commit": "b0918c36ae22054bd6e6cbba969a1d0b1ffbd35b",
+      "start_line": 83,
+      "end_line": 111,
+      "subjects": [
+        "Fiction",
+        "Family",
+        "Relationships"
+      ],
+      "lessons": [
+        "Respect another person's choice",
+        "Practice kindness",
+        "Respect consent"
+      ],
+      "teaches": "A fictional child reads a thank-you for honoring a guest's quiet departure and helps a parent leave the resting guest undisturbed.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b0918c36ae22054bd6e6cbba969a1d0b1ffbd35b/books/we-saved-you-a-seat/128-we-say-goodbye-at-three.md#L83-L111"
+    },
+    {
+      "id": "crowd-004-contribution-beyond-score",
+      "book": "The Crowd Goes Mild",
+      "section": "The other side of the card",
+      "path": "books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md",
+      "source_commit": "718382ac0499854d253a6ff8e1d9b6d4c8998417",
+      "start_line": 579,
+      "end_line": 615,
+      "subjects": [
+        "Fiction",
+        "Evidence",
+        "Relationships"
+      ],
+      "lessons": [
+        "Preserve previous work",
+        "Keep evidence aligned with the claim",
+        "Trace sources"
+      ],
+      "teaches": "A fictional scorekeeper preserves the game score and separately records who supplied each contribution, asking a previously unnamed helper for her name before giving credit.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md#L579-L615"
     }
   ],
   "pending_topics": [
@@ -2263,7 +2307,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open; 2007 candidate import discrepancy cross-checked against the earlier official USGS 2008 survey text; 829,000 t is consistent with the 2016 total under its stated sign convention, not a formal correction; 1998 unresolved"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open; 2007 candidate import discrepancy cross-checked against the earlier official USGS 2008 survey text; 829,000 t is consistent with the 2016 total under its stated sign convention, not a formal correction; 1998 candidate now backed by earlier USGS yearbook text and rendered table, including warehouse stock changes; both candidate explanations supported numerically but neither a formal erratum"
     },
     {
       "topic": "Crystals",
@@ -2353,6 +2397,12 @@
       "url": "https://apps.usgs.gov/minerals-information-archives/copper/mis/mis-200801_02_03_04_05_06-coppe.pdf#page=2",
       "verified": "Official earlier report text, Table 1, lists 2007 refined-copper imports of 829,000 metric tons and exports of 51,100 metric tons. Using the rounded million-ton values 0.829 and 0.051 with the 2016 report's exchange-inventory change of −0.032 gives 0.810 net addition; this reconciles the 2007 printed total numerically.",
       "scope": "Text extraction checked; page rendering unsuccessful. The earlier official report supports the candidate missing-digit explanation for the 2016 table's 0.083 printed imports, not a formal erratum or independent validation of origin. Preserve both original tables and retain the 1998 discrepancy unresolved; no complete historical trade or price series verified."
+    },
+    {
+      "title": "USGS, Copper in 1998, Table 1 (annual statistics 1994–1998)",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/240498.pdf#page=10",
+      "verified": "Table text and rendered page 10 inspected. 1998 refined-copper imports 683,000 t; exports 86,200 t. Exchange warehouse stocks (COMEX plus LME U.S.) at end 1997 are 83,000 + 129,000 t; end 1998 are 85,200 + 341,000 t; increase 214,200 t. Exact replay: 683,000 − 86,200 − 214,200 = 382,600 t, rounding to 0.383 million t. The 2016 report's figure 1 also depicts imports near 0.68 million t.",
+      "scope": "Earlier official yearbook and a same-report comparison support a candidate missing-digit explanation for the 2016 Table 1 printed 0.068 million t. The arithmetic is not proof of data independence or a formal erratum. Original figures retained, no silent replacement. The 2007 candidate has separate supporting text; the two apparent errors are not formally corrected. Full price/trade workbook and underlying survey returns still unverified."
     }
   ]
 }
