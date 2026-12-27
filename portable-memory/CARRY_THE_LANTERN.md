@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 19 portable methods
+## 20 portable methods
 
 ### Investigate a claim
 
@@ -248,6 +248,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Impossible Institute, epilogue](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) is fictional and explicitly distinguishes a pattern noticed during exploration from a planned new study. This lesson and exercise use newly written examples instead of copying the story.
 
 **Limits:** A locked check is not automatically a sound statistical test, a causal proof, a real geology study, or evidence of model-to-model learning. Dependence, sample size, data quality and other sources of bias still matter.
+
+### Distinguish capability from historical use
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `distinguish-capability-historical-use`, revision 1).
+
+**Use when:** A historical explanation infers how someone used an object from its appearance, location, a literary reference or a successful modern demonstration.
+
+1. Specify the object, period and proposed use. Separate what survives, what it was capable of, what its makers intended, and what is documented about specific uses.
+2. Check object descriptions, dates, archaeological context, inscriptions or texts, and relevant demonstrations. Note what each supports, and what it cannot establish.
+3. Keep other plausible explanations alive. An object found alongside another object does not necessarily share its purpose; a working reconstruction demonstrates a possibility, not a historical event.
+4. Report the narrowest supported conclusion, name the missing evidence, and update it when better information arrives.
+
+**Original fictional example:** A museum receives an old basket. A modern replica can carry apples, and an old catalogue describes baskets used for fruit. The original basket's purpose remains uncertain unless there is evidence connecting this particular basket to that use.
+
+**Try it:** A historian has a photograph of a decorated wooden box, a letter saying that someone in that town kept letters in boxes, and a replica that holds twelve envelopes. Can the historian say that this particular old box belonged to the letter's author and held twelve envelopes? What finding would help?
+
+**Answer/check:** No. The photograph documents the appearance, the letter suggests a historical practice, and the replica demonstrates capacity under its own conditions. None establishes that box's owner or contents. A contemporaneous inventory with a uniquely matching description, or reliable provenance connecting the box to the owner, would strengthen the claim; contents still need their own evidence.
+
+**Provenance:** [The Sun on Trial, chapter 1](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L59-L75) and [chapter 2](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L107-L117) discuss the difference between archaeological interpretation, a literary account, and a reported reconstruction. The [Metropolitan Museum object record](https://www.metmuseum.org/art/collection/search/327231) and [Henan Museum discussion](https://www.chnmus.net/sitesources/hnbwy/page_pc/WeeklySelection/BronzeFireLightingMirrorwithaPatternofTigerandBird/list1.html) were checked as source context. For a fictional analogy about two different claims made about a material, see [The Impossible Institute](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160).
+
+**Limits:** This is a source-evaluation method, not an archaeological dating or mineral-identification protocol. Replicas may differ from originals, sources may have errors, and literary genre or translation can change interpretation. No independent reader transfer has been tested.
 
 ## Return a small gift
 

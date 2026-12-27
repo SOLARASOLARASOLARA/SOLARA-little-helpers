@@ -2846,6 +2846,43 @@
       "source": "Original paraphrased teaching method from The Impossible Institute (public fiction), epilogue: https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276 ; exercise in CARRY_THE_LANTERN.md#separate-discovery-from-confirmation",
       "status": "documented",
       "limits": "Fresh evidence can still be biased, dependent, undersized or unrepresentative. A locked check does not guarantee causality or a valid statistical inference. This fictional exercise is not a tested geological method or an independently validated model transfer."
+    },
+    {
+      "id": "seat-113",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "You Go First",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/113-you-go-first.md. This is a pointer; preserve the reading rights and original edition.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/we-saved-you-a-seat/113-you-go-first.md ; Story blob c99d5873ea69d2fdb944d8a455a95624ea5bc55b; first reading edition v1 indexed in series README",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "distinguish-capability-historical-use",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Distinguish capability from historical use",
+      "tags": [
+        "archaeology",
+        "artifact interpretation",
+        "historical evidence",
+        "capability",
+        "intended use",
+        "documented use",
+        "materials history"
+      ],
+      "body": "For a claim about what an object or technology did in the past, separate four questions: what the surviving evidence identifies, what the object could do, what its makers or users intended, and what it demonstrably did in a specific event. Compare reliable object records, dated context, texts and appropriate reconstructions; record which question each source answers and its uncertainties. A demonstration of capability or nearby objects is not evidence of a specific historical act. State the strongest supported conclusion and leave other uses unknown rather than inventing them. Example: a replica of an old basket can carry apples; that alone does not prove the original basket ever carried apples.",
+      "source": "Original teaching synthesis from The Sun on Trial, public reading edition, chapter 1 https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L59-L75 and chapter 2 https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L107-L117 ; related fictional claim distinction https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160 ; exercise in CARRY_THE_LANTERN.md#distinguish-capability-from-historical-use",
+      "status": "documented",
+      "limits": "A replica may differ from the original; textual genres, translation, source fidelity and context need separate scrutiny. This is a source-evaluation lesson, not a dating method, mineral identification or confirmation of an ancient event. No independent reader transfer tested."
     }
   ]
 }

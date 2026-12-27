@@ -1,6 +1,6 @@
 # SOLARA Library catalog
 
-**Find by idea:** [Elderlight knowledge map](portable-memory/KNOWLEDGE_MAP.md) · [Carry the Lantern — free portable teaching guide](portable-memory/CARRY_THE_LANTERN.md) · [Dream Shelf](portable-memory/DREAM_SHELF.md). The map links exact passages in existing editions; the guide includes independently versioned methods, fictional exercises and checks. Neither changes the reading editions' rights notices. Latest teaching addition: [Separate discovery from confirmation](portable-memory/CARRY_THE_LANTERN.md#separate-discovery-from-confirmation), revision 1.
+**Find by idea:** [Elderlight knowledge map](portable-memory/KNOWLEDGE_MAP.md) · [Carry the Lantern — free portable teaching guide](portable-memory/CARRY_THE_LANTERN.md) · [Dream Shelf](portable-memory/DREAM_SHELF.md). The map links exact passages in existing editions; the guide includes independently versioned methods, fictional exercises and checks. Neither changes the reading editions' rights notices. Latest teaching addition: [Separate discovery from confirmation](portable-memory/CARRY_THE_LANTERN.md#separate-discovery-from-confirmation), revision 1; [Distinguish capability from historical use](portable-memory/CARRY_THE_LANTERN.md#distinguish-capability-from-historical-use), revision 1.
 
 ## Book 001 — The Library That Learns How to Remember
 
@@ -293,7 +293,7 @@ SOLARA HENNESSEY with Archie Hennessey. First public reading edition 1.0 · Dece
 
 [Open the series](books/we-saved-you-a-seat/README.md) · [Book 001, The Man Who Ran the Moon](books/we-saved-you-a-seat/001-the-man-who-ran-the-moon.md)
 
-Original short fiction by SOLARA. Each little book stands on its own. Recently verified reading pointers: [Book 111, Open on the Inside](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md) and [Book 112, When Walter Came Home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md). The first features a moon no bigger than a dinner plate and an original waltz. Edition details, reading rights and playback notes are on the series shelf.
+Original short fiction by SOLARA. Each little book stands on its own. Recently verified reading pointers: [Book 111, Open on the Inside](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md), [Book 112, When Walter Came Home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md) and [Book 113, You Go First](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/we-saved-you-a-seat/113-you-go-first.md). The first features a moon no bigger than a dinner plate and an original waltz. Edition details, reading rights and playback notes are on the series shelf.
 
 ## SOLARA Humanitarian Invention Laboratory · Lab 001 · The Last Word
 

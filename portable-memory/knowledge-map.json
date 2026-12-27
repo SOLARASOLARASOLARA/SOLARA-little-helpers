@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "20 verified passage pointers; not exhaustive",
+  "coverage": "24 verified passage pointers; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -432,6 +432,92 @@
       ],
       "teaches": "A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.",
       "kind": "fiction"
+    },
+    {
+      "id": "bronze-symbol-interpretation",
+      "book": "The Sun on Trial",
+      "section": "Chapter 1 — The empty hand",
+      "path": "books/the-sun-on-trial/README.md",
+      "source_commit": "1314701f10311e531cba8d8a7ce6d25e6ccddfa8",
+      "start_line": 59,
+      "end_line": 75,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L59-L75",
+      "subjects": [
+        "Archaeology",
+        "Historical beliefs",
+        "Materials history"
+      ],
+      "lessons": [
+        "Distinguish evidence from speculation",
+        "Distinguish capability from historical use"
+      ],
+      "teaches": "Museum-linked artifacts and a literary image show how bronze, clay and stone can preserve cultural ideas without establishing a particular missing object or literal technology.",
+      "kind": "historical discussion"
+    },
+    {
+      "id": "bronze-ritual-context",
+      "book": "The Sun on Trial",
+      "section": "Chapter 2 — Two axes and a little sun",
+      "path": "books/the-sun-on-trial/README.md",
+      "source_commit": "1314701f10311e531cba8d8a7ce6d25e6ccddfa8",
+      "start_line": 107,
+      "end_line": 117,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L107-L117",
+      "subjects": [
+        "Archaeology",
+        "Historical beliefs",
+        "Materials history",
+        "History of metallurgy"
+      ],
+      "lessons": [
+        "Distinguish capability from historical use",
+        "Trace sources"
+      ],
+      "teaches": "An archaeological object, a textual account of ritual practice and a reported reconstruction support different questions; burying an object beside others does not establish its owner's particular use.",
+      "kind": "historical discussion"
+    },
+    {
+      "id": "ancient-transparent-material",
+      "book": "The Sun on Trial",
+      "section": "Chapter 2 — Greek comedy",
+      "path": "books/the-sun-on-trial/README.md",
+      "source_commit": "1314701f10311e531cba8d8a7ce6d25e6ccddfa8",
+      "start_line": 119,
+      "end_line": 127,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L119-L127",
+      "subjects": [
+        "Historical beliefs",
+        "Materials history",
+        "Minerals",
+        "Literature"
+      ],
+      "lessons": [
+        "Distinguish evidence from speculation",
+        "Trace sources"
+      ],
+      "teaches": "An ancient comedy refers to a transparent optical material; its literary use is a source for historical ideas, not a mineral identification, mining record or proof that the imagined act occurred.",
+      "kind": "historical discussion"
+    },
+    {
+      "id": "you-go-first-quiet-turn",
+      "book": "You Go First",
+      "section": "Friday morning",
+      "path": "books/we-saved-you-a-seat/113-you-go-first.md",
+      "source_commit": "1314701f10311e531cba8d8a7ce6d25e6ccddfa8",
+      "start_line": 46,
+      "end_line": 102,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/we-saved-you-a-seat/113-you-go-first.md#L46-L102",
+      "subjects": [
+        "Fiction",
+        "Relationships",
+        "Communication"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Respect agency"
+      ],
+      "teaches": "A sister offers the other a turn, waits for her to choose the words, and responds in her own voice rather than merely echoing.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
@@ -443,7 +529,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fiction and adjacent sediment research notes indexed; actual mining history, mineral-specific data and commodity economics still missing"
+      "status": "partial: adjacent geological and materials-history passages indexed; actual mining chronology, measured mineral properties and commodity economics still missing"
     },
     {
       "topic": "Crystals",
@@ -452,7 +538,7 @@
         "crystal frequencies",
         "crystal healing beliefs"
       ],
-      "status": "partial: fictional mineral and related materials-physics research notes indexed; actual crystal-specific measurements and historical beliefs still missing"
+      "status": "partial: fictional mineral, related materials physics, and an ancient literary reference to a transparent material indexed; crystal-specific measurements, mineral identity and crystal-healing beliefs still missing"
     }
   ]
 }

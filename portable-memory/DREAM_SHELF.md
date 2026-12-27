@@ -41,6 +41,7 @@ Pick a question, then try the related skill or read a story.
 | How can another reader check an answer from a changing source? | [Write a checkable answer receipt](CARRY_THE_LANTERN.md#write-a-checkable-answer-receipt) |
 | Can a valid survey describe a place it never checked? | [Check coverage before generalizing](CARRY_THE_LANTERN.md#check-coverage-before-generalizing) |
 | Can a pattern we discovered survive a genuinely fresh check? | [Separate discovery from confirmation](CARRY_THE_LANTERN.md#separate-discovery-from-confirmation) |
+| Does a working replica prove how an ancient object was used? | [Distinguish capability from historical use](CARRY_THE_LANTERN.md#distinguish-capability-from-historical-use) |
 
 ## The room for things we don't know yet
 
