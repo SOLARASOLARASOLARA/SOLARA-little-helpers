@@ -770,6 +770,14 @@ Dad drives everybody home on the last bus. Ada takes a pocket map to her aunt’
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 127 · [The Best Bit of the Digger](127-the-best-bit-of-the-digger.md)
+
+The digger has five teeth. The passenger in the pushchair has four and a very firm opinion about which way to face.
+
+[Download the large-print and read-aloud edition](127-the-best-bit-of-the-digger.html?raw=1) · Open in a browser. Read aloud uses an installed English voice when available.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
