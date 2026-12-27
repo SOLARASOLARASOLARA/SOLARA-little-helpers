@@ -3332,6 +3332,49 @@
       "source": "Original teaching synthesis from the publicly released fiction The Day We All Got an Archie: https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321. Original fictional example and six-case exercise in CARRY_THE_LANTERN.md#check-the-requested-scope-of-help.",
       "status": "documented",
       "limits": "Six synthetic classroom classifications checked with a local Python fixture. This is not evidence of consent, legal authority, human preference, or live provider behavior. It addresses ordinary optional assistance, not emergency response or mandatory duties; actual permissions and applicable policies take precedence."
+    },
+    {
+      "id": "seat-122",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Oak Is a Witness",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "accessibility",
+        "observation"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/122-the-oak-is-a-witness.md. Its series reading notice stays intact.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md ; story blob bd6865c3717ba9b3676a8e54472ba32abeff4bc3; series listing and reading notice checked.",
+      "status": "documented",
+      "limits": "Pointer only; no new licensing grant or independently verified other edition."
+    },
+    {
+      "id": "distinguish-lookup-failure-from-absence",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Distinguish lookup failure from source absence",
+      "tags": [
+        "retrieval",
+        "file lookup",
+        "chapter",
+        "edition",
+        "source identity",
+        "absence",
+        "ambiguity",
+        "stale catalog",
+        "digest",
+        "memory"
+      ],
+      "body": "When a question depends on a named source that may have moved or changed, hold the desired edition and chapter identity fixed. Treat paths and catalog cards as candidates, not evidence. Verify the heading and, when available, the approved edition digest or stable version before searching the exact source. Within the authorized source, report a unique supported result with locator, multiple matches as ambiguous, an absent cue as absent only within the verified source, and inability to reach or verify the intended source as unresolved. Try permitted current catalog alternatives or bounded scanning; do not widen access or search beyond the approved scope. Record actual opens, failures and repair without treating retrieval as persistent memory. Example: same-title museum label sheets can contain different colors; a stale route that reaches the wrong edition cannot establish what the intended sheet says.",
+      "source": "Original public seven-folder file-retrieval test, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/README.md, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/pilot.py, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/runs.csv, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/summary.txt; illustrative published fiction https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L36-L56. Extended original six-case classroom fixture in CARRY_THE_LANTERN.md#distinguish-lookup-failure-from-source-absence.",
+      "status": "documented",
+      "limits": "Replayed 315 deterministic local cases; exact CSV and summary matched. 0 wrong claims among those cases; 117 unresolved. Original test used seven fixed layouts and heading checks, not independent model participants, duplicate chapter headings, missing paths, or production memory. New six-case synthetic fixture includes same-heading wrong edition and a moved file; passed 6/6. Digest checks require a trusted expected digest; they do not establish authority or content truth."
     }
   ]
 }

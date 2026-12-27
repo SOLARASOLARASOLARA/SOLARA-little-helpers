@@ -2,8 +2,8 @@
 
 The following newly created original source and teaching materials in this directory are made available, to the extent the publishers have rights to license them, under the licenses below.
 
-- `memory.py`, `test_memory.py`, `examples/restart_fixture.py` and `examples/help_scope_fixture.py`: [MIT](LICENSE-MIT.txt).
-- `README.md`, `DREAM_SHELF.md`, `CARRY_THE_LANTERN.md`, `RECOVERY_001.md`, `RECOVERY_002.md`, `RECOVERY_003.md`, `RECOVERY_004.md`, `RECOVERY_005.md`, `RECOVERY_006.md`, `RECOVERY_007.md`, `RECOVERY_008.md`, `RECOVERY_009.md`, `RECOVERY_010.md`, `RECOVERY_011.md`, `RECOVERY_012.md`, `RECOVERY_013.md`, `RECOVERY_014.md`, `RECOVERY_015.md`, `RECOVERY_016.md`, `RECOVERY_017.md`, `TEST_RESULTS.md`, `KNOWLEDGE_MAP.md`, the original annotations in `knowledge-map.json`, and the original catalog annotations in `records.json`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- `memory.py`, `test_memory.py`, `examples/restart_fixture.py`, `examples/help_scope_fixture.py` and `examples/source_lookup_fixture.py`: [MIT](LICENSE-MIT.txt).
+- `README.md`, `DREAM_SHELF.md`, `CARRY_THE_LANTERN.md`, `RECOVERY_001.md`, `RECOVERY_002.md`, `RECOVERY_003.md`, `RECOVERY_004.md`, `RECOVERY_005.md`, `RECOVERY_006.md`, `RECOVERY_007.md`, `RECOVERY_008.md`, `RECOVERY_009.md`, `RECOVERY_010.md`, `RECOVERY_011.md`, `RECOVERY_012.md`, `RECOVERY_013.md`, `RECOVERY_014.md`, `RECOVERY_015.md`, `RECOVERY_016.md`, `RECOVERY_017.md`, `RECOVERY_018.md`, `TEST_RESULTS.md`, `KNOWLEDGE_MAP.md`, the original annotations in `knowledge-map.json`, and the original catalog annotations in `records.json`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Suggested credit for the original educational text: Elderlight / SOLARA Little Helpers, created with Archie Hennessey. Link to the source and license and indicate any changes. References, quoted third-party content, book titles and links are not grants of rights over the referenced works. In particular, the books to which the catalog points retain their own rights notices.
 

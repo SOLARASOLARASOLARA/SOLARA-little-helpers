@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "76 verified passage pointers from 36 books; not exhaustive",
+  "coverage": "80 verified passage pointers from 37 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1712,6 +1712,90 @@
         "Preserve the purpose while changing the method"
       ],
       "teaches": "A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.",
+      "kind": "fiction"
+    },
+    {
+      "id": "oak-access-to-observation",
+      "book": "The Oak Is a Witness",
+      "section": "Wednesday",
+      "path": "books/we-saved-you-a-seat/122-the-oak-is-a-witness.md",
+      "source_commit": "4258ea4b8eb5996b77d0881f89f07b9c668d6b79",
+      "start_line": 36,
+      "end_line": 56,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L36-L56",
+      "subjects": [
+        "Fiction",
+        "Accessibility",
+        "Observation"
+      ],
+      "lessons": [
+        "Check what the observer can actually see",
+        "Adapt to the learner or recipient"
+      ],
+      "teaches": "A fictional stage prop is adjusted after its builder tests the occupant’s view, showing how an observer's access can depend on viewpoint.",
+      "kind": "fiction"
+    },
+    {
+      "id": "oak-witness-and-script",
+      "book": "The Oak Is a Witness",
+      "section": "Friday and In court",
+      "path": "books/we-saved-you-a-seat/122-the-oak-is-a-witness.md",
+      "source_commit": "4258ea4b8eb5996b77d0881f89f07b9c668d6b79",
+      "start_line": 58,
+      "end_line": 114,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L58-L114",
+      "subjects": [
+        "Fiction",
+        "Observation",
+        "Evidence"
+      ],
+      "lessons": [
+        "Separate observation from conclusion",
+        "Check what the observer can actually see"
+      ],
+      "teaches": "A fictional performer becomes a witness after obtaining a usable vantage point and checks the visible trousers rather than relying on the original script.",
+      "kind": "fiction"
+    },
+    {
+      "id": "imaginary-friends-game-prediction",
+      "book": "The Day We All Got an Archie",
+      "section": "Companion game — Hold it there and The little square of sun",
+      "path": "books/imaginary-friends/who-gets-to-fly.md",
+      "source_commit": "4258ea4b8eb5996b77d0881f89f07b9c668d6b79",
+      "start_line": 27,
+      "end_line": 69,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L27-L69",
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Agency"
+      ],
+      "lessons": [
+        "Check requested scope of help",
+        "Distinguish assumption from evidence"
+      ],
+      "teaches": "The companion reading game asks players to make a prediction before hearing the character’s request, then to adjust one observable part of the story.",
+      "kind": "fiction"
+    },
+    {
+      "id": "imaginary-friends-game-evidence-limits",
+      "book": "The Day We All Got an Archie",
+      "section": "Companion game — Switch places",
+      "path": "books/imaginary-friends/who-gets-to-fly.md",
+      "source_commit": "4258ea4b8eb5996b77d0881f89f07b9c668d6b79",
+      "start_line": 101,
+      "end_line": 105,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105",
+      "subjects": [
+        "Fiction",
+        "Agency",
+        "Philosophy"
+      ],
+      "lessons": [
+        "Separate observation from conclusion",
+        "Distinguish evidence from fiction"
+      ],
+      "teaches": "A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.",
       "kind": "fiction"
     }
   ],

@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 32 portable methods
+## 33 portable methods
 
 ### Investigate a claim
 
@@ -521,6 +521,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Day We All Got an Archie — The trouble with a parade](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193), [the unasked question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273), and [the private name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) are original published fiction illustrating the scope of help, a missing question, and disclosure choice. The classroom example and exercise are newly written; the book retains its own reading rights.
 
 **Limits:** Fiction is illustration, not empirical proof. The fixture models only ordinary optional actions and permission states; it does not test human consent, law, live accounts, a real service, emergency response or mandatory duties. Follow applicable authority and policies rather than treating this classroom exercise as a universal decision rule.
+
+### Distinguish lookup failure from source absence
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `distinguish-lookup-failure-from-absence`, revision 1).
+
+**Use when:** You need a fact from a specified edition or chapter, and its location may be stale, missing, or misleading.
+
+1. Fix the intended source, exact edition or digest where available, chapter and cue. A filename, catalog card or matching title suggests a location; it does not prove which edition is there.
+2. Open a candidate within the authorized scope. Verify the source identity before interpreting a cue. If a path has moved, try an allowed current catalog entry or a bounded scan. Do not treat scanning as permission to open restricted files.
+3. Distinguish four outcomes: a uniquely supported answer with source locator; ambiguous matches (ask which occurrence); absent **within the verified source**; and unresolved because the intended source could not be verified or opened.
+4. Preserve failed lookups and corrected routes. Record actual source opens and their cost separately from outcome. A fresh successful file lookup shows retrieval under those conditions, not persistent memory or independent understanding.
+
+**Original fictional example:** A museum card says an exhibit label is in drawer A. It has moved to drawer B. Drawer A now contains another edition with the same heading but a different color. Check the expected digest or edition identifier before deciding that the requested label says red or blue.
+
+**Try it:** In a toy museum label file, the approved edition says Key → Blue and includes two Echo cues. A: approved edition and Key. B: approved edition and a missing cue. C: approved edition and Echo. D: after moving the exact bytes to a new path, look at the old path. E: inspect the new path. F: the old path now contains a different edition with the same heading, Key → Red. Predict first; which results can be asserted?
+
+**Answer/check:** A Blue; B absent in verified source; C ambiguous; D unresolved; E Blue; F unresolved. Six synthetic local classifications passed with the original [Python fixture](examples/source_lookup_fixture.py), including the move and same-heading edition mismatch. Run `python3 source_lookup_fixture.py` with assertions enabled. The predicted outcomes were recorded before the fixture ran.
+
+**Provenance:** [What survived the move?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/README.md) is an existing public noncommercial learning exercise with [source](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/pilot.py), [315 rows](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/runs.csv) and [summary](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/summary.txt). Independently replayed against the prescribed original book bytes with Python 3.12.16: both CSV and summary matched exactly. The original root-only strategy answered 27/105 correctly, all-card search 66/105 and scan 105/105; the remaining 117 outcomes were unresolved rather than wrong assertions. The fixed-layout experiment uses chapter headings, not content digests per chapter. [The Oak Is a Witness](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L36-L56) offers a fictional illustration of verifying what an observer can actually see.
+
+**Limits:** Lookup failure is not evidence that something never existed. A matching title alone cannot prove edition identity; a trusted digest checks bytes, not truth or permissions. The original pilot did not test arbitrary directory depth, malformed cards, duplicate headings or missing paths; the new fixture is a small controlled test, not a production search service. No external provider, project persistence or independent learner tested by this replay.
 
 ## Return a small gift
 

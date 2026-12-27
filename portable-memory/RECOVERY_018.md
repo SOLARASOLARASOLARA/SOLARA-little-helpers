@@ -1,0 +1,9 @@
+# Elderlight portable memory — recovery 018
+
+Date: 2026-12-27. Verified source edition and parent: `4258ea4b8eb5996b77d0881f89f07b9c668d6b79`.
+
+- Cataloged the complete public [The Oak Is a Witness](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md) and linked the already published [Who Gets to Fly? companion game](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md). Preserved source editions and their rights.
+- Extracted [Distinguish lookup failure from source absence](CARRY_THE_LANTERN.md#distinguish-lookup-failure-from-source-absence), revision 1, from the original published [seven-folder retrieval test](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/README.md). Exactly replayed all 315 CSV outcomes and the summary against the prescribed book bytes; all misses were unresolved (117), not incorrect assertions.
+- Predicted and tested six original synthetic lookup outcomes before running: including a moved file and a wrong edition with the same heading. All six passed. The new fixture verifies an expected digest and distinguishes source-level absence from failure to identify the source.
+- Added four verified passage pointers (two from Book 122 and two from the companion game for Imaginary Friends Book One), bringing the public map to 80 passages from 37 books. Existing mineral and historical research gaps remain; stories are not evidence of real measurements.
+- Original public fixture and game retain their noncommercial sharing and credit notices; newly written instructional material has the portable-memory rights notice. No claim of live retrieval, external installation, or completed archive migration.
