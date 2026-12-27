@@ -698,6 +698,12 @@ Dad can pick up a football with one hand. That’s a problem when the recipe cal
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
+## Book 115 · [A Full House](115-a-full-house.md)
+
+Ada gets as far as the steps at the school concert. Her next booking is at six in the morning, and someone has asked Dad to get the entire audience facing the same way.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
