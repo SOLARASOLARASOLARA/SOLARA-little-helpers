@@ -3271,6 +3271,67 @@
       "source": "Original teaching synthesis from the public speculative fiction The Impossible Institute, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938; complementary original instructional discussion in The Library That Learns How to Remember, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-library-that-learns/BOOK.md#L114-L116 and https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-library-that-learns/BOOK.md#L168-L176. New six-case isolated test and explanation in CARRY_THE_LANTERN.md#verify-durable-state-after-restart.",
       "status": "documented",
       "limits": "Six synthetic classifications passed with Python 3.12.16, using a fresh child process to read a temporary JSON file. No real application restart, power failure, transactional durability, authentication, production configuration, safety system, independent backup, or provider retrieval tested. Identity matching alone need not establish behavioral correctness."
+    },
+    {
+      "id": "seat-121",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Which Way Is Home?",
+      "tags": [
+        "reading",
+        "book",
+        "fiction"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/121-which-way-is-home.md. Preserve the original reading edition and its reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md ; story blob b3e9ac9e4fd5ee1eccc75e185d5226ecbc5bf9bb; series reading notice and Book 121 listing checked",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "imaginary-friends-01",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Day We All Got an Archie",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "imaginary friends",
+        "agency",
+        "communication"
+      ],
+      "body": "Open the complete original public reading edition at books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md; the edition notice permits free noncommercial sharing with credit. The linked EPUB was checked against the seven Markdown chapters.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md ; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md ; source blob e8629f4719562cf6c8dadf1c1678c73d7268e300; edition and release notice at the same commit",
+      "status": "documented",
+      "limits": "Five of nine manifest entries independently matched; EPUB CRC, mimetype and seven chapter text comparisons passed. Published EPUBCheck result was read, not rerun. Other formats were not independently verified in this batch. No additional commercial rights granted."
+    },
+    {
+      "id": "check-requested-scope-of-help",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check the requested scope of help",
+      "tags": [
+        "help",
+        "scope",
+        "consent",
+        "agency",
+        "refusal",
+        "communication",
+        "permissions",
+        "privacy",
+        "assumptions",
+        "recipient"
+      ],
+      "body": "Before offering ordinary optional help, distinguish the person's stated request, the permitted action and the proposed expansion. Ask a brief neutral question when the request or the scope is unclear. Carry out only the agreed specific action within actual authority, and ask again before expanding audience, effort, disclosure or commitment. Respect refusal and withdrawal; if permission for an expansion is unknown, defer that expansion while preserving any clearly agreed action if still wanted. Do not equate a friendly reply or receipt with consent to other actions. Never treat a request as permission to violate another person's rights or a governing constraint. Example: a fictional library patron asks for one printed page, not the entire file or a mailing to others; provide that page only if authorized, and ask before doing more.",
+      "source": "Original teaching synthesis from the publicly released fiction The Day We All Got an Archie: https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321. Original fictional example and six-case exercise in CARRY_THE_LANTERN.md#check-the-requested-scope-of-help.",
+      "status": "documented",
+      "limits": "Six synthetic classroom classifications checked with a local Python fixture. This is not evidence of consent, legal authority, human preference, or live provider behavior. It addresses ordinary optional assistance, not emergency response or mandatory duties; actual permissions and applicable policies take precedence."
     }
   ]
 }

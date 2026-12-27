@@ -1,0 +1,11 @@
+# Elderlight portable memory — recovery 017
+
+Date: 2026-12-27. Source edition and parent: `8b2b5213bacf15d693eafc491b5eb93f49cb7e5e`.
+
+- Added exact pointers to two existing complete public works: [Which Way Is Home?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md) and [The Day We All Got an Archie](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md). The latter's edition notice grants free noncommercial sharing with credit; the former retains its series reading notice. No book text was changed or republished.
+- Added one original public teaching synthesis, [Check the requested scope of help](CARRY_THE_LANTERN.md#check-the-requested-scope-of-help), revision 1, with a machine-readable companion and original six-case classroom exercise. Fictional source passages illustrate the method; they are not empirical evidence.
+- Added four exact, verified fiction passage pointers, bringing the map to 76 passages from 36 books. Existing entries, source leads and open subject gaps remain. No real mineral or commodity measurement is inferred from fiction.
+- The original edition's Markdown, README, EDITION, RELEASE and EPUB matched five of its nine manifest hashes; EPUB CRC, mimetype and all seven chapter texts matched. Published EPUBCheck result was read but not rerun; other formats remain unchecked in this batch.
+- No duplicate edition was deleted or superseded. The repository catalog, shelf and teaching guide point back to the originals. Public records do not certify installation, receipt or live retrieval in another account.
+
+The new example passed six of six isolated synthetic classifications with Python 3.12.16. The existing retrieval suite passed nine of nine tests; the new method ranked first for its exact title query. The two map views were checked for matching tags, exact links and preserved prior entries. It is a small isolated classification fixture, not a live test of consent or account permissions. The earlier reading editions and their rights remain intact.

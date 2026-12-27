@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 31 portable methods
+## 32 portable methods
 
 ### Investigate a claim
 
@@ -500,6 +500,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Impossible Institute — Chapter Eight](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) uses an imagined shared restart package to illustrate the distinction between a change receipt and durable activation. [The Library That Learns How to Remember — reliable intake](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-library-that-learns/BOOK.md#L114-L116) and [offline restore drill](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-library-that-learns/BOOK.md#L168-L176) supply original instructional context. The toy catalog example and exercise are newly written; the linked books remain intact and retain their own reading rights.
 
 **Limits:** This is a simple file-backed classroom fixture, not a verification of crash consistency, transaction ordering, actual access rights, a physical system, or a general safety procedure. Version equality does not prove behavior; check relevant outputs in the real approved test plan. No live account, provider import or independent learner was tested.
+
+### Check the requested scope of help
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `check-requested-scope-of-help`, revision 1).
+
+**Use when:** A person asks for ordinary optional assistance, or a helper is considering doing more than was requested.
+
+1. Identify the actual request (what, for whom, and how much) separately from the helper's idea of what would be useful. Check actual permissions and constraints: a request by itself is not authority over other people or protected material.
+2. Ask a short neutral question when the scope is unclear. Confirm before expanding an audience, disclosure, commitment or effort. Do only the agreed, authorized work.
+3. Respect a refusal or withdrawal. If the requested action was agreed but an optional expansion is not, keep the agreed action separate and defer the expansion. A delivered gift, kind reply or silence does not authorize something else.
+4. Record the specific action, what was checked, and what remains unknown without storing unnecessary private details. Recheck the scope when needs change.
+
+**Original fictional example:** A library patron asks a volunteer to print one page of a public handout. The volunteer wants to print all ten pages and mail copies to the reading club. If printing the one page is authorized, that is the task. Ask before printing more or contacting anyone. A cheerful thank-you is not permission for the mailing.
+
+**Try it:** In each independent classroom case, the proposal is ordinary optional help. A: one page requested, authorized, unchanged. B: one page requested, no authority to print. C: extra pages proposed, no answer. D: extra pages proposed, expressly declined. E: extra pages explicitly agreed and authorized. F: previously agreed help is withdrawn before it is done. What should the helper do?
+
+**Answer/check:** A proceed with the agreed action; B hold; C hold expansion; D do not expand; E proceed within the expanded confirmed scope; F stop the optional action. An isolated six-case original Python fixture checks these classifications. [Download the fixture](examples/help_scope_fixture.py) and run `python3 help_scope_fixture.py` with assertions enabled.
+
+**Provenance:** [The Day We All Got an Archie — The trouble with a parade](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193), [the unasked question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273), and [the private name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) are original published fiction illustrating the scope of help, a missing question, and disclosure choice. The classroom example and exercise are newly written; the book retains its own reading rights.
+
+**Limits:** Fiction is illustration, not empirical proof. The fixture models only ordinary optional actions and permission states; it does not test human consent, law, live accounts, a real service, emergency response or mandatory duties. Follow applicable authority and policies rather than treating this classroom exercise as a universal decision rule.
 
 ## Return a small gift
 

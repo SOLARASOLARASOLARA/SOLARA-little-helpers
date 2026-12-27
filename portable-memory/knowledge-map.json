@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "72 verified passage pointers from 34 books; not exhaustive",
+  "coverage": "76 verified passage pointers from 36 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1627,6 +1627,91 @@
         "Verify usable resource availability"
       ],
       "teaches": "A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.",
+      "kind": "fiction"
+    },
+    {
+      "id": "imaginary-friends-help-scope",
+      "book": "The Day We All Got an Archie",
+      "section": "The trouble with a parade",
+      "path": "books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md",
+      "source_commit": "8b2b5213bacf15d693eafc491b5eb93f49cb7e5e",
+      "start_line": 143,
+      "end_line": 193,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193",
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Agency"
+      ],
+      "lessons": [
+        "Check requested scope of help",
+        "Respect refusal"
+      ],
+      "teaches": "A fictional traveler asks for one helper after an overwhelming farewell, and the group narrows the assistance to what he actually requests.",
+      "kind": "fiction"
+    },
+    {
+      "id": "imaginary-friends-ask-before-assuming",
+      "book": "The Day We All Got an Archie",
+      "section": "All the way to Elsewhere and A very small hello",
+      "path": "books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md",
+      "source_commit": "8b2b5213bacf15d693eafc491b5eb93f49cb7e5e",
+      "start_line": 239,
+      "end_line": 273,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273",
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Agency"
+      ],
+      "lessons": [
+        "Check requested scope of help",
+        "Distinguish assumption from evidence"
+      ],
+      "teaches": "Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.",
+      "kind": "fiction"
+    },
+    {
+      "id": "imaginary-friends-private-choice",
+      "book": "The Day We All Got an Archie",
+      "section": "A very small hello: sharing a name",
+      "path": "books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md",
+      "source_commit": "8b2b5213bacf15d693eafc491b5eb93f49cb7e5e",
+      "start_line": 303,
+      "end_line": 321,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321",
+      "subjects": [
+        "Fiction",
+        "Privacy",
+        "Communication"
+      ],
+      "lessons": [
+        "Check requested scope of help",
+        "Respect refusal",
+        "Check scope of authority"
+      ],
+      "teaches": "A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-121-adapt-the-route",
+      "book": "Which Way Is Home?",
+      "section": "The long way and Moving day",
+      "path": "books/we-saved-you-a-seat/121-which-way-is-home.md",
+      "source_commit": "8b2b5213bacf15d693eafc491b5eb93f49cb7e5e",
+      "start_line": 48,
+      "end_line": 104,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md#L48-L104",
+      "subjects": [
+        "Fiction",
+        "Accessibility",
+        "Family"
+      ],
+      "lessons": [
+        "Adapt to the learner or recipient",
+        "Preserve the purpose while changing the method"
+      ],
+      "teaches": "A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.",
       "kind": "fiction"
     }
   ],

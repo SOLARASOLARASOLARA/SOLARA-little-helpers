@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 72 passages from 34 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 76 passages from 36 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -18,6 +18,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 - [Please Bring a Chair — Four o’clock and Tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a5b4ba170b75d719aaf67f7c7ef6abcb2081d31c/books/we-saved-you-a-seat/119-please-bring-a-chair.md#L50-L90) · fiction. A fictional host changes the greeting and location of a party rather than requiring an island-sized guest to fit through a small garden gate.
 - [The Question We Kept — Chapter 9 — The Pilot That Did Not Help Everyone — corrected placement count and budget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-fifteen/BOOK.md#L223-L229) · fiction. A fictional service replaces referral counts with verified usable placements and records unspent funds separately from commitments and unmet need, rather than claiming savings.
+- [Which Way Is Home? — The long way and Moving day](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md#L48-L104) · fiction. A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.
 
 ### Accounting
 
@@ -62,6 +63,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Walk to the Telephone — Friday and Long distance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fa9b3886cad4a24e21bf66aa73b40e95177ff2f3/books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md#L92-L130) · fiction. A fictional child compares her own experience of receiving a call with another observer's account, discovering what each viewpoint adds.
 - [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 - [Here Comes My Mum — At the gate and Monday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132) · fiction. A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.
+- [The Day We All Got an Archie — The trouble with a parade](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193) · fiction. A fictional traveler asks for one helper after an overwhelming farewell, and the group narrows the assistance to what he actually requests.
+- [The Day We All Got an Archie — All the way to Elsewhere and A very small hello](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273) · fiction. Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.
+- [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
 
 ### Computer science
 
@@ -217,6 +221,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 4 — What the Century Could Not Remember](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L113-L117) · fiction. A fictional archive distinguishes limited permission to record testimony from permission for subsequent display and keeps unavailable participants and private evidence out of the public exhibit.
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 - [Here Comes My Mum — At the gate and Monday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132) · fiction. A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.
+- [The Day We All Got an Archie — The trouble with a parade](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193) · fiction. A fictional traveler asks for one helper after an overwhelming farewell, and the group narrows the assistance to what he actually requests.
+- [The Day We All Got an Archie — All the way to Elsewhere and A very small hello](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273) · fiction. Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.
+- [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
+- [Which Way Is Home? — The long way and Moving day](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md#L48-L104) · fiction. A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.
 
 ### Frequency response
 
@@ -390,6 +398,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 - [The Things We Chose to Forget — Chapter 5 — The Museum’s Good Reason](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221) · fiction. A fictional exhibit adopts invented examples and public findings in place of protected records while acknowledging that a safe transformation is not guaranteed to have the same educational effect.
 - [The Question We Kept — Chapter 4 — What the Century Could Not Remember](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L113-L117) · fiction. A fictional archive distinguishes limited permission to record testimony from permission for subsequent display and keeps unavailable participants and private evidence out of the public exhibit.
+- [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
 
 ### Procurement
 
@@ -493,6 +502,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Library That Learned to Teach — A topic gives you a territory; Find the reader, the action, and the finish](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learned-to-teach/BOOK.md#L384-L409) · instruction. Turn a broad topic into a useful task by identifying the reader, action and completion criteria.
 
+### Agency
+
+- [The Day We All Got an Archie — The trouble with a parade](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193) · fiction. A fictional traveler asks for one helper after an overwhelming farewell, and the group narrows the assistance to what he actually requests.
+- [The Day We All Got an Archie — All the way to Elsewhere and A very small hello](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273) · fiction. Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.
+
+### Family
+
+- [Which Way Is Home? — The long way and Moving day](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md#L48-L104) · fiction. A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.
+
 ## What do you want to learn how to do?
 
 ### Adapt the environment to the learner
@@ -557,6 +575,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Check scope of authority
 
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
+- [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
 
 ### Check shared dependencies
 
@@ -926,6 +945,29 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
 - [The Question We Kept — Chapter 9 — The Pilot That Did Not Help Everyone — corrected placement count and budget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-fifteen/BOOK.md#L223-L229) · fiction. A fictional service replaces referral counts with verified usable placements and records unspent funds separately from commitments and unmet need, rather than claiming savings.
+
+### Check requested scope of help
+
+- [The Day We All Got an Archie — The trouble with a parade](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193) · fiction. A fictional traveler asks for one helper after an overwhelming farewell, and the group narrows the assistance to what he actually requests.
+- [The Day We All Got an Archie — All the way to Elsewhere and A very small hello](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273) · fiction. Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.
+- [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
+
+### Respect refusal
+
+- [The Day We All Got an Archie — The trouble with a parade](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L143-L193) · fiction. A fictional traveler asks for one helper after an overwhelming farewell, and the group narrows the assistance to what he actually requests.
+- [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
+
+### Distinguish assumption from evidence
+
+- [The Day We All Got an Archie — All the way to Elsewhere and A very small hello](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273) · fiction. Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.
+
+### Adapt to the learner or recipient
+
+- [Which Way Is Home? — The long way and Moving day](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md#L48-L104) · fiction. A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.
+
+### Preserve the purpose while changing the method
+
+- [Which Way Is Home? — The long way and Moving day](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md#L48-L104) · fiction. A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.
 
 ## Topics still being recovered
 
