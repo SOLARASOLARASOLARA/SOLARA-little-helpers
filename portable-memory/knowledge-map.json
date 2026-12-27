@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "68 verified passage pointers from 34 books; not exhaustive",
+  "coverage": "72 verified passage pointers from 34 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1534,6 +1534,100 @@
       ],
       "teaches": "A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.",
       "kind": "fiction"
+    },
+    {
+      "id": "thren-restart-profile",
+      "book": "The Impossible Institute",
+      "section": "Chapter Eight — When The Harbor Started Singing: restart profile",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "9ade1cf8ea5833dc2695b378103e347b5f139407",
+      "start_line": 932,
+      "end_line": 938,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938",
+      "subjects": [
+        "Fiction",
+        "Engineering",
+        "Software verification",
+        "Research"
+      ],
+      "lessons": [
+        "Verify durable state after restart",
+        "Check shared dependencies",
+        "Distinguish receipt from result"
+      ],
+      "teaches": "A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.",
+      "kind": "fiction"
+    },
+    {
+      "id": "thren-scaled-model-limit",
+      "book": "The Impossible Institute",
+      "section": "Chapter Five — How To Be Wrong In Public: model limits",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "9ade1cf8ea5833dc2695b378103e347b5f139407",
+      "start_line": 630,
+      "end_line": 652,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652",
+      "subjects": [
+        "Fiction",
+        "Geology",
+        "Sediment science",
+        "Research",
+        "Engineering"
+      ],
+      "lessons": [
+        "Check applicability",
+        "Distinguish evidence from inference",
+        "Report measurement limits"
+      ],
+      "teaches": "A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.",
+      "kind": "fiction"
+    },
+    {
+      "id": "thren-degradation-limits",
+      "book": "The Impossible Institute",
+      "section": "Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "9ade1cf8ea5833dc2695b378103e347b5f139407",
+      "start_line": 1154,
+      "end_line": 1162,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162",
+      "subjects": [
+        "Fiction",
+        "Minerals",
+        "Crystals",
+        "Mineral physics",
+        "Materials physics"
+      ],
+      "lessons": [
+        "Distinguish evidence from fiction",
+        "Report measurement limits",
+        "Separate observation from conclusion"
+      ],
+      "teaches": "A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.",
+      "kind": "fiction"
+    },
+    {
+      "id": "coast-appropriation-and-renewal",
+      "book": "The Cost of a Beautiful Number",
+      "section": "Chapter 10 — The Number They Could Keep: separate appropriations and renewal",
+      "path": "books/hennesseyism-book-eleven/BOOK.md",
+      "source_commit": "9ade1cf8ea5833dc2695b378103e347b5f139407",
+      "start_line": 271,
+      "end_line": 277,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Public finance",
+        "Governance"
+      ],
+      "lessons": [
+        "Separate obligations from spending",
+        "Check scope of authority",
+        "Verify usable resource availability"
+      ],
+      "teaches": "A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
@@ -1545,7 +1639,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and commodity economics still missing; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and commodity economics still missing; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, no workbook quantities, prices or mining chronology yet read"
     },
     {
       "topic": "Crystals",
@@ -1555,6 +1649,26 @@
         "crystal healing beliefs"
       ],
       "status": "partial: fictional mineral, related materials physics, ancient literary material reference and specific synthetic-ruby optical emission indexed. The cited 1960 article abstract reports chromium in corundum and 694.3 nm emission. This is not a universal crystal vibration or healing measurement; other crystal-specific properties and historical healing beliefs still missing"
+    }
+  ],
+  "external_source_leads": [
+    {
+      "title": "Sandy-substrate biostabilisation — original research article",
+      "url": "https://esurf.copernicus.org/articles/6/203/2018/",
+      "verified": "Opened abstract and discussion (2018, van de Lageweg, McLelland and Parsons, Earth Surface Dynamics 6, 203–215; CC BY 4.0). The reported mean index for naturally colonised sand was nearly four times the uncolonised reference, yet 42% of tested samples showed no gain. This is a measured sediment experiment under conditions in the paper, not a mineral identification or universal coefficient.",
+      "scope": "Original article cited by existing book research note; no independent raw-data replay. Existing passage pointer sediment-stability-notes is retained, not duplicated."
+    },
+    {
+      "title": "USGS Historical Global Statistics for Mineral and Material Commodities (Data Series 896)",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/historical-global-statistics-mineral-and-material",
+      "verified": "Opened methodology and table directory. The copper production workbook is listed for 1990–2011; mine, smelting and refinery production are distinguished when available; the compilation omits some original yearbook footnotes.",
+      "scope": "External source discovery only. Individual workbook cells and mining chronology not yet inspected."
+    },
+    {
+      "title": "USGS Historical Statistics on Mineral Commodities in the United States (Data Series 140)",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/historical-statistics-mineral-commodities-united",
+      "verified": "Opened table listings and methodology. Copper, industrial quartz and gemstone series are listed; the methodology distinguishes commodity forms and price/unit-value bases, including constant-dollar values.",
+      "scope": "External source discovery only. Exact quantities, price series and trade figures still require original workbook and notes review."
     }
   ]
 }

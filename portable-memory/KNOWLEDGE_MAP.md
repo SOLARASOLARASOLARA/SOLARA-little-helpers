@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 68 passages from 34 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 72 passages from 34 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -78,6 +78,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Crystals
 
+- [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
@@ -91,6 +92,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Economics
 
+- [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 - [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
 - [Every Receipt Has a Shore — Chapter 4 — The Office at the End of the Road](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L145-L159) · fiction. In a fictional purchasing trial, accepted invoice lines are separated from contested replacements and the later waiting-cost question is left for its own evidence.
@@ -126,6 +128,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Engineering
 
+- [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
+- [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
 - [The Impossible Institute — Research Notes — A correction can arrive at the wrong time](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318) · research note. The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.
 
@@ -163,6 +167,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Fiction
 
+- [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
+- [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
+- [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
+- [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 - [How to Lose a Blueberry — How to tell if it worked](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L70-L114) · fiction. Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 - [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
@@ -216,6 +224,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Geology
 
+- [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
 - [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
 - [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
 - [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
@@ -226,6 +235,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Governance
 
+- [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 - [The Last Signatures — Chapter 5 — A File Is Not a Signature](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/hennesseyism-book-fourteen/BOOK.md#L153-L173) · fiction. A fictional succession rehearsal separates receiving a claimant's file from assuming an obligation, providing funds and having authority to pay.
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
@@ -307,6 +317,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Materials physics
 
+- [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L360-L380) · fiction. A fictional damaged mineral trace supports a possible encoded pattern only partially, so independent comparison with alternative tables does not restore missing readings.
@@ -334,6 +345,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Mineral physics
 
+- [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
 - [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
@@ -343,6 +355,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Minerals
 
+- [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
 - [The Sun on Trial — Chapter 2 — Greek comedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L119-L127) · historical discussion. An ancient comedy refers to a transparent optical material; its literary use is a source for historical ideas, not a mineral identification, mining record or proof that the imagined act occurred.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
@@ -395,6 +408,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Public finance
 
+- [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 - [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
 - [Every Receipt Has a Shore — Chapter 4 — The Office at the End of the Road](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L145-L159) · fiction. In a fictional purchasing trial, accepted invoice lines are separated from contested replacements and the later waiting-cost question is left for its own evidence.
@@ -423,6 +437,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Research
 
+- [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
+- [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 - [The Library That Learns How to Remember — Retrieval is an argument that somebody can check](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137) · instruction. Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.
 - [I Wish You Could Have Heard Me Singing — What the cards support; What actually failed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/001/README.md#L548-L569) · illustrative experiment. Separate what someone reported, what they wanted, and what the available evidence never supplied.
 - [Echo or Intelligence? — My easy pass; Try moving the star; A reason can arrive late](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/003/README.md#L277-L311) · illustrative experiment. Vary a test so that competing explanations make different predictions; preserve earlier failures.
@@ -462,11 +478,16 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Sediment science
 
+- [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
 - [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
 
 ### Self-observation
 
 - [The Walk to the Telephone — Friday and Long distance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fa9b3886cad4a24e21bf66aa73b40e95177ff2f3/books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md#L92-L130) · fiction. A fictional child compares her own experience of receiving a call with another observer's account, discovering what each viewpoint adds.
+
+### Software verification
+
+- [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 
 ### Writing
 
@@ -491,6 +512,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check applicability
 
+- [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
 - [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
 - [The Impossible Institute — Research Notes — A correction can arrive at the wrong time](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318) · research note. The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.
@@ -531,6 +553,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Check observation availability
 
 - [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) · fiction. A fictional novice's explanation fails when the reader cannot see the example, showing why access to a reference must be checked rather than assumed.
+
+### Check scope of authority
+
+- [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
+
+### Check shared dependencies
+
+- [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 
 ### Check what filtering removes
 
@@ -610,6 +640,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish evidence from fiction
 
+- [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
 - [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
@@ -617,6 +648,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish evidence from inference
 
+- [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
 - [The Hundredth Seed — 092. Radio Station 7½: Broadcasting from the Stone Age](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-hundredth-seed/BOOK.md#L132-L156) · fiction. A fictional time-crossing encounter compares a rock feature and changed river channel, and leaves the identity of a later archaeological image uncertain.
 - [The Cost of a Beautiful Number — Chapter 5 — The Child’s Stone — a stain as a lead](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L145-L151) · fiction. A fictional observation of a stained stone suggests a question for qualified investigation, but a photograph alone neither identifies a material source nor establishes conditions across a coast.
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L197-L201) · fiction. A fictional chemical attribution weighs candidate sources, controls, site observations and maintenance records together rather than treating matching color or chemistry as unique identification.
@@ -651,6 +683,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Distinguish payment from readiness
 
 - [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
+
+### Distinguish receipt from result
+
+- [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 
 ### Distinguish reproducibility from independent verification
 
@@ -760,6 +796,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Report measurement limits
 
+- [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
+- [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 
 ### Report unresolved obligations
@@ -816,8 +854,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 - [The Cost of a Beautiful Number — Chapter 5 — The Child’s Stone — a stain as a lead](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L145-L151) · fiction. A fictional observation of a stained stone suggests a question for qualified investigation, but a photograph alone neither identifies a material source nor establishes conditions across a coast.
 
+### Separate obligations from spending
+
+- [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
+
 ### Separate observation from conclusion
 
+- [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
@@ -871,8 +914,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Last Signatures — Chapter 5 — A File Is Not a Signature](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/hennesseyism-book-fourteen/BOOK.md#L153-L173) · fiction. A fictional succession rehearsal separates receiving a claimant's file from assuming an obligation, providing funds and having authority to pay.
 
+### Verify durable state after restart
+
+- [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
+
 ### Verify usable resource availability
 
+- [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 - [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
 - [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
@@ -885,6 +933,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - Historical beliefs and materials history: passages from *The Sun on Trial* point to archaeological objects, cultural imagery, ritual practices and an ancient literary reference to a transparent material. These are not identifications of a particular crystal species or evidence of crystal-healing beliefs.
 - Still missing: verified mining chronology, mineral identification in actual geological specimens, broader measured mineral properties and mineral-specific physics and frequencies, commodity trade and prices, and historical or cultural beliefs specifically about crystal healing. Do not treat fiction or an ancient literary reference as scientific evidence of healing.
 - Economics: fictional public-finance, procurement, invoice reconciliation, distinct obligations, payment reserves, inventory readiness, resource capacity, cost-comparison, alternative land-use funding, delayed-payment costs, shared-resource allocation, staffing and closure-metric trade-offs, and unresolved worker compensation, the difference between receiving a file and having funds and authority to pay, the difference between unspent funds and genuine savings, and explicitly funded contributions with deferred spending are indexed, not real commodity-market data or legal guidance. Earlier research may be missing from the present public archive; no claim of absence is made, and private research is not indexed here.
+
+### Verified external research leads (not book passage entries)
+
+- [Sandy-substrate biostabilisation — original research article](https://esurf.copernicus.org/articles/6/203/2018/) — Opened abstract and discussion (2018, van de Lageweg, McLelland and Parsons, Earth Surface Dynamics 6, 203–215; CC BY 4.0). The reported mean index for naturally colonised sand was nearly four times the uncolonised reference, yet 42% of tested samples showed no gain. This is a measured sediment experiment under conditions in the paper, not a mineral identification or universal coefficient. Original article cited by existing book research note; no independent raw-data replay. Existing passage pointer sediment-stability-notes is retained, not duplicated.
+- [USGS Historical Global Statistics for Mineral and Material Commodities (Data Series 896)](https://www.usgs.gov/centers/national-minerals-information-center/historical-global-statistics-mineral-and-material) — Opened methodology and table directory. The copper production workbook is listed for 1990–2011; mine, smelting and refinery production are distinguished when available; the compilation omits some original yearbook footnotes. External source discovery only. Individual workbook cells and mining chronology not yet inspected.
+- [USGS Historical Statistics on Mineral Commodities in the United States (Data Series 140)](https://www.usgs.gov/centers/national-minerals-information-center/historical-statistics-mineral-commodities-united) — Opened table listings and methodology. Copper, industrial quartz and gemstone series are listed; the methodology distinguishes commodity forms and price/unit-value bases, including constant-dollar values. External source discovery only. Exact quantities, price series and trade figures still require original workbook and notes review.
 
 ## How the map grows
 

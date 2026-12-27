@@ -53,6 +53,7 @@ Pick a question, then try the related skill or read a story.
 | Can a correct-looking summary lose its sources when it moves? | [Check merge lineage across format boundaries](CARRY_THE_LANTERN.md#check-merge-lineage-across-boundaries) · [The Library of People Who Haven’t Been Born](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-gifts-we-leave-the-future/BOOK.md#L299-L313) |
 | Do five laboratory reports always mean five separate observations? | [Trace measurements to collection roots](CARRY_THE_LANTERN.md#trace-measurements-to-collection-roots) · [The Cost of a Beautiful Number](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) |
 | Can combining records widen who sees their sources? | [Resolve effective audiences before merging](CARRY_THE_LANTERN.md#resolve-effective-audiences-before-merging) · [The Things We Chose to Forget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221) |
+| Does the approved version survive when a fresh reader starts? | [Verify durable state after restart](CARRY_THE_LANTERN.md#verify-durable-state-after-restart) · [The Impossible Institute](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) |
 
 ## The room for things we don't know yet
 

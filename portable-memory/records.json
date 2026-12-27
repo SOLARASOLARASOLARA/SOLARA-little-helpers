@@ -3247,6 +3247,30 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md ; Story blob 8ee871027b965171c284f0a55d8923916fb4681b; series reading notice and Book 120 listing checked",
       "status": "documented",
       "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "verify-durable-state-after-restart",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Verify durable state after restart",
+      "tags": [
+        "restart",
+        "recovery",
+        "configuration",
+        "durable state",
+        "active version",
+        "receipt",
+        "readback",
+        "shared dependency",
+        "cold start",
+        "regression"
+      ],
+      "body": "When a change claims to persist across a restart, distinguish its approved expected version and scope, update acknowledgment, current running state, durable restart input, and observed fresh-start state. Record exact non-sensitive version or digest for each. In an isolated authorized environment using harmless fixtures, check the current state and the stored package, then start a new reader/process from the intended durable input, verify the loaded identity and relevant behavior, and compare it to the approved target. Include stale, missing, wrong-version and shared-input cases. Several readers of one persisted source are correlated checks, not independent backups. Hold a release on unknown or conflicting evidence; preserve the prior valid edition and failure, repair only within authorization, rerun the same checks, and log tested routes and limits. Never restart, change or test a real production or safety-critical system merely to follow this lesson. Example: a fictional toy museum catalog shows edition 2 while the package used at restart still contains edition 1.",
+      "source": "Original teaching synthesis from the public speculative fiction The Impossible Institute, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938; complementary original instructional discussion in The Library That Learns How to Remember, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-library-that-learns/BOOK.md#L114-L116 and https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-library-that-learns/BOOK.md#L168-L176. New six-case isolated test and explanation in CARRY_THE_LANTERN.md#verify-durable-state-after-restart.",
+      "status": "documented",
+      "limits": "Six synthetic classifications passed with Python 3.12.16, using a fresh child process to read a temporary JSON file. No real application restart, power failure, transactional durability, authentication, production configuration, safety system, independent backup, or provider retrieval tested. Identity matching alone need not establish behavioral correctness."
     }
   ]
 }

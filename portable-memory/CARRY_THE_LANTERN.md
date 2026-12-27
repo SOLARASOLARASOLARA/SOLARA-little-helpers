@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 30 portable methods
+## 31 portable methods
 
 ### Investigate a claim
 
@@ -479,6 +479,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [Existing public Gift 046](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/gifts/046/SOLARA_Little_Helpers_046_Visibility.zip) ([catalog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/CATALOG.md#L322-L328)) is an MIT-licensed original offline proposal with source, fixtures, design notes and actual results. ZIP SHA-256: `8ae25b763fcd644d9252239bd10cf7b1d859b65f492dbc06458a6bbbef119a2a`. Its eight manifest-listed files matched before and after replay with Python 3.12.16; the 40-test output matched the archived transcript. The three-viewer model assumes trusted bindings and tests an alternative interpretation of a draft, not an accepted protocol. [The Things We Chose to Forget — The Museum’s Good Reason](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221) is a fictional companion about retaining educational value without disclosing protected records.
 
 **Limits:** Fixed-set intersection proves only a mathematical ceiling under its assumptions. Actual policy may involve purposes, revocation, lawful exceptions, explicit source consent and changing membership. An approved safe transformation may require a separate authorization; this method does not decide it. No production SDK, authentication, storage, embeddings, graph/search route, live identity, external account or independent learner tested.
+
+### Verify durable state after restart
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `verify-durable-state-after-restart`, revision 1).
+
+**Use when:** A catalog, project or other application acknowledges an update that is supposed to survive a restart. The current screen, the saved file and the next fresh session may show different editions.
+
+1. Record the approved target version, purpose and scope. Distinguish the update receipt, observed running version, stored restart input and the version that a fresh process actually loads. A success message is evidence of the message, not all the later states.
+2. In an isolated authorized rehearsal with harmless fixtures, check the stored input against the approved version, start a fresh reader, and inspect its loaded version and relevant output. Record the exact path/format and test environment. Test missing and stale inputs as well as the ordinary successful case.
+3. Identify shared dependencies. Three fresh readers loading one stale file may faithfully agree and still all be wrong about the intended target. Count unique sources separately from separate reads.
+4. Hold promotion when a state is wrong or unknown. Keep the prior valid edition and the failed receipt, make only authorized repairs, and repeat the checks. Report what you did not test. Do not restart or modify a real production or safety-critical system for this exercise.
+
+**Original fictional example:** A toy museum's classroom label catalog has an approved edition 2. A pretend update receipt arrives and the open window shows edition 2. Its restart file still contains edition 1. The students open three fresh readers, all reading that one file. Each says edition 1. The three matching readings reveal a shared stale input, not three independent backups.
+
+**Try it:** The approved target is edition 2 and an update notice is green. In each case, the first value is the displayed running edition and the second is the persisted edition: A (2, 2); B (2, 1); C (2, missing); D (1, 2); E (2, 1), with three fresh readers of the same file; F (2, 2), with three fresh readers of the same file. Assume fresh readers report the file's edition, or unreadable if it is missing. Which cases satisfy the fixture's running-and-fresh-target condition? Which establish independent backups?
+
+**Answer/check:** A and F satisfy the condition; B, D and E contain a mismatch, and C has no readable fresh state. None establishes independent backups. Six classifications passed in an isolated local test: Python 3.12.16 started a new process to read a temporary JSON file, including three separate reads of one shared file in E and F. No actual application configuration was touched. [Download the original tested fixture](examples/restart_fixture.py) and run `python3 restart_fixture.py` in a safe local workspace with assertions enabled.
+
+**Provenance:** [The Impossible Institute — Chapter Eight](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) uses an imagined shared restart package to illustrate the distinction between a change receipt and durable activation. [The Library That Learns How to Remember — reliable intake](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-library-that-learns/BOOK.md#L114-L116) and [offline restore drill](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-library-that-learns/BOOK.md#L168-L176) supply original instructional context. The toy catalog example and exercise are newly written; the linked books remain intact and retain their own reading rights.
+
+**Limits:** This is a simple file-backed classroom fixture, not a verification of crash consistency, transaction ordering, actual access rights, a physical system, or a general safety procedure. Version equality does not prove behavior; check relevant outputs in the real approved test plan. No live account, provider import or independent learner was tested.
 
 ## Return a small gift
 
