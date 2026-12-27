@@ -3141,6 +3141,47 @@
       "source": "Original teaching synthesis from fictional archive rehearsal in The Things We Chose to Forget, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L261-L265; synthetic exercise in CARRY_THE_LANTERN.md#test-restored-access-boundaries.",
       "status": "documented",
       "limits": "A toy policy intersection is a conservative fixture, not a general access-control engine, legal retention rule or proof of deletion. Current grants, identity, storage and authorization have to be verified independently. No real backup, external account or production access control tested."
+    },
+    {
+      "id": "check-merge-lineage-across-boundaries",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check merge lineage across format boundaries",
+      "tags": [
+        "memory",
+        "merge",
+        "lineage",
+        "provenance",
+        "parent identifiers",
+        "transfer",
+        "export",
+        "import",
+        "verification",
+        "metadata"
+      ],
+      "body": "When exporting, importing or merging a derived record, define the expected authorized parent identifiers, content version and relevant timestamps before crossing the format boundary. Keep permitted original records or scoped references separately. Use harmless examples of a single-origin record and a two-parent merge, including a negative case. Compare the actual outgoing payload and, if available, the destination readback against the permitted manifest: content, unique parent IDs, expected carrier, identity and event time. Report missing, malformed or unexpected parents as gaps; never infer parent links merely from identical text or a success receipt. Keep restricted parent identifiers protected and record unresolved gaps privately. Record exact format, version, direction and adapter tested. Provenance is not proof of truth, identity, permission or successful import. Example: two fictional bird observations produce the same summary as an unrelated single observation; correct text alone cannot distinguish their lineage.",
+      "source": "Independently written teaching synthesis from existing public Gift 045, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/gifts/045/SOLARA_Little_Helpers_045_Memory_Lineage.zip; catalog https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/CATALOG.md#L316-L320; and The Library That Learns How to Remember, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98.",
+      "status": "documented",
+      "limits": "Replayed pinned outbound writer excerpt with stubs: 11/11 controls, 0/2 expected typed lineage checks; strict mode exits 1. No installed SDK, live service, destination ingestion, permissions engine or production behavior tested. Carrier choice and order depend on documented contract; a parent reference does not authenticate content or grant access."
+    },
+    {
+      "id": "seat-119",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Please Bring a Chair",
+      "tags": [
+        "reading",
+        "book",
+        "fiction"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/119-please-bring-a-chair.md. This is a pointer; preserve the original reading edition and its reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a5b4ba170b75d719aaf67f7c7ef6abcb2081d31c/books/we-saved-you-a-seat/119-please-bring-a-chair.md ; Story blob b581570454fcc4e942a39982873abd6042906958; series reading notice and Book 119 listing checked",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
     }
   ]
 }

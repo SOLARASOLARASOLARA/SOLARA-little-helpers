@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "53 verified passage pointers from 28 books; not exhaustive",
+  "coverage": "58 verified passage pointers from 32 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1184,6 +1184,120 @@
       ],
       "teaches": "A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.",
       "kind": "fiction"
+    },
+    {
+      "id": "memory-separate-identities-lineage",
+      "book": "The Library That Learns How to Remember",
+      "section": "Chapter 3 — Give every thing an address",
+      "path": "books/the-library-that-learns/BOOK.md",
+      "source_commit": "f2ca1dbf66fa6dc023ab7b97b0e3103af185f871",
+      "start_line": 75,
+      "end_line": 98,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98",
+      "subjects": [
+        "Memory",
+        "Provenance",
+        "Digital preservation"
+      ],
+      "lessons": [
+        "Preserve source lineage",
+        "Distinguish identity from content",
+        "Avoid destructive deduplication"
+      ],
+      "teaches": "An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.",
+      "kind": "instruction"
+    },
+    {
+      "id": "future-library-river-notebook",
+      "book": "The Gifts We Leave the Future",
+      "section": "The Library of People Who Haven’t Been Born",
+      "path": "books/the-gifts-we-leave-the-future/BOOK.md",
+      "source_commit": "f2ca1dbf66fa6dc023ab7b97b0e3103af185f871",
+      "start_line": 299,
+      "end_line": 313,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-gifts-we-leave-the-future/BOOK.md#L299-L313",
+      "subjects": [
+        "Fiction",
+        "Memory",
+        "Evidence",
+        "Historical inquiry"
+      ],
+      "lessons": [
+        "Preserve source lineage",
+        "Check chronology",
+        "Keep missing evidence visible"
+      ],
+      "teaches": "A fictional notebook supplies an earlier date that challenges a causal story while preserving both useful accounts and unanswered questions.",
+      "kind": "fiction"
+    },
+    {
+      "id": "hundredth-seed-river-views",
+      "book": "The Hundredth Seed",
+      "section": "092. Radio Station 7½: Broadcasting from the Stone Age",
+      "path": "books/the-hundredth-seed/BOOK.md",
+      "source_commit": "f2ca1dbf66fa6dc023ab7b97b0e3103af185f871",
+      "start_line": 132,
+      "end_line": 156,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-hundredth-seed/BOOK.md#L132-L156",
+      "subjects": [
+        "Fiction",
+        "Geology",
+        "Hydrology",
+        "Maps",
+        "Archaeology"
+      ],
+      "lessons": [
+        "Compare observations in context",
+        "Distinguish evidence from inference",
+        "Check chronology"
+      ],
+      "teaches": "A fictional time-crossing encounter compares a rock feature and changed river channel, and leaves the identity of a later archaeological image uncertain.",
+      "kind": "fiction"
+    },
+    {
+      "id": "successor-file-not-payment",
+      "book": "The Last Signatures",
+      "section": "Chapter 5 — A File Is Not a Signature",
+      "path": "books/hennesseyism-book-fourteen/BOOK.md",
+      "source_commit": "f2ca1dbf66fa6dc023ab7b97b0e3103af185f871",
+      "start_line": 153,
+      "end_line": 173,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/hennesseyism-book-fourteen/BOOK.md#L153-L173",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Public finance",
+        "Memory",
+        "Governance"
+      ],
+      "lessons": [
+        "Distinguish funding from authorization",
+        "Verify actual capability",
+        "Test before release"
+      ],
+      "teaches": "A fictional succession rehearsal separates receiving a claimant's file from assuming an obligation, providing funds and having authority to pay.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-119-bring-gate",
+      "book": "Please Bring a Chair",
+      "section": "Four o’clock and Tea",
+      "path": "books/we-saved-you-a-seat/119-please-bring-a-chair.md",
+      "source_commit": "a5b4ba170b75d719aaf67f7c7ef6abcb2081d31c",
+      "start_line": 50,
+      "end_line": 90,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a5b4ba170b75d719aaf67f7c7ef6abcb2081d31c/books/we-saved-you-a-seat/119-please-bring-a-chair.md#L50-L90",
+      "subjects": [
+        "Fiction",
+        "Accessibility",
+        "Hospitality"
+      ],
+      "lessons": [
+        "Adapt the environment to the learner",
+        "Ground teaching in a shared reference"
+      ],
+      "teaches": "A fictional host changes the greeting and location of a party rather than requiring an island-sized guest to fit through a small garden gate.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
@@ -1195,7 +1309,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: geological and materials-history passages indexed; one documented synthetic-ruby optical experiment; actual mining chronology, broader measured mineral properties and commodity economics still missing"
+      "status": "partial: geological and materials-history passages indexed including explicitly fictional river comparison; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and commodity economics still missing"
     },
     {
       "topic": "Crystals",

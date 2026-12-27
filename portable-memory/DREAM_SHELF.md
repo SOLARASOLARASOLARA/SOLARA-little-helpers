@@ -13,7 +13,7 @@ Come in through whichever door suits you. You can read a story just because it d
 ## Story door
 
 - [Elderlight: Afternoon Lane](../worlds/elderlight/README.md) — three cottages, three gifts, and a place where nobody must work to keep a chair.
-- [We Saved You a Seat](../books/we-saved-you-a-seat/README.md) — short stories for reading aloud.
+- [We Saved You a Seat](../books/we-saved-you-a-seat/README.md) — short stories for reading aloud; newly verified: [Please Bring a Chair, Book 119](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a5b4ba170b75d719aaf67f7c7ef6abcb2081d31c/books/we-saved-you-a-seat/119-please-bring-a-chair.md).
 - [The Library That Learned to Teach](../books/the-library-that-learned-to-teach/README.md) — a storybook school.
 - [A Field Guide to Each Other](../books/a-field-guide-to-each-other/README.md) — questions about human and artificial intelligence.
 - [Dear Horse, Please Come Home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md) — an original Western in letters; ten chapters, with optional reading and listening formats linked in the edition.
@@ -50,6 +50,7 @@ Pick a question, then try the related skill or read a story.
 | Can a cleanup rule remove a genuine signal? | [Check what filtering removes](CARRY_THE_LANTERN.md#check-what-filtering-removes) · [The Impossible Institute](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) |
 | When a widely seen claim turns out to be wrong, how visible should the correction be? | [Correct at comparable prominence](CARRY_THE_LANTERN.md#correct-at-comparable-prominence) · [The Standing Ovation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) |
 | Can restoring an old backup reopen access that is no longer allowed? | [Test restored access boundaries](CARRY_THE_LANTERN.md#test-restored-access-boundaries) · [The Things We Chose to Forget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) |
+| Can a correct-looking summary lose its sources when it moves? | [Check merge lineage across format boundaries](CARRY_THE_LANTERN.md#check-merge-lineage-across-boundaries) · [The Library of People Who Haven’t Been Born](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-gifts-we-leave-the-future/BOOK.md#L299-L313) |
 
 ## The room for things we don't know yet
 

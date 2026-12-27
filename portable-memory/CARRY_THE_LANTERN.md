@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 27 portable methods
+## 28 portable methods
 
 ### Investigate a claim
 
@@ -416,6 +416,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Things We Chose to Forget — Chapter 7](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) depicts a fictional isolated rehearsal that restores an outdated index, records the failure and repeats a corrected test. The [preceding scene](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L261-L265) distinguishes public reasons, protected evidence and fictional illustration. This original educational method generalizes those scenes without copying the book or changing its rights.
 
 **Limits:** A passing test covers only the specified snapshot, role, policy and route. A real recovery may involve other systems, changing group membership, independent access decisions, retention obligations or authorized evidence holds. Never reveal private data to demonstrate a test. No destructive action, real service restore, independent learner test or provider transfer was performed.
+
+### Check merge lineage across format boundaries
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `check-merge-lineage-across-boundaries`, revision 1).
+
+**Use when:** A merged or derived record crosses an import, export, migration or adapter boundary. The record can arrive with the right words but lose the information needed to trace those words back to their sources.
+
+1. Define the expected current authorized manifest: record and version identifiers, permitted parent IDs, relevant event times and transfer time, and the format and scope. Keep permitted originals or scoped references independently. A lineage identifier is not authority to disclose the parent.
+2. In a harmless synthetic rehearsal, include a single-origin record and a record derived from two parents. Include an intentionally missing or malformed parent list. Keep the contents and lineage checks separate.
+3. Inspect the actual serialized outgoing payload. Check unique expected parents, carrier type as specified by the contract, version, content and timestamps; inspect destination readback separately if authorized and available. A successful write receipt or correctly preserved text cannot substitute for either check.
+4. Treat missing or unexpected parents as a gap. Do not reconstruct a parent list by guessing or comparing prose. Keep protected evidence and any restricted identifiers private. Record the exact adapter version, direction, fixture, tested seam and untested routes. Repeat the same controls after repair.
+
+**Original fictional example:** Two pupils in a museum bird club each record a sighting under a different observation ID. Their combined note says that two sparrows visited the courtyard. Another pupil independently writes the same sentence. When the combined note travels to a new catalog, its text matches perfectly, but the two original observation IDs disappear. The curator can retain the note without calling its lineage verified.
+
+**Try it:** A synthetic merged observation expects parents `obs-a` and `obs-b`. The fixture permits either a JSON array of strings or an explicitly defined JSON-string carrier, and order is irrelevant. A contains `["obs-b","obs-a"]`; B has no parent field; C contains `["obs-a","obs-a"]`; D contains `["obs-a","obs-c"]`; E contains a JSON string encoding `["obs-a","obs-b"]`. Which pass?
+
+**Answer/check:** A and E pass this fixture. B, C and D fail: missing, duplicated and incorrect parent identifiers respectively. All five expected classifications passed a local synthetic checker. This fixture does not establish the carrier or order requirements of another format. If destination retrieval is unavailable, the destination's lineage remains unverified.
+
+**Provenance:** The [existing public Gift 045 archive](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/gifts/045/SOLARA_Little_Helpers_045_Memory_Lineage.zip) ([catalog description](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/CATALOG.md#L316-L320)) isolates a typed metadata-writing boundary with fictional fixtures and a pinned writer excerpt. The original archive's SHA-256 is `de4bc21d1a39bd28aa80b8bad31a38ec1e6d8da7b1e5af4535fc95f39c24d05c`. Replayed locally with Python 3.12.16: 11 of 11 controls passed, neither of two typed merge-lineage checks passed, normal mode exited 0 and strict mode exited 1 as intended. The archived transcripts match after accounting for the Python version and separately recorded strict exit. The original source, license and results remain intact. [The Library That Learns How to Remember — Chapter 3](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) supplies complementary instructional context on versions, parent IDs and source observations.
+
+**Limits:** This is an independent teaching method, not a proposed standard or evidence that an installed SDK or live service loses data. The original probe used an outbound writer excerpt and stubs; no real ingestion, retrieval, inbound transfer, access engine or independent learner was tested. A parent identifier is a traceable reference, not proof of truth, identity or authority. Respect actual format contracts, current permissions and any applicable preservation obligations.
 
 ## Return a small gift
 
