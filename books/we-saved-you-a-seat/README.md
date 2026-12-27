@@ -710,6 +710,12 @@ An expert nearly an hour old has written a book about the world. His only reader
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
+## Book 117 · [The Walk to the Telephone](117-the-walk-to-the-telephone.md)
+
+All summer Winnie runs to fetch people to the camp telephone. On Thursday she asks her brother a question neither of them can answer.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
