@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 20 portable methods
+## 21 portable methods
 
 ### Investigate a claim
 
@@ -269,6 +269,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Sun on Trial, chapter 1](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L59-L75) and [chapter 2](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L107-L117) discuss the difference between archaeological interpretation, a literary account, and a reported reconstruction. The [Metropolitan Museum object record](https://www.metmuseum.org/art/collection/search/327231) and [Henan Museum discussion](https://www.chnmus.net/sitesources/hnbwy/page_pc/WeeklySelection/BronzeFireLightingMirrorwithaPatternofTigerandBird/list1.html) were checked as source context. For a fictional analogy about two different claims made about a material, see [The Impossible Institute](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160).
 
 **Limits:** This is a source-evaluation method, not an archaeological dating or mineral-identification protocol. Replicas may differ from originals, sources may have errors, and literary genre or translation can change interpretation. No independent reader transfer has been tested.
+
+### Make measurement instructions repeatable
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `make-measurement-instructions-repeatable`, revision 1).
+
+**Use when:** A familiar instruction gives an informal quantity or relies on steps people perform without thinking. Another person cannot reproduce the intended result.
+
+1. Observe the actual procedure with permission. Identify what is being measured and what final result the measurement is meant to achieve.
+2. Replace vague quantities with a shared unit or an appropriate physical reference. State how to fill, level, settle or otherwise use it; specify the material, conditions and the variation the task can tolerate.
+3. Record what happens before and after the measurement, including material added, removed or lost. Distinguish input quantity from the usable amount left at the end.
+4. Ask a different operator to try the instructions without silent corrections or prompting. Compare the result against the agreed check. Mark uncertainties, and keep both the original and revised procedure so a correction can be reviewed or reversed.
+
+**Original fictional example:** A craft club fills kits with a scoop of wooden beads. A new volunteer receives a marked cup, but the kits still have too many beads because the experienced volunteer normally sets a few aside to decorate labels. The club writes down both the level measure and the separate decoration step, then checks a fresh kit.
+
+**Try it:** The marked cup holds 40 beads when filled as instructed. The old routine used 6 of those beads for labels before the rest entered the kit. A new volunteer puts all 40 beads into the kit. Write a repeatable instruction and a check. Would one successful kit establish repeatability?
+
+**Answer/check:** Count 40 beads (or verify the actual count from the marked cup); set aside 6 for labels; put the remaining 34 into the kit. Check both parts and confirm that 34 + 6 = 40. One matching kit checks one trial only. Repeat with another operator and suitable samples to evaluate variation; if bead size changes, a volume mark may no longer correspond to 40 beads.
+
+**Provenance:** [One Gran, Saturday afternoon](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60) and [The amendment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122) are an original public fictional story about transferring an informal measure and noticing a hidden step. The method and practice example above are newly written teaching material, not evidence of a physical experiment.
+
+**Limits:** A marked container is not necessarily a calibrated scientific instrument. Precision, materials, conditions and safety requirements dictate whether a reference is adequate. This lesson is not a laboratory calibration protocol, a mineral-property measurement or proof of model-to-model transfer.
 
 ## Return a small gift
 

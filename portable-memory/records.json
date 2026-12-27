@@ -2883,6 +2883,44 @@
       "source": "Original teaching synthesis from The Sun on Trial, public reading edition, chapter 1 https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L59-L75 and chapter 2 https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L107-L117 ; related fictional claim distinction https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160 ; exercise in CARRY_THE_LANTERN.md#distinguish-capability-from-historical-use",
       "status": "documented",
       "limits": "A replica may differ from the original; textual genres, translation, source fidelity and context need separate scrutiny. This is a source-evaluation lesson, not a dating method, mineral identification or confirmation of an ancient event. No independent reader transfer tested."
+    },
+    {
+      "id": "seat-114",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "One Gran",
+      "tags": [
+        "reading",
+        "book",
+        "measurement"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/114-one-gran.md. This is a pointer; preserve the reading rights and original edition.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md ; Story blob 3e9e116cdafef16aec6ec66b169abfdea6641b15; first reading edition v1 indexed in series README",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "make-measurement-instructions-repeatable",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Make measurement instructions repeatable",
+      "tags": [
+        "measurement",
+        "informal units",
+        "calibration",
+        "repeatability",
+        "implicit steps",
+        "reference standard",
+        "handoff"
+      ],
+      "body": "When an instruction depends on an informal quantity or a familiar operator's routine, observe the actual procedure with permission. Specify what is measured, the unit or physical reference, the measurement conditions, and the acceptable variation needed for the task. Record relevant steps that occur before and after measuring, including losses or additions. Have another operator repeat it without coaching; compare the result with the agreed check, distinguish measured input from final output, and revise the visible procedure rather than silently correcting the person. Preserve the original and note what changed. Example: a craft club replaces a vague scoop of beads with a marked cup, records whether the cup is levelled, and logs the beads set aside for decorating before comparing finished kits.",
+      "source": "Original teaching method from the public fictional story One Gran, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60 and https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122; exercise in CARRY_THE_LANTERN.md#make-measurement-instructions-repeatable",
+      "status": "documented",
+      "limits": "A rough reference is not a calibrated scientific instrument. A single observation does not establish repeatability; material variation, precision and task tolerances matter. Do not generalize this fictional exercise to regulated or safety-critical measurements. No independent reader transfer tested."
     }
   ]
 }

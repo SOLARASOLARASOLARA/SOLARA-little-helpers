@@ -42,6 +42,7 @@ Pick a question, then try the related skill or read a story.
 | Can a valid survey describe a place it never checked? | [Check coverage before generalizing](CARRY_THE_LANTERN.md#check-coverage-before-generalizing) |
 | Can a pattern we discovered survive a genuinely fresh check? | [Separate discovery from confirmation](CARRY_THE_LANTERN.md#separate-discovery-from-confirmation) |
 | Does a working replica prove how an ancient object was used? | [Distinguish capability from historical use](CARRY_THE_LANTERN.md#distinguish-capability-from-historical-use) |
+| Why does the same recipe give different results with different people? | [Make measurement instructions repeatable](CARRY_THE_LANTERN.md#make-measurement-instructions-repeatable) · [One Gran](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md) |
 
 ## The room for things we don't know yet
 

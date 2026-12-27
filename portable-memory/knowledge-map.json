@@ -518,6 +518,93 @@
       ],
       "teaches": "A sister offers the other a turn, waits for her to choose the words, and responds in her own voice rather than merely echoing.",
       "kind": "fiction"
+    },
+    {
+      "id": "one-gran-portable-measure",
+      "book": "One Gran",
+      "section": "Saturday afternoon",
+      "path": "books/we-saved-you-a-seat/114-one-gran.md",
+      "source_commit": "0088614f1068a7b3399b64c6abd9f6bc85d39235",
+      "start_line": 36,
+      "end_line": 60,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60",
+      "subjects": [
+        "Fiction",
+        "Measurement",
+        "Practical knowledge"
+      ],
+      "lessons": [
+        "Make measurement instructions repeatable",
+        "Preserve working knowledge"
+      ],
+      "teaches": "A familiar baker's informal quantity becomes a marked reference that another person can use.",
+      "kind": "fiction"
+    },
+    {
+      "id": "one-gran-check-routine",
+      "book": "One Gran",
+      "section": "The amendment",
+      "path": "books/we-saved-you-a-seat/114-one-gran.md",
+      "source_commit": "0088614f1068a7b3399b64c6abd9f6bc85d39235",
+      "start_line": 78,
+      "end_line": 122,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122",
+      "subjects": [
+        "Fiction",
+        "Measurement",
+        "Practical knowledge"
+      ],
+      "lessons": [
+        "Make measurement instructions repeatable",
+        "Check hidden assumptions"
+      ],
+      "teaches": "A trial reveals that an unnoticed routine changes the final amount, so the family records a second reference instead of discarding the first.",
+      "kind": "fiction"
+    },
+    {
+      "id": "receipt-undisputed-lines",
+      "book": "Every Receipt Has a Shore",
+      "section": "Chapter 4 — The Office at the End of the Road",
+      "path": "books/hennesseyism-book-five/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 145,
+      "end_line": 159,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L145-L159",
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Fiction",
+        "Procurement"
+      ],
+      "lessons": [
+        "Separate accepted and disputed claims",
+        "Keep evidence aligned with the claim"
+      ],
+      "teaches": "In a fictional purchasing trial, accepted invoice lines are separated from contested replacements and the later waiting-cost question is left for its own evidence.",
+      "kind": "fiction"
+    },
+    {
+      "id": "receipt-rate-coverage",
+      "book": "Every Receipt Has a Shore",
+      "section": "Chapter 7 — What the Rate Bought",
+      "path": "books/hennesseyism-book-five/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 225,
+      "end_line": 239,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239",
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Fiction",
+        "Procurement"
+      ],
+      "lessons": [
+        "Check for double counting",
+        "Separate accepted and disputed claims",
+        "Compare full costs"
+      ],
+      "teaches": "Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
