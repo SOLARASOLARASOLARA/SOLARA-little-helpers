@@ -147,14 +147,22 @@ Keep separate source entries; require support beyond a matching name. Record evi
 
 ### Check what measurements determine
 
-**Use when:** measurements, finite model, identification, ambiguity.
+**Version:** 2 · [Machine-readable companion](records.json) (ID `measurement-identification`, revision 2; revision 1 preserved).
 
-Group allowed cases by readings. If all fitting cases agree, the answer is determined; otherwise show two different fitting cases. Test follow-up readings that separate ambiguous pairs; set noise tolerances first.
+**Use when:** Measurements could fit several different explanations, including two mineral phases with the same chemical formula.
 
-**Practice:** If two bits sum to one, 01 and 10 fit. A single bit reading distinguishes them.
+A signal can narrow the possibilities without naming a unique answer. Write down the candidates and their reference readings, the measurement units and conditions, the calibration, and the tolerance before interpreting the result. Group all fitting candidates; a shared feature is not decisive. Seek a feature separating the candidates, check it with an independent measurement if feasible, and report uncertainty if more than one candidate fits or if none does. A missing observed peak is not proof that a reference peak is absent.
 
-**Provenance:** Portable skills reference 1.4, section 12 (sanitized procedure).  
-**Limits:** Documented method, not a new validation of the underlying task.
+**Original fictional example:** A museum receives two unlabeled ceramic tiles whose reference tones are both A, but one rings again at B and the other at C. A listener reporting only A has not identified either tile. The curator records the microphone setting and checks the discriminating tone against a reference tile. A tile that rings both B and C might be a mixture or something unmodeled; do not force either label. A fictional related lesson is [the blind thren experiment in The Impossible Institute](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252): the defined candidate library bounds what it can show.
+
+**Reality check:** Clark and colleagues' 2022 laboratory study (§§2.2, 3.2.1–3.2.2) reports shared calcite/aragonite Raman shift near 1085 cm⁻¹, with distinguishing lattice features at 281 and 206 cm⁻¹ respectively. They used calibrated spectroscopy and corroborating X-ray diffraction. Raman shift is a change in optical wavenumber, not the excitation wavelength or a claim about all crystals. [Original article](https://doi.org/10.3390/nano12234151).
+
+**Try it:** In a two-candidate simplified reference table, C has peaks 1085, 155, 281 and 711; A has 1085, 155, 206, 706 and 701 (all cm⁻¹). Allow ±1 cm⁻¹ for this classroom exercise only. With just 1085 observed, what can you say? Add 206. Then consider 206 and 281 together. 
+
+**Check:** Both C and A fit the first reading. Only A fits the second within this restricted model. Neither pure reference fits both 206 and 281; investigate mixture, other phases or measurement error. Try [six runnable synthetic checks](examples/shared_peak_fixture.py). Do not use the toy model as an assay or treat a missing peak as diagnostic absence.
+
+**Provenance:** Portable skills reference 1.4, section 12 (sanitized procedure); Simon M. Clark et al., *Nanomaterials* 12(23), 4151 (2022), [original article](https://doi.org/10.3390/nano12234151), §2.2 and §§3.2.1–3.2.2 (methods and results read); original example and bounded classroom fixture by Elderlight.  
+**Limits:** This is an illustrative inference exercise, not a repeat of the published laboratory experiment. No raw spectra inspected or natural specimen identified. The selected tolerance and finite table are teaching choices; no general crystal frequency or health conclusion follows.
 
 ### Check whether a lesson helped
 

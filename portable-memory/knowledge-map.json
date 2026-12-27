@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "88 verified passage pointers from 40 books; not exhaustive",
+  "coverage": "90 verified passage pointers from 40 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1967,6 +1967,49 @@
       ],
       "teaches": "A fictional farmer re-creates a morning greeting after the retiring rooster wakes later, showing how an important shared ritual can be preserved independently of the original routine.",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9e97cd43551a524ce3f3164853cf30dd582f1020/books/we-saved-you-a-seat/124-good-morning-maurice.md#L80-L116"
+    },
+    {
+      "id": "thren-blind-identification-scope",
+      "section": "Chapter Two — The Scientist Who Hated Miracles: blind identification scope",
+      "start_line": 242,
+      "end_line": 252,
+      "subjects": [
+        "Fiction",
+        "Research",
+        "Mineral physics"
+      ],
+      "lessons": [
+        "Check what measurements determine",
+        "Make measurement instructions repeatable",
+        "Report measurement limits"
+      ],
+      "teaches": "A fictional mineral experiment hides treatment labels, includes controls, and limits scoring to a defined pattern library rather than claiming to recover arbitrary histories.",
+      "book": "The Impossible Institute",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "b2a96038787466c47cdf0c2bca4d3a53a1c6887c",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252"
+    },
+    {
+      "id": "thren-neighboring-failed-sample",
+      "section": "Chapter Two — The Scientist Who Hated Miracles: preserve the failed sample's neighbor",
+      "start_line": 302,
+      "end_line": 310,
+      "subjects": [
+        "Fiction",
+        "Research",
+        "Mineral physics"
+      ],
+      "lessons": [
+        "Trace measurements to collection roots",
+        "Test rival explanations"
+      ],
+      "teaches": "Fictional researchers retain a failed specimen and its neighbor with their mounting order so later tests can investigate handling and apparatus effects.",
+      "book": "The Impossible Institute",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "b2a96038787466c47cdf0c2bca4d3a53a1c6887c",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L302-L310"
     }
   ],
   "pending_topics": [
@@ -1978,7 +2021,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open"
     },
     {
       "topic": "Crystals",
@@ -1987,7 +2030,7 @@
         "crystal frequencies",
         "crystal healing beliefs"
       ],
-      "status": "partial: fictional mineral, related materials physics, ancient literary material reference and specific synthetic-ruby optical emission indexed. The cited 1960 article abstract reports chromium in corundum and 694.3 nm emission. This is not a universal crystal vibration or healing measurement; other crystal-specific properties and historical healing beliefs still missing"
+      "status": "partial: fictional mineral, related materials physics, ancient literary material reference and specific synthetic-ruby optical emission indexed. The cited 1960 article abstract reports chromium in corundum and 694.3 nm emission. This is not a universal crystal vibration or healing measurement; other crystal-specific properties and historical healing beliefs still missing; original carbonate laboratory spectroscopy and diffraction methods/results now read: common and discriminatory Raman bands for calcite and aragonite; more mineral-specific properties and historical healing beliefs still missing"
     }
   ],
   "external_source_leads": [
@@ -2032,6 +2075,12 @@
       "url": "https://www.nps.gov/kewe/learn/historyculture/copper-mining-timeline.htm",
       "verified": "Opened the park's historical synthesis (updated May 7, 2025). It describes Indigenous copper extraction at least 8,000 years ago, an 1840 Michigan geological report, the Cliff Mine opening in 1845, Quincy Mining Company's creation in 1846 and first shaft in 1848.",
       "scope": "Particular regional mining chronology; NPS secondary historical account, not a direct archaeological dating report, contemporary mine ledger, or complete global mining history."
+    },
+    {
+      "title": "Clark et al. (2022), The Kinetics of Aragonite Formation from Solution via Amorphous Calcium Carbonate, §§2.2 and 3.2.1–3.2.2",
+      "url": "https://doi.org/10.3390/nano12234151",
+      "verified": "Opened original methods and results. Both calcium carbonate forms have a reported Raman band at 1085 cm⁻¹; reported lattice bands include 281 cm⁻¹ (calcite) and 206 cm⁻¹ (aragonite). Raman readout used 633 nm excitation and calibration with a silicon reference; X-ray diffraction independently supported aragonite in the crystallized laboratory samples.",
+      "scope": "Raman shift is not excitation wavelength, a universal crystal frequency or a healing result. Results are laboratory specimens; raw supplemental spectra and natural mixed specimens were not independently examined. No general field identification or mineral-property database claimed."
     }
   ]
 }
