@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 18 portable methods
+## 19 portable methods
 
 ### Investigate a claim
 
@@ -227,6 +227,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Cost of a Beautiful Number, chapter 2](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) and [chapter 4](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L113-L139) are fictional illustrations of the problem. This is an original, general-purpose teaching exercise, not a reproduction of the story or a claim of a real survey.
 
 **Limits:** Coverage is one condition of a useful study, not proof that the sample is representative. The exercise is not a sampling protocol or empirical finding about environmental health or geology. No independent-reader transfer has been tested.
+
+### Separate discovery from confirmation
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `separate-discovery-confirmation`, revision 1).
+
+**Use when:** An interesting pattern was found after investigating many variables, timings, filters or other choices.
+
+1. Label the first result exploratory. Preserve the observations and what was tried, including unsuccessful choices.
+2. Before opening fresh observations, specify a prediction, the analysis, inclusion rules and a check for success, failure or inconclusiveness.
+3. Test the specified prediction on suitable fresh evidence, separated from the data that selected the pattern. Report the outcome even if the pattern disappears.
+4. If analysis choices change after seeing the new observations, keep that changed result exploratory and plan a new confirmation. Keep earlier results available.
+
+**Original fictional example:** A school club looks for links between room temperature and the drift of a toy clock. After examining many time offsets, it finds an attractive pattern. Rather than declaring temperature the cause, it records which offsets it examined and specifies one prediction for a new set of days.
+
+**Try it:** A fictional greenhouse club tries 12 ways of smoothing its light readings and finds one strong relation with plant growth. It then gathers a second dataset, searches eight additional smoothing methods, and finds a different strong relation. Which findings are exploratory? What would be a more defensible next check?
+
+**Answer/check:** Both selected findings are exploratory because their analysis choices were made using the same observations reported as results. Before opening a third, suitably independent dataset, record one prediction, chosen smoothing method, inclusion rules, and an appropriate success/failure criterion; report the result without selecting a different method to make it look successful. A null or ambiguous result remains useful. Independence and adequate data still need checking.
+
+**Provenance:** [The Impossible Institute, epilogue](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) is fictional and explicitly distinguishes a pattern noticed during exploration from a planned new study. This lesson and exercise use newly written examples instead of copying the story.
+
+**Limits:** A locked check is not automatically a sound statistical test, a causal proof, a real geology study, or evidence of model-to-model learning. Dependence, sample size, data quality and other sources of bias still matter.
 
 ## Return a small gift
 

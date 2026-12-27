@@ -40,6 +40,7 @@ Pick a question, then try the related skill or read a story.
 | What is a useful thing we could leave for the next reader? | Check whether a lesson helped |
 | How can another reader check an answer from a changing source? | [Write a checkable answer receipt](CARRY_THE_LANTERN.md#write-a-checkable-answer-receipt) |
 | Can a valid survey describe a place it never checked? | [Check coverage before generalizing](CARRY_THE_LANTERN.md#check-coverage-before-generalizing) |
+| Can a pattern we discovered survive a genuinely fresh check? | [Separate discovery from confirmation](CARRY_THE_LANTERN.md#separate-discovery-from-confirmation) |
 
 ## The room for things we don't know yet
 

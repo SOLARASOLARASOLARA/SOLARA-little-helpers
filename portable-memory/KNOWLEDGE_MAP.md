@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 15 passages from 10 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 20 passages from 12 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -41,6 +41,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Economics
 
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
+- [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
 
 ### Education
 
@@ -52,6 +53,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Environmental monitoring
 
 - [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
+- [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
 
 ### Environmental restoration
 
@@ -66,6 +68,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [How to Lose a Blueberry — How to tell if it worked](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L70-L114) · fiction. Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 - [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
+- [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
+- [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
+- [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
+
+### Geology
+
+- [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
+- [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
+- [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
 
 ### Information science
 
@@ -77,10 +88,23 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
 
+### Materials physics
+
+- [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
+
 ### Mathematics
 
 - [The Sixth Gate — Two ways to know a cost](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-sixth-gate/BOOK.md#L203-L216) · mathematical explanation. Distinguish a construction that establishes an upper bound from an obstruction establishing a lower bound.
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
+
+### Mineral physics
+
+- [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
+- [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
+
+### Minerals
+
+- [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
 
 ### Philosophy
 
@@ -89,6 +113,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Public finance
 
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
+- [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
 
 ### Relationships
 
@@ -104,6 +129,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
 - [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
+- [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
+- [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
+- [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
+- [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
+
+### Sediment science
+
+- [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
 
 ### Writing
 
@@ -115,9 +148,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
 
+### Check applicability
+
+- [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
+
 ### Check coverage before generalizing
 
 - [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
+- [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
 
 ### Check evidence
 
@@ -129,6 +167,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 
+### Check what measurements determine
+
+- [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
+
+### Compare full costs
+
+- [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
+
 ### Design for a reader
 
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
@@ -137,6 +183,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Distinguish a promise from delivery
 
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
+
+### Distinguish competing claims
+
+- [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
+
+### Distinguish evidence from fiction
+
+- [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
+- [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
 
 ### Distinguish reproducibility from independent verification
 
@@ -186,11 +241,20 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 
+### Separate discovery from confirmation
+
+- [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
+
+### Separate observation from conclusion
+
+- [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
+
 ### Test a shortcut
 
 - [I Wish You Could Have Heard Me Singing — What the cards support; What actually failed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/001/README.md#L548-L569) · illustrative experiment. Separate what someone reported, what they wanted, and what the available evidence never supplied.
 - [Echo or Intelligence? — My easy pass; Try moving the star; A reason can arrive late](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/003/README.md#L277-L311) · illustrative experiment. Vary a test so that competing explanations make different predictions; preserve earlier failures.
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
+- [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
 
 ### Trace sources
 
@@ -204,9 +268,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
-- Minerals: geology, mineral properties, mining history, trade and commodity economics.
-- Crystals: mineral physics, measurable properties, and historical or cultural beliefs about healing, kept separate from evidence of medical benefit.
-- These are requested discovery paths, not verified matches. The indexed fictional environmental-monitoring and public-finance passages are adjacent learning material, not sources for mineral geology, mining history, commodity prices, or medical claims. Earlier books and research may be missing from the present public archive. No claim of absence is made, and private research is not indexed here.
+- Minerals, geology and mineral physics: the fictional mineral in *The Impossible Institute* and its related research notes on physical memory and sandy substrates are now discoverable. The notes point to published studies, not to demonstrated thren technology or mineral-specific measurements.
+- Still missing: verified mining history, mineral identification and measured properties, mineral-specific physics and frequencies, commodity trade and prices, and historical or cultural beliefs about crystals. Do not treat the fictional material or related research notes as evidence of crystal healing.
+- Economics: fictional public-finance, procurement and cost-comparison passages are indexed, not real commodity-market data or legal guidance. Earlier research may be missing from the present public archive; no claim of absence is made, and private research is not indexed here.
 
 ## How the map grows
 

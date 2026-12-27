@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "15 verified passage pointers; not exhaustive",
+  "coverage": "20 verified passage pointers; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -324,6 +324,114 @@
       ],
       "teaches": "The twins change one participant's role so he can contribute in a way that suits him.",
       "kind": "fiction"
+    },
+    {
+      "id": "thren-geological-traces",
+      "book": "The Impossible Institute",
+      "section": "Chapter One — An Accident In A Cup",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 146,
+      "end_line": 160,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160",
+      "subjects": [
+        "Fiction",
+        "Geology",
+        "Minerals",
+        "Mineral physics"
+      ],
+      "lessons": [
+        "Separate observation from conclusion",
+        "Distinguish competing claims"
+      ],
+      "teaches": "An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.",
+      "kind": "fiction"
+    },
+    {
+      "id": "physical-memory-notes",
+      "book": "The Impossible Institute",
+      "section": "Research Notes — Where the invention begins; Physical memory; Different kinds of memory",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 1290,
+      "end_line": 1310,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310",
+      "subjects": [
+        "Materials physics",
+        "Mineral physics",
+        "Research"
+      ],
+      "lessons": [
+        "Distinguish evidence from fiction",
+        "Check what measurements determine"
+      ],
+      "teaches": "The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.",
+      "kind": "research note"
+    },
+    {
+      "id": "sediment-stability-notes",
+      "book": "The Impossible Institute",
+      "section": "Research Notes — A seabed can have a biological history",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 1328,
+      "end_line": 1334,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334",
+      "subjects": [
+        "Geology",
+        "Sediment science",
+        "Environmental monitoring",
+        "Research"
+      ],
+      "lessons": [
+        "Distinguish evidence from fiction",
+        "Check applicability"
+      ],
+      "teaches": "The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.",
+      "kind": "research note"
+    },
+    {
+      "id": "fresh-pattern-test",
+      "book": "The Impossible Institute",
+      "section": "Epilogue — The Ocean Does Not Sign Its Name",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 1258,
+      "end_line": 1276,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276",
+      "subjects": [
+        "Fiction",
+        "Geology",
+        "Research"
+      ],
+      "lessons": [
+        "Separate discovery from confirmation",
+        "Test a shortcut"
+      ],
+      "teaches": "An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.",
+      "kind": "fiction"
+    },
+    {
+      "id": "full-cost-comparison",
+      "book": "Every Receipt Has a Shore",
+      "section": "Chapter 8 — The Vote That Removed a Desk",
+      "path": "books/hennesseyism-book-five/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 249,
+      "end_line": 259,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259",
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Fiction",
+        "Research"
+      ],
+      "lessons": [
+        "Compare full costs",
+        "Check coverage before generalizing"
+      ],
+      "teaches": "A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
@@ -335,7 +443,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "not yet indexed"
+      "status": "partial: fiction and adjacent sediment research notes indexed; actual mining history, mineral-specific data and commodity economics still missing"
     },
     {
       "topic": "Crystals",
@@ -344,7 +452,7 @@
         "crystal frequencies",
         "crystal healing beliefs"
       ],
-      "status": "not yet indexed"
+      "status": "partial: fictional mineral and related materials-physics research notes indexed; actual crystal-specific measurements and historical beliefs still missing"
     }
   ]
 }

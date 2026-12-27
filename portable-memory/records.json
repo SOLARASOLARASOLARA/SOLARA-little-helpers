@@ -2826,6 +2826,26 @@
       "source": "Original paraphrased teaching method from the fictional scenario in The Cost of a Beautiful Number (authorized public reading edition): https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87 ; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L113-L139 ; exercise in CARRY_THE_LANTERN.md#check-coverage-before-generalizing",
       "status": "documented",
       "limits": "A coverage check is not a field protocol, a proof of representativeness, or real environmental or mineral evidence. Unknown sites cannot be classified from an omission alone."
+    },
+    {
+      "id": "separate-discovery-confirmation",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Separate discovery from confirmation",
+      "tags": [
+        "exploratory analysis",
+        "held-out evidence",
+        "confirmation",
+        "pattern selection",
+        "fresh observations",
+        "research"
+      ],
+      "body": "When a pattern was selected after trying many choices, keep that result labeled exploratory. Log the data, hypotheses, filters, offsets and rejected alternatives that were tried. Before collecting or opening fresh evidence, write the target prediction, planned analysis, eligibility rules and success or failure criterion; keep those observations separate from the discovery data. Run the frozen check once and report all outcomes, including inconclusive results. If the plan changes after seeing the fresh data, mark the changed analysis exploratory and seek new independent evidence. Example: a club notices a relationship between indoor temperature and a toy clock after examining many time offsets; retain the search log and test a specified offset on future days.",
+      "source": "Original paraphrased teaching method from The Impossible Institute (public fiction), epilogue: https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276 ; exercise in CARRY_THE_LANTERN.md#separate-discovery-from-confirmation",
+      "status": "documented",
+      "limits": "Fresh evidence can still be biased, dependent, undersized or unrepresentative. A locked check does not guarantee causality or a valid statistical inference. This fictional exercise is not a tested geological method or an independently validated model transfer."
     }
   ]
 }

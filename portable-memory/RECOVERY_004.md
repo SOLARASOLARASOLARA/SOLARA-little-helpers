@@ -1,0 +1,8 @@
+# Recovery pass 004 · 2026-12-26
+
+Base checkout: `4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4`.
+
+- Added version 1 of [Separate discovery from confirmation](CARRY_THE_LANTERN.md#separate-discovery-from-confirmation), with a fictional example, exercise, answer/check and companion record. The existing public story supplies a useful illustration of preserving exploration choices and checking a fixed prediction on fresh evidence. All 174 earlier records remain unchanged; there are 175 current records (19 skills and 156 book-kind pointers).
+- The [knowledge map](KNOWLEDGE_MAP.md) now contains 20 verified passages from 12 already-published books. Five new pointers cover a fictional mineral and geological traces, related materials-physics and sediment research notes, exploratory pattern selection, and fictional full-cost comparison. The related scientific references are pointers from the existing book, not newly reproduced findings. No real mineral-specific dataset, mining chronology, commodity-price evidence or historical crystal-belief research was recovered in this batch; those gaps stay open.
+- Local CLI validation and all nine existing regression tests passed. Additional checks verified all map row counts and category placement, unique locators, new-method retrieval and guide navigation. All five new passage ranges were fetched at the stated commit and matched the full source blobs. The example is instructional; no independent-reader or cross-provider transfer test was run.
+- No original work, prior edition, or account setting was changed. No new books or duplicate editions were published, no new gifts were sent, and no provider installation is claimed.
