@@ -716,6 +716,12 @@ All summer Winnie runs to fetch people to the camp telephone. On Thursday she as
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
+## Book 118 · [Fetch, in the Evening](118-fetch-in-the-evening.md)
+
+Banjo still likes to choose a stick. Dad does all the fetching these days. Then the sun gets low enough to put another dog on the garage door.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About two and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
