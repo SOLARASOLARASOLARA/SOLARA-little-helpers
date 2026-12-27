@@ -3536,6 +3536,51 @@
       "source": "Original teaching synthesis from The Sun on Trial, public reading edition, chapter 1 https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L59-L75 and chapter 2 https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L107-L117 ; related fictional claim distinction https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160 ; exercise in CARRY_THE_LANTERN.md#distinguish-capability-from-historical-use Revision 2: Pliny, Natural History 37, ch. 40 (§§121–124), Bostock and Riley 1857 vol. VI pp. 433–434 and note 3162, https://www.gutenberg.org/files/62704/62704-h/62704-h.htm; museum object 26.7.1341, https://www.metmuseum.org/art/collection/search/552209; a historical genre example https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207 and fictional capability example https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/093-elbows-for-ernest.md#L18-L46.",
       "status": "documented",
       "limits": "A replica may differ from the original; textual genres, translation, source fidelity and context need separate scrutiny. This is a source-evaluation lesson, not a dating method, mineral identification or confirmation of an ancient event. No independent reader transfer tested. Translated testimony can establish that a claim was reported, not its truth, prevalence or specific ownership. No independent Latin textual criticism, mineral assay, or clinical evaluation. The two cited records are separated by time, place and genre."
+    },
+    {
+      "id": "seat-125",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How Tall Is Saturday?",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "measurement",
+        "reference conditions",
+        "rest"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/125-how-tall-is-saturday.md. Its series reading and link-sharing notice stays intact.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md ; story blob e55c1b8ee725c44a9abb635c4bc28036203a992e; series listing and reading notice checked.",
+      "status": "documented",
+      "limits": "Pointer only; no new licensing grant or independently verified other edition."
+    },
+    {
+      "id": "measurement-identification",
+      "revision": 3,
+      "supersedes": 2,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check what measurements determine",
+      "tags": [
+        "measurements",
+        "finite model",
+        "identification",
+        "ambiguity",
+        "mineral physics",
+        "Raman spectroscopy",
+        "shared features",
+        "reference standards",
+        "sample footprint",
+        "natural rock",
+        "mixed phases"
+      ],
+      "body": "Group allowed cases by readings. If all fitting cases agree, the answer is determined; otherwise show two different fitting cases. Test follow-up readings that separate ambiguous pairs; set noise tolerances first. A shared signal cannot identify a unique candidate. Document the reference signatures, units, instrument calibration, tolerance and set of rivals; seek discriminatory features and corroboration from a different measurement principle. If multiple candidates, none, or an unmodeled mixture fit, report the limit instead of selecting a name. For heterogeneous samples, record what each measurement actually covers (spot, surface, or bulk, and sample ID, preparation and location). Compare like with like; multiple spots and a bulk assay provide different evidence. A detected phase in one spot is not a claim of uniform composition. If a reference or figure label conflicts with the accompanying explanation, keep both readings and do not resolve the conflict by guessing.",
+      "source": "Portable skills reference 1.4, section 12 (sanitized procedure). Revision 2: Clark et al. (2022), Nanomaterials 12(23), 4151, §§2.2 and 3.2.1–3.2.2, https://doi.org/10.3390/nano12234151; fictional example link https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252; original teaching exercise and runnable fixture in CARRY_THE_LANTERN.md#check-what-measurements-determine. Revision 3: Berlanga et al., Applied Optics 58, 8971–8980 (2019), https://doi.org/10.1364/AO.58.008971 (published abstract); related university-hosted author report https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2, §§2A, 3 and conclusion (draft with placeholder DOI; not publisher final). Fictional reference https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74.",
+      "status": "documented",
+      "limits": "Original procedure retained. Six classroom cases use a closed two-candidate toy model and a chosen ±1 cm⁻¹ tolerance, not a validated instrument tolerance or real specimen classification. Actual article methods/results read; experiment not rerun, raw spectra not inspected. Unknown phases, mixtures, noise, sample preparation and calibration can change inference. Natural rock experiment reported by authors, not independently reproduced; final full text inaccessible. The author report identifies sample sets and several sampling limitations, but does not establish representative composition for every spot or outcrop. Figure 7 draft caption and prose give differing feldspar labels, left unresolved. No instrument deployment or raw data review."
     }
   ]
 }

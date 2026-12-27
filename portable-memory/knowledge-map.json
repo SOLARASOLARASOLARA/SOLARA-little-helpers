@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "93 verified passage pointers from 41 books; not exhaustive",
+  "coverage": "95 verified passage pointers from 42 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -2075,6 +2075,48 @@
       ],
       "teaches": "A fictional scarecrow and crow separate what the outstretched sleeves seem able to do from what direct inspection and a movement test establish.",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/093-elbows-for-ernest.md#L18-L46"
+    },
+    {
+      "id": "saturday-measurement-reference",
+      "book": "How Tall Is Saturday?",
+      "path": "books/we-saved-you-a-seat/125-how-tall-is-saturday.md",
+      "source_commit": "cc7eccba8a6d344cded1ed858b74753c5e230274",
+      "kind": "fiction",
+      "section": "The beekeeper / The investigation",
+      "start_line": 44,
+      "end_line": 74,
+      "subjects": [
+        "Fiction",
+        "Measurement"
+      ],
+      "lessons": [
+        "Check what measurements determine",
+        "Distinguish evidence from inference"
+      ],
+      "teaches": "A fictional height record distinguishes a seated shared moment from an ordinary standing measurement, so a repeated difference alone does not establish growth.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74"
+    },
+    {
+      "id": "thren-accession-and-early-warning",
+      "book": "The Impossible Institute",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "b2a96038787466c47cdf0c2bca4d3a53a1c6887c",
+      "kind": "fiction",
+      "section": "Chapter Three — The History Buried In A Footnote: accession tag and report",
+      "start_line": 332,
+      "end_line": 356,
+      "subjects": [
+        "Fiction",
+        "Minerals",
+        "Historical inquiry",
+        "Research"
+      ],
+      "lessons": [
+        "Preserve source lineage",
+        "Distinguish evidence from inference"
+      ],
+      "teaches": "A fictional mineral specimen’s accession tag reconnects it with an earlier disputed engineering report, showing that initial success and evidence against a later risk answer different questions.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L332-L356"
     }
   ],
   "pending_topics": [
@@ -2086,7 +2128,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved"
     },
     {
       "topic": "Crystals",
@@ -2095,7 +2137,7 @@
         "crystal frequencies",
         "crystal healing beliefs"
       ],
-      "status": "partial: fictional mineral, related materials physics, ancient literary material reference and specific synthetic-ruby optical emission indexed. The cited 1960 article abstract reports chromium in corundum and 694.3 nm emission. This is not a universal crystal vibration or healing measurement; other crystal-specific properties and historical healing beliefs only partially recovered; original carbonate laboratory spectroscopy and diffraction methods/results now read: common and discriminatory Raman bands for calcite and aragonite; more mineral-specific properties and historical healing beliefs only partially recovered; historical testimony: Pliny, Book 37 ch. 40/§124, describes and rejects an attributed amethystos claim; nineteenth-century annotation warns ancient material identification uncertain. Met object 26.7.1341 catalogs an earlier Egyptian amethyst amulet with royal inscription. Neither establishes clinical efficacy or shared belief across periods; broader historical and archaeological context remains open"
+      "status": "partial: fictional mineral, related materials physics, ancient literary material reference and specific synthetic-ruby optical emission indexed. The cited 1960 article abstract reports chromium in corundum and 694.3 nm emission. This is not a universal crystal vibration or healing measurement; other crystal-specific properties and historical healing beliefs only partially recovered; original carbonate laboratory spectroscopy and diffraction methods/results now read: common and discriminatory Raman bands for calcite and aragonite; more mineral-specific properties and historical healing beliefs only partially recovered; historical testimony: Pliny, Book 37 ch. 40/§124, describes and rejects an attributed amethystos claim; nineteenth-century annotation warns ancient material identification uncertain. Met object 26.7.1341 catalogs an earlier Egyptian amethyst amulet with royal inscription. Neither establishes clinical efficacy or shared belief across periods; broader historical and archaeological context remains open; reported natural-rock measurements establish a limited mixed-specimen research example, not a universal mineral frequency table or independently validated identification"
     }
   ],
   "external_source_leads": [
@@ -2158,6 +2200,12 @@
       "url": "https://www.metmuseum.org/art/collection/search/552209",
       "verified": "Opened museum object record: Egypt, Middle Kingdom, reign of Senwosret I (ca. 1961–1917 BCE), cataloged as amethyst; record identifies the inscribed royal name and epithet.",
       "scope": "Evidence of a cataloged carved object and inscription from a different time and place. The record does not establish its bearer’s personal beliefs, therapeutic purpose, clinical benefit or a connection to Pliny's later report. No independent mineral assay or inscription reading."
+    },
+    {
+      "title": "Berlanga et al. (2019), Remote Raman spectroscopy of natural rocks — published abstract and related university author report",
+      "url": "https://doi.org/10.1364/AO.58.008971",
+      "verified": "Opened the publisher abstract and the related [university-hosted author report](https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2), §§2A, 3 and conclusion. The abstract reports observations of natural igneous, metamorphic and sedimentary specimens at 5 m; overlapping phases can shift and broaden features. The author report describes selected collection specimens, including hand samples, and comparison with powder X-ray diffraction. It distinguishes microscopic spots from larger-area observations.",
+      "scope": "Original reported experiment on natural specimens, not a field survey of an outcrop. Author report has a placeholder DOI and is not the final paper; its Figure 7 caption and text differ about the feldspar identity. Preserve that discrepancy without choosing. Final full article and raw spectra not inspected; no independent specimen test or general frequency/health claim."
     }
   ]
 }

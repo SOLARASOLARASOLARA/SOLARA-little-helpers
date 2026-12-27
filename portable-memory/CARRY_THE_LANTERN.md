@@ -147,7 +147,7 @@ Keep separate source entries; require support beyond a matching name. Record evi
 
 ### Check what measurements determine
 
-**Version:** 2 · [Machine-readable companion](records.json) (ID `measurement-identification`, revision 2; revision 1 preserved).
+**Version:** 3 · [Machine-readable companion](records.json) (ID `measurement-identification`, revision 3; revisions 1 and 2 preserved).
 
 **Use when:** Measurements could fit several different explanations, including two mineral phases with the same chemical formula.
 
@@ -163,6 +163,17 @@ A signal can narrow the possibilities without naming a unique answer. Write down
 
 **Provenance:** Portable skills reference 1.4, section 12 (sanitized procedure); Simon M. Clark et al., *Nanomaterials* 12(23), 4151 (2022), [original article](https://doi.org/10.3390/nano12234151), §2.2 and §§3.2.1–3.2.2 (methods and results read); original example and bounded classroom fixture by Elderlight.  
 **Limits:** This is an illustrative inference exercise, not a repeat of the published laboratory experiment. No raw spectra inspected or natural specimen identified. The selected tolerance and finite table are teaching choices; no general crystal frequency or health conclusion follows.
+
+
+**Extension — compare the footprint, not just the instrument:** A rock can contain several mineral phases; a reading from one patch and an assay of a larger portion need not report the same thing. Record the specimen identity, location of each observation, how much of it was observed, preparation, and reference used. Sample additional positions if the question concerns the whole rock. Compare with an independent method while keeping its own sampling boundary visible.
+
+**Original fictional example:** A potter makes a two-color tile. A narrow beam sees only the blue half, while a broad reading sees both colors. The two observations agree about their own locations; neither narrow reading alone establishes the tile's composition. [How Tall Is Saturday?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74) is another fictional example of a measurement that changes with its reference condition.
+
+**Try it:** On an invented two-square tile, spot 1 detects pattern A, spot 2 detects pattern B. A broad scan shows A and B. Can you label the entire tile A? Does the broad scan tell you the proportion of each pattern? If a report caption labels B as C but the text labels it B, what can you do before choosing?
+
+**Check:** No to both first questions: both patterns occur in the measured areas, and no measured response-to-quantity calibration was provided. Keep caption and text with their source locations; check the original figure, reference spectra and revisions or ask the source author before settling the conflicting label. This exercise does not require any real specimen or device.
+
+**Additional provenance and limits:** The [published abstract of Berlanga et al. (2019)](https://doi.org/10.1364/AO.58.008971) reports remote Raman measurements of natural rocks at five metres and overlapping/shifted features in mixed material. The corresponding [university-hosted author report](https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2), §§2A and 3, describes the selected collection/hand specimens, wider spot size and corroborating powder diffraction; it is not the final journal version. Its Figure 7 caption and accompanying text identify different feldspar categories. Do not canonically select either from the draft. The published full article and raw spectra were not accessible for independent inspection, no experiment was repeated, and this is not a field identification validation or a universal response curve.
 
 ### Check whether a lesson helped
 
