@@ -722,6 +722,12 @@ Banjo still likes to choose a stick. Dad does all the fetching these days. Then 
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About two and a half minutes
 
+## Book 119 · [Please Bring a Chair](119-please-bring-a-chair.md)
+
+Albert invites an island to his birthday tea. The garden gate is three feet wide. The guest is a mile and a quarter across.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
