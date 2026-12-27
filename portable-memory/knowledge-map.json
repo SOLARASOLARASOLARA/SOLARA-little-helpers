@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "90 verified passage pointers from 40 books; not exhaustive",
+  "coverage": "93 verified passage pointers from 41 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -2010,6 +2010,71 @@
       "source_commit": "b2a96038787466c47cdf0c2bca4d3a53a1c6887c",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L302-L310"
+    },
+    {
+      "id": "sun-manuscript-complement-not-duplicate",
+      "book": "The Sun on Trial",
+      "path": "books/the-sun-on-trial/README.md",
+      "source_commit": "1314701f10311e531cba8d8a7ce6d25e6ccddfa8",
+      "kind": "historical discussion",
+      "section": "Chapter 4 — The day the sun went out: surviving manuscripts",
+      "start_line": 161,
+      "end_line": 169,
+      "subjects": [
+        "Historical inquiry",
+        "History of science",
+        "Evidence",
+        "Materials history"
+      ],
+      "lessons": [
+        "Preserve source lineage",
+        "Avoid destructive deduplication",
+        "Trace sources"
+      ],
+      "teaches": "The book describes lost originals, translation and complementary surviving manuscripts, showing why catalog titles alone cannot establish that two historical witnesses duplicate one another.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L161-L169"
+    },
+    {
+      "id": "sun-literary-witness-genre",
+      "book": "The Sun on Trial",
+      "path": "books/the-sun-on-trial/README.md",
+      "source_commit": "1314701f10311e531cba8d8a7ce6d25e6ccddfa8",
+      "kind": "historical discussion",
+      "section": "Chapter 5 — A little higher, please: literary testimony",
+      "start_line": 199,
+      "end_line": 207,
+      "subjects": [
+        "Historical inquiry",
+        "Evidence",
+        "History"
+      ],
+      "lessons": [
+        "Distinguish evidence from inference",
+        "Trace sources",
+        "Keep missing evidence visible"
+      ],
+      "teaches": "The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207"
+    },
+    {
+      "id": "ernest-capability-not-appearance",
+      "book": "Elbows for Ernest",
+      "path": "books/we-saved-you-a-seat/093-elbows-for-ernest.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "kind": "fiction",
+      "section": "From inside the coat / The inspector",
+      "start_line": 18,
+      "end_line": 46,
+      "subjects": [
+        "Fiction",
+        "Communication"
+      ],
+      "lessons": [
+        "Verify actual capability",
+        "Distinguish evidence from inference"
+      ],
+      "teaches": "A fictional scarecrow and crow separate what the outstretched sleeves seem able to do from what direct inspection and a movement test establish.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/093-elbows-for-ernest.md#L18-L46"
     }
   ],
   "pending_topics": [
@@ -2030,7 +2095,7 @@
         "crystal frequencies",
         "crystal healing beliefs"
       ],
-      "status": "partial: fictional mineral, related materials physics, ancient literary material reference and specific synthetic-ruby optical emission indexed. The cited 1960 article abstract reports chromium in corundum and 694.3 nm emission. This is not a universal crystal vibration or healing measurement; other crystal-specific properties and historical healing beliefs still missing; original carbonate laboratory spectroscopy and diffraction methods/results now read: common and discriminatory Raman bands for calcite and aragonite; more mineral-specific properties and historical healing beliefs still missing"
+      "status": "partial: fictional mineral, related materials physics, ancient literary material reference and specific synthetic-ruby optical emission indexed. The cited 1960 article abstract reports chromium in corundum and 694.3 nm emission. This is not a universal crystal vibration or healing measurement; other crystal-specific properties and historical healing beliefs only partially recovered; original carbonate laboratory spectroscopy and diffraction methods/results now read: common and discriminatory Raman bands for calcite and aragonite; more mineral-specific properties and historical healing beliefs only partially recovered; historical testimony: Pliny, Book 37 ch. 40/§124, describes and rejects an attributed amethystos claim; nineteenth-century annotation warns ancient material identification uncertain. Met object 26.7.1341 catalogs an earlier Egyptian amethyst amulet with royal inscription. Neither establishes clinical efficacy or shared belief across periods; broader historical and archaeological context remains open"
     }
   ],
   "external_source_leads": [
@@ -2081,6 +2146,18 @@
       "url": "https://doi.org/10.3390/nano12234151",
       "verified": "Opened original methods and results. Both calcium carbonate forms have a reported Raman band at 1085 cm⁻¹; reported lattice bands include 281 cm⁻¹ (calcite) and 206 cm⁻¹ (aragonite). Raman readout used 633 nm excitation and calibration with a silicon reference; X-ray diffraction independently supported aragonite in the crystallized laboratory samples.",
       "scope": "Raman shift is not excitation wavelength, a universal crystal frequency or a healing result. Results are laboratory specimens; raw supplemental spectra and natural mixed specimens were not independently examined. No general field identification or mineral-property database claimed."
+    },
+    {
+      "title": "Pliny the Elder, Natural History, Book 37 chapter 40 (§§121–124), Bostock and Riley translation, volume VI (1857), printed pp. 433–434 and note 3162",
+      "url": "https://www.gutenberg.org/files/62704/62704-h/62704-h.htm",
+      "verified": "Read the nineteenth-century English edition of the first-century Roman text. Pliny records a claim that amethystos prevented intoxication and explicitly rejects it; he also describes color and engraving. Translator note 3162 separately warns that the ancient term may encompass several purple minerals rather than necessarily modern quartz amethyst.",
+      "scope": "Historical testimony of a reported and disputed belief, not proof of efficacy or its prevalence. The later editors’ identification suggestions are conjecture, not an assay. Original Latin manuscript not independently inspected; no advice to use stones as remedies."
+    },
+    {
+      "title": "Metropolitan Museum of Art, lion amulet, object 26.7.1341",
+      "url": "https://www.metmuseum.org/art/collection/search/552209",
+      "verified": "Opened museum object record: Egypt, Middle Kingdom, reign of Senwosret I (ca. 1961–1917 BCE), cataloged as amethyst; record identifies the inscribed royal name and epithet.",
+      "scope": "Evidence of a cataloged carved object and inscription from a different time and place. The record does not establish its bearer’s personal beliefs, therapeutic purpose, clinical benefit or a connection to Pliny's later report. No independent mineral assay or inscription reading."
     }
   ]
 }

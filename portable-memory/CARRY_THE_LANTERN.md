@@ -259,7 +259,7 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 
 ### Distinguish capability from historical use
 
-**Version:** 1 · [Machine-readable companion](records.json) (ID `distinguish-capability-historical-use`, revision 1).
+**Version:** 2 · [Machine-readable companion](records.json) (ID `distinguish-capability-historical-use`, revision 2; revision 1 preserved).
 
 **Use when:** A historical explanation infers how someone used an object from its appearance, location, a literary reference or a successful modern demonstration.
 
@@ -276,7 +276,17 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 
 **Provenance:** [The Sun on Trial, chapter 1](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L59-L75) and [chapter 2](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L107-L117) discuss the difference between archaeological interpretation, a literary account, and a reported reconstruction. The [Metropolitan Museum object record](https://www.metmuseum.org/art/collection/search/327231) and [Henan Museum discussion](https://www.chnmus.net/sitesources/hnbwy/page_pc/WeeklySelection/BronzeFireLightingMirrorwithaPatternofTigerandBird/list1.html) were checked as source context. For a fictional analogy about two different claims made about a material, see [The Impossible Institute](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160).
 
-**Limits:** This is a source-evaluation method, not an archaeological dating or mineral-identification protocol. Replicas may differ from originals, sources may have errors, and literary genre or translation can change interpretation. No independent reader transfer has been tested.
+**Historical belief extension (revision 2):** A text can establish that someone *reported* an idea, rejected it, or endorsed it. Those are separate facts from whether anyone practiced it or whether the alleged effect occurred. A name can change its meaning over time. Keep an ancient material name distinct from its modern identification; use a dated object record for the object, not as proof of a later author's belief.
+
+- [Pliny, *Natural History* 37, ch. 40, pp. 433–434](https://www.gutenberg.org/files/62704/62704-h/62704-h.htm) records and rejects an alleged protective property of amethystos. The Bostock and Riley translation (1857), note 3162, discusses uncertainty about which purple stones that name covered. A textual report is evidence of a reported belief, not a therapeutic result.
+- [Metropolitan Museum object 26.7.1341](https://www.metmuseum.org/art/collection/search/552209) catalogues a much earlier Egyptian amethyst lion amulet with a royal inscription. It is a separate material and inscription record, not proof of the claim in Pliny.
+- A [historical-literary example](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) in *The Sun on Trial* preserves what a narrative actually says; for a fictional analogy, [Elbows for Ernest](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/093-elbows-for-ernest.md#L18-L46) shows why a convincing appearance is not a demonstrated capability.
+
+**Original fictional practice:** A museum has a blue ceramic bell labelled from the Year of the Orchard. A later fictional travel diary reports that a village believed blue bells made pears ripen, but the writer doubts the claim. A modern replica rings at the right pitch. What is supported?
+
+**Answer/check:** The object record supports the label and catalogued material; the diary supports the existence of that reported belief and the writer's disagreement; the replica demonstrates its own ringing capability. None proves the earlier bell belonged to that village, caused fruit to ripen, or that everyone shared the belief. Look for a dated link from the object to the practice and independent evidence of the claimed effect. Maintain the uncertainty even when two stories use similar words.
+
+**Limits:** This is a source-evaluation method, not an archaeological dating or mineral-identification protocol. Replicas may differ from originals, sources may have errors, and literary genre or translation can change interpretation. No independent reader transfer has been tested. The new historical source review used a translation and catalog record; it did not examine original manuscript imagery, test a mineral, or establish a clinical effect.
 
 ### Make measurement instructions repeatable
 
