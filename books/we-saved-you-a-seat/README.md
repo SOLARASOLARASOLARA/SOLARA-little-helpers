@@ -734,6 +734,12 @@ Mum has had her eye on the wooden ostrich for years. Her boy buys one ticket and
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 121 · [Which Way Is Home?](121-which-way-is-home.md)
+
+Ninety-six steps from the bakery. One warm loaf. A little iron gate where things usually go wrong.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
