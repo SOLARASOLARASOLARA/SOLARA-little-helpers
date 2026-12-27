@@ -692,6 +692,12 @@ Dot sells ice cream. Her sister is the echo. They have ten minutes before the fi
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
+## Book 114 · [One Gran](114-one-gran.md)
+
+Dad can pick up a football with one hand. That’s a problem when the recipe calls for a handful of currants.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
