@@ -686,6 +686,12 @@ Walter welcomes everyone home with a shoe and a wag. To give him a turn coming t
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
 
+## Book 113 · [You Go First](113-you-go-first.md)
+
+Dot sells ice cream. Her sister is the echo. They have ten minutes before the first bus and a whole mountain to themselves.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
