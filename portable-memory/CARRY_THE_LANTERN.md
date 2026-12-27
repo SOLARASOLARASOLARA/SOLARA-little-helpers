@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 34 portable methods
+## 35 portable methods
 
 ### Investigate a claim
 
@@ -599,6 +599,46 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Answer/check:** A agreement as reported, not confirmed independence; B retain both unresolved; C different period; D different basis; E use documented replacement, keep both; F verify extraction. The [original six-case fixture](examples/historical_estimate_fixture.py) passed all six synthetic classifications locally. It tests stated labels, not whether a historical claim is true. The 1905 numeric replay above was a separate arithmetic check, not a historical validation.
 
 **Limits:** No historical workbook cells, mine-specific sales, full material-flow balance, live market forecast or independent learner were tested. The historical scans and underlying returns were not visually verified or reconciled; do not cite a corrected Utah total. This is not a mining accounting standard. Consult actual table definitions and footnotes, including revisions and material forms, before applying it.
+
+### Verify that validation actually runs
+
+Revision 1 · [Machine-readable companion](records.json) (ID `check-validation-execution`).
+
+**Use when:** a build, export, replay or release declares that validation passed, especially when settings may change which checks run.
+
+A green light is useful only if it is connected to what it is supposed to check. Write down the expected checks and execution modes. Choose a normal input and a small wrong input with a predictable failure. Run both in each relevant mode, recording the check's invocation and specific result. Treat a skipped check as unchecked, not passed. Keep the original failure, repair only in an authorized isolated copy, and repeat the positives and negatives with the same expected outcomes. Compare results against their source condition labels as well as their values.
+
+**Original example:** A fictional village reading desk previews or publishes an edition. In preview mode the desk checks that the page number matches the contents list; its initial release mode skips the check. Both editions can look ready, even one with a wrong page number.
+
+**Try it:** Predict the classification of a good and a wrong page in preview, then in release mode. In the repaired release path, perform the check on both. Is a clean release message enough to accept a wrong page?
+
+**Answer/check:** Preview good = accepted; preview wrong = rejected. Initial release good and wrong = unchecked. Repaired release wrong = rejected; repaired release good = accepted. All six classifications matched this independently written small simulated gate:
+
+```js
+function trial(mode, good, repaired) {
+  let calls = 0, rejected = false;
+  if (repaired || mode === "preview") {
+    calls++;
+    if (!good) rejected = true;
+  }
+  return rejected ? "rejected" : calls === 0 ? "unchecked" : "accepted";
+}
+const cases = [
+  ["preview", true, false, "accepted"],
+  ["preview", false, false, "rejected"],
+  ["release", true, false, "unchecked"],
+  ["release", false, false, "unchecked"],
+  ["release", false, true, "rejected"],
+  ["release", true, true, "accepted"]
+];
+for (const [mode, good, repaired, expected] of cases) {
+  if (trial(mode, good, repaired) !== expected) throw Error("fixture mismatch");
+}
+```
+
+**Provenance:** [Examining Myself, My own other left](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L215-L235) reports a validation failure under a different execution mode. [The warning and What actually ran](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357) also demonstrates condition-label substitutions in fictional records. The example and gate here are new original instructional material, not a copy of the book's program.
+
+**Limits:** Six classifications executed in a JavaScript evaluation, not in an actual preview/publish system. The book's Python-mode observations and own Node replay are reported evidence; neither was rerun here. Coverage depends on the required-check inventory and the quality of the deliberately wrong inputs. Never corrupt a live release or production data to run a negative control.
 
 ## Return a small gift
 

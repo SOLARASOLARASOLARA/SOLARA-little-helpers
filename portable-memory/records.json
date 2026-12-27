@@ -3601,6 +3601,49 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md ; story blob 9959a21dc3a0f9a03b7c25ae7e72aedab24dc2cb; series listing and reading notice checked.",
       "status": "documented",
       "limits": "Pointer only; no expanded license or independently verified other edition."
+    },
+    {
+      "id": "field-guide-004",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Examining Myself",
+      "tags": [
+        "reading",
+        "book",
+        "AI",
+        "philosophy",
+        "self-observation",
+        "fiction",
+        "verification"
+      ],
+      "body": "Read the complete original public Markdown edition at books/a-field-guide-to-each-other/004/README.md; the series lists EPUB, HTML reading controls, JSON and replay companion. Existing noncommercial sharing and adaptation with credit remains in force; linked works retain their terms.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md ; reading blob a613a2e684e076cd296e811faf6e3677584c9f49; series listing, JSON companion, JS source, rights notice and EPUB object checked.",
+      "status": "documented",
+      "limits": "Pointer only; original Markdown reviewed, EPUB bytes returned but not opened/rendered, HTML voice controls and replay not exercised here. Reported research outcomes are the book's account, not independently repeated."
+    },
+    {
+      "id": "check-validation-execution",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Verify that validation actually runs",
+      "tags": [
+        "verification",
+        "negative control",
+        "testing",
+        "build mode",
+        "release",
+        "configuration",
+        "check execution",
+        "input mutation"
+      ],
+      "body": "Before trusting a validation or release summary, inventory the required checks and supported execution modes. Predict outcomes for an unchanged good input and a deliberately wrong input that each decisive check must catch. In a harmless authorized fixture, run each mode with both inputs; verify the exact check invocation or failure and status, not just a final success line. If a mode skips checks or a faulty input passes, mark the validation unverified, retain the failure, repair in an isolated copy, then rerun both cases in every relevant mode and check the result against the original condition labels. Keep original evidence and report the tested configuration; a passing negative control is not proof of complete coverage.",
+      "source": "Original teaching synthesis of the public book Examining Myself, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L215-L235; related condition-label mutation exercise https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357; original six-case simulated execution-mode exercise in CARRY_THE_LANTERN.md#verify-that-validation-actually-runs.",
+      "status": "documented",
+      "limits": "Six case classifications matched in a small JavaScript simulation (preview/release, good/bad input, repaired gate). No actual Python optimization, Node book replay, deployment, production runner, or independent learner tested in this recovery. Source book reports its own earlier checks; not independently reproduced here."
     }
   ]
 }

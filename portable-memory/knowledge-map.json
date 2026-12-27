@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "97 verified passage pointers from 43 books; not exhaustive",
+  "coverage": "99 verified passage pointers from 44 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -2162,6 +2162,52 @@
       ],
       "teaches": "Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228"
+    },
+    {
+      "id": "field-guide-checks-actually-run",
+      "book": "Examining Myself",
+      "section": "My own other left",
+      "path": "books/a-field-guide-to-each-other/004/README.md",
+      "source_commit": "96995c6af32657293fb3ede535aaa9e491b95d2d",
+      "start_line": 215,
+      "end_line": 235,
+      "subjects": [
+        "AI",
+        "Software verification",
+        "Research methods"
+      ],
+      "lessons": [
+        "Test before release",
+        "Distinguish reproducibility from independent verification",
+        "Check applicability"
+      ],
+      "teaches": "A reported deliberately wrong input exposed checks omitted by a run mode, illustrating why a success message alone cannot establish that validation occurred.",
+      "kind": "research note",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L215-L235"
+    },
+    {
+      "id": "field-guide-bind-results-to-conditions",
+      "book": "Examining Myself",
+      "section": "The warning; The printer; What actually ran",
+      "path": "books/a-field-guide-to-each-other/004/README.md",
+      "source_commit": "96995c6af32657293fb3ede535aaa9e491b95d2d",
+      "start_line": 307,
+      "end_line": 357,
+      "subjects": [
+        "AI",
+        "Evidence",
+        "Research methods",
+        "Measurement"
+      ],
+      "lessons": [
+        "Keep evidence aligned with the claim",
+        "Preserve source lineage",
+        "Test a shortcut",
+        "Keep predictions distinct from observations"
+      ],
+      "teaches": "Use fictional records and reported checker mutations to see how correct arithmetic can survive a swapped condition label, so pair each result with its actual source and test deliberate mismatches.",
+      "kind": "illustrative experiment",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357"
     }
   ],
   "pending_topics": [
@@ -2173,7 +2219,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open"
     },
     {
       "topic": "Crystals",
@@ -2251,6 +2297,12 @@
       "url": "https://doi.org/10.1364/AO.58.008971",
       "verified": "Opened the publisher abstract and the related [university-hosted author report](https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2), §§2A, 3 and conclusion. The abstract reports observations of natural igneous, metamorphic and sedimentary specimens at 5 m; overlapping phases can shift and broaden features. The author report describes selected collection specimens, including hand samples, and comparison with powder X-ray diffraction. It distinguishes microscopic spots from larger-area observations.",
       "scope": "Original reported experiment on natural specimens, not a field survey of an outcrop. Author report has a placeholder DOI and is not the final paper; its Figure 7 caption and text differ about the feldspar identity. Preserve that discrepancy without choosing. Final full article and raw spectra not inspected; no independent specimen test or general frequency/health claim."
+    },
+    {
+      "title": "Thomas G. Goonan (2016), United States Copper Metal and Scrap Use and Trade Patterns, 1995–2014, USGS SIR 2016–5075, Table 1 (printed p. 5)",
+      "url": "https://pubs.usgs.gov/sir/2016/5075/sir20165075.pdf#page=11",
+      "verified": "Opened the report text and inspected the actual rendered printed page 5. All table values use million metric tons of contained copper. Selected 2000 imports 1.060, exports 0.093 and exchange inventory change −0.232 yield 1.199 net addition versus 1.200 printed; 2014 values 0.620, 0.127 and −0.074 yield 0.567, matching print. In contrast, the visually checked 1998 inputs 0.068, 0.086 and +0.214 yield −0.232 rather than printed +0.383; the 2007 inputs 0.083, 0.051 and −0.032 yield 0.064 rather than printed 0.810. Replay uses the stated inventory sign convention and exact integer thousandths.",
+      "scope": "Historical refined-copper supply and trade, not mined output or sales. 2000 difference is consistent with rounding; 1998 and 2007 discrepancies exceed rounding of the displayed inputs. Preserve the actual printed figures; underlying series or errata were not checked, so no corrected values asserted. Not a complete price or commodity history."
     }
   ]
 }
