@@ -704,6 +704,12 @@ Ada gets as far as the steps at the school concert. Her next booking is at six i
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
 
+## Book 116 · [The First Edition of Everything](116-the-first-edition-of-everything.md)
+
+An expert nearly an hour old has written a book about the world. His only reader is still inside an egg and has a question about yellow.
+
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
