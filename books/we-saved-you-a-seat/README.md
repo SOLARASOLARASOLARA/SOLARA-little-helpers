@@ -752,6 +752,12 @@ Kit wants to draw a man sitting perfectly still. Six horses are galloping out of
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 124 · [Good Morning, Maurice](124-good-morning-maurice.md)
+
+The new rooster can wake the whole farm in one breath. It’s the fourth instruction that gives him trouble.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
