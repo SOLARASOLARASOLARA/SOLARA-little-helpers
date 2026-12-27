@@ -728,6 +728,12 @@ Albert invites an island to his birthday tea. The garden gate is three feet wide
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 120 · [Here Comes My Mum](120-here-comes-my-mum.md)
+
+Mum has had her eye on the wooden ostrich for years. Her boy buys one ticket and spots two boys from school just as he takes a breath.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
