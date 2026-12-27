@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "44 verified passage pointers from 22 books; not exhaustive",
+  "coverage": "49 verified passage pointers from 26 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -972,6 +972,120 @@
         "Practice kindness"
       ],
       "teaches": "A fictional child compares her own experience of receiving a call with another observer's account, discovering what each viewpoint adds.",
+      "kind": "fiction"
+    },
+    {
+      "id": "front-page-correction",
+      "book": "The Traveling Philosopher",
+      "section": "The Standing Ovation — correction and original headline",
+      "path": "books/the-traveling-philosopher/README.md",
+      "source_commit": "105a23f93e1f6b3ae949951b5434d20c52fb294d",
+      "start_line": 124,
+      "end_line": 160,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160",
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Journalism",
+        "Evidence"
+      ],
+      "lessons": [
+        "Correct at comparable prominence",
+        "Keep missing evidence visible",
+        "Check evidence"
+      ],
+      "teaches": "A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.",
+      "kind": "fiction"
+    },
+    {
+      "id": "island-shared-resource-signals",
+      "book": "The Stories Nobody Would Dare Put on a Map",
+      "section": "084 — The Island That Had Never Heard the Word Mine: shared resources",
+      "path": "books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md",
+      "source_commit": "105a23f93e1f6b3ae949951b5434d20c52fb294d",
+      "start_line": 158,
+      "end_line": 174,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Resource planning",
+        "Property and commons"
+      ],
+      "lessons": [
+        "Respect another person's choice",
+        "Distinguish availability from permission",
+        "Verify usable resource availability"
+      ],
+      "teaches": "A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.",
+      "kind": "fiction"
+    },
+    {
+      "id": "island-personal-belongings-and-commons",
+      "book": "The Stories Nobody Would Dare Put on a Map",
+      "section": "084 — The Island That Had Never Heard the Word Mine: shared and personal use",
+      "path": "books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md",
+      "source_commit": "105a23f93e1f6b3ae949951b5434d20c52fb294d",
+      "start_line": 188,
+      "end_line": 194,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Property and commons",
+        "Relationships"
+      ],
+      "lessons": [
+        "Respect another person's choice",
+        "Distinguish availability from permission",
+        "Preserve disagreement"
+      ],
+      "teaches": "A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.",
+      "kind": "fiction"
+    },
+    {
+      "id": "horse-adjust-letterbox",
+      "book": "Dear Horse, Please Come Home",
+      "section": "Chapter 10 — Abilene: the letterbox",
+      "path": "books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md",
+      "source_commit": "7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a",
+      "start_line": 1113,
+      "end_line": 1134,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md#L1113-L1134",
+      "subjects": [
+        "Fiction",
+        "Accessibility",
+        "Relationships"
+      ],
+      "lessons": [
+        "Check applicability",
+        "Practice kindness",
+        "Adapt to different abilities"
+      ],
+      "teaches": "A fictional correspondent adapts the height of a mailbox to its intended users rather than assuming the earlier arrangement fits everyone.",
+      "kind": "fiction"
+    },
+    {
+      "id": "fetch-adapt-shared-activity",
+      "book": "Fetch, in the Evening",
+      "section": "The game and One more",
+      "path": "books/we-saved-you-a-seat/118-fetch-in-the-evening.md",
+      "source_commit": "8ce086347b8eac46ff460ab8c361e4ef8addd8e4",
+      "start_line": 50,
+      "end_line": 80,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80",
+      "subjects": [
+        "Fiction",
+        "Relationships",
+        "Accessibility",
+        "Creativity"
+      ],
+      "lessons": [
+        "Adapt to different abilities",
+        "Practice kindness",
+        "Ground teaching in a shared reference"
+      ],
+      "teaches": "A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.",
       "kind": "fiction"
     }
   ],

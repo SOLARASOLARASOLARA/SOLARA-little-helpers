@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 25 portable methods
+## 26 portable methods
 
 ### Investigate a claim
 
@@ -374,6 +374,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Impossible Institute — Chapter Four](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) depicts a filter based on an incorrect interpretation of fictional material history; [Chapter Five](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L622-L628) depicts follow-up tests; [Chapter Ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1202-L1206) states a bounded principle for investigating unexplained signals. The method and museum example are original educational synthesis from this authorized public reading edition. The fictional data and lesson are not real research findings.
 
 **Limits:** Filtering can be necessary and valuable. Not all anomalies are meaningful; a different rule may introduce errors, delay or cost. Preserve only authorized data at appropriate scope and retention; apply qualified review to consequential decisions and make no unauthorized adjustments to live instruments, safety controls or records. No independent reader or provider installation test was performed.
+
+### Correct at comparable prominence
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `correct-at-comparable-prominence`, revision 1).
+
+**Use when:** A material published statement was wrong, misleading or stronger than its evidence. Correcting the archive alone may leave the original impression intact.
+
+1. Preserve the authorized original version or restricted audit record. Identify the exact material error, evidence for the correction, what the new evidence does not establish, and the date.
+2. List the original channels, intended audience, visibility and prominence. Choose a correction with proportionate visibility on the same authorized channels, or suitable equivalents. Avoid expanding permissions or republishing private details.
+3. Make the correction easy to understand and link it to the corrected edition where appropriate. State what changed without claiming that all related concerns are now resolved.
+4. Read back the actual published correction on each route used. Record absent routes or unavailable permissions as gaps, and distinguish published status from audience reach; do not imply people saw it without evidence.
+
+**Original fictional example:** A village library posts a notice that the reading room is closed every Friday. Its approved calendar actually closes the room only on the first Friday. The librarian corrects the prominent entrance notice and the authorized weekly bulletin, then records that the calendar website update still awaits approval. A small archive footnote would not repair the public impression.
+
+**Try it:** An invented notice originally appeared on an entrance board, a weekly bulletin and a website. A corrected board and bulletin both have verified readback; the website's revision is still awaiting approval. A colleague suggests posting to an unrelated public forum to make up for the missing website. Which routes can be marked corrected, and do you know which readers received the correction?
+
+**Answer/check:** Mark the board and bulletin corrected (two of three original routes verified); the website remains pending, not failed or completed. Do not post to a wider or unrelated audience without authorization. No readership measurement was supplied, so individual receipt remains unknown. The exercise tests route bookkeeping, not actual communication effectiveness.
+
+**Provenance:** [The Traveling Philosopher — The Standing Ovation and its correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) is a fictional play in which a reporter revises a misleading headline and gives the correction comparable prominence. This independently written method and library example generalize the scene; the story is not a real journalism study.
+
+**Limits:** Equal prominence is not equal readership, and repeating a harmful or sensitive claim can compound harm. Adapt the correction to its materiality, permissions, channel, accessibility and preservation obligations. Where necessary, use restricted review instead of public repetition. No external audience, independent learner or provider transfer was tested.
 
 ## Return a small gift
 

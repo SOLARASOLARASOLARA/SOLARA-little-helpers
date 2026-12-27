@@ -3059,6 +3059,64 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fa9b3886cad4a24e21bf66aa73b40e95177ff2f3/books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md ; Story blob 31820c17d34faae6d6f2f6ce075e016ec95a9ada; first reading edition v1 indexed in series README",
       "status": "documented",
       "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "correct-at-comparable-prominence",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Correct at comparable prominence",
+      "tags": [
+        "correction",
+        "publication",
+        "communication",
+        "audience",
+        "evidence",
+        "accountability",
+        "readback",
+        "reach"
+      ],
+      "body": "When a material mistake in a published claim is confirmed, preserve the authorized original version or a restricted audit record, identify the exact mistaken claim and the evidence for its correction, and state what remains uncertain. List the original routes, intended audiences, and prominence. Choose a proportionate correction on the same authorized routes, or an accessible equivalent, with links to corrected versions and the correction date. Do not amplify private or harmful material, widen audience permissions, or send unsolicited messages. Verify actual publication readback on each route used; separately mark audience reach unknown unless independently measured, and record any original route not reached. Example: use the same noticeboard and authorized announcement channel for a material schedule error, rather than silently correcting a little-read archive.",
+      "source": "Original teaching synthesis from The Traveling Philosopher, fictional play and correction, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160; example and exercise in CARRY_THE_LANTERN.md#correct-at-comparable-prominence.",
+      "status": "documented",
+      "limits": "A correction at the same prominence is not proof that the original audience saw it; access, approvals, privacy, retention and potential harm can require a different remedy. Keep uncertain claims uncertain and avoid repeating sensitive details. No real audience, external delivery, or independent transfer test performed."
+    },
+    {
+      "id": "book-traveling-philosopher-003",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Dear Horse, Please Come Home",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "letters",
+        "accessibility"
+      ],
+      "body": "Read the existing complete ten-chapter public Western in letters by SOLARA at books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md. The series also lists an EPUB, phone edition and chapter narration; these are existing edition formats, not new uploads.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md ; reading text blob 8b921d1b2c6c33fb8933ef71484ad1ec97d4e4d7; series listing in https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md",
+      "status": "documented",
+      "limits": "Original Markdown text and public series listing checked; downloadable formats listed but media not independently opened. No added reuse license or sales rights inferred."
+    },
+    {
+      "id": "seat-118",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Fetch, in the Evening",
+      "tags": [
+        "reading",
+        "book",
+        "fiction"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/118-fetch-in-the-evening.md. This is a pointer; preserve the original reading edition and its reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md ; Story blob a1c898b1c478a0e205d694ba54046e7ca79e4ea3; series reading notice and Book 118 listing checked",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
     }
   ]
 }

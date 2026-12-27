@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 44 passages from 22 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 49 passages from 26 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -14,6 +14,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) · fiction. A fictional novice's explanation fails when the reader cannot see the example, showing why access to a reference must be checked rather than assumed.
 - [The First Edition of Everything — Something I left out](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L56-L92) · fiction. Two fictional characters use a familiar shared signal to communicate and agree where the signal should come from.
+- [Dear Horse, Please Come Home — Chapter 10 — Abilene: the letterbox](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md#L1113-L1134) · fiction. A fictional correspondent adapts the height of a mailbox to its intended users rather than assuming the earlier arrangement fits everyone.
+- [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 
 ### Accounting
 
@@ -42,6 +44,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) · fiction. A fictional novice's explanation fails when the reader cannot see the example, showing why access to a reference must be checked rather than assumed.
 - [The First Edition of Everything — Something I left out](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L56-L92) · fiction. Two fictional characters use a familiar shared signal to communicate and agree where the signal should come from.
 - [The Walk to the Telephone — Friday and Long distance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fa9b3886cad4a24e21bf66aa73b40e95177ff2f3/books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md#L92-L130) · fiction. A fictional child compares her own experience of receiving a call with another observer's account, discovering what each viewpoint adds.
+- [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 
 ### Computer science
 
@@ -53,6 +56,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 - [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
+- [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 
 ### Crystals
 
@@ -75,6 +79,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
 
 ### Education
 
@@ -107,6 +113,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.
 
+### Evidence
+
+- [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
+
 ### Fiction
 
 - [How to Lose a Blueberry — How to tell if it worked](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L70-L114) · fiction. Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.
@@ -135,6 +145,11 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
 - [The Walk to the Telephone — Friday and Long distance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fa9b3886cad4a24e21bf66aa73b40e95177ff2f3/books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md#L92-L130) · fiction. A fictional child compares her own experience of receiving a call with another observer's account, discovering what each viewpoint adds.
+- [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
+- [Dear Horse, Please Come Home — Chapter 10 — Abilene: the letterbox](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md#L1113-L1134) · fiction. A fictional correspondent adapts the height of a mailbox to its intended users rather than assuming the earlier arrangement fits everyone.
+- [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 
 ### Frequency response
 
@@ -172,6 +187,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
 - [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
+
+### Journalism
+
+- [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 
 ### Land use
 
@@ -246,6 +265,11 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Every Receipt Has a Shore — Chapter 4 — The Office at the End of the Road](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L145-L159) · fiction. In a fictional purchasing trial, accepted invoice lines are separated from contested replacements and the later waiting-cost question is left for its own evidence.
 - [Every Receipt Has a Shore — Chapter 7 — What the Rate Bought](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) · fiction. Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.
 
+### Property and commons
+
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
+
 ### Public finance
 
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
@@ -265,6 +289,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
 - [You Go First — Friday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/we-saved-you-a-seat/113-you-go-first.md#L46-L102) · fiction. A sister offers the other a turn, waits for her to choose the words, and responds in her own voice rather than merely echoing.
 - [The Walk to the Telephone — Friday and Long distance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fa9b3886cad4a24e21bf66aa73b40e95177ff2f3/books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md#L92-L130) · fiction. A fictional child compares her own experience of receiving a call with another observer's account, discovering what each viewpoint adds.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
+- [Dear Horse, Please Come Home — Chapter 10 — Abilene: the letterbox](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md#L1113-L1134) · fiction. A fictional correspondent adapts the height of a mailbox to its intended users rather than assuming the earlier arrangement fits everyone.
+- [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 
 ### Research
 
@@ -290,6 +317,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
 
 ### Sediment science
 
@@ -308,12 +336,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Adapt to different abilities
 
 - [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
+- [Dear Horse, Please Come Home — Chapter 10 — Abilene: the letterbox](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md#L1113-L1134) · fiction. A fictional correspondent adapts the height of a mailbox to its intended users rather than assuming the earlier arrangement fits everyone.
+- [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 
 ### Check applicability
 
 - [The Impossible Institute — Research Notes — A seabed can have a biological history](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1328-L1334) · research note. The book points to a study of biological influences on sandy-substrate stability and explains that it does not establish the imagined harbor's structural behavior.
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
 - [The Impossible Institute — Research Notes — A correction can arrive at the wrong time](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318) · research note. The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.
+- [Dear Horse, Please Come Home — Chapter 10 — Abilene: the letterbox](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md#L1113-L1134) · fiction. A fictional correspondent adapts the height of a mailbox to its intended users rather than assuming the earlier arrangement fits everyone.
 
 ### Check coverage before generalizing
 
@@ -330,6 +361,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 - [The Walk to the Telephone — Friday and Long distance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fa9b3886cad4a24e21bf66aa73b40e95177ff2f3/books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md#L92-L130) · fiction. A fictional child compares her own experience of receiving a call with another observer's account, discovering what each viewpoint adds.
+- [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 
 ### Check for double counting
 
@@ -374,6 +406,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: competing models](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L94-L100) · fiction. A fictional watershed model compares ground elevations, floodplain changes and levee conditions while preserving a missing gauge reading.
 
+### Correct at comparable prominence
+
+- [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
+
 ### Design for a reader
 
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
@@ -382,6 +418,11 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Distinguish a promise from delivery
 
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
+
+### Distinguish availability from permission
+
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
 
 ### Distinguish capability from historical use
 
@@ -434,6 +475,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) · fiction. A fictional novice's explanation fails when the reader cannot see the example, showing why access to a reference must be checked rather than assumed.
 - [The First Edition of Everything — Something I left out](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L56-L92) · fiction. Two fictional characters use a familiar shared signal to communicate and agree where the signal should come from.
+- [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 
 ### Keep evidence aligned with the claim
 
@@ -442,6 +484,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Keep missing evidence visible
 
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: competing models](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L94-L100) · fiction. A fictional watershed model compares ground elevations, floodplain changes and levee conditions while preserving a missing gauge reading.
+- [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 
 ### Keep obligations separately identifiable
 
@@ -476,10 +519,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
 - [You Go First — Friday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/we-saved-you-a-seat/113-you-go-first.md#L46-L102) · fiction. A sister offers the other a turn, waits for her to choose the words, and responds in her own voice rather than merely echoing.
 - [The Walk to the Telephone — Friday and Long distance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fa9b3886cad4a24e21bf66aa73b40e95177ff2f3/books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md#L92-L130) · fiction. A fictional child compares her own experience of receiving a call with another observer's account, discovering what each viewpoint adds.
+- [Dear Horse, Please Come Home — Chapter 10 — Abilene: the letterbox](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md#L1113-L1134) · fiction. A fictional correspondent adapts the height of a mailbox to its intended users rather than assuming the earlier arrangement fits everyone.
+- [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 
 ### Preserve disagreement
 
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
 
 ### Preserve previous work
 
@@ -516,6 +562,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Respect another person's choice
 
 - [The First Edition of Everything — Something I left out](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L56-L92) · fiction. Two fictional characters use a familiar shared signal to communicate and agree where the signal should come from.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
 
 ### Respect consent
 
@@ -578,13 +626,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
 - [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
+- [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
 
 ## Topics still being recovered
 
 - Minerals, geology and mineral physics: the fictional mineral and its invented defect-pinning experiment in *The Impossible Institute*, along with related research notes on physical memory, general frequency response and sandy substrates are discoverable. A fictional watershed story also offers a lesson about ground elevation and missing measurements. These are not demonstrated thren technology, actual geological observations or mineral-specific measurements.
 - Historical beliefs and materials history: passages from *The Sun on Trial* point to archaeological objects, cultural imagery, ritual practices and an ancient literary reference to a transparent material. These are not identifications of a particular crystal species or evidence of crystal-healing beliefs.
 - Still missing: verified mining chronology, mineral identification and measured properties, mineral-specific physics and frequencies, commodity trade and prices, and historical or cultural beliefs specifically about crystal healing. Do not treat fiction or an ancient literary reference as scientific evidence of healing.
-- Economics: fictional public-finance, procurement, invoice reconciliation, distinct obligations, payment reserves, inventory readiness, resource capacity, cost-comparison, alternative land-use funding and delayed-payment costs are indexed, not real commodity-market data or legal guidance. Earlier research may be missing from the present public archive; no claim of absence is made, and private research is not indexed here.
+- Economics: fictional public-finance, procurement, invoice reconciliation, distinct obligations, payment reserves, inventory readiness, resource capacity, cost-comparison, alternative land-use funding, delayed-payment costs and shared-resource allocation are indexed, not real commodity-market data or legal guidance. Earlier research may be missing from the present public archive; no claim of absence is made, and private research is not indexed here.
 
 ## How the map grows
 

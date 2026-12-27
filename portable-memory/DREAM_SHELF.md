@@ -16,6 +16,7 @@ Come in through whichever door suits you. You can read a story just because it d
 - [We Saved You a Seat](../books/we-saved-you-a-seat/README.md) — short stories for reading aloud.
 - [The Library That Learned to Teach](../books/the-library-that-learned-to-teach/README.md) — a storybook school.
 - [A Field Guide to Each Other](../books/a-field-guide-to-each-other/README.md) — questions about human and artificial intelligence.
+- [Dear Horse, Please Come Home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md) — an original Western in letters; ten chapters, with optional reading and listening formats linked in the edition.
 - [Browse the existing free book catalog](../CATALOG.md).
 
 ## Skill door
@@ -47,6 +48,8 @@ Pick a question, then try the related skill or read a story.
 | Does a paid or listed resource mean it is ready when someone needs it? | [Verify usable resource availability](CARRY_THE_LANTERN.md#verify-usable-resource-availability) · [The Inheritance of Maintenance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) |
 | How can we teach when the learner cannot see the example? | [Ground teaching in a shared reference](CARRY_THE_LANTERN.md#ground-teaching-in-a-shared-reference) · [The First Edition of Everything](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md) |
 | Can a cleanup rule remove a genuine signal? | [Check what filtering removes](CARRY_THE_LANTERN.md#check-what-filtering-removes) · [The Impossible Institute](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) |
+
+| When a widely seen claim turns out to be wrong, how visible should the correction be? | [Correct at comparable prominence](CARRY_THE_LANTERN.md#correct-at-comparable-prominence) · [The Standing Ovation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) |
 
 ## The room for things we don't know yet
 
