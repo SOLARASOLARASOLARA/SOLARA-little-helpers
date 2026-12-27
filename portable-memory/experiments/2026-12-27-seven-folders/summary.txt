@@ -1,0 +1,17 @@
+book.md SHA-256 9f550d7dcbbab48847de38c23c8cf5bd69eb3f02a504c14d8658017880cd373b
+Results per 7 layouts including original. Ordered unique, repeated, elsewhere.
+current at root                root only  [7, 7, 7]  opens= 7 wrong claims=0
+current at root                all cards  [7, 7, 7]  opens= 7 wrong claims=0
+current at root                scan       [7, 7, 7]  opens=28 wrong claims=0
+current nested                 root only  [0, 0, 0]  opens= 0 wrong claims=0
+current nested                 all cards  [7, 7, 7]  opens= 7 wrong claims=0
+current nested                 scan       [7, 7, 7]  opens=28 wrong claims=0
+old at root + current nested   root only  [1, 1, 1]  opens= 7 wrong claims=0
+old at root + current nested   all cards  [7, 7, 7]  opens=13 wrong claims=0
+old at root + current nested   scan       [7, 7, 7]  opens=28 wrong claims=0
+old at root only               root only  [1, 1, 1]  opens= 7 wrong claims=0
+old at root only               all cards  [1, 1, 1]  opens= 7 wrong claims=0
+old at root only               scan       [7, 7, 7]  opens=28 wrong claims=0
+no catalog                     root only  [0, 0, 0]  opens= 0 wrong claims=0
+no catalog                     all cards  [0, 0, 0]  opens= 0 wrong claims=0
+no catalog                     scan       [7, 7, 7]  opens=28 wrong claims=0

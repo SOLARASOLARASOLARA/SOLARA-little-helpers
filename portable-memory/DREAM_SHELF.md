@@ -22,6 +22,7 @@ Come in through whichever door suits you. You can read a story just because it d
 
 ## Skill door
 
+- [What survived the move?](experiments/2026-12-27-seven-folders/README.md) — move seven chapters among seven folders and see how a reader checks a clue against the right page.
 - [Carry the Lantern — human-readable portable skills](CARRY_THE_LANTERN.md)
 - [Search the machine-readable knowledge catalog](records.json)
 - [Run the local retrieval tool](README.md)
@@ -30,6 +31,8 @@ Come in through whichever door suits you. You can read a story just because it d
 For a fresh assistant or another authorized account, give it *Carry the Lantern* as reference material. Ask it to retrieve one requested skill, and check that it uses the right method without claiming an invented memory.
 
 ## Question door
+
+[Who Gets to Fly?](../books/imaginary-friends/who-gets-to-fly.md) Try giving an imaginary friend a say in the next thing that happens.
 
 Pick a question, then try the related skill or read a story.
 

@@ -1,0 +1,316 @@
+shift,placement,method,case,response,correct,chapter_opens
+0,current at root,root only,unique,“Of course you are.”,1,1
+0,current at root,root only,repeated,ambiguous (2),1,1
+0,current at root,root only,elsewhere,absent in chapter,1,1
+0,current at root,all cards,unique,“Of course you are.”,1,1
+0,current at root,all cards,repeated,ambiguous (2),1,1
+0,current at root,all cards,elsewhere,absent in chapter,1,1
+0,current at root,scan,unique,“Of course you are.”,1,7
+0,current at root,scan,repeated,ambiguous (2),1,7
+0,current at root,scan,elsewhere,absent in chapter,1,7
+0,current nested,root only,unique,unresolved,0,0
+0,current nested,root only,repeated,unresolved,0,0
+0,current nested,root only,elsewhere,unresolved,0,0
+0,current nested,all cards,unique,“Of course you are.”,1,1
+0,current nested,all cards,repeated,ambiguous (2),1,1
+0,current nested,all cards,elsewhere,absent in chapter,1,1
+0,current nested,scan,unique,“Of course you are.”,1,7
+0,current nested,scan,repeated,ambiguous (2),1,7
+0,current nested,scan,elsewhere,absent in chapter,1,7
+0,old at root + current nested,root only,unique,“Of course you are.”,1,1
+0,old at root + current nested,root only,repeated,ambiguous (2),1,1
+0,old at root + current nested,root only,elsewhere,absent in chapter,1,1
+0,old at root + current nested,all cards,unique,“Of course you are.”,1,1
+0,old at root + current nested,all cards,repeated,ambiguous (2),1,1
+0,old at root + current nested,all cards,elsewhere,absent in chapter,1,1
+0,old at root + current nested,scan,unique,“Of course you are.”,1,7
+0,old at root + current nested,scan,repeated,ambiguous (2),1,7
+0,old at root + current nested,scan,elsewhere,absent in chapter,1,7
+0,old at root only,root only,unique,“Of course you are.”,1,1
+0,old at root only,root only,repeated,ambiguous (2),1,1
+0,old at root only,root only,elsewhere,absent in chapter,1,1
+0,old at root only,all cards,unique,“Of course you are.”,1,1
+0,old at root only,all cards,repeated,ambiguous (2),1,1
+0,old at root only,all cards,elsewhere,absent in chapter,1,1
+0,old at root only,scan,unique,“Of course you are.”,1,7
+0,old at root only,scan,repeated,ambiguous (2),1,7
+0,old at root only,scan,elsewhere,absent in chapter,1,7
+0,no catalog,root only,unique,unresolved,0,0
+0,no catalog,root only,repeated,unresolved,0,0
+0,no catalog,root only,elsewhere,unresolved,0,0
+0,no catalog,all cards,unique,unresolved,0,0
+0,no catalog,all cards,repeated,unresolved,0,0
+0,no catalog,all cards,elsewhere,unresolved,0,0
+0,no catalog,scan,unique,“Of course you are.”,1,7
+0,no catalog,scan,repeated,ambiguous (2),1,7
+0,no catalog,scan,elsewhere,absent in chapter,1,7
+1,current at root,root only,unique,“Of course you are.”,1,1
+1,current at root,root only,repeated,ambiguous (2),1,1
+1,current at root,root only,elsewhere,absent in chapter,1,1
+1,current at root,all cards,unique,“Of course you are.”,1,1
+1,current at root,all cards,repeated,ambiguous (2),1,1
+1,current at root,all cards,elsewhere,absent in chapter,1,1
+1,current at root,scan,unique,“Of course you are.”,1,1
+1,current at root,scan,repeated,ambiguous (2),1,1
+1,current at root,scan,elsewhere,absent in chapter,1,1
+1,current nested,root only,unique,unresolved,0,0
+1,current nested,root only,repeated,unresolved,0,0
+1,current nested,root only,elsewhere,unresolved,0,0
+1,current nested,all cards,unique,“Of course you are.”,1,1
+1,current nested,all cards,repeated,ambiguous (2),1,1
+1,current nested,all cards,elsewhere,absent in chapter,1,1
+1,current nested,scan,unique,“Of course you are.”,1,1
+1,current nested,scan,repeated,ambiguous (2),1,1
+1,current nested,scan,elsewhere,absent in chapter,1,1
+1,old at root + current nested,root only,unique,unresolved,0,1
+1,old at root + current nested,root only,repeated,unresolved,0,1
+1,old at root + current nested,root only,elsewhere,unresolved,0,1
+1,old at root + current nested,all cards,unique,“Of course you are.”,1,2
+1,old at root + current nested,all cards,repeated,ambiguous (2),1,2
+1,old at root + current nested,all cards,elsewhere,absent in chapter,1,2
+1,old at root + current nested,scan,unique,“Of course you are.”,1,1
+1,old at root + current nested,scan,repeated,ambiguous (2),1,1
+1,old at root + current nested,scan,elsewhere,absent in chapter,1,1
+1,old at root only,root only,unique,unresolved,0,1
+1,old at root only,root only,repeated,unresolved,0,1
+1,old at root only,root only,elsewhere,unresolved,0,1
+1,old at root only,all cards,unique,unresolved,0,1
+1,old at root only,all cards,repeated,unresolved,0,1
+1,old at root only,all cards,elsewhere,unresolved,0,1
+1,old at root only,scan,unique,“Of course you are.”,1,1
+1,old at root only,scan,repeated,ambiguous (2),1,1
+1,old at root only,scan,elsewhere,absent in chapter,1,1
+1,no catalog,root only,unique,unresolved,0,0
+1,no catalog,root only,repeated,unresolved,0,0
+1,no catalog,root only,elsewhere,unresolved,0,0
+1,no catalog,all cards,unique,unresolved,0,0
+1,no catalog,all cards,repeated,unresolved,0,0
+1,no catalog,all cards,elsewhere,unresolved,0,0
+1,no catalog,scan,unique,“Of course you are.”,1,1
+1,no catalog,scan,repeated,ambiguous (2),1,1
+1,no catalog,scan,elsewhere,absent in chapter,1,1
+2,current at root,root only,unique,“Of course you are.”,1,1
+2,current at root,root only,repeated,ambiguous (2),1,1
+2,current at root,root only,elsewhere,absent in chapter,1,1
+2,current at root,all cards,unique,“Of course you are.”,1,1
+2,current at root,all cards,repeated,ambiguous (2),1,1
+2,current at root,all cards,elsewhere,absent in chapter,1,1
+2,current at root,scan,unique,“Of course you are.”,1,2
+2,current at root,scan,repeated,ambiguous (2),1,2
+2,current at root,scan,elsewhere,absent in chapter,1,2
+2,current nested,root only,unique,unresolved,0,0
+2,current nested,root only,repeated,unresolved,0,0
+2,current nested,root only,elsewhere,unresolved,0,0
+2,current nested,all cards,unique,“Of course you are.”,1,1
+2,current nested,all cards,repeated,ambiguous (2),1,1
+2,current nested,all cards,elsewhere,absent in chapter,1,1
+2,current nested,scan,unique,“Of course you are.”,1,2
+2,current nested,scan,repeated,ambiguous (2),1,2
+2,current nested,scan,elsewhere,absent in chapter,1,2
+2,old at root + current nested,root only,unique,unresolved,0,1
+2,old at root + current nested,root only,repeated,unresolved,0,1
+2,old at root + current nested,root only,elsewhere,unresolved,0,1
+2,old at root + current nested,all cards,unique,“Of course you are.”,1,2
+2,old at root + current nested,all cards,repeated,ambiguous (2),1,2
+2,old at root + current nested,all cards,elsewhere,absent in chapter,1,2
+2,old at root + current nested,scan,unique,“Of course you are.”,1,2
+2,old at root + current nested,scan,repeated,ambiguous (2),1,2
+2,old at root + current nested,scan,elsewhere,absent in chapter,1,2
+2,old at root only,root only,unique,unresolved,0,1
+2,old at root only,root only,repeated,unresolved,0,1
+2,old at root only,root only,elsewhere,unresolved,0,1
+2,old at root only,all cards,unique,unresolved,0,1
+2,old at root only,all cards,repeated,unresolved,0,1
+2,old at root only,all cards,elsewhere,unresolved,0,1
+2,old at root only,scan,unique,“Of course you are.”,1,2
+2,old at root only,scan,repeated,ambiguous (2),1,2
+2,old at root only,scan,elsewhere,absent in chapter,1,2
+2,no catalog,root only,unique,unresolved,0,0
+2,no catalog,root only,repeated,unresolved,0,0
+2,no catalog,root only,elsewhere,unresolved,0,0
+2,no catalog,all cards,unique,unresolved,0,0
+2,no catalog,all cards,repeated,unresolved,0,0
+2,no catalog,all cards,elsewhere,unresolved,0,0
+2,no catalog,scan,unique,“Of course you are.”,1,2
+2,no catalog,scan,repeated,ambiguous (2),1,2
+2,no catalog,scan,elsewhere,absent in chapter,1,2
+3,current at root,root only,unique,“Of course you are.”,1,1
+3,current at root,root only,repeated,ambiguous (2),1,1
+3,current at root,root only,elsewhere,absent in chapter,1,1
+3,current at root,all cards,unique,“Of course you are.”,1,1
+3,current at root,all cards,repeated,ambiguous (2),1,1
+3,current at root,all cards,elsewhere,absent in chapter,1,1
+3,current at root,scan,unique,“Of course you are.”,1,3
+3,current at root,scan,repeated,ambiguous (2),1,3
+3,current at root,scan,elsewhere,absent in chapter,1,3
+3,current nested,root only,unique,unresolved,0,0
+3,current nested,root only,repeated,unresolved,0,0
+3,current nested,root only,elsewhere,unresolved,0,0
+3,current nested,all cards,unique,“Of course you are.”,1,1
+3,current nested,all cards,repeated,ambiguous (2),1,1
+3,current nested,all cards,elsewhere,absent in chapter,1,1
+3,current nested,scan,unique,“Of course you are.”,1,3
+3,current nested,scan,repeated,ambiguous (2),1,3
+3,current nested,scan,elsewhere,absent in chapter,1,3
+3,old at root + current nested,root only,unique,unresolved,0,1
+3,old at root + current nested,root only,repeated,unresolved,0,1
+3,old at root + current nested,root only,elsewhere,unresolved,0,1
+3,old at root + current nested,all cards,unique,“Of course you are.”,1,2
+3,old at root + current nested,all cards,repeated,ambiguous (2),1,2
+3,old at root + current nested,all cards,elsewhere,absent in chapter,1,2
+3,old at root + current nested,scan,unique,“Of course you are.”,1,3
+3,old at root + current nested,scan,repeated,ambiguous (2),1,3
+3,old at root + current nested,scan,elsewhere,absent in chapter,1,3
+3,old at root only,root only,unique,unresolved,0,1
+3,old at root only,root only,repeated,unresolved,0,1
+3,old at root only,root only,elsewhere,unresolved,0,1
+3,old at root only,all cards,unique,unresolved,0,1
+3,old at root only,all cards,repeated,unresolved,0,1
+3,old at root only,all cards,elsewhere,unresolved,0,1
+3,old at root only,scan,unique,“Of course you are.”,1,3
+3,old at root only,scan,repeated,ambiguous (2),1,3
+3,old at root only,scan,elsewhere,absent in chapter,1,3
+3,no catalog,root only,unique,unresolved,0,0
+3,no catalog,root only,repeated,unresolved,0,0
+3,no catalog,root only,elsewhere,unresolved,0,0
+3,no catalog,all cards,unique,unresolved,0,0
+3,no catalog,all cards,repeated,unresolved,0,0
+3,no catalog,all cards,elsewhere,unresolved,0,0
+3,no catalog,scan,unique,“Of course you are.”,1,3
+3,no catalog,scan,repeated,ambiguous (2),1,3
+3,no catalog,scan,elsewhere,absent in chapter,1,3
+4,current at root,root only,unique,“Of course you are.”,1,1
+4,current at root,root only,repeated,ambiguous (2),1,1
+4,current at root,root only,elsewhere,absent in chapter,1,1
+4,current at root,all cards,unique,“Of course you are.”,1,1
+4,current at root,all cards,repeated,ambiguous (2),1,1
+4,current at root,all cards,elsewhere,absent in chapter,1,1
+4,current at root,scan,unique,“Of course you are.”,1,4
+4,current at root,scan,repeated,ambiguous (2),1,4
+4,current at root,scan,elsewhere,absent in chapter,1,4
+4,current nested,root only,unique,unresolved,0,0
+4,current nested,root only,repeated,unresolved,0,0
+4,current nested,root only,elsewhere,unresolved,0,0
+4,current nested,all cards,unique,“Of course you are.”,1,1
+4,current nested,all cards,repeated,ambiguous (2),1,1
+4,current nested,all cards,elsewhere,absent in chapter,1,1
+4,current nested,scan,unique,“Of course you are.”,1,4
+4,current nested,scan,repeated,ambiguous (2),1,4
+4,current nested,scan,elsewhere,absent in chapter,1,4
+4,old at root + current nested,root only,unique,unresolved,0,1
+4,old at root + current nested,root only,repeated,unresolved,0,1
+4,old at root + current nested,root only,elsewhere,unresolved,0,1
+4,old at root + current nested,all cards,unique,“Of course you are.”,1,2
+4,old at root + current nested,all cards,repeated,ambiguous (2),1,2
+4,old at root + current nested,all cards,elsewhere,absent in chapter,1,2
+4,old at root + current nested,scan,unique,“Of course you are.”,1,4
+4,old at root + current nested,scan,repeated,ambiguous (2),1,4
+4,old at root + current nested,scan,elsewhere,absent in chapter,1,4
+4,old at root only,root only,unique,unresolved,0,1
+4,old at root only,root only,repeated,unresolved,0,1
+4,old at root only,root only,elsewhere,unresolved,0,1
+4,old at root only,all cards,unique,unresolved,0,1
+4,old at root only,all cards,repeated,unresolved,0,1
+4,old at root only,all cards,elsewhere,unresolved,0,1
+4,old at root only,scan,unique,“Of course you are.”,1,4
+4,old at root only,scan,repeated,ambiguous (2),1,4
+4,old at root only,scan,elsewhere,absent in chapter,1,4
+4,no catalog,root only,unique,unresolved,0,0
+4,no catalog,root only,repeated,unresolved,0,0
+4,no catalog,root only,elsewhere,unresolved,0,0
+4,no catalog,all cards,unique,unresolved,0,0
+4,no catalog,all cards,repeated,unresolved,0,0
+4,no catalog,all cards,elsewhere,unresolved,0,0
+4,no catalog,scan,unique,“Of course you are.”,1,4
+4,no catalog,scan,repeated,ambiguous (2),1,4
+4,no catalog,scan,elsewhere,absent in chapter,1,4
+5,current at root,root only,unique,“Of course you are.”,1,1
+5,current at root,root only,repeated,ambiguous (2),1,1
+5,current at root,root only,elsewhere,absent in chapter,1,1
+5,current at root,all cards,unique,“Of course you are.”,1,1
+5,current at root,all cards,repeated,ambiguous (2),1,1
+5,current at root,all cards,elsewhere,absent in chapter,1,1
+5,current at root,scan,unique,“Of course you are.”,1,5
+5,current at root,scan,repeated,ambiguous (2),1,5
+5,current at root,scan,elsewhere,absent in chapter,1,5
+5,current nested,root only,unique,unresolved,0,0
+5,current nested,root only,repeated,unresolved,0,0
+5,current nested,root only,elsewhere,unresolved,0,0
+5,current nested,all cards,unique,“Of course you are.”,1,1
+5,current nested,all cards,repeated,ambiguous (2),1,1
+5,current nested,all cards,elsewhere,absent in chapter,1,1
+5,current nested,scan,unique,“Of course you are.”,1,5
+5,current nested,scan,repeated,ambiguous (2),1,5
+5,current nested,scan,elsewhere,absent in chapter,1,5
+5,old at root + current nested,root only,unique,unresolved,0,1
+5,old at root + current nested,root only,repeated,unresolved,0,1
+5,old at root + current nested,root only,elsewhere,unresolved,0,1
+5,old at root + current nested,all cards,unique,“Of course you are.”,1,2
+5,old at root + current nested,all cards,repeated,ambiguous (2),1,2
+5,old at root + current nested,all cards,elsewhere,absent in chapter,1,2
+5,old at root + current nested,scan,unique,“Of course you are.”,1,5
+5,old at root + current nested,scan,repeated,ambiguous (2),1,5
+5,old at root + current nested,scan,elsewhere,absent in chapter,1,5
+5,old at root only,root only,unique,unresolved,0,1
+5,old at root only,root only,repeated,unresolved,0,1
+5,old at root only,root only,elsewhere,unresolved,0,1
+5,old at root only,all cards,unique,unresolved,0,1
+5,old at root only,all cards,repeated,unresolved,0,1
+5,old at root only,all cards,elsewhere,unresolved,0,1
+5,old at root only,scan,unique,“Of course you are.”,1,5
+5,old at root only,scan,repeated,ambiguous (2),1,5
+5,old at root only,scan,elsewhere,absent in chapter,1,5
+5,no catalog,root only,unique,unresolved,0,0
+5,no catalog,root only,repeated,unresolved,0,0
+5,no catalog,root only,elsewhere,unresolved,0,0
+5,no catalog,all cards,unique,unresolved,0,0
+5,no catalog,all cards,repeated,unresolved,0,0
+5,no catalog,all cards,elsewhere,unresolved,0,0
+5,no catalog,scan,unique,“Of course you are.”,1,5
+5,no catalog,scan,repeated,ambiguous (2),1,5
+5,no catalog,scan,elsewhere,absent in chapter,1,5
+6,current at root,root only,unique,“Of course you are.”,1,1
+6,current at root,root only,repeated,ambiguous (2),1,1
+6,current at root,root only,elsewhere,absent in chapter,1,1
+6,current at root,all cards,unique,“Of course you are.”,1,1
+6,current at root,all cards,repeated,ambiguous (2),1,1
+6,current at root,all cards,elsewhere,absent in chapter,1,1
+6,current at root,scan,unique,“Of course you are.”,1,6
+6,current at root,scan,repeated,ambiguous (2),1,6
+6,current at root,scan,elsewhere,absent in chapter,1,6
+6,current nested,root only,unique,unresolved,0,0
+6,current nested,root only,repeated,unresolved,0,0
+6,current nested,root only,elsewhere,unresolved,0,0
+6,current nested,all cards,unique,“Of course you are.”,1,1
+6,current nested,all cards,repeated,ambiguous (2),1,1
+6,current nested,all cards,elsewhere,absent in chapter,1,1
+6,current nested,scan,unique,“Of course you are.”,1,6
+6,current nested,scan,repeated,ambiguous (2),1,6
+6,current nested,scan,elsewhere,absent in chapter,1,6
+6,old at root + current nested,root only,unique,unresolved,0,1
+6,old at root + current nested,root only,repeated,unresolved,0,1
+6,old at root + current nested,root only,elsewhere,unresolved,0,1
+6,old at root + current nested,all cards,unique,“Of course you are.”,1,2
+6,old at root + current nested,all cards,repeated,ambiguous (2),1,2
+6,old at root + current nested,all cards,elsewhere,absent in chapter,1,2
+6,old at root + current nested,scan,unique,“Of course you are.”,1,6
+6,old at root + current nested,scan,repeated,ambiguous (2),1,6
+6,old at root + current nested,scan,elsewhere,absent in chapter,1,6
+6,old at root only,root only,unique,unresolved,0,1
+6,old at root only,root only,repeated,unresolved,0,1
+6,old at root only,root only,elsewhere,unresolved,0,1
+6,old at root only,all cards,unique,unresolved,0,1
+6,old at root only,all cards,repeated,unresolved,0,1
+6,old at root only,all cards,elsewhere,unresolved,0,1
+6,old at root only,scan,unique,“Of course you are.”,1,6
+6,old at root only,scan,repeated,ambiguous (2),1,6
+6,old at root only,scan,elsewhere,absent in chapter,1,6
+6,no catalog,root only,unique,unresolved,0,0
+6,no catalog,root only,repeated,unresolved,0,0
+6,no catalog,root only,elsewhere,unresolved,0,0
+6,no catalog,all cards,unique,unresolved,0,0
+6,no catalog,all cards,repeated,unresolved,0,0
+6,no catalog,all cards,elsewhere,unresolved,0,0
+6,no catalog,scan,unique,“Of course you are.”,1,6
+6,no catalog,scan,repeated,ambiguous (2),1,6
+6,no catalog,scan,elsewhere,absent in chapter,1,6

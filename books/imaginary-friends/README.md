@@ -10,4 +10,8 @@ Every evening, a tiny door opens under the kitchen wall. On the other side is a 
 
 A silverfish in a walnut boat wants one person to see him off. The whole family volunteers.
 
+## A game for after the story
+
+[**Play Who Gets to Fly?**](who-gets-to-fly.md) · A read-aloud game for two kids, even if both of them are grown. Guess what SOLARA wants, give her a turn, then swap seats.
+
 Published by House of Return Paths LLC · [Edition notes and noncommercial sharing](01-the-day-we-all-got-an-archie/EDITION.md)

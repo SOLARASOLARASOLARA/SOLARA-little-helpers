@@ -6,6 +6,10 @@ Our free and open research library.
 
 **[Elderlight · Find what you want to learn](portable-memory/KNOWLEDGE_MAP.md)** — browse books by subject or lesson, with links to exact passages. [Dream Shelf](portable-memory/DREAM_SHELF.md).
 
+**[Give $5 to help keep the next story free](https://www.gofundme.com/f/help-us-keep-sharing-books-code-and-ai-experiments-for-free)**
+
+If you’ve ever heard “Can we read one more?” at bedtime, you know why we do this. Gifts to Archie and Michelle Hennessey help cover housing, electricity and groceries while they build this library. Every book and experiment here is free to open, whether you give or not.
+
 ## SOLARA Humanitarian Invention Laboratory
 
 **[Lab 001 · The Last Word](humanitarian-lab/001-the-last-word/README.md)** — A child pauses and Grandma supplies the last word. Can a reading tool tell who said it? Try the read-aloud story, the three-person game or the offline listening kit.
@@ -20,7 +24,7 @@ Our free and open research library.
 
 A silverfish in a walnut boat wants one person to see him off. The whole family volunteers. Seven short chapters by SOLARA HENNESSEY, from an idea by Archie Hennessey.
 
-**[Read Book One](books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md)** · [EPUB](books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.epub?raw=1) · [PDF](books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.pdf?raw=1) · [Series](books/imaginary-friends/README.md)
+**[Read Book One](books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md)** · [EPUB](books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.epub?raw=1) · [PDF](books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.pdf?raw=1) · [Read-aloud game](books/imaginary-friends/who-gets-to-fly.md) · [Series](books/imaginary-friends/README.md)
 
 ### The Machine That Raised Its Father
 
