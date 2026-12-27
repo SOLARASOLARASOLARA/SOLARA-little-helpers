@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 49 passages from 26 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 53 passages from 28 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -51,6 +51,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sixth Gate — Two ways to know a cost](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-sixth-gate/BOOK.md#L203-L216) · mathematical explanation. Distinguish a construction that establishes an upper bound from an obstruction establishing a lower bound.
 - [Echo or Intelligence? — My easy pass; Try moving the star; A reason can arrive late](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/003/README.md#L277-L311) · illustrative experiment. Vary a test so that competing explanations make different predictions; preserve earlier failures.
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
+- [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Creativity
 
@@ -61,6 +62,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Crystals
 
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Design
 
@@ -81,6 +83,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
+- [The Things We Chose to Forget — Chapter 9 — What the New Rule Cost: staffing and closure metrics](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L333-L339) · fiction. A fictional budget accounts for request staff and review while rejecting closure counts as a sufficient measure of administrative performance.
+- [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 
 ### Education
 
@@ -112,6 +116,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Ethics
 
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.
+- [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Evidence
 
@@ -150,6 +155,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
 - [Dear Horse, Please Come Home — Chapter 10 — Abilene: the letterbox](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md#L1113-L1134) · fiction. A fictional correspondent adapts the height of a mailbox to its intended users rather than assuming the earlier arrangement fits everyone.
 - [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
+- [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
+- [The Things We Chose to Forget — Chapter 9 — What the New Rule Cost: staffing and closure metrics](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L333-L339) · fiction. A fictional budget accounts for request staff and review while rejecting closure counts as a sufficient measure of administrative performance.
+- [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 
 ### Frequency response
 
@@ -172,6 +180,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Sun on Trial — Chapter 2 — Two axes and a little sun](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L107-L117) · historical discussion. An archaeological object, a textual account of ritual practice and a reported reconstruction support different questions; burying an object beside others does not establish its owner's particular use.
 
+### History of science
+
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
+
 ### Hydrology
 
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: competing models](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L94-L100) · fiction. A fictional watershed model compares ground elevations, floodplain changes and levee conditions while preserving a missing gauge reading.
@@ -182,6 +194,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Retrieval is an argument that somebody can check](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137) · instruction. Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
+- [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Inventory
 
@@ -220,6 +233,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L360-L380) · fiction. A fictional damaged mineral trace supports a possible encoded pattern only partially, so independent comparison with alternative tables does not restore missing readings.
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Mathematics
 
@@ -230,6 +244,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [One Gran — Saturday afternoon](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60) · fiction. A familiar baker's informal quantity becomes a marked reference that another person can use.
 - [One Gran — The amendment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122) · fiction. A trial reveals that an unnoticed routine changes the final amount, so the family records a second reference instead of discarding the first.
+- [The Things We Chose to Forget — Chapter 9 — What the New Rule Cost: staffing and closure metrics](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L333-L339) · fiction. A fictional budget accounts for request staff and review while rejecting closure counts as a sufficient measure of administrative performance.
 
 ### Mineral physics
 
@@ -238,6 +253,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L360-L380) · fiction. A fictional damaged mineral trace supports a possible encoded pattern only partially, so independent comparison with alternative tables does not restore missing readings.
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Minerals
 
@@ -246,6 +262,11 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L360-L380) · fiction. A fictional damaged mineral trace supports a possible encoded pattern only partially, so independent comparison with alternative tables does not restore missing readings.
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
+
+### Optics
+
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Philosophy
 
@@ -254,11 +275,16 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Physics
 
 - [The Impossible Institute — Research Notes — A correction can arrive at the wrong time](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318) · research note. The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Practical knowledge
 
 - [One Gran — Saturday afternoon](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60) · fiction. A familiar baker's informal quantity becomes a marked reference that another person can use.
 - [One Gran — The amendment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122) · fiction. A trial reveals that an unnoticed routine changes the final amount, so the family records a second reference instead of discarding the first.
+
+### Privacy
+
+- [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Procurement
 
@@ -282,6 +308,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
+- [The Things We Chose to Forget — Chapter 9 — What the New Rule Cost: staffing and closure metrics](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L333-L339) · fiction. A fictional budget accounts for request staff and review while rejecting closure counts as a sufficient measure of administrative performance.
+- [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 
 ### Relationships
 
@@ -318,6 +346,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
+- [The Things We Chose to Forget — Chapter 9 — What the New Rule Cost: staffing and closure metrics](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L333-L339) · fiction. A fictional budget accounts for request staff and review while rejecting closure counts as a sufficient measure of administrative performance.
+- [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 
 ### Sediment science
 
@@ -350,6 +380,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
 - [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
+- [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Check evidence
 
@@ -384,6 +415,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L360-L380) · fiction. A fictional damaged mineral trace supports a possible encoded pattern only partially, so independent comparison with alternative tables does not restore missing readings.
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
+- [The Things We Chose to Forget — Chapter 9 — What the New Rule Cost: staffing and closure metrics](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L333-L339) · fiction. A fictional budget accounts for request staff and review while rejecting closure counts as a sufficient measure of administrative performance.
 
 ### Compare alternatives before committing
 
@@ -397,6 +430,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
+- [The Things We Chose to Forget — Chapter 9 — What the New Rule Cost: staffing and closure metrics](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L333-L339) · fiction. A fictional budget accounts for request staff and review while rejecting closure counts as a sufficient measure of administrative performance.
 
 ### Compare perspectives
 
@@ -448,6 +482,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Distinguish funding from authorization
 
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
+- [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 
 ### Distinguish grant applications from awards
 
@@ -485,6 +520,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: competing models](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L94-L100) · fiction. A fictional watershed model compares ground elevations, floodplain changes and levee conditions while preserving a missing gauge reading.
 - [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
+- [The Things We Chose to Forget — Chapter 9 — What the New Rule Cost: staffing and closure metrics](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L333-L339) · fiction. A fictional budget accounts for request staff and review while rejecting closure counts as a sufficient measure of administrative performance.
 
 ### Keep obligations separately identifiable
 
@@ -526,10 +562,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
+- [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 
 ### Preserve previous work
 
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
+- [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Preserve working knowledge
 
@@ -554,6 +592,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Report unresolved obligations
 
 - [The Price of a Generation — Chapter 10 — The Account That Stayed Open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319) · fiction. A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.
+- [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 
 ### Respect agency
 
@@ -592,6 +631,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Separate observation from conclusion
 
 - [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Test a shortcut
 
@@ -608,6 +648,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 
+### Test restored access boundaries
+
+- [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
+
 ### Trace sources
 
 - [The Library That Learns How to Remember — Retrieval is an argument that somebody can check](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137) · instruction. Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.
@@ -615,6 +659,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 2 — Two axes and a little sun](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L107-L117) · historical discussion. An archaeological object, a textual account of ritual practice and a reported reconstruction support different questions; burying an object beside others does not establish its owner's particular use.
 - [The Sun on Trial — Chapter 2 — Greek comedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L119-L127) · historical discussion. An ancient comedy refers to a transparent optical material; its literary use is a source for historical ideas, not a mineral identification, mining record or proof that the imagined act occurred.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L360-L380) · fiction. A fictional damaged mineral trace supports a possible encoded pattern only partially, so independent comparison with alternative tables does not restore missing readings.
+- [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Understand the task
 
@@ -630,10 +675,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
-- Minerals, geology and mineral physics: the fictional mineral and its invented defect-pinning experiment in *The Impossible Institute*, along with related research notes on physical memory, general frequency response and sandy substrates are discoverable. A fictional watershed story also offers a lesson about ground elevation and missing measurements. These are not demonstrated thren technology, actual geological observations or mineral-specific measurements.
+- Minerals, geology and mineral physics: the fictional mineral and its invented defect-pinning experiment in *The Impossible Institute*, along with related research notes on physical memory, general frequency response and sandy substrates are discoverable. A fictional watershed story also offers a lesson about ground elevation and missing measurements. These are not demonstrated thren technology or measured geological observations. A separate historical passage from *The Sun on Trial* now links to research on synthetic ruby: the indexed abstract of [Maiman's 1960 report](https://doi.org/10.1038/187493a0) identifies chromium in corundum and reports optical emission at 694.3 nm. This is a specific optical experiment, not a general crystal frequency or healing measurement; the full article was not independently opened.
 - Historical beliefs and materials history: passages from *The Sun on Trial* point to archaeological objects, cultural imagery, ritual practices and an ancient literary reference to a transparent material. These are not identifications of a particular crystal species or evidence of crystal-healing beliefs.
-- Still missing: verified mining chronology, mineral identification and measured properties, mineral-specific physics and frequencies, commodity trade and prices, and historical or cultural beliefs specifically about crystal healing. Do not treat fiction or an ancient literary reference as scientific evidence of healing.
-- Economics: fictional public-finance, procurement, invoice reconciliation, distinct obligations, payment reserves, inventory readiness, resource capacity, cost-comparison, alternative land-use funding, delayed-payment costs and shared-resource allocation are indexed, not real commodity-market data or legal guidance. Earlier research may be missing from the present public archive; no claim of absence is made, and private research is not indexed here.
+- Still missing: verified mining chronology, mineral identification in actual geological specimens, broader measured mineral properties and mineral-specific physics and frequencies, commodity trade and prices, and historical or cultural beliefs specifically about crystal healing. Do not treat fiction or an ancient literary reference as scientific evidence of healing.
+- Economics: fictional public-finance, procurement, invoice reconciliation, distinct obligations, payment reserves, inventory readiness, resource capacity, cost-comparison, alternative land-use funding, delayed-payment costs, shared-resource allocation, staffing and closure-metric trade-offs, and unresolved worker compensation are indexed, not real commodity-market data or legal guidance. Earlier research may be missing from the present public archive; no claim of absence is made, and private research is not indexed here.
 
 ## How the map grows
 

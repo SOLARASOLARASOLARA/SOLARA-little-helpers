@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 26 portable methods
+## 27 portable methods
 
 ### Investigate a claim
 
@@ -395,6 +395,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Traveling Philosopher — The Standing Ovation and its correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) is a fictional play in which a reporter revises a misleading headline and gives the correction comparable prominence. This independently written method and library example generalize the scene; the story is not a real journalism study.
 
 **Limits:** Equal prominence is not equal readership, and repeating a harmful or sensitive claim can compound harm. Adapt the correction to its materiality, permissions, channel, accessibility and preservation obligations. Where necessary, use restricted review instead of public repetition. No external audience, independent learner or provider transfer was tested.
+
+### Test restored access boundaries
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `test-restored-access-boundaries`, revision 1).
+
+**Use when:** Restoring a backup, rebuilding a search index, migrating a catalog or rolling back a service. Old copies may contain access rules that are no longer authorized.
+
+1. Identify the exact snapshot, scope, version and currently approved access decisions. Preserve authorized originals and required evidence separately. Do not treat a restored permission as fresh authorization.
+2. In an isolated authorized rehearsal, prepare harmless synthetic public, restricted and unclassified records. Define expected access for named roles and the route being tested, including an allowed and a denied example.
+3. Check access after recovery through each intended route, including indexes, exports or cached views within test scope. If restricted or unclassified material appears to an unauthorized reader, stop before public release; retain protected failure evidence, repair, and retest.
+4. Record the snapshot, policy version, role, expected and actual visibility, failures and untested routes. Do not claim all historical copies are gone. Current authorized access, retention requirements and qualified review govern real recovery work.
+
+**Original fictional example:** A toy museum catalog has a public opening-hours card and two demonstration cards originally visible to visitors. One card is later restricted to the custodian; the other has no current permission decision. The older catalog is restored only in an offline exercise. The curator tests public search and the custodian view separately before considering any public restoration.
+
+**Try it:** The old fixture grants reader and custodian access to P, R and U. Current policy grants both roles access to P, only the custodian access to R, and no grant for U. Apply the intersection of the old grants and the explicit current grants for this toy exercise. What will reader, custodian and an unknown role be able to retrieve? What would a stale-reader result of P, R and U mean?
+
+**Answer/check:** Reader retrieves P; custodian retrieves P and R; an unknown role retrieves nothing. U remains unavailable to both. The stale-reader result fails the restricted and unknown cases. This fixture was replayed locally with four assertions (including the intentionally stale result). It does not test any real backup or service. An intersection is a conservative demonstration for these fixed grants, not a substitute for reviewing legitimate new permissions.
+
+**Provenance:** [The Things We Chose to Forget — Chapter 7](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) depicts a fictional isolated rehearsal that restores an outdated index, records the failure and repeats a corrected test. The [preceding scene](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L261-L265) distinguishes public reasons, protected evidence and fictional illustration. This original educational method generalizes those scenes without copying the book or changing its rights.
+
+**Limits:** A passing test covers only the specified snapshot, role, policy and route. A real recovery may involve other systems, changing group membership, independent access decisions, retention obligations or authorized evidence holds. Never reveal private data to demonstrate a test. No destructive action, real service restore, independent learner test or provider transfer was performed.
 
 ## Return a small gift
 

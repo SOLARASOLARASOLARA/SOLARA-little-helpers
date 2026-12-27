@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "49 verified passage pointers from 26 books; not exhaustive",
+  "coverage": "53 verified passage pointers from 28 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1087,6 +1087,103 @@
       ],
       "teaches": "A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.",
       "kind": "fiction"
+    },
+    {
+      "id": "ruby-optical-emission-history",
+      "book": "The Sun on Trial",
+      "section": "Chapter 8 — From stimulated emission to synthetic ruby",
+      "path": "books/the-sun-on-trial/README.md",
+      "source_commit": "118586c7c3d1f6f2efa1d24fa79e93c2edda8c48",
+      "start_line": 291,
+      "end_line": 299,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299",
+      "subjects": [
+        "Minerals",
+        "Crystals",
+        "Mineral physics",
+        "Materials physics",
+        "Physics",
+        "Optics",
+        "History of science"
+      ],
+      "lessons": [
+        "Separate observation from conclusion",
+        "Check what measurements determine",
+        "Trace sources"
+      ],
+      "teaches": "The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.",
+      "kind": "historical discussion"
+    },
+    {
+      "id": "archive-restoration-visibility-test",
+      "book": "The Things We Chose to Forget",
+      "section": "Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal",
+      "path": "books/hennesseyism-book-thirteen/BOOK.md",
+      "source_commit": "118586c7c3d1f6f2efa1d24fa79e93c2edda8c48",
+      "start_line": 269,
+      "end_line": 285,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285",
+      "subjects": [
+        "Fiction",
+        "Information science",
+        "Computer science",
+        "Privacy",
+        "Ethics"
+      ],
+      "lessons": [
+        "Test restored access boundaries",
+        "Check coverage before generalizing",
+        "Preserve previous work"
+      ],
+      "teaches": "A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.",
+      "kind": "fiction"
+    },
+    {
+      "id": "archive-budget-closure-bias",
+      "book": "The Things We Chose to Forget",
+      "section": "Chapter 9 — What the New Rule Cost: staffing and closure metrics",
+      "path": "books/hennesseyism-book-thirteen/BOOK.md",
+      "source_commit": "118586c7c3d1f6f2efa1d24fa79e93c2edda8c48",
+      "start_line": 333,
+      "end_line": 339,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L333-L339",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Public finance",
+        "Resource planning",
+        "Measurement"
+      ],
+      "lessons": [
+        "Compare full costs",
+        "Check what measurements determine",
+        "Keep missing evidence visible"
+      ],
+      "teaches": "A fictional budget accounts for request staff and review while rejecting closure counts as a sufficient measure of administrative performance.",
+      "kind": "fiction"
+    },
+    {
+      "id": "crew-unsettled-compensation",
+      "book": "A Person Between Maps",
+      "section": "Chapter 7 — A Draft for the Boat Home: crew compensation",
+      "path": "books/hennesseyism-book-three/BOOK.md",
+      "source_commit": "118586c7c3d1f6f2efa1d24fa79e93c2edda8c48",
+      "start_line": 193,
+      "end_line": 205,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Resource planning",
+        "Public finance"
+      ],
+      "lessons": [
+        "Distinguish funding from authorization",
+        "Report unresolved obligations",
+        "Preserve disagreement"
+      ],
+      "teaches": "A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
@@ -1098,7 +1195,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: adjacent geological and materials-history passages indexed; actual mining chronology, measured mineral properties and commodity economics still missing"
+      "status": "partial: geological and materials-history passages indexed; one documented synthetic-ruby optical experiment; actual mining chronology, broader measured mineral properties and commodity economics still missing"
     },
     {
       "topic": "Crystals",
@@ -1107,7 +1204,7 @@
         "crystal frequencies",
         "crystal healing beliefs"
       ],
-      "status": "partial: fictional mineral, related materials physics, and an ancient literary reference to a transparent material indexed; crystal-specific measurements, mineral identity and crystal-healing beliefs still missing"
+      "status": "partial: fictional mineral, related materials physics, ancient literary material reference and specific synthetic-ruby optical emission indexed. The cited 1960 article abstract reports chromium in corundum and 694.3 nm emission. This is not a universal crystal vibration or healing measurement; other crystal-specific properties and historical healing beliefs still missing"
     }
   ]
 }

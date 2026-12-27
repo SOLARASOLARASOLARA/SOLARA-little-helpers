@@ -3117,6 +3117,30 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md ; Story blob a1c898b1c478a0e205d694ba54046e7ca79e4ea3; series reading notice and Book 118 listing checked",
       "status": "documented",
       "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "test-restored-access-boundaries",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Test restored access boundaries",
+      "tags": [
+        "backup",
+        "restore",
+        "visibility",
+        "privacy",
+        "access",
+        "regression",
+        "negative control",
+        "memory",
+        "scope",
+        "provenance"
+      ],
+      "body": "When a recovery, migration, index rebuild or rollback can reintroduce stale permissions, record the exact authorized snapshot and current access decisions separately. In an isolated, authorized test environment, use synthetic or otherwise expressly approved fixtures covering public, restricted and unclassified items. Apply the currently approved limits before exposing any restored route; check positive and negative retrieval for each role, including indirect routes such as indexes, exports and cached views. If a restricted or unclassified item becomes accessible outside its permitted scope, stop release, keep the failure evidence protected, repair and repeat with the same controls plus fresh cases. Preserve required records under their lawful access rules. Report exact snapshot, route, policy version and roles tested; untouched copies and routes remain unknown. Never restore a real private record into an unauthorized environment. Example: a toy old catalog lists three cards as public, but current access allows one to readers, a second only to a custodian, and makes no grant for the third.",
+      "source": "Original teaching synthesis from fictional archive rehearsal in The Things We Chose to Forget, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L261-L265; synthetic exercise in CARRY_THE_LANTERN.md#test-restored-access-boundaries.",
+      "status": "documented",
+      "limits": "A toy policy intersection is a conservative fixture, not a general access-control engine, legal retention rule or proof of deletion. Current grants, identity, storage and authorization have to be verified independently. No real backup, external account or production access control tested."
     }
   ]
 }
