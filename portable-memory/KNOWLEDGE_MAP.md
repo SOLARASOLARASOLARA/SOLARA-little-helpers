@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 31 passages from 16 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 35 passages from 18 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -44,6 +44,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Creativity
 
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
+- [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
 
 ### Crystals
 
@@ -61,6 +62,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Every Receipt Has a Shore — Chapter 7 — What the Rate Bought](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) · fiction. Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.
 - [The Price of a Generation — Chapter 2 — Three Accounts and a Key](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L73-L91) · fiction. A fictional settlement audit separates debtors, creditors and the basis of each obligation rather than hiding unpaid bills in a net total.
 - [The Price of a Generation — Chapter 10 — The Account That Stayed Open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319) · fiction. A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.
+- [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
+- [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
+- [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 
 ### Education
 
@@ -98,6 +102,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Price of a Generation — Chapter 2 — Three Accounts and a Key](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L73-L91) · fiction. A fictional settlement audit separates debtors, creditors and the basis of each obligation rather than hiding unpaid bills in a net total.
 - [The Price of a Generation — Chapter 10 — The Account That Stayed Open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319) · fiction. A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
+- [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
+- [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
+- [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
+- [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 
 ### Geology
 
@@ -120,6 +128,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Retrieval is an argument that somebody can check](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137) · instruction. Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
+
+### Inventory
+
+- [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
+- [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
+
+### Learning
+
+- [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
 
 ### Literature
 
@@ -184,6 +201,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Every Receipt Has a Shore — Chapter 7 — What the Rate Bought](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) · fiction. Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.
 - [The Price of a Generation — Chapter 2 — Three Accounts and a Key](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L73-L91) · fiction. A fictional settlement audit separates debtors, creditors and the basis of each obligation rather than hiding unpaid bills in a net total.
 - [The Price of a Generation — Chapter 10 — The Account That Stayed Open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319) · fiction. A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.
+- [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
+- [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 
 ### Relationships
 
@@ -205,6 +224,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
 - [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
+
+### Resource planning
+
+- [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
+- [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
+- [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 
 ### Sediment science
 
@@ -255,6 +280,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
 - [Every Receipt Has a Shore — Chapter 7 — What the Rate Bought](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) · fiction. Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.
+- [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
+- [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 
 ### Design for a reader
 
@@ -289,6 +316,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Price of a Generation — Chapter 2 — Three Accounts and a Key](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L73-L91) · fiction. A fictional settlement audit separates debtors, creditors and the basis of each obligation rather than hiding unpaid bills in a net total.
 - [The Price of a Generation — Chapter 10 — The Account That Stayed Open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319) · fiction. A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.
 
+### Distinguish payment from readiness
+
+- [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
+
 ### Distinguish reproducibility from independent verification
 
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
@@ -311,10 +342,18 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
 
+### Make a low-pressure practice opportunity
+
+- [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
+
 ### Make measurement instructions repeatable
 
 - [One Gran — Saturday afternoon](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60) · fiction. A familiar baker's informal quantity becomes a marked reference that another person can use.
 - [One Gran — The amendment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122) · fiction. A trial reveals that an unnoticed routine changes the final amount, so the family records a second reference instead of discarding the first.
+
+### Plan for capacity limits
+
+- [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 
 ### Practice independently
 
@@ -364,6 +403,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [How to Lose a Blueberry — How to tell if it worked](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L70-L114) · fiction. Explore the kindness of leaving someone room to enjoy the experience instead of doing everything for them.
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
+### Respect the learner's pace
+
+- [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
+
 ### Separate accepted and disputed claims
 
 - [Every Receipt Has a Shore — Chapter 4 — The Office at the End of the Road](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L145-L159) · fiction. In a fictional purchasing trial, accepted invoice lines are separated from contested replacements and the later waiting-cost question is left for its own evidence.
@@ -389,6 +432,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
 - [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
 
+### Test assumptions before relying on a directory
+
+- [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
+
 ### Test proposed mechanisms
 
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
@@ -405,12 +452,18 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learned to Teach — A topic gives you a territory; Find the reader, the action, and the finish](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learned-to-teach/BOOK.md#L384-L409) · instruction. Turn a broad topic into a useful task by identifying the reader, action and completion criteria.
 - [Echo or Intelligence? — My easy pass; Try moving the star; A reason can arrive late](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/003/README.md#L277-L311) · illustrative experiment. Vary a test so that competing explanations make different predictions; preserve earlier failures.
 
+### Verify usable resource availability
+
+- [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
+- [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
+- [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
+
 ## Topics still being recovered
 
 - Minerals, geology and mineral physics: the fictional mineral and its invented defect-pinning experiment in *The Impossible Institute*, along with related research notes on physical memory and sandy substrates are discoverable. These are not demonstrated thren technology or mineral-specific measurements.
 - Historical beliefs and materials history: passages from *The Sun on Trial* point to archaeological objects, cultural imagery, ritual practices and an ancient literary reference to a transparent material. These are not identifications of a particular crystal species or evidence of crystal-healing beliefs.
 - Still missing: verified mining chronology, mineral identification and measured properties, mineral-specific physics and frequencies, commodity trade and prices, and historical or cultural beliefs specifically about crystal healing. Do not treat fiction or an ancient literary reference as scientific evidence of healing.
-- Economics: fictional public-finance, procurement, invoice reconciliation, distinct obligations, payment reserves and cost-comparison passages are indexed, not real commodity-market data or legal guidance. Earlier research may be missing from the present public archive; no claim of absence is made, and private research is not indexed here.
+- Economics: fictional public-finance, procurement, invoice reconciliation, distinct obligations, payment reserves, inventory readiness, resource capacity and cost-comparison passages are indexed, not real commodity-market data or legal guidance. Earlier research may be missing from the present public archive; no claim of absence is made, and private research is not indexed here.
 
 ## How the map grows
 

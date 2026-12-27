@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 22 portable methods
+## 23 portable methods
 
 ### Investigate a claim
 
@@ -311,6 +311,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [Expedition 017 technical notes](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/README.md#L13-L41), [original parser and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/lab017.py#L15-L60), and the companion fiction [Grandma Mildred and the Two Recipes That Were Both Right](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/STORY.md#L15-L29). The [catalog's editorial qualification](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/CATALOG.md#L326-L334) already documented a loss of distinctions in large decimal-form numbers. Fresh replay and an additional synthetic counterexample are recorded in [Recovery 007](RECOVERY_007.md). No upstream code was copied.
 
 **Limits:** This is a portable checking procedure, not a lossless serializer, financial system, laboratory calibration method or proven cross-runtime compatibility result. Precision, units, uncertainty, range and intentional equality rules require their own checks. The lab's tests do not establish that the procedure works in another AI account.
+
+### Verify usable resource availability
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `verify-resource-readiness`, revision 1).
+
+**Use when:** A plan relies on an inventory entry, purchased item, saved reference, staff member, reserved room or funded service. It is not yet clear whether the needed resource can actually be used for that task and at that time.
+
+1. State the task, exact resource or capability, time window and required conditions. Keep payment, physical presence, suitability, permission and capacity as separate facts.
+2. Verify the identity or version, actual location or retrieval route, relevant condition or compatibility, authorized approver and the current availability window. A stale directory can be useful history without being a current guarantee.
+3. Check competing commitments and the limits of the responsible role. Identify a separately available fallback and its cost, delay and permission. Do not mark two overlapping requests as covered by the same single available resource.
+4. Conduct a small, permitted, low-risk dry-run. Include an outdated contact, incompatible version or unavailable resource as a negative control. Record failures, actual successful retrieval and unresolved gaps independently. Update the record without deleting the earlier evidence.
+
+**Original fictional example:** A library schedules a poetry reading and a film discussion. The same projector is listed for both. One room needs a different connector; the person with the key is off duty. The group checks the exact model, authorized access and bookings, then finds an alternative arrangement. They do not claim that the projector's purchase receipt makes both events possible.
+
+**Try it:** Two fictional clubs want the only checked projector from 4 to 5 p.m. The cinema club's event is fixed; the poetry club can use a printed page instead, if it agrees. A second projector is paid for but its location and connector are unknown. Which resources can be counted for which event? What would change the answer?
+
+**Answer/check:** Count the checked projector once, for the fixed event if the authorized booking and access are confirmed. Ask the poetry club whether printed pages suit its purpose; record the chosen alternative rather than assuming consent. The second projector is not yet available for this task: verify its exact location, identity, compatibility, access and time window before counting it. If more evidence resolves those gaps, revise the plan; if it does not, leave the resource unknown.
+
+**Provenance:** [The Inheritance of Maintenance, chapter 3](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) distinguishes a valid purchase from a usable spare; [chapter 4](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) depicts a fictional retrieval test and version mismatch; [chapter 9](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) checks fallback contacts and finite staff capacity. The teaching method and new example are original paraphrases of general lessons from this public fiction. They are not actual test results.
+
+**Limits:** Availability is specific to the task, version, conditions, time and authority; it can change. A dry-run does not establish real safety, legal rights, operational competence or future supply. For consequential equipment or services, use the applicable qualified assessment and actual permissions. No provider installation or independent transfer was tested.
 
 ## Return a small gift
 

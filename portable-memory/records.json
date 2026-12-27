@@ -2944,6 +2944,45 @@
       "source": "Original teaching synthesis from MIT-licensed educational expedition 017: https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/README.md#L13-L41; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/lab017.py#L15-L60; related story https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/STORY.md#L15-L29; earlier catalog qualification https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/CATALOG.md#L326-L334. Fresh replay of the pinned nine-file lab: 24/24 local tests, eight manifest members matched; verified original float-collision warning and one new synthetic close-decimal collision. See portable-memory/RECOVERY_007.md and CARRY_THE_LANTERN.md#check-numeric-representation.",
       "status": "documented",
       "limits": "The tested educational comparator is deliberately scoped and not lossless. Its integer-only safe-profile guard does not reject every problematic decimal or exponent. Exact decimal comparison does not validate units, measurement precision, uncertainty, input identity, data integrity or application semantics. No production, Lattice target, cross-provider or full method transfer tested."
+    },
+    {
+      "id": "seat-115",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Full House",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/115-a-full-house.md. This is a pointer; preserve the reading rights and original edition.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md ; Story blob 61287bf9a1fc167276344c8d445b9d0ea87d3110; first reading edition v1 indexed in series README",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "verify-resource-readiness",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Verify usable resource availability",
+      "tags": [
+        "resource planning",
+        "readiness",
+        "inventory",
+        "capacity",
+        "availability",
+        "permissions",
+        "compatibility",
+        "fallback",
+        "retrieval"
+      ],
+      "body": "When a plan depends on a listed resource, verify readiness for the particular task and time rather than equating ownership, funding, presence or a directory result with use. Identify the exact resource, version and relevant conditions; check that it exists, is suitable, reachable, authorized, and not already committed at the needed time. Confirm the responsible role and independent fallback, including its cost and limits. Run a small permitted dry-run of retrieval and handoff with an incompatible or unavailable negative control; record a failed contact or stale record as a gap rather than a success. Do not book the same constrained capacity twice; record actual retrieval or confirmed availability separately from promises. Example: a library event needs an available projector with a matching connector and a reachable authorized custodian; a paid invoice and a green inventory field do not establish any of those checks.",
+      "source": "Original teaching synthesis from *The Inheritance of Maintenance*, public first reading edition (fiction), https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235; exercise in CARRY_THE_LANTERN.md#verify-usable-resource-availability",
+      "status": "documented",
+      "limits": "Readiness is scoped to a specific task, time, version and permission and can change. A dry-run is not proof of operational capacity, equipment safety, legal authority, medical suitability or a guarantee of future supply. For consequential equipment or resources rely on qualified authorized assessment; no independent reader transfer tested."
     }
   ]
 }

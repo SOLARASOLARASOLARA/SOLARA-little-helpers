@@ -675,6 +675,96 @@
       ],
       "teaches": "An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.",
       "kind": "fiction"
+    },
+    {
+      "id": "full-house-small-entrance",
+      "book": "A Full House",
+      "section": "The house opens at six",
+      "path": "books/we-saved-you-a-seat/115-a-full-house.md",
+      "source_commit": "38c38a4a7087a4e2504b291180e0e703c11c551f",
+      "start_line": 52,
+      "end_line": 76,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76",
+      "subjects": [
+        "Fiction",
+        "Learning",
+        "Creativity"
+      ],
+      "lessons": [
+        "Make a low-pressure practice opportunity",
+        "Respect the learner's pace"
+      ],
+      "teaches": "A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.",
+      "kind": "fiction"
+    },
+    {
+      "id": "maintenance-receipt-versus-readiness",
+      "book": "The Inheritance of Maintenance",
+      "section": "Chapter 3 — A Receipt Is Not a Spare",
+      "path": "books/hennesseyism-book-seven/BOOK.md",
+      "source_commit": "38c38a4a7087a4e2504b291180e0e703c11c551f",
+      "start_line": 91,
+      "end_line": 103,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103",
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Inventory",
+        "Fiction",
+        "Resource planning"
+      ],
+      "lessons": [
+        "Verify usable resource availability",
+        "Distinguish payment from readiness"
+      ],
+      "teaches": "A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.",
+      "kind": "fiction"
+    },
+    {
+      "id": "maintenance-retrieval-negative-control",
+      "book": "The Inheritance of Maintenance",
+      "section": "Chapter 4 — The Cupboard with Three Owners",
+      "path": "books/hennesseyism-book-seven/BOOK.md",
+      "source_commit": "38c38a4a7087a4e2504b291180e0e703c11c551f",
+      "start_line": 123,
+      "end_line": 133,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133",
+      "subjects": [
+        "Economics",
+        "Inventory",
+        "Fiction",
+        "Resource planning"
+      ],
+      "lessons": [
+        "Verify usable resource availability",
+        "Test assumptions before relying on a directory",
+        "Compare full costs"
+      ],
+      "teaches": "A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.",
+      "kind": "fiction"
+    },
+    {
+      "id": "maintenance-capacity-and-fallback",
+      "book": "The Inheritance of Maintenance",
+      "section": "Chapter 9 — A Different Winter",
+      "path": "books/hennesseyism-book-seven/BOOK.md",
+      "source_commit": "38c38a4a7087a4e2504b291180e0e703c11c551f",
+      "start_line": 221,
+      "end_line": 235,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235",
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Fiction",
+        "Resource planning"
+      ],
+      "lessons": [
+        "Verify usable resource availability",
+        "Plan for capacity limits",
+        "Compare full costs"
+      ],
+      "teaches": "A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
