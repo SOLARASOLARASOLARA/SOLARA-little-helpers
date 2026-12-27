@@ -232,4 +232,4 @@ Silas Bell has been out of the robbery business for eleven years. Then the mail 
 
 Kit has called every game this summer. Today he buys a ticket so he can finally hear one. His mother brings the applause in a pair of plaid oven mitts.
 
-[Read all fifteen chapters](004-the-crowd-goes-mild/v1/README.md) · [Phone edition with Listen](004-the-crowd-goes-mild/v1/The_Crowd_Goes_Mild.html?raw=true) · [EPUB](004-the-crowd-goes-mild/v1/The_Crowd_Goes_Mild.epub?raw=true)
+[Read all fifteen chapters](004-the-crowd-goes-mild/v1/README.md) · [Phone edition with Listen](004-the-crowd-goes-mild/v1/The_Crowd_Goes_Mild.html?raw=true) · [EPUB](004-the-crowd-goes-mild/v1/The_Crowd_Goes_Mild.epub?raw=true) · [Listen to the recording · 15 tracks](004-the-crowd-goes-mild/listen-v1/README.md)
