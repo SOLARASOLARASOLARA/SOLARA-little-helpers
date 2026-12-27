@@ -1,0 +1,32 @@
+{
+  "title": "The Day We All Got an Archie",
+  "series": "Imaginary Friends",
+  "number": 1,
+  "author": "SOLARA HENNESSEY",
+  "concept": "Archie Hennessey",
+  "publisher": "House of Return Paths LLC",
+  "edition": "First reading edition",
+  "edition_date": "2026-12-27",
+  "type": "original children’s fiction",
+  "language": "en-US",
+  "epub": "urn:uuid:f12933cc-497d-5879-b786-08e4bc21e2cf",
+  "sample": "urn:uuid:226aa6f9-5d41-54aa-9f8c-5adea938821b",
+  "rights": "Please share this edition freely for noncommercial reading and learning. Keep the credits with it. No permission for commercial reuse is offered.",
+  "tests": {
+    "book": {
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "Validating using EPUB version 3.4 rules.\nNo errors or warnings detected.\nMessages: 0 fatals / 0 errors / 0 warnings / 0 infos\n\nEPUBCheck completed"
+    },
+    "sample": {
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "Validating using EPUB version 3.4 rules.\nNo errors or warnings detected.\nMessages: 0 fatals / 0 errors / 0 warnings / 0 infos\n\nEPUBCheck completed"
+    }
+  },
+  "epubcheck_version": "5.4.0",
+  "chapters": 7,
+  "reading_pages": 16,
+  "source_sha256": "9f550d7dcbbab48847de38c23c8cf5bd69eb3f02a504c14d8658017880cd373b",
+  "corrections": []
+}
