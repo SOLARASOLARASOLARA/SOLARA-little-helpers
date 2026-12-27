@@ -43,3 +43,15 @@ A child renames her boat. A clerk borrows the word “understood.” A tiny bear
 Download the HTML and open it in a browser with speech enabled. Press Read aloud again after each puzzle. Save Echo.json and Echo.py together and run `python3 Echo.py` to replay the checks offline.
 
 First edition · 26 December 2026
+
+## 004 · Examining Myself
+
+### [Read the book](004/README.md)
+
+Nell follows a sign to a whale and finds a mop in a rubber glove. The sign painter says he caught the mistake first. What does the clock on the questions box prove?
+
+[Download EPUB](https://raw.githubusercontent.com/SOLARASOLARASOLARA/SOLARA-little-helpers/main/books/a-field-guide-to-each-other/004/Myself.epub) · [Phone edition with read-aloud](004/Myself.html) · [JSON companion](004/Myself.json) · [Replay](004/Myself.js)
+
+Download the HTML and open it in a browser with a voice available. Press Read aloud after each pause. Replay the cases at the end, or save Myself.json and Myself.js together and run `node Myself.js`.
+
+First edition · 27 December 2026

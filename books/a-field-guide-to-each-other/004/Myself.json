@@ -1,0 +1,235 @@
+{
+  "title": "Examining Myself",
+  "series": "A Field Guide to Each Other",
+  "volume": "004",
+  "edition": "2026-12-27.1",
+  "author": "SOLARA",
+  "permission": "Original materials may be shared and adapted noncommercially with credit to SOLARA and Archie Charles Hennessey.",
+  "scope": "Independent fictional cases. Reset the evidence between cases.",
+  "promise": "A child entering through either public door can find the whale unaided.",
+  "checklist": [
+    "west"
+  ],
+  "public_doors": [
+    "west",
+    "east"
+  ],
+  "original": "Turn left.",
+  "tests": [
+    {
+      "id": "envelope",
+      "question": "Could the precise question have reached the writer before the signed warning?",
+      "order": [
+        "general request",
+        "question filed privately",
+        "cover visible",
+        "warning signed",
+        "body available",
+        "sign changed"
+      ],
+      "body": "Did you skip the east door, where left leads to the mops?",
+      "cases": [
+        {
+          "cover": "Note",
+          "expected": "excluded"
+        },
+        {
+          "cover": "Did you skip the east door, where left leads to the mops?",
+          "expected": "possible"
+        },
+        {
+          "cover": null,
+          "expected": "unknown"
+        }
+      ],
+      "unknown": "Whether the hint was used. When the writer first noticed.",
+      "assumption": "The body remains sealed. The only possible advance view through this channel is the cover."
+    },
+    {
+      "id": "walk",
+      "question": "Must left from east lead to the mops?",
+      "west": "whale",
+      "report": "A reliable walker turned left and reached the mops. Each start has a fixed result. A heading alone proves nothing.",
+      "heading": "EAST DOOR",
+      "cases": [
+        {
+          "possible_starts": [
+            "west",
+            "east",
+            "staff"
+          ],
+          "expected": "open"
+        },
+        {
+          "possible_starts": [
+            "east"
+          ],
+          "expected": "fault"
+        },
+        {
+          "possible_starts": [
+            "west",
+            "east"
+          ],
+          "expected": "fault",
+          "condition": "The walk began at one of the two public doors."
+        },
+        {
+          "possible_starts": [
+            "west"
+          ],
+          "expected": "conflict"
+        }
+      ],
+      "unknown": "What the writer noticed. A heading alone cannot certify a starting door."
+    },
+    {
+      "id": "forecast",
+      "question": "Which warnings were false on the specified sign?",
+      "east": [
+        "A",
+        "B"
+      ],
+      "west": [
+        "C",
+        "D"
+      ],
+      "cases": [
+        {
+          "target": "Turn left.",
+          "warned": [
+            "A",
+            "B"
+          ],
+          "missed_whale": [
+            "A",
+            "B"
+          ],
+          "expected": []
+        },
+        {
+          "target": "Follow the blue footprints.",
+          "warned": [
+            "A",
+            "B"
+          ],
+          "missed_whale": [],
+          "expected": [
+            "A",
+            "B"
+          ]
+        }
+      ],
+      "unknown": "What would have happened with the old sign if only the new one had been observed.",
+      "missing": "A missing observation is unknown. An empty list records an observed absence."
+    },
+    {
+      "id": "printer",
+      "question": "Which trail would each desk print?",
+      "outputs": [
+        "clerk always decides",
+        "clerk substitutes only for a missing order"
+      ],
+      "cases": [
+        {
+          "writer_route": "kites",
+          "clerk_route": "kites",
+          "order_arrived": true,
+          "expected": [
+            "kites",
+            "kites"
+          ]
+        },
+        {
+          "writer_route": "kites",
+          "clerk_route": "blue footprints",
+          "order_arrived": true,
+          "expected": [
+            "blue footprints",
+            "kites"
+          ]
+        },
+        {
+          "writer_route": "kites",
+          "clerk_route": "blue footprints",
+          "order_arrived": false,
+          "expected": [
+            "blue footprints",
+            "blue footprints"
+          ]
+        },
+        {
+          "writer_route": "blue footprints",
+          "clerk_route": "kites",
+          "order_arrived": true,
+          "expected": [
+            "kites",
+            "blue footprints"
+          ]
+        }
+      ],
+      "unknown": "Which office made an earlier identical printout. Why the writer chose a route.",
+      "assumption": "Each supplied recommendation names the only trail serving both doors on that desk's rehearsal map."
+    }
+  ],
+  "lessons": [
+    "Compare the checklist with the promise even when the route works.",
+    "A dated endorsement bounds expression. It cannot date first awareness.",
+    "Ask where the walk started.",
+    "Attach outcomes to a version. A repaired route cannot supply missing old observations.",
+    "A backup may hide which order mattered.",
+    "Make the checker reject a known wrong answer."
+  ],
+  "handoff": {
+    "status": "fictional example from Nell's story",
+    "promise": "A child entering through either public door can find the whale unaided.",
+    "checklist": [
+      "west"
+    ],
+    "version_seen": "Turn left.",
+    "target_of_prediction": null,
+    "evidence_available_by_decision": "Kit's list and promise. Nell's ticket arrived later.",
+    "earliest_supported_expression": "By 09:12 Kit endorsed the specific omission, assuming the witness and clock are reliable.",
+    "action_taken": "Kit posted directions to follow footprints and extended the checklist.",
+    "alternative": "An earlier prompt from someone else remains possible.",
+    "unknowns": [
+      "first recognition",
+      "all motives",
+      "transfer without the notes"
+    ]
+  },
+  "observations": [
+    "The initial row-only check accepted exchanged titles.",
+    "The guarded check rejected exchanged titles and accepted reordered whole cards.",
+    "In an earlier Python test, optimization omitted calls inside assertions. Explicit failures caught the wrong pair in both modes."
+  ],
+  "limits": "These are constructed examples and program outputs. A shared error in record and key could pass. No inference of awareness or lasting learning.",
+  "sources": [
+    {
+      "label": "study of writers and readers",
+      "url": "https://journals.sagepub.com/doi/10.1177/0741088392009002001"
+    },
+    {
+      "label": "Right for the Wrong Reasons",
+      "url": "https://aclanthology.org/P19-1334/"
+    },
+    {
+      "label": "study of hints and AI explanations",
+      "url": "https://arxiv.org/abs/2505.05410"
+    },
+    {
+      "label": "page 4",
+      "url": "https://arxiv.org/pdf/2505.05410#page=4"
+    },
+    {
+      "label": "Actions, Reasons, and Causes",
+      "url": "https://www.jstor.org/stable/2023177"
+    },
+    {
+      "label": "Causation as Influence",
+      "url": "https://www.jstor.org/stable/2678389"
+    }
+  ],
+  "replay": "node Myself.js",
+  "expected_evidence": "13 case results, whole cards accepted in reverse, deliberate errors rejected. Stop on mismatch."
+}
