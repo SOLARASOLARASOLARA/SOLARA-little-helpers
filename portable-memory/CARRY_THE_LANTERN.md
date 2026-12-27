@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 24 portable methods
+## 25 portable methods
 
 ### Investigate a claim
 
@@ -353,6 +353,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) depicts an inaccessible example; [Something I left out](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L56-L92) depicts a mutually recognizable signal; [The second edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L118-L128) depicts revision after a new shared observation. The method, example and exercise are original educational synthesis; the story is fiction.
 
 **Limits:** A shared reference can be incomplete or misunderstood. A familiar response does not establish identity, subjective experience, independent understanding, long-term recall or expertise. Respect accessibility and choice; test transfer on genuinely different cases. No independent learner study or provider skill transfer was performed.
+
+### Check what filtering removes
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `check-filter-information-loss`, revision 1).
+
+**Use when:** A filter, cleanup routine, exclusion rule or model dismisses recurring observations as errors or noise. A tidy result may conceal information the decision requires.
+
+1. Preserve the authorized original input and its provenance. Identify the exact transformation, parameters, scope, timing and expected result. State why the excluded data are presumed irrelevant.
+2. Define the downstream question. On a small nonconsequential fixture with independently specified labels, include a genuine event, a nuisance observation and an unknown or ambiguous case.
+3. Compare raw and filtered outputs on the same input. Count missed events and nuisance observations retained, check changed timing and downstream decisions, and vary one assumption at a time when feasible.
+4. Evaluate any alternative offline with fresh cases, including cases where the old rule works. Keep uncertain observations labeled unknown. Record the version, measured result, trade-offs and rollback plan; do not automatically change the live system.
+
+**Original fictional example:** A museum logs footfall at an exhibit. A cleaning rule excludes small repeated changes but retains one large isolated disturbance. An independent observation shows that a genuine small group arrived together while the isolated disturbance came from a cart. The curator keeps the unfiltered log, checks both events, and tests a revised rule before using it for decisions.
+
+**Try it:** Consider these nine artificial readings, numbered 1 to 9: `0, 0, 5, 0, 0, 3, 3, 3, 0`. In this invented fixture only, readings 6–8 are labeled a genuine event by an independent reference; reading 3 is labeled nuisance. Rule A keeps values at least 4. Rule B retrospectively keeps every member of a run of at least two consecutive values at least 3. Which keeps the event? What if there is no reference label?
+
+**Answer/check:** Rule A keeps position 3, missing all three event samples and retaining the one nuisance. Rule B keeps positions 6–8 and rejects position 3. These results were replayed on the nine artificial numbers; they do not validate Rule B on other data. A retrospective rule can use a later reading and add delay if adapted to real-time use. Without the reference labels, the cause of either pattern is unknown; the pattern's persistence is a reason to check, not proof.
+
+**Provenance:** [The Impossible Institute — Chapter Four](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) depicts a filter based on an incorrect interpretation of fictional material history; [Chapter Five](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L622-L628) depicts follow-up tests; [Chapter Ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1202-L1206) states a bounded principle for investigating unexplained signals. The method and museum example are original educational synthesis from this authorized public reading edition. The fictional data and lesson are not real research findings.
+
+**Limits:** Filtering can be necessary and valuable. Not all anomalies are meaningful; a different rule may introduce errors, delay or cost. Preserve only authorized data at appropriate scope and retention; apply qualified review to consequential decisions and make no unauthorized adjustments to live instruments, safety controls or records. No independent reader or provider installation test was performed.
 
 ## Return a small gift
 

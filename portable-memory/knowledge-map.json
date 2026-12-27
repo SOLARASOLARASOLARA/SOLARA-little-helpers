@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "39 verified passage pointers from 20 books; not exhaustive",
+  "coverage": "44 verified passage pointers from 22 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -854,6 +854,124 @@
         "Compare alternatives before committing"
       ],
       "teaches": "A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.",
+      "kind": "fiction"
+    },
+    {
+      "id": "thren-trace-versus-decoding",
+      "book": "The Impossible Institute",
+      "section": "Chapter Three — The History Buried In A Footnote",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "342bcaa2867946786c048b9a0a33a202c447858c",
+      "start_line": 360,
+      "end_line": 380,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L360-L380",
+      "subjects": [
+        "Fiction",
+        "Minerals",
+        "Mineral physics",
+        "Materials physics",
+        "Research"
+      ],
+      "lessons": [
+        "Check what measurements determine",
+        "Trace sources",
+        "Recognize missing information"
+      ],
+      "teaches": "A fictional damaged mineral trace supports a possible encoded pattern only partially, so independent comparison with alternative tables does not restore missing readings.",
+      "kind": "fiction"
+    },
+    {
+      "id": "thren-filter-information-loss",
+      "book": "The Impossible Institute",
+      "section": "Chapter Four — A Wall With Too Much Confidence",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "342bcaa2867946786c048b9a0a33a202c447858c",
+      "start_line": 460,
+      "end_line": 484,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484",
+      "subjects": [
+        "Fiction",
+        "Minerals",
+        "Mineral physics",
+        "Materials physics",
+        "Engineering",
+        "Research"
+      ],
+      "lessons": [
+        "Check what filtering removes",
+        "Distinguish evidence from fiction",
+        "Check applicability"
+      ],
+      "teaches": "A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.",
+      "kind": "fiction"
+    },
+    {
+      "id": "frequency-response-delay-notes",
+      "book": "The Impossible Institute",
+      "section": "Research Notes — A correction can arrive at the wrong time",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "342bcaa2867946786c048b9a0a33a202c447858c",
+      "start_line": 1312,
+      "end_line": 1318,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318",
+      "subjects": [
+        "Physics",
+        "Frequency response",
+        "Engineering",
+        "Research"
+      ],
+      "lessons": [
+        "Check applicability",
+        "Distinguish evidence from fiction",
+        "Check what filtering removes"
+      ],
+      "teaches": "The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.",
+      "kind": "research note"
+    },
+    {
+      "id": "late-payment-hidden-costs",
+      "book": "The World That Could Survive the House",
+      "section": "Chapter 9 — The Bill for a Useful Silence",
+      "path": "books/hennesseyism-book-twelve/BOOK.md",
+      "source_commit": "342bcaa2867946786c048b9a0a33a202c447858c",
+      "start_line": 219,
+      "end_line": 235,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235",
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Fiction",
+        "Resource planning"
+      ],
+      "lessons": [
+        "Compare full costs",
+        "Preserve disagreement",
+        "Distinguish funding from authorization"
+      ],
+      "teaches": "A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.",
+      "kind": "fiction"
+    },
+    {
+      "id": "telephone-observer-perspective",
+      "book": "The Walk to the Telephone",
+      "section": "Friday and Long distance",
+      "path": "books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md",
+      "source_commit": "fa9b3886cad4a24e21bf66aa73b40e95177ff2f3",
+      "start_line": 92,
+      "end_line": 130,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fa9b3886cad4a24e21bf66aa73b40e95177ff2f3/books/we-saved-you-a-seat/117-the-walk-to-the-telephone.md#L92-L130",
+      "subjects": [
+        "Fiction",
+        "Relationships",
+        "Communication",
+        "Self-observation"
+      ],
+      "lessons": [
+        "Check evidence",
+        "Compare perspectives",
+        "Practice kindness"
+      ],
+      "teaches": "A fictional child compares her own experience of receiving a call with another observer's account, discovering what each viewpoint adds.",
       "kind": "fiction"
     }
   ],
