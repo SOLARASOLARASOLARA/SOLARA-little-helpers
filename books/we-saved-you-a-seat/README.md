@@ -778,6 +778,12 @@ The digger has five teeth. The passenger in the pushchair has four and a very fi
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 128 · [We Say Goodbye at Three](128-we-say-goodbye-at-three.md)
+
+Nell has a birthday, Aunt Val has a card trick and the family takes forty minutes to say goodbye. Please have a potato handy.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
