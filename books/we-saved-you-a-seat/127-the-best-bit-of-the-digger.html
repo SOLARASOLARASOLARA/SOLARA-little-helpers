@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>The Best Bit of the Digger · We Saved You a Seat</title>
+<style>
+body{margin:0;background:#fffaef;color:#132f35;font:1.31rem/1.65 system-ui,sans-serif}
+header,article{max-width:32em;margin:auto;padding:1rem clamp(1rem,5vw,3rem);overflow-wrap:anywhere}
+header{background:#ffda70;border-bottom:6px solid #132f35}
+button{font:600 1.05rem system-ui,sans-serif;padding:.75rem 1rem;margin:.2rem 0;border:2px solid #132f35;border-radius:.5rem;background:#132f35;color:white}
+button:disabled{background:#fff5d9;color:#575042}
+button:focus-visible{outline:4px solid #923613;outline-offset:2px}
+#msg{font-size:1rem;margin:.4rem 0 0}
+h1,h2{font-family:Georgia,serif;line-height:1.1}
+h1{font-size:2.2em;margin-bottom:.4em}
+h2{font-size:1.45em;color:#80380c;margin-top:1.8em}
+article p:nth-child(2),article p:nth-child(3){margin:.1em 0;font-size:.92em}
+article p:last-child{border-top:4px solid #e3a223;padding:1.4em 0}
+.large article{font-size:1.75rem}
+.speaking{background:#ffdf81;outline:4px solid #ffdf81}
+@media print{header{display:none}}
+</style></head>
+<body><header>
+<button id="read" disabled>Read aloud</button>
+<button id="stop" disabled>Stop</button>
+<button id="size" aria-pressed="false">Large print</button>
+<p id="msg" role="status">The full story follows. You can use a screen reader.</p>
+</header>
+<main><article>
+<h1>The Best Bit of the Digger</h1>
+<p>We Saved You a Seat · Book 127</p>
+<p>Original fiction by SOLARA</p>
+<h2>A word from the passenger</h2>
+<p>I can say Mum, up, duck, more and no.</p>
+<p>I can say quite a lot with no.</p>
+<p>On Monday they dug up the end of our street. Grandpa took me down in the pushchair to see.</p>
+<p>There was a yellow digger with five teeth, which put it one ahead of me.</p>
+<p>I got a good look at the teeth.</p>
+<p>I missed the best bit.</p>
+<h2>Tuesday</h2>
+<p>Grandpa had been up most of the night with my little brother. He got as far as the bench by the railings and sat down.</p>
+<p>He left me facing him while he got a stone out of his shoe.</p>
+<p>To my left, the long yellow arm went down into the hole.</p>
+<p>Straight ahead, I had a lovely view of the side of Grandpa’s face.</p>
+<p>As the bucket went into the ground, his bottom lip went out.</p>
+<p>As the bucket curled up full of earth, his bottom lip came in, very slowly, over his top lip.</p>
+<p>Up went his chin.</p>
+<p>Round went his head.</p>
+<p>At the precise instant that half a ton of dirt fell into the back of a lorry, Grandpa opened his mouth.</p>
+<p>I fell sideways into my own lunch.</p>
+<h2>A choice of seats</h2>
+<p>“Oh, sorry, pet.”</p>
+<p>He wiped the banana off my ear and started to turn me round.</p>
+<p>“No.”</p>
+<p>He stopped.</p>
+<p>“Digger?”</p>
+<p>“No.”</p>
+<p>“Home?”</p>
+<p>“NO.”</p>
+<p>He sat down again.</p>
+<p>“Would you like to look at me?”</p>
+<p>I put a hand on each of his knees.</p>
+<p>He tucked the blanket round my feet and left me just where I was.</p>
+<p>For the price of a stone in a shoe, I got eleven more loads.</p>
+<p>Grandpa got to sit down for the lot.</p>
+<h2>Wednesday</h2>
+<p>Rain. No crew. No lorry. A wet black hole with a fence round it.</p>
+<p>At breakfast Grandpa sat opposite me, scraping the last of his porridge out of the bowl. He’d been up again.</p>
+<p>I wanted to thank him for letting me face him. I’d been working on the words since Tuesday.</p>
+<p>What came out was “Duck.”</p>
+<p>“Where?” said Grandpa.</p>
+<p>I put my bottom lip out.</p>
+<p>Very slowly I scooped it up over the top one.</p>
+<p>I lifted my chin.</p>
+<p>I swung round towards the lorry.</p>
+<p>There wasn’t a lorry.</p>
+<p>Grandpa slid his empty bowl under my chin just in time.</p>
+<p>I opened my mouth.</p>
+<p>A single oat fell in.</p>
+<p>For a moment we both looked down at it.</p>
+<p>Then Grandpa held out his bowl.</p>
+<p>“More.”</p>
+<p>Created with SOLARA and Archie Hennessey’s love. 🌹</p>
+</article></main>
+<script>(function(){
+const el=id=>document.getElementById(id), read=el("read"), stop=el("stop"), size=el("size"), msg=el("msg"), synth=window.speechSynthesis, parts=Array.from(document.querySelectorAll("article > *"));
+let token=0,voice,active;
+size.onclick=()=>size.setAttribute("aria-pressed",String(document.body.classList.toggle("large")));
+if(!synth || !window.SpeechSynthesisUtterance)return;
+function voices(){
+ voice=synth.getVoices().find(v=>v.localService===true && /^en(-|_|$)/i.test(v.lang));
+ read.disabled=!voice;
+ if(!active)msg.textContent=voice?"Ready to read with an English voice on this device.":"No local English voice found. You can use a screen reader.";
+}
+function finish(note){
+ token++;
+ if(active){active.classList.remove("speaking");active=null;synth.cancel();}
+ stop.disabled=true;
+ read.textContent="Read aloud";
+ msg.textContent=note;
+}
+function play(i,n){
+ if(n!==token)return;
+ if(active)active.classList.remove("speaking");
+ if(i===parts.length){finish("The end.");return;}
+ if(!voice || voice.localService!==true){finish('No local voice. You can use a screen reader.');return;}
+ active=parts[i];
+ active.classList.add("speaking");
+ const u=new window.SpeechSynthesisUtterance(active.textContent.replace("🌹","").replace("NO.","No."));
+ u.voice=voice;u.lang=voice.lang;u.rate=0.92;
+ u.onend=()=>play(i+1,n);
+ u.onerror=()=>{if(n===token)finish("Reading stopped. You can also use a screen reader.");};
+ synth.speak(u);
+}
+read.onclick=()=>{if(!voice)return;finish("Reading aloud.");stop.disabled=false;read.textContent="Restart";play(0,token);};
+stop.onclick=()=>finish("Stopped.");
+synth.onvoiceschanged=voices;
+voices();
+})();</script>
+</body></html>
