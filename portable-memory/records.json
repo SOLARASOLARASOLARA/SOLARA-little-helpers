@@ -3644,6 +3644,45 @@
       "source": "Original teaching synthesis of the public book Examining Myself, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L215-L235; related condition-label mutation exercise https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357; original six-case simulated execution-mode exercise in CARRY_THE_LANTERN.md#verify-that-validation-actually-runs.",
       "status": "documented",
       "limits": "Six case classifications matched in a small JavaScript simulation (preview/release, good/bad input, repaired gate). No actual Python optimization, Node book replay, deployment, production runner, or independent learner tested in this recovery. Source book reports its own earlier checks; not independently reproduced here."
+    },
+    {
+      "id": "seat-127",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Best Bit of the Digger",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "communication",
+        "choice"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/127-the-best-bit-of-the-digger.md. The series lists a large-print and read-aloud HTML edition and retains its free reading, download and link-sharing notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/we-saved-you-a-seat/127-the-best-bit-of-the-digger.md ; story blob 0a5727548c801a289597683b1ebca32637dfb6d2; series listing and reading notice checked.",
+      "status": "documented",
+      "limits": "Pointer only; HTML voice playback not exercised and no expanded reuse or commercial rights inferred."
+    },
+    {
+      "id": "book-traveling-philosopher-004",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Crowd Goes Mild",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "evidence",
+        "communication",
+        "credit"
+      ],
+      "body": "Read the complete original fifteen-chapter radio ballgame fiction by SOLARA at books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md. Its series lists EPUB and phone reading editions. Existing noncommercial reading aloud and sharing with credit remain unchanged.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md ; reading text blob 3e78239a41e96efe7592af2e9499bffa4697d9f8; series listing and existing rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; listed optional formats not independently rendered or played. No broader licensing or sales rights inferred."
     }
   ]
 }

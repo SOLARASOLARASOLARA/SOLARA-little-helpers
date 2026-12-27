@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "99 verified passage pointers from 44 books; not exhaustive",
+  "coverage": "101 verified passage pointers from 46 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -2208,6 +2208,50 @@
       "teaches": "Use fictional records and reported checker mutations to see how correct arithmetic can survive a swapped condition label, so pair each result with its actual source and test deliberate mismatches.",
       "kind": "illustrative experiment",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357"
+    },
+    {
+      "id": "seat-127-check-what-the-passenger-wants",
+      "book": "The Best Bit of the Digger",
+      "section": "A choice of seats",
+      "path": "books/we-saved-you-a-seat/127-the-best-bit-of-the-digger.md",
+      "source_commit": "718382ac0499854d253a6ff8e1d9b6d4c8998417",
+      "start_line": 42,
+      "end_line": 70,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Relationships"
+      ],
+      "lessons": [
+        "Respect refusal",
+        "Respect the learner's pace",
+        "Understand the task"
+      ],
+      "teaches": "A fictional grandfather pauses when a child refuses several proposed changes and asks what the child actually wants, allowing both to enjoy the outing.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/we-saved-you-a-seat/127-the-best-bit-of-the-digger.md#L42-L70"
+    },
+    {
+      "id": "crowd-004-filtering-unanimity",
+      "book": "The Crowd Goes Mild",
+      "section": "Edited radio play and the uncut copy",
+      "path": "books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md",
+      "source_commit": "718382ac0499854d253a6ff8e1d9b6d4c8998417",
+      "start_line": 331,
+      "end_line": 399,
+      "subjects": [
+        "Fiction",
+        "Evidence",
+        "Communication"
+      ],
+      "lessons": [
+        "Check what filtering removes",
+        "Distinguish assumption from evidence",
+        "Preserve previous work"
+      ],
+      "teaches": "A fictional audio edit removes a voice but retains an erroneous claim of unanimous agreement; a witness and the uncut recording expose what the edited result cannot establish.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md#L331-L399"
     }
   ],
   "pending_topics": [
@@ -2219,7 +2263,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open; 2007 candidate import discrepancy cross-checked against the earlier official USGS 2008 survey text; 829,000 t is consistent with the 2016 total under its stated sign convention, not a formal correction; 1998 unresolved"
     },
     {
       "topic": "Crystals",
@@ -2303,6 +2347,12 @@
       "url": "https://pubs.usgs.gov/sir/2016/5075/sir20165075.pdf#page=11",
       "verified": "Opened the report text and inspected the actual rendered printed page 5. All table values use million metric tons of contained copper. Selected 2000 imports 1.060, exports 0.093 and exchange inventory change −0.232 yield 1.199 net addition versus 1.200 printed; 2014 values 0.620, 0.127 and −0.074 yield 0.567, matching print. In contrast, the visually checked 1998 inputs 0.068, 0.086 and +0.214 yield −0.232 rather than printed +0.383; the 2007 inputs 0.083, 0.051 and −0.032 yield 0.064 rather than printed 0.810. Replay uses the stated inventory sign convention and exact integer thousandths.",
       "scope": "Historical refined-copper supply and trade, not mined output or sales. 2000 difference is consistent with rounding; 1998 and 2007 discrepancies exceed rounding of the displayed inputs. Preserve the actual printed figures; underlying series or errata were not checked, so no corrected values asserted. Not a complete price or commodity history."
+    },
+    {
+      "title": "USGS, Copper in January Through June 2008, Table 1 (annual 2007 refined-copper trade)",
+      "url": "https://apps.usgs.gov/minerals-information-archives/copper/mis/mis-200801_02_03_04_05_06-coppe.pdf#page=2",
+      "verified": "Official earlier report text, Table 1, lists 2007 refined-copper imports of 829,000 metric tons and exports of 51,100 metric tons. Using the rounded million-ton values 0.829 and 0.051 with the 2016 report's exchange-inventory change of −0.032 gives 0.810 net addition; this reconciles the 2007 printed total numerically.",
+      "scope": "Text extraction checked; page rendering unsuccessful. The earlier official report supports the candidate missing-digit explanation for the 2016 table's 0.083 printed imports, not a formal erratum or independent validation of origin. Preserve both original tables and retain the 1998 discrepancy unresolved; no complete historical trade or price series verified."
     }
   ]
 }
