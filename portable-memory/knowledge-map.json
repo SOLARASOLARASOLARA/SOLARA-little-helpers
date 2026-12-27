@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "82 verified passage pointers from 38 books; not exhaustive",
+  "coverage": "84 verified passage pointers from 39 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1839,6 +1839,48 @@
       ],
       "teaches": "A fictional friend proposes optional blank tickets alongside existing suggested plans, enabling a concrete choice without removing the useful option others prefer.",
       "kind": "fiction"
+    },
+    {
+      "book": "The Back of Mr Bell",
+      "path": "books/we-saved-you-a-seat/123-the-back-of-mr-bell.md",
+      "source_commit": "5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d",
+      "kind": "fiction",
+      "id": "mr-bell-sitting-perspective",
+      "section": "The sitting",
+      "start_line": 22,
+      "end_line": 46,
+      "subjects": [
+        "Fiction",
+        "Accessibility",
+        "Communication"
+      ],
+      "lessons": [
+        "Check what the observer can actually see",
+        "Distinguish assumption from evidence"
+      ],
+      "teaches": "A fictional artist learns why a sitter shifts position by checking the child’s view rather than treating movement as an unexplained distraction.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d/books/we-saved-you-a-seat/123-the-back-of-mr-bell.md#L22-L46"
+    },
+    {
+      "book": "The Back of Mr Bell",
+      "path": "books/we-saved-you-a-seat/123-the-back-of-mr-bell.md",
+      "source_commit": "5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d",
+      "kind": "fiction",
+      "id": "mr-bell-turn-the-chair",
+      "section": "A little to the left",
+      "start_line": 74,
+      "end_line": 98,
+      "subjects": [
+        "Fiction",
+        "Accessibility",
+        "Communication"
+      ],
+      "lessons": [
+        "Compare perspectives",
+        "Check what the observer can actually see"
+      ],
+      "teaches": "A fictional gallery scene reverses the chair and connects the depicted viewer with the picture behind him, making two viewpoints visible.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d/books/we-saved-you-a-seat/123-the-back-of-mr-bell.md#L74-L98"
     }
   ],
   "pending_topics": [
@@ -1850,7 +1892,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and commodity economics still missing; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, no workbook quantities, prices or mining chronology yet read"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices and mining chronology not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells, complete trade series and mining history still open"
     },
     {
       "topic": "Crystals",
@@ -1880,6 +1922,12 @@
       "url": "https://www.usgs.gov/centers/national-minerals-information-center/historical-statistics-mineral-commodities-united",
       "verified": "Opened table listings and methodology. Copper, industrial quartz and gemstone series are listed; the methodology distinguishes commodity forms and price/unit-value bases, including constant-dollar values.",
       "scope": "External source discovery only. Exact quantities, price series and trade figures still require original workbook and notes review."
+    },
+    {
+      "title": "USGS Mineral Commodity Summaries 2026 (version 1.2), copper",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76",
+      "verified": "Opened the original copper table, printed p. 72. U.S. recoverable mine output: 1,050 thousand metric tons (2024) and 1,000 (2025 estimated); primary refinery output: 882 and 790; secondary refinery output: 39 and 60 (same unit/year labels). U.S. producer cathode annual average price: 431.8 and 490 cents per pound (2025 estimated).",
+      "scope": "Selected actual table cells, not mine-specific receipts. Stages may represent the same metal; do not add mine and refinery output. Cathode price is not a mine revenue measure. Historical workbooks, trade series, mineral-specific measurements and mining chronology remain to be reviewed."
     }
   ]
 }

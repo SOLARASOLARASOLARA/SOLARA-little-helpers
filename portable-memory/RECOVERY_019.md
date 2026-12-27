@@ -1,0 +1,8 @@
+# Elderlight portable memory — recovery 019
+
+Date: 2026-12-27. Verified source edition and parent: `5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d`.
+
+- Cataloged the already-public [The Back of Mr Bell](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d/books/we-saved-you-a-seat/123-the-back-of-mr-bell.md), complete Book 123, and added two verified passage pointers from the exact reading edition. Source and series reading rights preserved.
+- Opened and reviewed selected cells in [USGS Mineral Commodity Summaries 2026 v1.2, copper table, printed p. 72](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76). Indexed the external evidence separately from book passage pointers. Mine and refinery figures and cathode prices have distinct bases; 2025 figures are estimated. Historical workbooks, full trade series, the mining chronology, measured specimen properties and historical beliefs remain open.
+- Added [Distinguish material production stages](CARRY_THE_LANTERN.md#distinguish-material-production-stages), revision 1, with original example, exercise, answer and evidence limits. Six synthetic classification cases checked locally. The small folder rotation moved only an invented source's path; predicted old path unresolved and new path correct title and stage, both observed. File lookup is not project recall.
+- Totals: 204 public records, 34 skills, 170 book pointers, 84 passages from 39 books. No new book text republished; existing editions preserved. No claim of archive completeness or external account installation.

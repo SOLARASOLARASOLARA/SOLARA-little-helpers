@@ -3396,6 +3396,50 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md ; edition blob 42d4d0dc43795a7333e36843e17cd42bba0eb930 ; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/EDITION.md ; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/MANIFEST.sha256",
       "status": "documented",
       "limits": "Fiction, not a test of consciousness or prediction. Canonical Markdown complete; EPUB checksum, CRC/XML, navigation and text round-trip checked. EPUBCheck and device preview not run; no store readiness claim."
+    },
+    {
+      "id": "seat-123",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Back of Mr Bell",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "perspective",
+        "accessibility",
+        "observation"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/123-the-back-of-mr-bell.md. Its series reading and link-sharing notice stays intact.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5b23809a3744f5d8d7f73eb20ecf76fe6ec4273d/books/we-saved-you-a-seat/123-the-back-of-mr-bell.md ; story blob 4104c6a8ea3784b3a910ed88f1e8ad390afa3785; series listing and reading notice checked.",
+      "status": "documented",
+      "limits": "Pointer only; no new licensing grant or independently verified other edition."
+    },
+    {
+      "id": "distinguish-material-production-stages",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Distinguish material production stages",
+      "tags": [
+        "minerals",
+        "copper",
+        "mining",
+        "refining",
+        "economics",
+        "commodity",
+        "units",
+        "double counting",
+        "price basis",
+        "estimates"
+      ],
+      "body": "When a commodity table describes mine output, refined production, recycling, trade or prices, identify each row's production stage, material basis, unit, geography, period, source edition and estimate/revision status before comparing or combining it. Compare compatible rows; convert units deliberately and preserve estimate labels. Do not add successive stages as if they were independent production. Sum within a stage only when the source establishes non-overlap and a common basis. Do not infer a material balance without stocks, losses, imports and exports; a refined-product price is not automatically a mine's realized price or revenue. Example: an invented district produces 120 t recoverable mine metal and 90 t primary plus 10 t secondary refined metal. The refinery subtotal is 100 t if the categories are disjoint; 220 t is not a total of independent metal.",
+      "source": "Original public-source teaching synthesis from USGS Mineral Commodity Summaries 2026, version 1.2, copper table, printed p. 72: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76 ; fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239 ; original classroom exercise in CARRY_THE_LANTERN.md#distinguish-material-production-stages.",
+      "status": "documented",
+      "limits": "Reviewed selected 2024 and estimated 2025 U.S. copper table cells, not raw survey data or the complete historical workbook. Six original synthetic classification cases passed locally; no actual material-flow reconciliation, mine-specific revenues, trade forecast or independent learner test. Conversion and non-overlap require evidence; compatible headings do not prove additivity."
     }
   ]
 }

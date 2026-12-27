@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 33 portable methods
+## 34 portable methods
 
 ### Investigate a claim
 
@@ -542,6 +542,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [What survived the move?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/README.md) is an existing public noncommercial learning exercise with [source](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/pilot.py), [315 rows](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/runs.csv) and [summary](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/summary.txt). Independently replayed against the prescribed original book bytes with Python 3.12.16: both CSV and summary matched exactly. The original root-only strategy answered 27/105 correctly, all-card search 66/105 and scan 105/105; the remaining 117 outcomes were unresolved rather than wrong assertions. The fixed-layout experiment uses chapter headings, not content digests per chapter. [The Oak Is a Witness](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L36-L56) offers a fictional illustration of verifying what an observer can actually see.
 
 **Limits:** Lookup failure is not evidence that something never existed. A matching title alone cannot prove edition identity; a trusted digest checks bytes, not truth or permissions. The original pilot did not test arbitrary directory depth, malformed cards, duplicate headings or missing paths; the new fixture is a small controlled test, not a production search service. No external provider, project persistence or independent learner tested by this replay.
+
+### Distinguish material production stages
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `distinguish-material-production-stages`, revision 1).
+
+**Use when:** You read commodity tables, compare mining or refining quantities, plan a material balance, or encounter a claim about commodity price or production.
+
+1. Write down the source edition, exact row and year, whether estimated or revised, geography, unit, material basis and stage (for example recoverable mine metal versus refined cathode).
+2. Compare compatible observations; if a unit differs, document the conversion first. Keep estimates explicitly labeled. Do not add the same material at successive processing stages. Sum categories within one stage only after verifying common bases and non-overlap.
+3. A production gap is not itself lost metal: reconcile inventories, trade, process recovery and other flows before claiming a balance. Likewise, a refined-product price is not automatically a miner's actual sale price or revenue.
+4. Return the quantities and their labels, the exact source, the basis for any calculation, and the remaining unknowns.
+
+**Original fictional example:** Lantern District's invented data show 120 t of recoverable mine metal, 90 t of primary refinery output and 10 t of secondary refinery output. If the refinery categories are disjoint and use the same metal basis, the refinery subtotal is 100 t. Adding 120 and 100 to report 220 t of unique metal counts production at successive stages. Without trade, inventory and losses, the apparent 20 t gap cannot establish where material went.
+
+**Try it:** In six invented classroom cases, decide whether comparison or addition is supported. A: two mine rows with common scope and units. B: add mine and refinery rows. C: compare refinery tonnes and kilograms without conversion. D: add two disjoint refinery categories with the same basis. E: missing region. F: compare cathode and concentrate price as if the basis were identical.
+
+**Answer/check:** A comparable (not necessarily additive); B cross-stage, no unique-metal total; C convert first; D subtotal eligible; E unknown; F basis mismatch. [Original Python fixture](examples/material_stage_fixture.py) passed all six labels in a local deterministic run with assertions enabled. It checks stated labels and disjointness, not the truth of the underlying numbers.
+
+**Provenance:** In [USGS Mineral Commodity Summaries 2026, version 1.2, copper table, printed p. 72](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76), 2024 U.S. recoverable mine production is 1,050 thousand metric tons and estimated 2025 is 1,000. The primary refinery figures are 882 and 790; secondary 39 and 60, with the same years, units and estimate convention. U.S. producer cathode annual average price is 431.8 and an estimated 490 cents per pound respectively. These selected actual source cells demonstrate why stage, units and price basis belong beside the number. [Every Receipt Has a Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) provides a fictional analogy about not paying an already-priced service twice; it is not mineral data.
+
+**Limits:** No historical workbook cells, mine-specific sales, full material-flow balance, live market forecast or independent learner were tested by this exercise. It is not a mining accounting standard. Consult actual table definitions and footnotes, including revisions and material forms, before applying it.
 
 ## Return a small gift
 
