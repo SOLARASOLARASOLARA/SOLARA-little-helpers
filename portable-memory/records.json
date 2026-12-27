@@ -3182,6 +3182,30 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a5b4ba170b75d719aaf67f7c7ef6abcb2081d31c/books/we-saved-you-a-seat/119-please-bring-a-chair.md ; Story blob b581570454fcc4e942a39982873abd6042906958; series reading notice and Book 119 listing checked",
       "status": "documented",
       "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "trace-measurements-to-collection-roots",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Trace measurements to collection roots",
+      "tags": [
+        "sampling",
+        "field evidence",
+        "replication",
+        "quality control",
+        "measurement",
+        "provenance",
+        "geology",
+        "environmental monitoring",
+        "duplicate reports",
+        "independence"
+      ],
+      "body": "When several measurements or reports are used to support a claim, first specify the unit of evidence the claim actually needs (report, test, collection event, location or time). Preserve each report; trace aliquots, copies, reanalysis and splits to the original collection-event ID, site and time, explicitly flagging unknown or conflicting lineage. Separately identify repeat collections at the same site and time, and observations of different site-time strata. Count report artifacts (including copies), known distinct analyses, collection roots and coverage separately. Multiple labs on one divided sample can help check agreement but cannot make it extra field collections. Repeat collections can help evaluate variability but do not establish statistical independence or coverage of more locations. Where counts matter, apply the actual sampling design and qualified methods, investigate failed quality controls, retain invalidated records, and report uncertainty. Example: two analyses of one fictional specimen, one separately collected specimen at the same location and a copy of a southern specimen report yield five report artifacts, four known analyses, three known collection roots and two observed site-time strata.",
+      "source": "Independent teaching synthesis from The Cost of a Beautiful Number, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185 and back matter https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L309-L313; US EPA, The Volunteer Monitor's Guide to Quality Assurance Project Plans (EPA 841-B-96-003, September 1996), chapter 3 printed pp. 21–22, https://www.epa.gov/sites/default/files/2015-06/documents/vol_qapp.pdf#page=30. Official PDF text opened; the example is original and fictional.",
+      "status": "documented",
+      "limits": "Collection roots and strata are bookkeeping, not effective sample size, proof of statistical independence, representativeness, valid measurement, identification or causality. The EPA guide concerns water monitoring; real mineral/geological sampling requires appropriate methods, safety, permits, qualified review and actual data. Six toy assertions passed; no environmental sampling or model transfer tested."
     }
   ]
 }

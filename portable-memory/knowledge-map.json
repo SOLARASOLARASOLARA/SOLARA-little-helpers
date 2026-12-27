@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "58 verified passage pointers from 32 books; not exhaustive",
+  "coverage": "63 verified passage pointers from 33 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1298,6 +1298,124 @@
       ],
       "teaches": "A fictional host changes the greeting and location of a party rather than requiring an island-sized guest to fit through a small garden gate.",
       "kind": "fiction"
+    },
+    {
+      "id": "coast-stain-as-lead",
+      "book": "The Cost of a Beautiful Number",
+      "section": "Chapter 5 — The Child’s Stone — a stain as a lead",
+      "path": "books/hennesseyism-book-eleven/BOOK.md",
+      "source_commit": "7e6f5aedf40f9ea0758eff60f9f688afa7980547",
+      "start_line": 145,
+      "end_line": 151,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L145-L151",
+      "subjects": [
+        "Fiction",
+        "Geology",
+        "Environmental monitoring",
+        "Evidence"
+      ],
+      "lessons": [
+        "Separate discovery from confirmation",
+        "Distinguish evidence from inference",
+        "Check coverage before generalizing"
+      ],
+      "teaches": "A fictional observation of a stained stone suggests a question for qualified investigation, but a photograph alone neither identifies a material source nor establishes conditions across a coast.",
+      "kind": "fiction"
+    },
+    {
+      "id": "coast-split-sample-lineage",
+      "book": "The Cost of a Beautiful Number",
+      "section": "Chapter 6 — The Engineer Was Right: custody and split samples",
+      "path": "books/hennesseyism-book-eleven/BOOK.md",
+      "source_commit": "7e6f5aedf40f9ea0758eff60f9f688afa7980547",
+      "start_line": 173,
+      "end_line": 185,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185",
+      "subjects": [
+        "Fiction",
+        "Environmental monitoring",
+        "Sampling",
+        "Evidence",
+        "Provenance"
+      ],
+      "lessons": [
+        "Trace measurements to collection roots",
+        "Preserve source lineage",
+        "Retain invalidated evidence"
+      ],
+      "teaches": "A fictional review retains a contaminated sample's failure record and distinguishes multiple laboratory reports on one divided sample from separate field evidence.",
+      "kind": "fiction"
+    },
+    {
+      "id": "coast-alternative-source-check",
+      "book": "The Cost of a Beautiful Number",
+      "section": "Chapter 7 — More Than a Matching Color",
+      "path": "books/hennesseyism-book-eleven/BOOK.md",
+      "source_commit": "7e6f5aedf40f9ea0758eff60f9f688afa7980547",
+      "start_line": 197,
+      "end_line": 201,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L197-L201",
+      "subjects": [
+        "Fiction",
+        "Environmental monitoring",
+        "Sampling",
+        "Evidence"
+      ],
+      "lessons": [
+        "Compare observations in context",
+        "Test rival explanations",
+        "Distinguish evidence from inference"
+      ],
+      "teaches": "A fictional chemical attribution weighs candidate sources, controls, site observations and maintenance records together rather than treating matching color or chemistry as unique identification.",
+      "kind": "fiction"
+    },
+    {
+      "id": "coast-quality-control-research-note",
+      "book": "The Cost of a Beautiful Number",
+      "section": "Reality and the imagined coast",
+      "path": "books/hennesseyism-book-eleven/BOOK.md",
+      "source_commit": "7e6f5aedf40f9ea0758eff60f9f688afa7980547",
+      "start_line": 309,
+      "end_line": 313,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L309-L313",
+      "subjects": [
+        "Environmental monitoring",
+        "Sampling",
+        "Geology",
+        "Evidence",
+        "Research methods"
+      ],
+      "lessons": [
+        "Trace measurements to collection roots",
+        "Distinguish evidence from inference",
+        "Check what measurements determine"
+      ],
+      "teaches": "The nonfiction back matter identifies the EPA guide to volunteer quality assurance as real background for distinguishing sample splits, replicates and quality controls; the coastal results are explicitly invented.",
+      "kind": "research note"
+    },
+    {
+      "id": "question-we-kept-referral-cost",
+      "book": "The Question We Kept",
+      "section": "Chapter 9 — The Pilot That Did Not Help Everyone — corrected placement count and budget",
+      "path": "books/hennesseyism-book-fifteen/BOOK.md",
+      "source_commit": "7e6f5aedf40f9ea0758eff60f9f688afa7980547",
+      "start_line": 223,
+      "end_line": 229,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-fifteen/BOOK.md#L223-L229",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Public finance",
+        "Accessibility",
+        "Measurement"
+      ],
+      "lessons": [
+        "Verify usable resource availability",
+        "Check what measurements determine",
+        "Report unresolved obligations"
+      ],
+      "teaches": "A fictional service replaces referral counts with verified usable placements and records unspent funds separately from commitments and unmet need, rather than claiming savings.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
@@ -1309,7 +1427,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: geological and materials-history passages indexed including explicitly fictional river comparison; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and commodity economics still missing"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and commodity economics still missing"
     },
     {
       "topic": "Crystals",

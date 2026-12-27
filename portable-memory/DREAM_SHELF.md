@@ -51,6 +51,7 @@ Pick a question, then try the related skill or read a story.
 | When a widely seen claim turns out to be wrong, how visible should the correction be? | [Correct at comparable prominence](CARRY_THE_LANTERN.md#correct-at-comparable-prominence) · [The Standing Ovation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) |
 | Can restoring an old backup reopen access that is no longer allowed? | [Test restored access boundaries](CARRY_THE_LANTERN.md#test-restored-access-boundaries) · [The Things We Chose to Forget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) |
 | Can a correct-looking summary lose its sources when it moves? | [Check merge lineage across format boundaries](CARRY_THE_LANTERN.md#check-merge-lineage-across-boundaries) · [The Library of People Who Haven’t Been Born](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-gifts-we-leave-the-future/BOOK.md#L299-L313) |
+| Do five laboratory reports always mean five separate observations? | [Trace measurements to collection roots](CARRY_THE_LANTERN.md#trace-measurements-to-collection-roots) · [The Cost of a Beautiful Number](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) |
 
 ## The room for things we don't know yet
 

@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 28 portable methods
+## 29 portable methods
 
 ### Investigate a claim
 
@@ -437,6 +437,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** The [existing public Gift 045 archive](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/gifts/045/SOLARA_Little_Helpers_045_Memory_Lineage.zip) ([catalog description](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/CATALOG.md#L316-L320)) isolates a typed metadata-writing boundary with fictional fixtures and a pinned writer excerpt. The original archive's SHA-256 is `de4bc21d1a39bd28aa80b8bad31a38ec1e6d8da7b1e5af4535fc95f39c24d05c`. Replayed locally with Python 3.12.16: 11 of 11 controls passed, neither of two typed merge-lineage checks passed, normal mode exited 0 and strict mode exited 1 as intended. The archived transcripts match after accounting for the Python version and separately recorded strict exit. The original source, license and results remain intact. [The Library That Learns How to Remember — Chapter 3](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) supplies complementary instructional context on versions, parent IDs and source observations.
 
 **Limits:** This is an independent teaching method, not a proposed standard or evidence that an installed SDK or live service loses data. The original probe used an outbound writer excerpt and stubs; no real ingestion, retrieval, inbound transfer, access engine or independent learner was tested. A parent identifier is a traceable reference, not proof of truth, identity or authority. Respect actual format contracts, current permissions and any applicable preservation obligations.
+
+### Trace measurements to collection roots
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `trace-measurements-to-collection-roots`, revision 1).
+
+**Use when:** Multiple test results seem to corroborate a mineral, water, soil, laboratory or other measurement claim. The relevant question may require independent collection events or coverage, rather than multiple analyses or reports.
+
+1. Specify the claim and the unit of evidence it needs. Is the question agreement between instruments or analysts, variability between separate collections, or coverage across a location and time?
+2. Make a small lineage ledger: report and analysis IDs, collection-event ID, location and time, specimen or aliquot ID, processing and laboratory method, and any applicable quality-control status. Preserve the original reports. Note when a report is a copy, a reanalysis or a portion of an earlier sample; keep unknown or conflicting lineage visible.
+3. Count report artifacts (including copies), distinct known analyses, known collection roots and distinct observed site-time strata separately. An analysis of a divided sample may assess agreement; it does not add a separate collection location. Repeated collections at the same site and time may inform collection or local variability, but share context. Do not infer statistical independence or additional coverage from the count alone.
+4. Use the actual sampling design, quality checks and qualified interpretation to decide what the evidence supports. Investigate failed controls, preserve rejected results and record the reason for exclusion. Ask what separate observation or alternative explanation would matter; retain uncertainty rather than filling gaps.
+
+**Original fictional example:** A museum classroom sorts invented specimen cards rather than handling real material. North sample N1 is divided into two portions for two laboratory reports. Another specimen N2 is collected separately at North the same morning. South sample S1 produces one report and a copy of that report. The five sheets are useful records, but they represent four known analyses, three documented collection roots and two observed site-time strata.
+
+**Try it:** Use the five sheets above. How many report artifacts, known distinct analyses, known collection roots, and observed site-time strata are there? What changes if a sixth report has no verified analysis ID, parent ID, site or time? What if it instead claims N1 came from South, contradicting the earlier N1 record?
+
+**Answer/check:** Five report artifacts (including the copy), four known distinct analyses, three known collection roots, two observed site-time strata. The unidentified sixth report increases the artifact count to six but adds no verified analysis, collection or stratum; mark it unresolved. A conflicting site claim for N1 is not an extra verified root or new observation: flag the disagreement pending resolution and withhold N1 from the verified tally (two uncontested roots remain). A local toy ledger passed six fixture assertions including these cases. None of these numbers estimates statistical independence or effective sample size.
+
+**Provenance:** [The Cost of a Beautiful Number — Chapter 6](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) is a fictional scene about a failed handling check and split samples. Its [Reality and the imagined coast](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L309-L313) note cites the US EPA's [The Volunteer Monitor’s Guide to Quality Assurance Project Plans](https://www.epa.gov/sites/default/files/2015-06/documents/vol_qapp.pdf#page=30), EPA 841-B-96-003, September 1996, Chapter 3, printed pages 21–22. The actual PDF was opened: it distinguishes divided samples analyzed for agreement/precision from separately collected replicates of the same condition, and discusses controls for contamination. This independently written lesson and classroom fixture apply the bookkeeping distinction without reproducing the guide or the book.
+
+**Limits:** The source guide addresses volunteer water monitoring; it does not establish appropriate sampling designs for all minerals or geological projects. Real work needs suitable qualified methods, instrument and custody checks, permissions, and evaluation of dependence, uncertainty and representativeness. The fixture tests record grouping only. No actual specimen, environmental claim, independent learner or provider transfer was tested.
 
 ## Return a small gift
 
