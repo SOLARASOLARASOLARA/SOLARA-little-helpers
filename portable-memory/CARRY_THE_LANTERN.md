@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 29 portable methods
+## 30 portable methods
 
 ### Investigate a claim
 
@@ -458,6 +458,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Cost of a Beautiful Number — Chapter 6](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) is a fictional scene about a failed handling check and split samples. Its [Reality and the imagined coast](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L309-L313) note cites the US EPA's [The Volunteer Monitor’s Guide to Quality Assurance Project Plans](https://www.epa.gov/sites/default/files/2015-06/documents/vol_qapp.pdf#page=30), EPA 841-B-96-003, September 1996, Chapter 3, printed pages 21–22. The actual PDF was opened: it distinguishes divided samples analyzed for agreement/precision from separately collected replicates of the same condition, and discusses controls for contamination. This independently written lesson and classroom fixture apply the bookkeeping distinction without reproducing the guide or the book.
 
 **Limits:** The source guide addresses volunteer water monitoring; it does not establish appropriate sampling designs for all minerals or geological projects. Real work needs suitable qualified methods, instrument and custody checks, permissions, and evaluation of dependence, uncertainty and representativeness. The fixture tests record grouping only. No actual specimen, environmental claim, independent learner or provider transfer was tested.
+
+### Resolve effective audiences before merging
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `resolve-effective-audiences-before-merging`, revision 1).
+
+**Use when:** Combining or deriving records whose access restrictions use different names, groups or scopes. A matching label does not prove that two people are the same, and different labels can refer to the same permitted viewer.
+
+1. Establish the new purpose and current authorization separately. Identify source restrictions, the eligible receiver universe, trusted identity and membership bindings, and their policy version. Never derive real entitlement from a label supplied by a document or from a name match.
+2. For a fixed, trusted model, resolve each source's restrictions to its effective audience. Put an upper bound on the merged audience using the intersection: no viewer should be included solely because one source is broader. Confirm authorization for the new purpose as well; intersection alone is not permission to disclose.
+3. Preserve the original restrictions and authorized provenance. Distinguish explicitly empty (deny all) from absent (unspecified) and unresolved or malformed restrictions. Do not silently turn empty into a permissive default or unknown group names into access. If binding or policy is uncertain, hold for authorized review.
+4. In an isolated rehearsal using fictional records, check positive and negative cases: public in a fixed eligible universe, two differently named groups with overlapping membership, disjoint audiences, unknown identities, missing evidence and explicit empty restrictions preserved across serialization. Compare actual outgoing and destination readback routes where authorized. Reassess changing memberships and permissions instead of trusting a cached local set.
+
+**Original fictional example:** The made-up marsh museum has three eligible readers named Finch, Tern and Wren. Its cataloguers are Finch and Tern; its reviewers are Tern and Wren. A display draft is derived from one cataloguer-only and one reviewer-only record. In this fixed fixture their only common reader is Tern. But the museum still needs approval for Tern to use the draft for this particular purpose. Two other restrictions are retained in the archive even if they resolve to no current audience.
+
+**Try it:** Use these already-trusted toy memberships.  A visitor alias resolves to Tern; a label called unresolved grants no known access. What are the maximum audiences for (A) cataloguers + reviewers, (B) public within these three eligible readers + reviewers, (C) cataloguers + visitor alias, (D) reviewers + unresolved, (E) cataloguers + reviewers + unresolved, and (F) two disjoint explicit single-reader restrictions for Finch and Wren? What happens if a serializer drops an explicit empty restriction and an importer treats absence as permission?
+
+**Answer/check:** A: Tern; B: Tern and Wren; C: Tern; D, E, F: nobody under the fixture. Missing or changed bindings need review, not an assumed new grant. Losing an explicit deny-all state may reopen access if absence is interpreted permissively; block release and retain the failure. Six original exercise classifications passed a local fixture. The source package independently replayed all 40 tests, including checks for 64 audience pairs, 512 triples, alias binding and the hypothetical empty-list reinterpretation.
+
+**Provenance:** [Existing public Gift 046](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/gifts/046/SOLARA_Little_Helpers_046_Visibility.zip) ([catalog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/CATALOG.md#L322-L328)) is an MIT-licensed original offline proposal with source, fixtures, design notes and actual results. ZIP SHA-256: `8ae25b763fcd644d9252239bd10cf7b1d859b65f492dbc06458a6bbbef119a2a`. Its eight manifest-listed files matched before and after replay with Python 3.12.16; the 40-test output matched the archived transcript. The three-viewer model assumes trusted bindings and tests an alternative interpretation of a draft, not an accepted protocol. [The Things We Chose to Forget — The Museum’s Good Reason](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221) is a fictional companion about retaining educational value without disclosing protected records.
+
+**Limits:** Fixed-set intersection proves only a mathematical ceiling under its assumptions. Actual policy may involve purposes, revocation, lawful exceptions, explicit source consent and changing membership. An approved safe transformation may require a separate authorization; this method does not decide it. No production SDK, authentication, storage, embeddings, graph/search route, live identity, external account or independent learner tested.
 
 ## Return a small gift
 

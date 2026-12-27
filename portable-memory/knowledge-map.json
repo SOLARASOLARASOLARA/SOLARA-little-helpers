@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "63 verified passage pointers from 33 books; not exhaustive",
+  "coverage": "68 verified passage pointers from 34 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1416,6 +1416,124 @@
       ],
       "teaches": "A fictional service replaces referral counts with verified usable placements and records unspent funds separately from commitments and unmet need, rather than claiming savings.",
       "kind": "fiction"
+    },
+    {
+      "id": "museum-scope-transform",
+      "book": "The Things We Chose to Forget",
+      "section": "Chapter 5 — The Museum’s Good Reason",
+      "path": "books/hennesseyism-book-thirteen/BOOK.md",
+      "source_commit": "1a58e03a3eb7754393e4aa381a4316eb39c6f5c1",
+      "start_line": 215,
+      "end_line": 221,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221",
+      "subjects": [
+        "Fiction",
+        "Privacy",
+        "Ethics",
+        "Education",
+        "Archives"
+      ],
+      "lessons": [
+        "Resolve effective audiences before merging",
+        "Distinguish consent from access",
+        "Evaluate transformed examples"
+      ],
+      "teaches": "A fictional exhibit adopts invented examples and public findings in place of protected records while acknowledging that a safe transformation is not guaranteed to have the same educational effect.",
+      "kind": "fiction"
+    },
+    {
+      "id": "century-recording-purpose",
+      "book": "The Question We Kept",
+      "section": "Chapter 4 — What the Century Could Not Remember",
+      "path": "books/hennesseyism-book-fifteen/BOOK.md",
+      "source_commit": "1a58e03a3eb7754393e4aa381a4316eb39c6f5c1",
+      "start_line": 113,
+      "end_line": 117,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L113-L117",
+      "subjects": [
+        "Fiction",
+        "Memory",
+        "Privacy",
+        "Archives",
+        "History"
+      ],
+      "lessons": [
+        "Distinguish consent from access",
+        "Preserve source lineage",
+        "Keep missing evidence visible"
+      ],
+      "teaches": "A fictional archive distinguishes limited permission to record testimony from permission for subsequent display and keeps unavailable participants and private evidence out of the public exhibit.",
+      "kind": "fiction"
+    },
+    {
+      "id": "district-contribution-opportunity-cost",
+      "book": "The Question We Kept",
+      "section": "Chapter 10 — The Question We Kept: budget authorizations",
+      "path": "books/hennesseyism-book-fifteen/BOOK.md",
+      "source_commit": "1a58e03a3eb7754393e4aa381a4316eb39c6f5c1",
+      "start_line": 259,
+      "end_line": 265,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Public finance",
+        "Governance"
+      ],
+      "lessons": [
+        "Compare full costs",
+        "Distinguish funding from authorization",
+        "Report unresolved obligations"
+      ],
+      "teaches": "A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.",
+      "kind": "fiction"
+    },
+    {
+      "id": "tides-not-storms-notes",
+      "book": "The Impossible Institute",
+      "section": "Research Notes — Astronomical timing does not predict a storm",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "1a58e03a3eb7754393e4aa381a4316eb39c6f5c1",
+      "start_line": 1320,
+      "end_line": 1326,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326",
+      "subjects": [
+        "Astronomy",
+        "Oceanography",
+        "Hydrology",
+        "Coastal science",
+        "Research methods"
+      ],
+      "lessons": [
+        "Distinguish evidence from inference",
+        "Compare observations in context",
+        "Keep predictions distinct from observations"
+      ],
+      "teaches": "The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.",
+      "kind": "research note"
+    },
+    {
+      "id": "seat-120-welcome-context",
+      "book": "Here Comes My Mum",
+      "section": "At the gate and Monday",
+      "path": "books/we-saved-you-a-seat/120-here-comes-my-mum.md",
+      "source_commit": "1a58e03a3eb7754393e4aa381a4316eb39c6f5c1",
+      "start_line": 98,
+      "end_line": 132,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132",
+      "subjects": [
+        "Fiction",
+        "Empathy",
+        "Human behavior",
+        "Communication"
+      ],
+      "lessons": [
+        "Adapt the environment to the learner",
+        "Respect choice",
+        "Compare observations in context"
+      ],
+      "teaches": "A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
@@ -1427,7 +1545,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and commodity economics still missing"
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; actual mining chronology, geological specimen measurements, broader measured mineral properties and commodity economics still missing; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence"
     },
     {
       "topic": "Crystals",

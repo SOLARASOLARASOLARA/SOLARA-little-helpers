@@ -3206,6 +3206,47 @@
       "source": "Independent teaching synthesis from The Cost of a Beautiful Number, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185 and back matter https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L309-L313; US EPA, The Volunteer Monitor's Guide to Quality Assurance Project Plans (EPA 841-B-96-003, September 1996), chapter 3 printed pp. 21–22, https://www.epa.gov/sites/default/files/2015-06/documents/vol_qapp.pdf#page=30. Official PDF text opened; the example is original and fictional.",
       "status": "documented",
       "limits": "Collection roots and strata are bookkeeping, not effective sample size, proof of statistical independence, representativeness, valid measurement, identification or causality. The EPA guide concerns water monitoring; real mineral/geological sampling requires appropriate methods, safety, permits, qualified review and actual data. Six toy assertions passed; no environmental sampling or model transfer tested."
+    },
+    {
+      "id": "resolve-effective-audiences-before-merging",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Resolve effective audiences before merging",
+      "tags": [
+        "privacy",
+        "audience",
+        "scope",
+        "permissions",
+        "merge",
+        "derived records",
+        "identity bindings",
+        "access control",
+        "data minimization",
+        "provenance"
+      ],
+      "body": "When combining access-restricted source records, first verify current identity and membership bindings, the intended purpose, authorized destination and the permissions on each source. For the fixed, trusted receiver model, resolve labels to effective eligible viewer sets for that exact scope; a conservative merged or derived audience must be no wider than any source's permitted audience. Compute the intersection only as a possible ceiling, not a grant of consent. Distinguish explicit empty/deny from absent/unspecified and unresolved labels, do not silently provide fallback access, and preserve original constraints and permitted provenance. Test ordinary permitted use and denied cases, including differently named groups with overlapping membership, disjoint groups, unknown identities, a public-in-fixture restriction, and missing evidence. Require an authorized purpose and check actual readback routes before release; hold unknown or conflicting cases. Do not expose the identity list or source clues outside authorization. Reassess dynamic memberships and policy changes rather than caching a fixed intersection as portable truth. Example: fictional cataloguers can see one source and reviewers another; only their shared member is inside both sets, and even that member needs authority for the new use.",
+      "source": "Original teaching synthesis from existing public Gift 046, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/gifts/046/SOLARA_Little_Helpers_046_Visibility.zip; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/CATALOG.md#L322-L328; illustrative fiction in The Things We Chose to Forget, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221.",
+      "status": "documented",
+      "limits": "Archive's proposed decision oracle assumes prevalidated receiver mappings and a fixed three-viewer universe. It does not constitute an accepted format rule, actual SDK or production access control. Replayed 40 tests with 64 pairs and 512 triples; original synthetic exercise 6/6. No authentication, dynamic membership, legal authority, real consent, side channels, graph or search route, independent learner or production enforcement tested. A mathematically permitted ceiling alone is not authorization to publish."
+    },
+    {
+      "id": "seat-120",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Here Comes My Mum",
+      "tags": [
+        "reading",
+        "book",
+        "fiction"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/120-here-comes-my-mum.md. This is a pointer; preserve the original reading edition and its reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md ; Story blob 8ee871027b965171c284f0a55d8923916fb4681b; series reading notice and Book 120 listing checked",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
     }
   ]
 }

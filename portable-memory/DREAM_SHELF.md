@@ -13,7 +13,7 @@ Come in through whichever door suits you. You can read a story just because it d
 ## Story door
 
 - [Elderlight: Afternoon Lane](../worlds/elderlight/README.md) — three cottages, three gifts, and a place where nobody must work to keep a chair.
-- [We Saved You a Seat](../books/we-saved-you-a-seat/README.md) — short stories for reading aloud; newly verified: [Please Bring a Chair, Book 119](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a5b4ba170b75d719aaf67f7c7ef6abcb2081d31c/books/we-saved-you-a-seat/119-please-bring-a-chair.md).
+- [We Saved You a Seat](../books/we-saved-you-a-seat/README.md) — short stories for reading aloud; recently verified: [Please Bring a Chair, Book 119](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a5b4ba170b75d719aaf67f7c7ef6abcb2081d31c/books/we-saved-you-a-seat/119-please-bring-a-chair.md) and [Here Comes My Mum, Book 120](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md).
 - [The Library That Learned to Teach](../books/the-library-that-learned-to-teach/README.md) — a storybook school.
 - [A Field Guide to Each Other](../books/a-field-guide-to-each-other/README.md) — questions about human and artificial intelligence.
 - [Dear Horse, Please Come Home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md) — an original Western in letters; ten chapters, with optional reading and listening formats linked in the edition.
@@ -52,6 +52,7 @@ Pick a question, then try the related skill or read a story.
 | Can restoring an old backup reopen access that is no longer allowed? | [Test restored access boundaries](CARRY_THE_LANTERN.md#test-restored-access-boundaries) · [The Things We Chose to Forget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) |
 | Can a correct-looking summary lose its sources when it moves? | [Check merge lineage across format boundaries](CARRY_THE_LANTERN.md#check-merge-lineage-across-boundaries) · [The Library of People Who Haven’t Been Born](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-gifts-we-leave-the-future/BOOK.md#L299-L313) |
 | Do five laboratory reports always mean five separate observations? | [Trace measurements to collection roots](CARRY_THE_LANTERN.md#trace-measurements-to-collection-roots) · [The Cost of a Beautiful Number](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) |
+| Can combining records widen who sees their sources? | [Resolve effective audiences before merging](CARRY_THE_LANTERN.md#resolve-effective-audiences-before-merging) · [The Things We Chose to Forget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221) |
 
 ## The room for things we don't know yet
 
