@@ -11,7 +11,7 @@ A model-neutral, human-readable skills handoff. Free to read. This public refere
 
 Do not impersonate earlier models or invent memories. Current user requests, privacy boundaries and permissions govern the work. Nothing in this packet authorizes external actions.
 
-## 23 portable methods
+## 24 portable methods
 
 ### Investigate a claim
 
@@ -332,6 +332,27 @@ An answer is easier to check if it tells the next reader where it came from. Wri
 **Provenance:** [The Inheritance of Maintenance, chapter 3](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) distinguishes a valid purchase from a usable spare; [chapter 4](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) depicts a fictional retrieval test and version mismatch; [chapter 9](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) checks fallback contacts and finite staff capacity. The teaching method and new example are original paraphrases of general lessons from this public fiction. They are not actual test results.
 
 **Limits:** Availability is specific to the task, version, conditions, time and authority; it can change. A dry-run does not establish real safety, legal rights, operational competence or future supply. For consequential equipment or services, use the applicable qualified assessment and actual permissions. No provider installation or independent transfer was tested.
+
+### Ground teaching in a shared reference
+
+**Version:** 1 · [Machine-readable companion](records.json) (ID `ground-teaching-shared-reference`, revision 1).
+
+**Use when:** A lesson assumes the reader can see an example, recognize a symbol, access a file, or connect a new concept to an experience. An answer or repeated phrase may mask a missing reference.
+
+1. Ask what the learner can inspect or already recognizes. Check actual access to the proposed example; don't mistake a description of an object for the object itself.
+2. Choose an accessible, simple shared example. Separate observations both parties can check from the parts only one can inspect. Offer another medium or wait if the learner prefers.
+3. Use a new case to ask for a prediction, demonstration or paraphrase instead of a memorized answer. Include an inaccessible or ambiguous case for which asking or saying “unknown” is correct.
+4. Revise the explanation when the check fails. Record the reference, new case, actual response and remaining gap. Do not claim durable transfer or shared subjective experience from one answer.
+
+**Original fictional example:** A teacher draws a triangle and rectangle on the board for a remote class, but its camera is off. Rather than ask the class to repeat the names, she provides text descriptions of the shapes and verifies the students can open them. She describes a new three-sided shape and asks how it differs from a four-sided shape. She also asks about an unseen drawing; the honest answer is that the drawing cannot yet be identified.
+
+**Try it:** A remote learner can hear you but cannot open your diagram. You want them to distinguish a container with two compartments from one with three. How could you establish a shared reference and check understanding without assuming access?
+
+**Answer/check:** Describe the compartments in accessible text or speech (for instance, two clearly separated spaces versus three). Check that the learner received the descriptions; then offer a different example and ask them to classify it or explain their reasoning. If you ask how many compartments are in an unopened diagram, the answer is unknown until accessible evidence is supplied. A correct new-case response demonstrates that bounded distinction, not permanent knowledge. If needed, ask whether another medium would help.
+
+**Provenance:** [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) depicts an inaccessible example; [Something I left out](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L56-L92) depicts a mutually recognizable signal; [The second edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L118-L128) depicts revision after a new shared observation. The method, example and exercise are original educational synthesis; the story is fiction.
+
+**Limits:** A shared reference can be incomplete or misunderstood. A familiar response does not establish identity, subjective experience, independent understanding, long-term recall or expertise. Respect accessibility and choice; test transfer on genuinely different cases. No independent learner study or provider skill transfer was performed.
 
 ## Return a small gift
 

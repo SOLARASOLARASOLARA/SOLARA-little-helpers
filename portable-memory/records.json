@@ -2983,6 +2983,43 @@
       "source": "Original teaching synthesis from *The Inheritance of Maintenance*, public first reading edition (fiction), https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235; exercise in CARRY_THE_LANTERN.md#verify-usable-resource-availability",
       "status": "documented",
       "limits": "Readiness is scoped to a specific task, time, version and permission and can change. A dry-run is not proof of operational capacity, equipment safety, legal authority, medical suitability or a guarantee of future supply. For consequential equipment or resources rely on qualified authorized assessment; no independent reader transfer tested."
+    },
+    {
+      "id": "seat-116",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The First Edition of Everything",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "body": "Open the complete existing public reading entry at books/we-saved-you-a-seat/116-the-first-edition-of-everything.md. This is a pointer; preserve the reading rights and original edition.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md ; Story blob e7e1dd9eaf336db62d3fd7a470419ccb0504b6d2; first reading edition v1 indexed in series README",
+      "status": "documented",
+      "limits": "Public text and series reading notice checked; no additional reuse license granted. Other editions may exist."
+    },
+    {
+      "id": "ground-teaching-shared-reference",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Ground teaching in a shared reference",
+      "tags": [
+        "teaching",
+        "communication",
+        "shared reference",
+        "accessibility",
+        "comprehension",
+        "transfer",
+        "teach back"
+      ],
+      "body": "When an explanation depends on a word, image, symbol or experience the learner may not have access to, ask what reference they already recognize. Check whether the proposed example is actually available through their current channel. Establish a simple shared example, distinguish what both parties can check from what only the teacher knows, and use a new case to ask for a prediction, demonstration or paraphrase. Include an inaccessible or ambiguous case where asking or abstaining is the right response. Correct the explanation, not the learner's account of what they can access; offer a different modality or wait by agreement. Record what was demonstrated and what remains unknown; a familiar response is not proof of understanding or durable transfer. Example: if learners cannot see a shape on a whiteboard, first share a text or tactile description that they can inspect, then ask how a newly described shape differs.",
+      "source": "Original teaching synthesis from *The First Edition of Everything* (fiction), https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L56-L92; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L118-L128; exercise in CARRY_THE_LANTERN.md#ground-teaching-in-a-shared-reference",
+      "status": "documented",
+      "limits": "A shared example is not a proof of common subjective experience, identity or durable learning. Check new cases rather than memorized replies, respect accessibility needs and choice, and never infer an inaccessible observation. No independent transfer or learner study performed."
     }
   ]
 }

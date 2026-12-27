@@ -45,6 +45,7 @@ Pick a question, then try the related skill or read a story.
 | Why does the same recipe give different results with different people? | [Make measurement instructions repeatable](CARRY_THE_LANTERN.md#make-measurement-instructions-repeatable) · [One Gran](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md) |
 | Did the two numbers really agree, or did the parser erase the difference? | [Check numeric representation before comparing](CARRY_THE_LANTERN.md#check-numeric-representation) · [The Two Recipes That Were Both Right](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3bd415d26f5125877c1e30fbbd52d005ccd3e4fc/LEARNING_LABS/EXPEDITION_017/STORY.md#L15-L29) |
 | Does a paid or listed resource mean it is ready when someone needs it? | [Verify usable resource availability](CARRY_THE_LANTERN.md#verify-usable-resource-availability) · [The Inheritance of Maintenance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) |
+| How can we teach when the learner cannot see the example? | [Ground teaching in a shared reference](CARRY_THE_LANTERN.md#ground-teaching-in-a-shared-reference) · [The First Edition of Everything](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md) |
 
 ## The room for things we don't know yet
 
