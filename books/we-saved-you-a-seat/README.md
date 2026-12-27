@@ -758,6 +758,12 @@ The new rooster can wake the whole farm in one breath. It’s the fourth instruc
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 125 · [How Tall Is Saturday?](125-how-tall-is-saturday.md)
+
+Dot grows eleven inches in a single morning. By supper they’ve gone missing. Frank suspects the worst.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
