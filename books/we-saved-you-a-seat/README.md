@@ -740,6 +740,12 @@ Ninety-six steps from the bakery. One warm loaf. A little iron gate where things
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 122 · [The Oak Is a Witness](122-the-oak-is-a-witness.md)
+
+The Queen’s trousers have vanished. The only witness is a cardboard tree made from a fridge box.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
