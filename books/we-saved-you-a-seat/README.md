@@ -764,6 +764,12 @@ Dot grows eleven inches in a single morning. By supper they’ve gone missing. F
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 126 · [A Pleat in the High Street](126-a-pleat-in-the-high-street.md)
+
+Dad drives everybody home on the last bus. Ada takes a pocket map to her aunt’s alterations shop.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
