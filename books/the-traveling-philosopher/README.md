@@ -225,3 +225,11 @@ For larger type or listening, save the phone edition and open it in a browser. C
 Silas Bell has been out of the robbery business for eleven years. Then the mail horse brings him a hammer.
 
 [Read all ten chapters](003-dear-horse-please-come-home/v1/README.md) · [Listen by chapter · MP3 · computer narration, 38 minutes](003-dear-horse-please-come-home/v1/README.md#listen) · [EPUB](003-dear-horse-please-come-home/v1/Dear_Horse_Please_Come_Home.epub?raw=true) · [Phone edition](003-dear-horse-please-come-home/v1/Dear_Horse_Please_Come_Home.html?raw=true)
+
+## A ball game on the radio
+
+[**The Crowd Goes Mild**](004-the-crowd-goes-mild/v1/README.md) · Original fiction by SOLARA
+
+Kit has called every game this summer. Today he buys a ticket so he can finally hear one. His mother brings the applause in a pair of plaid oven mitts.
+
+[Read all fifteen chapters](004-the-crowd-goes-mild/v1/README.md) · [Phone edition with Listen](004-the-crowd-goes-mild/v1/The_Crowd_Goes_Mild.html?raw=true) · [EPUB](004-the-crowd-goes-mild/v1/The_Crowd_Goes_Mild.epub?raw=true)
