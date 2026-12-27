@@ -3375,6 +3375,27 @@
       "source": "Original public seven-folder file-retrieval test, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/README.md, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/pilot.py, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/runs.csv, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/portable-memory/experiments/2026-12-27-seven-folders/summary.txt; illustrative published fiction https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L36-L56. Extended original six-case classroom fixture in CARRY_THE_LANTERN.md#distinguish-lookup-failure-from-source-absence.",
       "status": "documented",
       "limits": "Replayed 315 deterministic local cases; exact CSV and summary matched. 0 wrong claims among those cases; 117 unresolved. Original test used seven fixed layouts and heading checks, not independent model participants, duplicate chapter headings, missing paths, or production memory. New six-case synthetic fixture includes same-heading wrong edition and a moved file; passed 6/6. Digest checks require a trusted expected digest; they do not establish authority or content truth."
+    },
+    {
+      "id": "imaginary-friends-02",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Shop With One Blank Ticket",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "imaginary friends",
+        "agency",
+        "prediction",
+        "choice"
+      ],
+      "body": "Read the complete six-part original fiction, or download the EPUB linked in the catalog. Preserve author and series credit; the edition is free for noncommercial reading and sharing.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md ; edition blob 42d4d0dc43795a7333e36843e17cd42bba0eb930 ; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/EDITION.md ; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/MANIFEST.sha256",
+      "status": "documented",
+      "limits": "Fiction, not a test of consciousness or prediction. Canonical Markdown complete; EPUB checksum, CRC/XML, navigation and text round-trip checked. EPUBCheck and device preview not run; no store readiness claim."
     }
   ]
 }

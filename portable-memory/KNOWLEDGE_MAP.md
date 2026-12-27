@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 80 passages from 37 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 82 passages from 38 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -68,6 +68,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — All the way to Elsewhere and A very small hello](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273) · fiction. Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.
 - [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
 - [The Day We All Got an Archie — Companion game — Hold it there and The little square of sun](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L27-L69) · fiction. The companion reading game asks players to make a prediction before hearing the character’s request, then to adjust one observable part of the story.
+- [The Shop With One Blank Ticket — 4. A new sort of Saturday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L122-L164) · fiction. A fictional friend proposes optional blank tickets alongside existing suggested plans, enabling a concrete choice without removing the useful option others prefer.
 
 ### Computer science
 
@@ -232,6 +233,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Oak Is a Witness — Friday and In court](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L58-L114) · fiction. A fictional performer becomes a witness after obtaining a usable vantage point and checks the visible trousers rather than relying on the original script.
 - [The Day We All Got an Archie — Companion game — Hold it there and The little square of sun](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L27-L69) · fiction. The companion reading game asks players to make a prediction before hearing the character’s request, then to adjust one observable part of the story.
 - [The Day We All Got an Archie — Companion game — Switch places](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105) · fiction. A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.
+- [The Shop With One Blank Ticket — 3. The queue](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L84-L120) · fiction. A fictional printer infers a friend's preferred activity from past behavior, illustrating why a suggested plan is not a confirmed request.
+- [The Shop With One Blank Ticket — 4. A new sort of Saturday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L122-L164) · fiction. A fictional friend proposes optional blank tickets alongside existing suggested plans, enabling a concrete choice without removing the useful option others prefer.
 
 ### Frequency response
 
@@ -516,6 +519,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — All the way to Elsewhere and A very small hello](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273) · fiction. Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.
 - [The Day We All Got an Archie — Companion game — Hold it there and The little square of sun](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L27-L69) · fiction. The companion reading game asks players to make a prediction before hearing the character’s request, then to adjust one observable part of the story.
 - [The Day We All Got an Archie — Companion game — Switch places](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105) · fiction. A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.
+- [The Shop With One Blank Ticket — 3. The queue](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L84-L120) · fiction. A fictional printer infers a friend's preferred activity from past behavior, illustrating why a suggested plan is not a confirmed request.
+- [The Shop With One Blank Ticket — 4. A new sort of Saturday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L122-L164) · fiction. A fictional friend proposes optional blank tickets alongside existing suggested plans, enabling a concrete choice without removing the useful option others prefer.
 
 ### Family
 
@@ -525,6 +530,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Oak Is a Witness — Wednesday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L36-L56) · fiction. A fictional stage prop is adjusted after its builder tests the occupant’s view, showing how an observer's access can depend on viewpoint.
 - [The Oak Is a Witness — Friday and In court](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/we-saved-you-a-seat/122-the-oak-is-a-witness.md#L58-L114) · fiction. A fictional performer becomes a witness after obtaining a usable vantage point and checks the visible trousers rather than relying on the original script.
+
+### Prediction
+
+- [The Shop With One Blank Ticket — 3. The queue](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L84-L120) · fiction. A fictional printer infers a friend's preferred activity from past behavior, illustrating why a suggested plan is not a confirmed request.
 
 ## What do you want to learn how to do?
 
@@ -970,6 +979,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — All the way to Elsewhere and A very small hello](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273) · fiction. Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.
 - [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
 - [The Day We All Got an Archie — Companion game — Hold it there and The little square of sun](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L27-L69) · fiction. The companion reading game asks players to make a prediction before hearing the character’s request, then to adjust one observable part of the story.
+- [The Shop With One Blank Ticket — 3. The queue](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L84-L120) · fiction. A fictional printer infers a friend's preferred activity from past behavior, illustrating why a suggested plan is not a confirmed request.
+- [The Shop With One Blank Ticket — 4. A new sort of Saturday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L122-L164) · fiction. A fictional friend proposes optional blank tickets alongside existing suggested plans, enabling a concrete choice without removing the useful option others prefer.
 
 ### Respect refusal
 
@@ -980,6 +991,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Day We All Got an Archie — All the way to Elsewhere and A very small hello](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L239-L273) · fiction. Two fictional helpers recognize that they never asked whether the traveler wanted to be met, then hear his request to return to the dock.
 - [The Day We All Got an Archie — Companion game — Hold it there and The little square of sun](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L27-L69) · fiction. The companion reading game asks players to make a prediction before hearing the character’s request, then to adjust one observable part of the story.
+- [The Shop With One Blank Ticket — 3. The queue](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L84-L120) · fiction. A fictional printer infers a friend's preferred activity from past behavior, illustrating why a suggested plan is not a confirmed request.
 
 ### Adapt to the learner or recipient
 
@@ -989,6 +1001,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 ### Preserve the purpose while changing the method
 
 - [Which Way Is Home? — The long way and Moving day](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md#L48-L104) · fiction. A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.
+- [The Shop With One Blank Ticket — 4. A new sort of Saturday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L122-L164) · fiction. A fictional friend proposes optional blank tickets alongside existing suggested plans, enabling a concrete choice without removing the useful option others prefer.
 
 ### Check what the observer can actually see
 

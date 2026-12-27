@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "80 verified passage pointers from 37 books; not exhaustive",
+  "coverage": "82 verified passage pointers from 38 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -1796,6 +1796,48 @@
         "Distinguish evidence from fiction"
       ],
       "teaches": "A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.",
+      "kind": "fiction"
+    },
+    {
+      "id": "blank-ticket-prediction-not-obligation",
+      "book": "The Shop With One Blank Ticket",
+      "section": "3. The queue",
+      "path": "books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md",
+      "source_commit": "cad4a204890eee0907f89f6b3de27857c47e7c05",
+      "start_line": 84,
+      "end_line": 120,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L84-L120",
+      "subjects": [
+        "Fiction",
+        "Agency",
+        "Prediction"
+      ],
+      "lessons": [
+        "Distinguish assumption from evidence",
+        "Check requested scope of help"
+      ],
+      "teaches": "A fictional printer infers a friend's preferred activity from past behavior, illustrating why a suggested plan is not a confirmed request.",
+      "kind": "fiction"
+    },
+    {
+      "id": "blank-ticket-preserve-choice",
+      "book": "The Shop With One Blank Ticket",
+      "section": "4. A new sort of Saturday",
+      "path": "books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md",
+      "source_commit": "cad4a204890eee0907f89f6b3de27857c47e7c05",
+      "start_line": 122,
+      "end_line": 164,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md#L122-L164",
+      "subjects": [
+        "Fiction",
+        "Agency",
+        "Communication"
+      ],
+      "lessons": [
+        "Check requested scope of help",
+        "Preserve the purpose while changing the method"
+      ],
+      "teaches": "A fictional friend proposes optional blank tickets alongside existing suggested plans, enabling a concrete choice without removing the useful option others prefer.",
       "kind": "fiction"
     }
   ],

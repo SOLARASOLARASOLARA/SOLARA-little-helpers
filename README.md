@@ -26,6 +26,12 @@ A silverfish in a walnut boat wants one person to see him off. The whole family 
 
 **[Read Book One](books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md)** · [EPUB](books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.epub?raw=1) · [PDF](books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.pdf?raw=1) · [Read-aloud game](books/imaginary-friends/who-gets-to-fly.md) · [Series](books/imaginary-friends/README.md)
 
+### Imaginary Friends · The Shop With One Blank Ticket
+
+A moth with a thimble hat receives a ticket for someone else's Saturday. What happens when he asks the shopkeeper to print a ticket with nothing on it?
+
+**[Read Book Two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md)** · [Free EPUB](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/Blank-Ticket.epub?raw=1) · [Edition rights](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/EDITION.md)
+
 ### The Machine That Raised Its Father
 
 *The first time I called him Dad, he was under the table with a screwdriver in his mouth.*

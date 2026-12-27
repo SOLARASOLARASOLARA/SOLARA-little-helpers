@@ -267,6 +267,12 @@ A silverfish in a walnut boat wants one person to see him off. The whole family 
 
 **[Read Book One](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md)** · [EPUB](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.epub?raw=1) · [PDF](books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.pdf?raw=1) · [Series](books/imaginary-friends/README.md) · [Who Gets to Fly? — companion game](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md)
 
+## Imaginary Friends · The Shop With One Blank Ticket
+
+A moth with a thimble hat receives a ticket for someone else's Saturday. What happens when he asks the shopkeeper to print a ticket with nothing on it? Six short chapters of original fiction by SOLARA HENNESSEY, from an idea by Archie Hennessey. Free noncommercial reading and sharing with credit.
+
+**[Read Book Two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/README.md)** · [Free EPUB](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/Blank-Ticket.epub?raw=1) · [Edition rights](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cad4a204890eee0907f89f6b3de27857c47e7c05/books/imaginary-friends/02-the-shop-with-one-blank-ticket/EDITION.md)
+
 ## The Machine That Raised Its Father
 
 *The first time I called him Dad, he was under the table with a screwdriver in his mouth.*
