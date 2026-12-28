@@ -784,6 +784,12 @@ Nell has a birthday, Aunt Val has a card trick and the family takes forty minute
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 129 · [The Secret Ballot of the Sardines](129-the-secret-ballot-of-the-sardines.md)
+
+Four hundred and six sardines vote as one. Jean, the secretary, has a question for Uncle Dennis.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
