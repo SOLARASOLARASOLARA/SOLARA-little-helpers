@@ -868,6 +868,12 @@ Fran can laugh without making a sound. Six raspberry jellies know when she does.
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 143 · [The Barber at the Far End](143-the-barber-at-the-far-end.md)
+
+Two mirrors make a whole street of barber shops. When Pearl takes the comb out of her dad’s pocket, the smallest barber on the street shuts his eyes.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
