@@ -4529,6 +4529,50 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md ; story blob db1b89dbc508097fdbbe90b3c26d1431e532faa9; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication and previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-012",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Mountain with a Hinge",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "design",
+        "relationships",
+        "creativity",
+        "education"
+      ],
+      "body": "Complete existing public reading edition. A child asks an imaginary mountain to make room for sunlight so a teacher can enjoy a rest; a blacksmith changes the proposed mechanism from moving the mountain to tilting it. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md ; story blob 27218b7e2849e35892c380c47edbc101410a8079; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any prior record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-141",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Upstairs Portion",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "accessibility",
+        "hospitality",
+        "communication",
+        "empathy",
+        "design"
+      ],
+      "body": "Complete existing public reading edition. A cook investigates a cloud's complaint by checking what the customer can see, then accommodates her with a numbered rooftop table and a shared lunch. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md ; story blob 2f08b834856ecbec8cbc568d309fca1809a008f6; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any prior record retained; no additional redistribution or adaptation license."
     }
   ]
 }
