@@ -3835,6 +3835,26 @@
       "source": "Portable skills reference 1.4, section 12 (sanitized procedure). Revision 2: Clark et al. (2022), Nanomaterials 12(23), 4151, §§2.2 and 3.2.1–3.2.2, https://doi.org/10.3390/nano12234151; fictional example link https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252; original teaching exercise and runnable fixture in CARRY_THE_LANTERN.md#check-what-measurements-determine. Revision 3: Berlanga et al., Applied Optics 58, 8971–8980 (2019), https://doi.org/10.1364/AO.58.008971 (published abstract); related university-hosted author report https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2, §§2A, 3 and conclusion (draft with placeholder DOI; not publisher final). Fictional reference https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74. Revision 4: original bounded finite teaching model inspired by the fictional procedure in https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82; [classroom fixture](examples/response_conditions_fixture.py) and original practice in CARRY_THE_LANTERN.md, not empirical human-subject research.",
       "status": "documented",
       "limits": "Original procedure retained. Six classroom cases use a closed two-candidate toy model and a chosen ±1 cm⁻¹ tolerance, not a validated instrument tolerance or real specimen classification. Actual article methods/results read; experiment not rerun, raw spectra not inspected. Unknown phases, mixtures, noise, sample preparation and calibration can change inference. Natural rock experiment reported by authors, not independently reproduced; final full text inaccessible. The author report identifies sample sets and several sampling limitations, but does not establish representative composition for every spot or outcrop. Figure 7 draft caption and prose give differing feldspar labels, left unresolved. No instrument deployment or raw data review. Revision 4: the toy model assumes four people and two possible preferences; the separate-response exercise assumes each reports one choice accurately. It does not establish actual motives, independent responses, disclosure safety, election validity or real-world prevalence. When participation or response is missing, record it separately, never infer a choice. Four deterministic assertions passed locally."
+    },
+    {
+      "id": "seat-130",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Boots on My Ceiling",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "adaptation",
+        "kindness",
+        "communication"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/130-the-boots-on-my-ceiling.md. Its existing series free reading, download and link-sharing notice remains intact.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab16619c62bb3d5a0ced47cc72b02436edb78304/books/we-saved-you-a-seat/130-the-boots-on-my-ceiling.md ; story blob 5f0a381b3787a4e1ee4ad93fe410652a0a17b46d; original story and series reading notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; no broader reuse license or other independently verified edition."
     }
   ]
 }
