@@ -4086,6 +4086,46 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md ; story blob ecf422c0964011b0b1ef7ed42d8da3ed1708f448; exact first edition and current story bytes match; complete story and series rights reviewed.",
       "status": "documented",
       "limits": "Pointer only. Fictional teaching and observation example, not empirical evidence; no broader republication license or other reading edition independently verified."
+    },
+    {
+      "id": "seat-098",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Town Crier’s Brother",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "communication",
+        "empathy",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A child and a harbourmaster reorder a list to make a reunion easier without discarding the other passengers' names. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/098-the-town-criers-brother.md ; story blob 9dca54b9fda17b9676492a2924fda83504655e19; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Previous record and original publication retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-002",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How to Mail a Puddle",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "creativity",
+        "communication",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A child and a postal worker replace an impractical delivery with a small invented reflective model after identifying the recipient's actual goal. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md ; story blob 680fb1077d6347a3f1357184168c5891e57396be; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Previous record and original publication retained; no additional redistribution or adaptation license."
     }
   ]
 }
