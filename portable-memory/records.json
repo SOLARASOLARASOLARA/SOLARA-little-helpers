@@ -4735,6 +4735,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md ; text blob 975a4ad72bef1611ac2c81a252ca86f5bcb05499; pinned/current text and relevant rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only; optional editions and audio listed, not independently rendered, played or verified in full; narration source credit retained."
+    },
+    {
+      "id": "seat-016",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Case of the Missing Flashes",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "observation",
+        "evidence"
+      ],
+      "body": "Complete existing public reading edition. A child detective tests a motion-triggered porch lamp, then preserves both safe arrival and evening firefly watching. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md ; text blob 730073d8a6bdbf250218aa526a5c01e2851c8fd4; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-144",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Lending Library for Dogs",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "accessibility",
+        "memory"
+      ],
+      "body": "Complete existing public reading edition. A child makes a scent-based flannel book about an old walk for a dog who has moved away. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md ; text blob 2c5fd2091d67e9c044003611afc16d9394e0da79; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }

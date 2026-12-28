@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "170 verified passage pointers from 85 books; not exhaustive",
+  "coverage": "174 verified passage pointers from 87 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -3834,6 +3834,93 @@
       ],
       "teaches": "The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.",
       "kind": "research note"
+    },
+    {
+      "id": "seat-016-observation-light",
+      "book": "The Case of the Missing Flashes",
+      "section": "The investigation",
+      "path": "books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 34,
+      "end_line": 68,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md#L34-L68",
+      "subjects": [
+        "Observation",
+        "Evidence",
+        "Environmental science"
+      ],
+      "lessons": [
+        "Check observation availability",
+        "Check what the observer can actually see",
+        "Separate observation from conclusion"
+      ],
+      "teaches": "A fictional child changes the porch-light condition and observes flashes returning, distinguishing failure to see a signal from its disappearance.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-144-reading-by-scent",
+      "book": "The Lending Library for Dogs",
+      "section": "How to borrow a book and How to read one",
+      "path": "books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md",
+      "source_commit": "1392f977c63e44129bc98edcbb62413cc6d2f289",
+      "start_line": 6,
+      "end_line": 20,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L6-L20",
+      "subjects": [
+        "Accessibility",
+        "Design",
+        "Learning"
+      ],
+      "lessons": [
+        "Adapt to the learner or recipient",
+        "Adapt the environment to the learner",
+        "Design for a reader"
+      ],
+      "teaches": "A fictional lending library changes desk height, reading medium and page-turn signal to suit its unusual readers.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-144-last-page",
+      "book": "The Lending Library for Dogs",
+      "section": "Four O’Clock and A telephone call from the coast",
+      "path": "books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md",
+      "source_commit": "1392f977c63e44129bc98edcbb62413cc6d2f289",
+      "start_line": 50,
+      "end_line": 96,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L50-L96",
+      "subjects": [
+        "Memory",
+        "Relationships",
+        "Communication"
+      ],
+      "lessons": [
+        "Compare perspectives",
+        "Preserve the purpose while changing the method"
+      ],
+      "teaches": "A fictional child's last scented page changes from a place marker to shared time, illustrating the difference between a location and the experience associated with it.",
+      "kind": "fiction"
+    },
+    {
+      "id": "thren-speaker-isolation",
+      "book": "The Impossible Institute",
+      "section": "Chapter One — Disconnect the speaker",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 162,
+      "end_line": 178,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L162-L178",
+      "subjects": [
+        "Minerals",
+        "Mineral physics",
+        "Research methods"
+      ],
+      "lessons": [
+        "Test rival explanations",
+        "Separate observation from conclusion",
+        "Distinguish evidence from fiction"
+      ],
+      "teaches": "A fictional lab records sample identity and disconnects the speaker to separate an audible effect from a recorded signal; this is not actual mineral evidence.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
