@@ -3855,6 +3855,66 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab16619c62bb3d5a0ced47cc72b02436edb78304/books/we-saved-you-a-seat/130-the-boots-on-my-ceiling.md ; story blob 5f0a381b3787a4e1ee4ad93fe410652a0a17b46d; original story and series reading notice reviewed.",
       "status": "documented",
       "limits": "Pointer only; no broader reuse license or other independently verified edition."
+    },
+    {
+      "id": "seat-072",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Left Half of the Field",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "agency",
+        "relationships",
+        "observation",
+        "memory"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/072-the-left-half-of-the-field.md. Its series grants free reading, download and link sharing. Original first reading edition retained.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d42d9dc71ae1c2fe4a8ee1d202f8f4b1f8e3642a/books/we-saved-you-a-seat/072-the-left-half-of-the-field.md ; story blob de9b878bb996230652eb3e91547e90c8fe36f487; original edition and current bytes match; full story and series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; free reading, download and link sharing under series notice, not a broader reproduction or adaptation license. No other edition independently verified."
+    },
+    {
+      "id": "distinguish-material-production-stages",
+      "revision": 5,
+      "supersedes": 4,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Distinguish material production stages",
+      "tags": [
+        "minerals",
+        "copper",
+        "mining",
+        "refining",
+        "economics",
+        "commodity",
+        "units",
+        "double counting",
+        "price basis",
+        "estimates",
+        "historical statistics",
+        "source vintage",
+        "conflicting estimates",
+        "transcription",
+        "inventory change",
+        "candidate correction",
+        "historical price series",
+        "nominal prices",
+        "price definition",
+        "ore grade",
+        "in situ resources",
+        "recoverability",
+        "confidence rating",
+        "mine subtotal",
+        "reclamation"
+      ],
+      "body": "When a commodity table describes mine output, refined production, recycling, trade or prices, identify each row's production stage, material basis, unit, geography, period, source edition and estimate/revision status before comparing or combining it. Compare compatible rows; convert units deliberately and preserve estimate labels. Do not add successive stages as if they were independent production. Sum within a stage only when the source establishes non-overlap and a common basis. Do not infer a material balance without stocks, losses, imports and exports; a refined-product price is not automatically a mine's realized price or revenue. Example: an invented district produces 120 t recoverable mine metal and 90 t primary plus 10 t secondary refined metal. The refinery subtotal is 100 t if the categories are disjoint; 220 t is not a total of independent metal. When using historical statistics, also distinguish reported period from publication vintage. Preserve conflicting same-period values with exact table or narrative locators, source notes and extraction status. Recompute table totals from the rows, compare definitions and footnotes, and seek a verified revision or original scan before treating one value as canonical. An internally consistent total checks arithmetic only; it does not resolve rival estimates or verify source accuracy. If an explicit same-basis revision is documented, use it for the current value while retaining the prior estimate. A different period or basis is not a numerical correction. If a table fails its own stated balance, record the printed row and calculate the residual under the declared sign convention. Seek earlier same-period, same-basis figures including opening/closing stocks, and compare an alternate representation. Test whether an evidence-backed candidate restores the balance. A matching sum is not by itself a correction; label a candidate unless an explicit authoritative revision identifies the replacement. Keep source values and distinguish published rounding from unexplained differences. For a long price series, read the definition notes for every interval: product form, grade/purity, market quote or contract, delivery basis, currency, unit, nominal or constant-dollar basis and source vintage. Preserve a continuous chronological series as published but mark classification breaks; equal units do not establish comparability. Compare within a verified common price basis; for changes across a basis break report the arithmetic as a difference in published observations, not an identified change in like-for-like market price. Keep comparable exchange and producer series separate and retain unexplained revised-vintage values. For mineral resources, distinguish mass of mineralized rock, metal grade, calculated contained metal, extractable ore, processing recovery, and realized production. On a stated mass basis, multiply rock mass by grade percent divided by 100; document mass units, estimate date, classification and confidence. Do not infer an economic reserve, saleable metal, profit or future production from contained metal. Leave extraction/recovery unknown when its factors are missing; a conditional calculation is not a forecast. For historic mine output, check whether a published summary takes a subtotal or includes reclamation and discarded materials. Preserve both scopes and source confidence levels, including historical categories that are not a modern reserve standard.",
+      "source": "Original public-source teaching synthesis from USGS Mineral Commodity Summaries 2026, version 1.2, copper table, printed p. 72: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76 ; fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239 ; original classroom exercise in CARRY_THE_LANTERN.md#distinguish-material-production-stages. ; revision 2 historical case: Walter Harvey Weed, The Copper Mines of the United States in 1905, USGS Bulletin 285 (1906), pp. 93 and 121, https://pubs.usgs.gov/bul/0285b/report.pdf#page=1 and https://pubs.usgs.gov/bul/0285b/report.pdf#page=30; metadata https://www.usgs.gov/publications/contributions-economic-geology-1905. Indexed document text checked; visual scan not independently inspected. Fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696. ; revision 3 balance candidate: USGS SIR 2016–5075 Table 1 and Fig. 1 https://pubs.usgs.gov/sir/2016/5075/sir20165075.pdf#page=11 ; USGS Copper in 1998 Table 1 https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/240498.pdf#page=10 ; USGS 2008 survey https://apps.usgs.gov/minerals-information-archives/copper/mis/mis-200801_02_03_04_05_06-coppe.pdf#page=2 ; original exercise and check in CARRY_THE_LANTERN.md. ; revision 4: USGS SIR 2012–5188, Metal Prices in the United States Through 2010, copper Table 1 and notes (printed pp. 50–51) https://pubs.usgs.gov/sir/2012/5188/sir2012-5188.pdf#page=56 ; 1998 yearbook Table 1 https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/240498.pdf#page=10 ; original exercise in CARRY_THE_LANTERN.md; fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L438-L456. ; revision 5: Cannon and Nicholson, Geologic Map I-2696 (2001) Table 1 and economic geology, https://pubs.usgs.gov/imap/2696/report.pdf#page=5; cited earlier Wilband (1978), The Copper Resources of Northern Michigan, Table 3H https://www.michigan.gov/-/media/Project/Websites/egle/Documents/Programs/GRMD/Catalog/08/GIMDL-USBMOFR1978.PDF#page=9 and Table 7 https://www.michigan.gov/-/media/Project/Websites/egle/Documents/Programs/GRMD/Catalog/08/GIMDL-USBMOFR1978.PDF#page=12, original ratings and discussion https://www.michigan.gov/-/media/Project/Websites/egle/Documents/Programs/GRMD/Catalog/08/GIMDL-USBMOFR1978.PDF#page=13; original classroom fixture examples/resource_basis_fixture.py and CARRY_THE_LANTERN.md.",
+      "status": "documented",
+      "limits": "Reviewed selected 2024 and estimated 2025 U.S. copper table cells, not raw survey data or the complete historical workbook. Six original synthetic classification cases passed locally; no actual material-flow reconciliation, mine-specific revenues, trade forecast or independent learner test. Conversion and non-overlap require evidence; compatible headings do not prove additivity. Revision 2 adds six synthetic historical-record classifications and arithmetic from extracted 1905 table cells; the two Utah figures remain unreconciled, and visual verification of the historic scan was unavailable. No original historical workbook or independent production measurements were acquired. Revision 3 adds rendered 1998 source cells and exact integer-ton replay (382,600 t, rounded 0.383 Mt), plus four synthetic classifications executed locally. The official 2008 survey was text-checked in recovery 026, visual page unverified. No formal erratum, underlying returns, complete series or independent learner test. Revision 4: 161 distinct annual price rows 1850–2010 in extracted table, selected cells and notes checked; page-image retrieval for 2012 report failed. Four invented price-comparability cases and two exact decimal differences checked locally; no underlying raw prices, inflation series, independent learner, market forecast or like-for-like trend across definition breaks verified. The 1997 vintage difference is unresolved. Revision 5: selected Pewabic production and resource observations checked in source texts; 1978 Table 3H and Table 7 visually inspected, 2001 table image unavailable. Exact arithmetic and five invented fixture checks passed. 1978 C rating was highly speculative, not an estimate validated in the field or a modern reserve designation. No current inventory, feasibility, economic recovery, ownership or project viability evaluated."
     }
   ]
 }
