@@ -856,6 +856,12 @@ Every Sunday a new island appears in the frying pan. The mapmaker has a pencil. 
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 141 · [The Upstairs Portion](141-the-upstairs-portion.md)
+
+A cloud comes down the chimney to complain about the soup. Bess would like to know how long she’s been a customer.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
