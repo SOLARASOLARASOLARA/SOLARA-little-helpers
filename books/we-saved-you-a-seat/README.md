@@ -796,6 +796,12 @@ Dora writes to her landlord about a pair of boots. Her landlord is eight. Her la
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 131 · [Turn Left at My Aunt](131-turn-left-at-my-aunt.md)
+
+Flo and her aunt go for a quiet walk to the duck pond. Eleven people looking for a waterfall take off their shoes.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
