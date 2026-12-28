@@ -814,6 +814,12 @@ Admission is one dandelion. On Thursday, Nell’s only customer can’t face get
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 134 · [Press Four for the Carpet](134-press-four-for-the-carpet.md)
+
+Gran knows every word of the museum’s audio tour. She recorded it. Kit’s version starts with a missing glove and a request for discretion.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
