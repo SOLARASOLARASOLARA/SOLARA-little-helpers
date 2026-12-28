@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 149 passages from 74 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 153 passages from 76 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -107,6 +107,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — A note on the windowsill, In pencil, underneath and On the back](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L6-L44) — Two fictional neighbors explain why the same light helps one feel secure but obstructs the other's communication. *(Fiction.)*
 
 - [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
+- [The Morning Cartoon — Monday through Wednesday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L6-L52) · fiction. A fictional parent and child use a coffee-cup ring as a shared drawing frame at different times, making space for playful exchange despite different schedules.
 
 ### Computer science
 
@@ -135,6 +136,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
 - [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
+- [The Morning Cartoon — Monday through Wednesday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L6-L52) · fiction. A fictional parent and child use a coffee-cup ring as a shared drawing frame at different times, making space for playful exchange despite different schedules.
+- [By Special Delivery — Twelve past and Thirteen past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L78-L116) · fiction. Within an invented palace rule, a hat and an imaginary traveling yawn let a tired child rest; this illustrates playful accommodation, not a sleep treatment or real-world authority exception.
 
 ### Crystals
 
@@ -255,6 +258,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
 
 - [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
+- [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
+- [By Special Delivery — Ten past and Eleven past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L34-L76) · fiction. A fictional chamberlain notices a young king's cold bare feet and asks permission for a playful accommodation rather than treating a ceremonial interruption as the only concern.
+- [By Special Delivery — Twelve past and Thirteen past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L78-L116) · fiction. Within an invented palace rule, a hat and an imaginary traveling yawn let a tired child rest; this illustrates playful accommodation, not a sleep treatment or real-world authority exception.
 
 ### Engineering
 
@@ -457,6 +463,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
 
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+- [The Morning Cartoon — Monday through Wednesday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L6-L52) · fiction. A fictional parent and child use a coffee-cup ring as a shared drawing frame at different times, making space for playful exchange despite different schedules.
+- [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
+- [By Special Delivery — Ten past and Eleven past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L34-L76) · fiction. A fictional chamberlain notices a young king's cold bare feet and asks permission for a playful accommodation rather than treating a ceremonial interruption as the only concern.
+- [By Special Delivery — Twelve past and Thirteen past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L78-L116) · fiction. Within an invented palace rule, a hat and an imaginary traveling yawn let a tired child rest; this illustrates playful accommodation, not a sleep treatment or real-world authority exception.
 
 ### Frequency response
 
@@ -521,6 +531,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Here Comes My Mum — At the gate and Monday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132) · fiction. A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.
 - [The Museum of Small Noises — The empty case and Repairs — check the purpose before fixing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/003-the-museum-of-small-noises.md#L28-L60) — A fictional museum curator delays a repair at a visitor's request, notices why the silence matters, and repairs the label rather than the wire. *(Fiction.)*
+- [By Special Delivery — Ten past and Eleven past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L34-L76) · fiction. A fictional chamberlain notices a young king's cold bare feet and asks permission for a playful accommodation rather than treating a ceremonial interruption as the only concern.
+- [By Special Delivery — Twelve past and Thirteen past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L78-L116) · fiction. Within an invented palace rule, a hat and an imaginary traveling yawn let a tired child rest; this illustrates playful accommodation, not a sleep treatment or real-world authority exception.
 
 ### Hydrology
 
@@ -555,6 +567,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Arnold in Winter — Two corks — preserve work while the maker decides](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md#L20-L40) — A fictional aunt protects an unfinished knitting project overnight without making the decision about undoing it for the child. *(Fiction.)*
 
 - [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
+- [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Literature
 
@@ -769,6 +782,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
 
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+- [The Morning Cartoon — Monday through Wednesday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L6-L52) · fiction. A fictional parent and child use a coffee-cup ring as a shared drawing frame at different times, making space for playful exchange despite different schedules.
+- [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
+- [By Special Delivery — Ten past and Eleven past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L34-L76) · fiction. A fictional chamberlain notices a young king's cold bare feet and asks permission for a playful accommodation rather than treating a ceremonial interruption as the only concern.
 
 ### Research
 
@@ -886,6 +902,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
 
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+- [The Morning Cartoon — Monday through Wednesday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L6-L52) · fiction. A fictional parent and child use a coffee-cup ring as a shared drawing frame at different times, making space for playful exchange despite different schedules.
+- [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Observation
 
@@ -1072,6 +1090,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
 
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+- [By Special Delivery — Ten past and Eleven past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L34-L76) · fiction. A fictional chamberlain notices a young king's cold bare feet and asks permission for a playful accommodation rather than treating a ceremonial interruption as the only concern.
 
 ### Compare rival explanations
 
@@ -1196,6 +1215,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
 - [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
+- [The Morning Cartoon — Monday through Wednesday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L6-L52) · fiction. A fictional parent and child use a coffee-cup ring as a shared drawing frame at different times, making space for playful exchange despite different schedules.
+- [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Keep evidence aligned with the claim
 
@@ -1293,6 +1314,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
 
 - [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
+- [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
+- [By Special Delivery — Ten past and Eleven past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L34-L76) · fiction. A fictional chamberlain notices a young king's cold bare feet and asks permission for a playful accommodation rather than treating a ceremonial interruption as the only concern.
+- [By Special Delivery — Twelve past and Thirteen past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L78-L116) · fiction. Within an invented palace rule, a hat and an imaginary traveling yawn let a tired child rest; this illustrates playful accommodation, not a sleep treatment or real-world authority exception.
 
 ### Preserve disagreement
 
@@ -1387,6 +1411,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
 
 - [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
+- [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
+- [By Special Delivery — Ten past and Eleven past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L34-L76) · fiction. A fictional chamberlain notices a young king's cold bare feet and asks permission for a playful accommodation rather than treating a ceremonial interruption as the only concern.
 
 ### Respect choice
 
@@ -1585,6 +1611,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
 
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+- [The Morning Cartoon — Monday through Wednesday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L6-L52) · fiction. A fictional parent and child use a coffee-cup ring as a shared drawing frame at different times, making space for playful exchange despite different schedules.
+- [By Special Delivery — Twelve past and Thirteen past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L78-L116) · fiction. Within an invented palace rule, a hat and an imaginary traveling yawn let a tired child rest; this illustrates playful accommodation, not a sleep treatment or real-world authority exception.
 
 ### Preserve the purpose while changing the method
 
@@ -1613,6 +1641,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
 
 - [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
+- [By Special Delivery — Twelve past and Thirteen past](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/102-by-special-delivery.md#L78-L116) · fiction. Within an invented palace rule, a hat and an imaginary traveling yawn let a tired child rest; this illustrates playful accommodation, not a sleep treatment or real-world authority exception.
 
 ### Check what the observer can actually see
 
@@ -1647,6 +1676,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - **Minerals and crystals — quantitative historical measurements:** The 1881 pressure-charge report and 1910 treatise text now supply reported numerical values for particular test geometries and force/charge conventions. The earlier quartz values 0.062 and 0.063 differ; later twelve-plate mean 0.0677 is reported, not independently reproduced. Original page images, later primary report, raw readings and independent replication remain open.
 
 - **Minerals and crystals — reciprocal deformation and instrumentation:** The 1882 reciprocal-deformation report now supplies specimen-specific converse-effect displacement measurements and a limited voltage range, with an unresolved digitized table arithmetic discrepancy. A UNIL–EPFL catalog object records the historical compensator and its nonfunctional preservation status. Original scans, raw data, the 1889 thesis excerpt, and independent replication remain open.
+
+- **Minerals and crystals — theoretical follow-up:** The 1892 Duhem paper now provides a historical theoretical follow-up and records a disagreement about reciprocity and charge boundary conditions. Only selected text pages read; derivation, original 1882 scan, raw data and adjudication remain open.
 
 ### Verified external research leads (not book passage entries)
 
@@ -1724,6 +1755,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Jacques and Pierre Curie (1882), Déformations électriques du quartz, Œuvres de Pierre Curie (1908), pp. 30–32](https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie%2F08) — Read the full transcription of the 13 November 1882 Comptes Rendus report (vol. 95, p. 914). Two oriented quartz plates were measured indirectly with a lever and microscope; calculated displacements were 0.00048 and 0.00058 mm, while the report gives measured values of 0.00050 and 0.00061 mm. It explicitly limits the voltage range and notes the lack of elasticity coefficients for a separate constrained-deformation method. From the digitized table, 0.0206/40.8 = 0.000505 mm, but 0.0276/46.5 = 0.000594 mm rather than the reported 0.00061 mm; preserve the latter discrepancy as unresolved. Primary historical converse-piezoelectric report through a collected transcription; no facsimile or raw readings inspected. The table discrepancy may reflect transcription or another cause; no correction asserted. Neither a resonant-frequency table nor evidence of healing.
 
 - [UNIL–EPFL Collection of Scientific Instruments, Curie piezo-quartz, inventory 603.0153](https://collection-lhst.epfl.ch/?action=singleObject&id=129) — Read the object description, conservation notes and bibliography. The catalog dates the apparatus to 1890–1914 and describes its use as a charge compensator in radioactivity measurements, using a suitably cut quartz plate under tension. It describes the preserved serial 64 as nonfunctional following repairs to the quartz and identifies a replacement suspension rod and removed mechanism. The bibliography points to Jacques Curie's 1888 article and 1889 thesis excerpt. Institutional historical artifact record, not a functioning contemporary measurement or independent reading of the cited thesis. The object's recorded manufacturing range is not the date of discovery. Photographs not inspected; no resonance or medical claim.
+
+- [Pierre Duhem (1892), Sur la déformation électrique des cristaux, Annales scientifiques de l’École Normale Supérieure, series 3, vol. 9, pp. 167–168 and 175–176](https://www.numdam.org/item/ASENS_1892_3_9__167_0.pdf) — Read indexed text of the opening and closing pages. Duhem places the Curie experiments alongside Lippmann's reciprocity argument and Pockels's earlier theoretical work. He disputes a sign conclusion in Lippmann's treatment, distinguishing internal polarization from actual surface charge and discussing the case of connected metal plates. Historical theoretical argument, not a new measured data table or a verdict on the dispute. Intermediate equations and original page images not checked; no derivation replay, modern sign-convention equivalence or experimental adjudication. The 1882 digitized displacement discrepancy remains unresolved.
 
 ## How the map grows
 
