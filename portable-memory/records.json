@@ -4209,6 +4209,46 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/004-the-bride-wore-pockets.md ; story blob e1a1617577110683c901b73c3f3913f48478a974; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-005",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Day They Stole the Ship",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "relationships",
+        "observation"
+      ],
+      "body": "Complete existing public reading edition. A pirate crew gives its captain an opportunity to see her own ship from shore, and she passes the opportunity on. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/005-the-day-they-stole-the-ship.md ; story blob bd1d9a6fe5eb6fcf712fb9c218bdf1d40d33fcac; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-099",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Four of Each",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "relationships",
+        "communication"
+      ],
+      "body": "Complete existing public reading edition. A friend makes one strip of photographs and gives another friend the time and means to make a complementary strip later. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/099-four-of-each.md ; story blob 693e3245a37f0fe54cd4852de7d898c662dae3d4; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
     }
   ]
 }
