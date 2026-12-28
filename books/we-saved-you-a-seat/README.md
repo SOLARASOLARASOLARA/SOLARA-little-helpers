@@ -832,6 +832,12 @@ Rita is knitting a snake. Aunt Pearl put eight stitches on the needle. The other
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 137 · [The Collected Poems of My Father](137-the-collected-poems-of-my-father.md)
+
+Dad writes on the backs of envelopes with the cupboard doors open. His daughter has saved the one with a very unusual item between the carrots and the soap.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
