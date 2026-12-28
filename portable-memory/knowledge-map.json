@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "132 verified passage pointers from 63 books; not exhaustive",
+  "coverage": "135 verified passage pointers from 65 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -2953,6 +2953,78 @@
       "teaches": "A fictional friend accepts a refusal to pose for a photo and offers a playful way to take a turn later, allowing two separate photo strips to become one shared picture.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/099-four-of-each.md#L18-L72"
+    },
+    {
+      "id": "seat-137-make-room-in-the-errand",
+      "book": "The Collected Poems of My Father",
+      "section": "April and June",
+      "path": "books/we-saved-you-a-seat/137-the-collected-poems-of-my-father.md",
+      "source_commit": "572a8d2aaebbf8082048921ee20a007cb33adef9",
+      "start_line": 16,
+      "end_line": 63,
+      "subjects": [
+        "Fiction",
+        "Family",
+        "Empathy",
+        "Relationships",
+        "Design"
+      ],
+      "lessons": [
+        "Adapt to the learner or recipient",
+        "Practice kindness",
+        "Respect another person's choice"
+      ],
+      "teaches": "A fictional father gives his daughter control of the shopping list and finds a place to rest while she watches weddings, making time for her interests without ignoring his own needs.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/572a8d2aaebbf8082048921ee20a007cb33adef9/books/we-saved-you-a-seat/137-the-collected-poems-of-my-father.md#L16-L63"
+    },
+    {
+      "id": "seat-137-give-the-next-reader-a-turn",
+      "book": "The Collected Poems of My Father",
+      "section": "This morning and His latest work",
+      "path": "books/we-saved-you-a-seat/137-the-collected-poems-of-my-father.md",
+      "source_commit": "572a8d2aaebbf8082048921ee20a007cb33adef9",
+      "start_line": 73,
+      "end_line": 113,
+      "subjects": [
+        "Fiction",
+        "Family",
+        "Empathy",
+        "Relationships",
+        "Observation"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Check what the observer can actually see",
+        "Preserve the purpose while changing the method"
+      ],
+      "teaches": "A fictional bride recognizes how her father made room for her as a child and turns toward another child whose view is blocked.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/572a8d2aaebbf8082048921ee20a007cb33adef9/books/we-saved-you-a-seat/137-the-collected-poems-of-my-father.md#L73-L113"
+    },
+    {
+      "id": "seat-006-stay-and-share-the-work",
+      "book": "Is Anybody Up on Mars?",
+      "section": "Tuesday night, Wednesday afternoon and the early edition",
+      "path": "books/we-saved-you-a-seat/006-is-anybody-up-on-mars.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 46,
+      "end_line": 138,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Empathy",
+        "Family",
+        "Relationships"
+      ],
+      "lessons": [
+        "Respect refusal",
+        "Check requested scope of help",
+        "Practice kindness"
+      ],
+      "teaches": "A fictional sister accepts her brother's request for company without demanding an explanation, then takes her own turn inventing the bedtime news.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/006-is-anybody-up-on-mars.md#L46-L138"
     }
   ],
   "pending_topics": [
@@ -2964,7 +3036,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open; 2007 candidate import discrepancy cross-checked against the earlier official USGS 2008 survey text; 829,000 t is consistent with the 2016 total under its stated sign convention, not a formal correction; 1998 candidate now backed by earlier USGS yearbook text and rendered table, including warehouse stock changes; both candidate explanations supported numerically but neither a formal erratum; historical price discovery: USGS SIR 2012–5188 copper Table 1 now text-verified for 161 annual nominal price labels 1850–2010 and selected values; changing material/market/delivery definitions marked, 1997 vintage discrepancy retained. Full underlying workbook, constant-dollar series and historical transaction records remain unverified.; 1997 and 1999 yearbook Table 1 text recovered: 106.92 in the 1997 edition, 106.95 in the 1998 revised figure and 1999 edition; later SIR 2012 compilation uses 106.92. Published revision lineage clearer; reason for later difference unresolved. No page image from the 1997/1999 reports. Keweenaw regional chronology now extended through 1950 using two opened NPS secondary syntheses: transport and mining technology, industry competition, labor conditions, closures and wartime contracts. Underlying primary records and post-1950 chronology remain open. Regional geology and historical resource provenance now partly recovered: I-2696 and its cited 1978 Wilband report (Tables 3H and 7, original images checked for selected cells); Pewabic subtotal versus reclamation-inclusive production, in-situ ore/grade and historical C confidence rating kept distinct. Current reserve classification, extractable ore, processing recovery and original company returns remain open. NPS post-1950 chronology now partly recovered through the 2006 entry: sulfide mining, closures, environmental cleanup and permit submission. Underlying records and developments after 2006 remain open. Torch Lake environmental aftermath now partly recovered from EPA's actual 2012 partial deletion narrative and site schedule. Construction completion, partial parcel deletion and continued site review are distinct; the NPS interval is retained separately. 1992 decision declaration (text and images) and 2024 scope amendment (text) now recovered: selected cap remedy, conditional exceptions, subsequent scope changes and future review of the 1994 Unit II decision are distinct. Original 1994 unit II decision declaration and selected summary text now recovered: the no-action decision relied on other units' remedy, anticipated natural recovery, institutional controls and continued monitoring. Cover and internal summary dates differ; image and signature date not verified. Full administrative record, original sampling records, permit outcome and present exposure/land-use status remain unverified. The July 2009 Quincy Smelter amendment (printed pages 15 and 28, text and images checked) establishes a later change to the 1992 exception based on the agency's cited 2008 review; the 2008 report's indexed text is now recovered in part (sections V, VII and X). Direct PDF and page images were inaccessible; the original monitoring dataset and current conditions remain open. The March 2013 review now reports design in 2010 and completion of the Quincy cover work by September 2011; independent completion records and as-built acreage remain open. The signed March 2023 review reproduces the 2018 short-term protectiveness findings and reports later repair work at Point Mills and other areas; it does not establish complete resolution. The original 2018 review and underlying inspection and sampling records are still missing from this map. The Bower et al. 2016 natural chert thin-section and quartz-standard study now provides a sample-specific orientation-sensitive Raman measurement; field outcrop mapping, independent assays, raw comparison spectra and absolute orientation remain open."
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open; 2007 candidate import discrepancy cross-checked against the earlier official USGS 2008 survey text; 829,000 t is consistent with the 2016 total under its stated sign convention, not a formal correction; 1998 candidate now backed by earlier USGS yearbook text and rendered table, including warehouse stock changes; both candidate explanations supported numerically but neither a formal erratum; historical price discovery: USGS SIR 2012–5188 copper Table 1 now text-verified for 161 annual nominal price labels 1850–2010 and selected values; changing material/market/delivery definitions marked, 1997 vintage discrepancy retained. Full underlying workbook, constant-dollar series and historical transaction records remain unverified.; 1997 and 1999 yearbook Table 1 text recovered: 106.92 in the 1997 edition, 106.95 in the 1998 revised figure and 1999 edition; later SIR 2012 compilation uses 106.92. Published revision lineage clearer; reason for later difference unresolved. No page image from the 1997/1999 reports. Keweenaw regional chronology now extended through 1950 using two opened NPS secondary syntheses: transport and mining technology, industry competition, labor conditions, closures and wartime contracts. Underlying primary records and post-1950 chronology remain open. Regional geology and historical resource provenance now partly recovered: I-2696 and its cited 1978 Wilband report (Tables 3H and 7, original images checked for selected cells); Pewabic subtotal versus reclamation-inclusive production, in-situ ore/grade and historical C confidence rating kept distinct. Current reserve classification, extractable ore, processing recovery and original company returns remain open. NPS post-1950 chronology now partly recovered through the 2006 entry: sulfide mining, closures, environmental cleanup and permit submission. Underlying records and developments after 2006 remain open. Torch Lake environmental aftermath now partly recovered from EPA's actual 2012 partial deletion narrative and site schedule. Construction completion, partial parcel deletion and continued site review are distinct; the NPS interval is retained separately. 1992 decision declaration (text and images) and 2024 scope amendment (text) now recovered: selected cap remedy, conditional exceptions, subsequent scope changes and future review of the 1994 Unit II decision are distinct. Original 1994 unit II decision declaration and selected summary text now recovered: the no-action decision relied on other units' remedy, anticipated natural recovery, institutional controls and continued monitoring. Cover and internal summary dates differ; image and signature date not verified. Full administrative record, original sampling records, permit outcome and present exposure/land-use status remain unverified. The July 2009 Quincy Smelter amendment (printed pages 15 and 28, text and images checked) establishes a later change to the 1992 exception based on the agency's cited 2008 review; the 2008 report's indexed text is now recovered in part (sections V, VII and X). Direct PDF and page images were inaccessible; the original monitoring dataset and current conditions remain open. The March 2013 review now reports design in 2010 and completion of the Quincy cover work by September 2011; independent completion records and as-built acreage remain open. The signed March 2023 review reproduces the 2018 short-term protectiveness findings and reports later repair work at Point Mills and other areas; it does not establish complete resolution. The original 2018 review and underlying inspection and sampling records are still missing from this map. The Bower et al. 2016 natural chert thin-section and quartz-standard study now provides a sample-specific orientation-sensitive Raman measurement; field outcrop mapping, independent assays, raw comparison spectra and absolute orientation remain open. The November 2018 EPA outreach fact sheet independently dates the fourth review to March 22, 2018, and documents planned land-use control outreach; its table and discussion separate cleanup from removal from the list, and proposed property-value effects are not measured economic outcomes. The full review and actual implementation records remain unrecovered."
     },
     {
       "topic": "Crystals",
@@ -3168,6 +3240,12 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4770934/",
       "verified": "Read methods, results and discussion, including captions of Figures 1–3. Natural chert thin sections and quartz standards with orientation established by X-ray diffraction were measured using 532 nm excitation. The authors use the relative intensity of Raman shifts near 129 and 461 cm⁻¹ to map relative quartz orientation; the peak near 201 cm⁻¹ is also discussed. They explicitly do not determine a unique absolute crystal angle from the ratio. Raman shift is not the wavelength of the excitation laser.",
       "scope": "Published sample-dependent spectroscopy, not field mapping, universal crystal frequency or healing evidence. No raw data replay, figure-image inspection or direct recovery of the comparison RRUFF specimen spectra. The paper's confidence-interval wording and printed probability notation are ambiguous; no independent confidence estimate or universal fossil-identification conclusion is asserted."
+    },
+    {
+      "title": "EPA, EPA Requesting Property Owners to Add Deed Restrictions, Torch Lake Superfund Site (November 2018), pages 1–2",
+      "url": "https://semspub.epa.gov/work/05/944413.pdf#page=1",
+      "verified": "Read the full indexed two-page fact sheet. It dates the fourth five-year review to March 22, 2018, and describes a November outreach effort seeking deed-based protections for existing soil and vegetation covers, including restoring a cover after disturbance. The table distinguishes completed cleanup at named areas from listed deletion dates or planned removal. The sheet identifies property-value concerns and presents potential value gains as a possibility, not a measured economic result.",
+      "scope": "Contemporaneous agency outreach, not the fourth review itself, a signed covenant, appraisal or field measurement. Page images were inaccessible. The table's historic statuses are not a current parcel-level or exposure determination; the 2018 review itself, actual covenant records, independent sampling and property transaction data remain open."
     }
   ]
 }

@@ -4249,6 +4249,48 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/099-four-of-each.md ; story blob 693e3245a37f0fe54cd4852de7d898c662dae3d4; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-137",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Collected Poems of My Father",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "family",
+        "relationships",
+        "observation"
+      ],
+      "body": "Complete existing public reading edition. A daughter recalls the time and attention her father made room for in shopping lists, then makes room for another child on her wedding day. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/572a8d2aaebbf8082048921ee20a007cb33adef9/books/we-saved-you-a-seat/137-the-collected-poems-of-my-father.md ; story blob 47e9a43e39e23275714845176a09744fe7a95569; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-006",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Is Anybody Up on Mars?",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "family",
+        "relationships",
+        "communication"
+      ],
+      "body": "Complete existing public reading edition. A sister shares a pretend radio ritual with her brother, offers quiet company at his request, and takes a turn carrying the story. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/006-is-anybody-up-on-mars.md ; story blob b1334c12712c065ee0d1f15dc48ef9a482e1a2fd; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
     }
   ]
 }
