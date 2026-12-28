@@ -802,6 +802,12 @@ Flo and her aunt go for a quiet walk to the duck pond. Eleven people looking for
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
+## Book 132 · [May I Have This Plate?](132-may-i-have-this-plate.md)
+
+At his daughter’s wedding, Dad has already cleared table six. Eddie, the new waiter, bows and asks for the first plate.
+
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
