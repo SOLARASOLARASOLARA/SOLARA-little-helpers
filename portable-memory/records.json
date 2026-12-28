@@ -4377,6 +4377,69 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md ; story blob 25d30b6de6bc43c25c12bf30dfc918670a11bbd1; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-139",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Theatre Royal, Left Foot",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "relationships",
+        "creativity",
+        "design"
+      ],
+      "body": "Complete existing public reading edition. A grandmother discovers that a sock opening is the entrance to a puppet theatre, repairs its edge and takes over the play with a child so the father can rest. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md ; story blob 6241ba521f7fe151a032d20247cbaf820a901f66; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-140",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "An Atlas of Sunday Morning",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "relationships",
+        "creativity",
+        "maps"
+      ],
+      "body": "Complete existing public reading edition. Children invite their mother to set aside the pancake pan, draw her own imaginary island and take the first bite. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md ; story blob ed315c065f4580a30fe0de510656992f811b1c2a; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-009",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Dog Across the Bay",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "relationships",
+        "creativity",
+        "maps"
+      ],
+      "body": "Complete existing public reading edition. A folded map and a shared imaginary dog game replace interview-like questions during a call between cousins. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md ; story blob 3612cb2a82d729d9034e6e8e1f98732825d0630d; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
     }
   ]
 }

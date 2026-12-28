@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 141 passages from 69 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 145 passages from 72 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -106,6 +106,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Please Leave a Little Dark On — A note on the windowsill, In pencil, underneath and On the back](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L6-L44) — Two fictional neighbors explain why the same light helps one feel secure but obstructs the other's communication. *(Fiction.)*
 
+- [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
+
 ### Computer science
 
 - [The Sixth Gate — Two ways to know a cost](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-sixth-gate/BOOK.md#L203-L216) · mathematical explanation. Distinguish a construction that establishes an upper bound from an obstruction establishing a lower bound.
@@ -125,6 +127,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
 
 - [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
+
+- [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
+
+- [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
+
+- [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
 ### Crystals
 
@@ -147,6 +155,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
 
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
+
+- [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
 
 ### Digital preservation
 
@@ -227,6 +237,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L84-L114) — A fictional thank-you and a separate small birthday scene show how a quiet act of help can leave observable traces without explaining every detail of the helper. *(Fiction.)*
 
 - [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
+
+- [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
+
+- [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
+
+- [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
+
+- [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
 ### Engineering
 
@@ -412,6 +430,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
 
+- [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
+
+- [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
+
+- [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
+
+- [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
+
 ### Frequency response
 
 - [The Impossible Institute — Research Notes — A correction can arrive at the wrong time](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318) · research note. The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.
@@ -521,6 +547,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
 - [The Hundredth Seed — 092. Radio Station 7½: Broadcasting from the Stone Age](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-hundredth-seed/BOOK.md#L132-L156) · fiction. A fictional time-crossing encounter compares a rock feature and changed river channel, and leaves the identity of a later archaeological image uncertain.
 - [A Pleat in the High Street — Alterations / A fitting / Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/dee4c37dad5a785c98a9cae251fdf3dd7deb4eb0/books/we-saved-you-a-seat/126-a-pleat-in-the-high-street.md#L40-L92) · fiction. A fictional fold shortens a tired worker’s journey without cutting the map, letting him restore the longer route when he chooses a different purpose.
+
+- [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
+
+- [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
 ### Materials history
 
@@ -700,6 +730,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
 
+- [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
+
+- [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
+
+- [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
+
+- [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
+
 ### Research
 
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: archival silence and forecast limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L402-L426) · fiction. A fictional archivist distinguishes the calendar’s prediction from an unknown storm and credits an engineer without inventing the missing history of her life.
@@ -806,6 +844,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — A note on the windowsill, In pencil, underneath and On the back](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L6-L44) — Two fictional neighbors explain why the same light helps one feel secure but obstructs the other's communication. *(Fiction.)*
 
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
+
+- [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
+
+- [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
 
 ### Observation
 
@@ -979,6 +1021,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
 
+- [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
+
+- [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
+
+- [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
+
 ### Compare rival explanations
 
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: competing models](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L94-L100) · fiction. A fictional watershed model compares ground elevations, floodplain changes and levee conditions while preserving a missing gauge reading.
@@ -1099,6 +1147,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 - [Please Bring a Chair — Four o’clock and Tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a5b4ba170b75d719aaf67f7c7ef6abcb2081d31c/books/we-saved-you-a-seat/119-please-bring-a-chair.md#L50-L90) · fiction. A fictional host changes the greeting and location of a party rather than requiring an island-sized guest to fit through a small garden gate.
 
+- [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
+
 ### Keep evidence aligned with the claim
 
 - [The Crowd Goes Mild — The other side of the card](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md#L579-L615) · fiction. A fictional scorekeeper preserves the game score and separately records who supplied each contribution, asking a previously unnamed helper for her name before giving credit.
@@ -1188,6 +1238,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
 
+- [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
+
+- [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
+
 ### Preserve disagreement
 
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
@@ -1275,6 +1329,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Arnold in Winter — Two corks — preserve work while the maker decides](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md#L20-L40) — A fictional aunt protects an unfinished knitting project overnight without making the decision about undoing it for the child. *(Fiction.)*
 - [Four of Each — At the station, on the train, Birmingham and in the post](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/099-four-of-each.md#L18-L72) · fiction. A fictional friend accepts a refusal to pose for a photo and offers a playful way to take a turn later, allowing two separate photo strips to become one shared picture.
 - [The Collected Poems of My Father — April and June](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/572a8d2aaebbf8082048921ee20a007cb33adef9/books/we-saved-you-a-seat/137-the-collected-poems-of-my-father.md#L16-L63) · fiction. A fictional father gives his daughter control of the shopping list and finds a place to rest while she watches weddings, making time for her interests without ignoring his own needs.
+
+- [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
+
+- [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
 
 ### Respect choice
 
@@ -1433,6 +1491,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Please Leave a Little Dark On — A note on the windowsill, In pencil, underneath and On the back](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L6-L44) — Two fictional neighbors explain why the same light helps one feel secure but obstructs the other's communication. *(Fiction.)*
 
+- [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
+
 ### Respect refusal
 
 - [The Left Half of the Field — Friday morning — choosing whether to accompany](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d42d9dc71ae1c2fe4a8ee1d202f8f4b1f8e3642a/books/we-saved-you-a-seat/072-the-left-half-of-the-field.md#L16-L36) · fiction. A fictional sibling offers to stay, accepts a refusal and helps with a small immediate need instead of demanding a reason for sadness.
@@ -1488,6 +1548,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
 
+- [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
+
+- [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
+
 ### Check what the observer can actually see
 
 - [The Laughing End of Mr Pike — The stalls — a different sign of laughter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md#L82-L94) — A fictional child notices movement and listens to the neighbor's explanation, rather than treating the absence of the usual audible laugh as proof he did not enjoy the pictures. *(Fiction.)*
@@ -1517,6 +1581,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - The 1880 Curie pressure-induced polarization report (1908 collected reprint transcription) and the IUCr piezoelectricity definition now establish a separate, symmetry-dependent electromechanical discovery path; original facsimile, numerical coefficients, raw measurements and broader historical beliefs remain open.
 
 - The separate 1880 Bulletin report (pp. 90–93, sections 1–5) now supplies historical direction-dependent quartz observations, negative comparison results and explicit measurement limits; page images, accurate quantitative coefficients and independent replication remain open.
+
+- **Minerals and crystals — quantitative historical measurements:** The 1881 pressure-charge report and 1910 treatise text now supply reported numerical values for particular test geometries and force/charge conventions. The earlier quartz values 0.062 and 0.063 differ; later twelve-plate mean 0.0677 is reported, not independently reproduced. Original page images, later primary report, raw readings and independent replication remain open.
 
 ### Verified external research leads (not book passage entries)
 
@@ -1586,6 +1652,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [International Union of Crystallography, Online Dictionary of Crystallography: Piezoelectricity](https://dictionary.iucr.org/Piezoelectricity) — Read the dictionary definition and symmetry discussion: direct piezoelectricity connects applied mechanical stress with polarization; the converse connects electric field with strain. It distinguishes the linear effect from quadratic electrostriction and limits the direct effect by crystal symmetry (20 point groups; quartz class 32). Modern authoritative definitional cross-check, not a measured specimen dataset or historical primary report. The effect is material-, orientation- and condition-dependent; no universal crystal frequency, healing property or numerical coefficient is inferred.
 
 - [Jacques and Pierre Curie (1880), Développement par compression de l’électricité polaire dans les cristaux hémièdres à faces inclinées, Bulletin de la Société minéralogique de France 3(4), pp. 90–93](https://patrimoine.sorbonne-universite.fr/medias/2b/e4/51/29/2be45129-a2c0-462d-8202-cee7a47e0a6a/files/GH_000512_001_pdf.pdf#page=91) — Read the digitized 1880 Bulletin text, sections 1–5, and cross-checked its journal identification against Persée (DOI 10.3406/bulmi.1880.1564). The authors report direction-dependent effects for quartz, no response along its principal axis in their setup, and no detected action in selected comparison materials under the first procedure. They note uncertain weaker responses in other directions, no exact pressure/charge measurements at that stage, and possible friction interference in a separate question. Historical primary report of a particular experimental arrangement, distinct from the Comptes Rendus report previously indexed through its 1908 reprint. Text recovered; PDF page-image rendering failed. Not a numerical coefficient table, replication, general claim about all loading conditions or healing evidence. The authors' historical thermal comparison should be read alongside the later editorial qualification and modern symmetry definition.
+
+- [Jacques and Pierre Curie (1881), Lois du dégagement de l’électricité par pression, dans la tourmaline et le quartz, Œuvres de Pierre Curie (1908), pp. 22–25, sections III–V](https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie/06) — Read the French transcription of the collected reprint of the 25 July 1881 Comptes Rendus report (vol. 93, p. 204). For the stated arrangement the authors report charge in CGS electrostatic units for a force of one kilogram weight: 0.0531 for tourmaline and 0.062 for quartz, with the described quartz cut and direction. Their comparison uses known capacitance and a Thomson-Mascart electrometer, controlling moisture and comparing direct weight and lever loading. Reported historical measurements under specific geometry and loading; not a universal material coefficient in SI units or a crystal frequency. The original facsimile and page images were not checked; no raw readings or independent replication.
+
+- [Marie Curie (1910), Traité de radioactivité, vol. 1, printed pp. 104–105](https://upload.wikimedia.org/wikipedia/commons/e/e6/Trait%C3%A9_de_radioactivit%C3%A9_%28IA_traitderadioac01curi%29.pdf#page=132) — Read indexed text of the original treatise on piezoelectric quartz: it reports an earlier K of 0.063 and a later mean of 0.0677 from Jacques Curie's twelve plates under the stated charge/force convention, corresponding to 6.90 × 10⁻⁸ when force is expressed in dynes. The earlier 0.063 differs from the 1881 report's 0.062; preserve both reported values without assuming rounding or a correction. Historical textbook account and retrospective report of measurements, not a new experiment. Page images and the underlying later Jacques Curie report were not independently recovered. No general coefficient, frequency or healing claim inferred.
 
 ## How the map grows
 
