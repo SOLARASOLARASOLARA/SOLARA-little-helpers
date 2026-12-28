@@ -826,6 +826,12 @@ Stan goes out the back door and rings his own front bell. He’s come to call fo
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 136 · [Arnold in Winter](136-arnold-in-winter.md)
+
+Rita is knitting a snake. Aunt Pearl put eight stitches on the needle. The other twenty-three got on by themselves.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
