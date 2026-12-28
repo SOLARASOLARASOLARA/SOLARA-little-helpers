@@ -197,6 +197,14 @@ Compare identical before/after cases and available evidence. Separate justified 
 **Provenance:** Portable skills reference 1.4, section 13 (sanitized procedure).  
 **Limits:** Documented method, not a new validation of the underlying task.
 
+**Revision 2 — when feedback gives away the answer.** Keep the original method above. Before a test, record what the learner may see and save every first answer. If the examiner selectively asks for a second look only after an error, the question itself can be a clue. Compare with the same follow-up for every participant and, where safe and practical, a prompt-only group that never had the lesson. Score whether the answer is right and whether its claimed source actually supports it. Include all eligible participants, recording nonresponses separately. To test learning rather than retrying, compare later first attempts on fresh tasks without the help, plus any preplanned reminder condition. Preserve the baseline and limits; a blank answer is not a diagnosis.
+
+**Original practice:** A fictional shop uses red or blue flags. Four orders genuinely require red, blue, red, blue. A clerk always starts at red and switches only when asked to check again. The examiner knows the truth and asks only on mistakes. What happens? What if every order gets the same request? Does the clerk's score establish that anyone read the order slips?
+
+**Answer/check:** Selective cues give 4/4 correct; universal cues give blue on all four, 2/4 correct. Neither requires reading a slip. This two-choice invented demonstration was checked locally. A third option or an unreliable examiner changes what the cue determines. A live reader's reasons, durable learning or a real causal effect remain untested.
+
+**Story and provenance:** [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) and [A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) (the latter explicitly proposed, not run). [Offline replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/Education.py) with [companion JSON](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/Education.json) passed on the pinned edition; one deliberately changed expected answer was rejected. Original book rights remain unchanged. [Machine record: lesson-effect, revision 2](records.json). No private source is used.
+
 ### Check observation availability
 
 **Version:** 2 · [Machine-readable companion](records.json) (ID `observation-availability`, revision 2). Revision 1 remains in the record history.

@@ -4615,6 +4615,68 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md ; story blob 3f7b5bd10c20aa64ca014473510e5318862794fc; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any prior record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-014",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "If I Can Be the Rain",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "family",
+        "consent",
+        "communication"
+      ],
+      "body": "Complete existing public reading edition. Rose reads a conditional yes in full and adapts a role in the family radio play. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md ; story blob 61e9c3270f6b05735fba403b1440b121bbe1ec97; pinned and current bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication and prior record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "field-guide-005",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Does an Education Survive?",
+      "tags": [
+        "reading",
+        "book",
+        "education",
+        "AI",
+        "philosophy",
+        "fiction",
+        "evaluation"
+      ],
+      "body": "Complete original public reading edition: fictional school post office, philosophical interpretation, scripted offline checks, research summaries and proposed unrun learner comparison. Original writing and exercises may be shared noncommercially with credit; linked works retain their terms.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md ; reading blob 06151a4bd3b0860b4473afaa485aeeb0c274789f; pinned/current text matched; companion source 0125adcef079697d420c21ea9884623691c13cdf, JSON 9687a7d474fe14881af7f7fd5f4a350979fd4904; EPUB 08ad211d4d27b7c6f9582940705976091d8035ce.",
+      "status": "documented",
+      "limits": "Pointer only. Offline replay and one rejected mutated expected answer checked; EPUB ZIP/XML and selected text/credits checked, not rendered or heard. Research reports in book not independently re-evaluated; no learner assessed."
+    },
+    {
+      "id": "lesson-effect",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check whether a lesson helped",
+      "tags": [
+        "learning",
+        "baseline",
+        "comparison",
+        "test",
+        "cue leakage",
+        "first attempts",
+        "provenance"
+      ],
+      "body": "Compare identical before/after cases and available evidence. Separate justified abstention, misses, recovered answers and new errors; test fresh wording and rivals. A perfect baseline leaves no room for gain on that metric. Preserve first answers and evidence available before prompting. Compare selective feedback with an identical prompt to everyone, and add a prompt-only control without the lesson. Distinguish correct verdict from justified source attribution, later unprompted first attempts from retries, and missing respondents from failed answers. Freeze conditions and count all eligible cases; do not credit a lesson for information supplied by an examiner.",
+      "source": "Portable skills reference 1.4 §13; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426; original public Education.py/JSON replay, and fictional two-color guide exercise.",
+      "status": "tested",
+      "limits": "Scripted finite examples and negative replay control only. Proposed learner comparison not run; no actual human or model learning, durable retention, or causal lesson effect demonstrated."
     }
   ]
 }

@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 161 passages from 80 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 165 passages from 82 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -66,6 +66,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Communication
+
+- [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
 - [How to Mail a Puddle — A small leak and The survey — recover the actual goal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md#L20-L64) — A fictional child fails to mail water, then learns that a reflective miniature can preserve the part of the puddle his friend wants to see. *(Fiction.)*
 
@@ -201,6 +203,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Education
 
+- [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
+
+- [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
+
+- [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
+
 - [Press Four for the Carpet — The long gallery and Four — notice the learner's real question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L46-L86) — A fictional guide slows down to hear a child's questions, and the child explains the worn carpet that the guide had mistaken for a leak. *(Fiction.)*
 
 - [Press Four for the Carpet — A new recording — change the viewpoint](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L24-L44) — A fictional child gives an experienced museum guide a different way to look at familiar exhibits, using a specific viewing position and details she can check. *(Fiction.)*
@@ -215,6 +223,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
 
@@ -315,6 +325,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Evidence
 
+- [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
+
 - [The Left Half of the Field — Friday afternoon to the elm — clues from a prior walk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d42d9dc71ae1c2fe4a8ee1d202f8f4b1f8e3642a/books/we-saved-you-a-seat/072-the-left-half-of-the-field.md#L38-L96) · fiction. A fictional child follows marks preserved in the snow from an earlier walk, creating shared play without claiming that both children were physically present together.
 - [The Secret Ballot of the Sardines — The question / A point of order / Behind the sponge / The count](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82) · fiction. A fictional secretary separates a visibly unanimous movement that followed one sardine from separately recorded choices, revealing why a measurement procedure can change what its count means.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: archival silence and forecast limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L402-L426) · fiction. A fictional archivist distinguishes the calendar’s prediction from an unknown storm and credits an engineer without inventing the missing history of her life.
@@ -334,6 +346,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
 
@@ -574,6 +588,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Information science
 
+- [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
+
 - [The Library That Learns How to Remember — Retrieval is an argument that somebody can check](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137) · instruction. Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
@@ -593,6 +609,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
 
 ### Learning
+
+- [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
+
+- [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
 
 - [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
 - [Arnold in Winter — Two corks — preserve work while the maker decides](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md#L20-L40) — A fictional aunt protects an unfinished knitting project overnight without making the decision about undoing it for the child. *(Fiction.)*
@@ -651,6 +671,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [How Tall Is Saturday? — The beekeeper / The investigation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74) · fiction. A fictional height record distinguishes a seated shared moment from an ordinary standing measurement, so a repeated difference alone does not establish growth.
 
 ### Memory
+
+- [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
 
 - [A Little Tin of September — After school and Tuesday — ask what someone misses](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md#L22-L56) — A fictional child listens to a retired teacher's specific longing and asks permission to collect pencil shavings as a gift. *(Fiction.)*
 
@@ -851,6 +873,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Research methods
 
+- [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
+
+- [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
+
+- [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
+
 - [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
 
 - [Examining Myself — The warning; The printer; What actually ran](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357) · illustrative experiment. Use fictional records and reported checker mutations to see how correct arithmetic can survive a swapped condition label, so pair each result with its actual source and test deliberate mismatches.
@@ -918,6 +946,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Arnold in Winter — Two corks — preserve work while the maker decides](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md#L20-L40) — A fictional aunt protects an unfinished knitting project overnight without making the decision about undoing it for the child. *(Fiction.)*
 
 ### Family
+
+- [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
 
@@ -1022,6 +1052,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check coverage before generalizing
 
+- [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
+
 - [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
 - [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
@@ -1029,6 +1061,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: sample season and coverage](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L568-L590) · fiction. An imagined harbor study observes changed sediment biology after an earlier seasonal survey, distinguishing a reason to investigate from a measured foundation or damping coefficient.
 
 ### Check evidence
+
+- [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
 
 - [The Library That Learns How to Remember — Retrieval is an argument that somebody can check](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137) · instruction. Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.
 - [The Sixth Gate — Two ways to know a cost](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-sixth-gate/BOOK.md#L203-L216) · mathematical explanation. Distinguish a construction that establishes an upper bound from an obstruction establishing a lower bound.
@@ -1045,6 +1079,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Every Receipt Has a Shore — Chapter 7 — What the Rate Bought](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) · fiction. Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.
 
 ### Check hidden assumptions
+
+- [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
+
+- [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
 
 - [The Secret Ballot of the Sardines — The question / A point of order / Behind the sponge / The count](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82) · fiction. A fictional secretary separates a visibly unanimous movement that followed one sardine from separately recorded choices, revealing why a measurement procedure can change what its count means.
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: time-dependent sediment assumptions](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L438-L456) · fiction. A fictional engineer recognizes that changing sediment behavior could invalidate a controller model while it is operating, rather than treating the initial model as a permanent fact.
@@ -1151,6 +1189,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare rival explanations
 
+- [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
+
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: competing models](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L94-L100) · fiction. A fictional watershed model compares ground elevations, floodplain changes and levee conditions while preserving a missing gauge reading.
 - [The Upstairs Portion — A small complaint and A change in the neighbourhood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md#L6-L56) · fiction. A fictional cook investigates a complaint by asking what the customer can see from a chimney and tests whether a new neighboring chimney explains the mistaken meal.
 
@@ -1199,6 +1239,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish evidence from inference
 
+- [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
+
 - [The Left Half of the Field — Friday afternoon to the elm — clues from a prior walk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d42d9dc71ae1c2fe4a8ee1d202f8f4b1f8e3642a/books/we-saved-you-a-seat/072-the-left-half-of-the-field.md#L38-L96) · fiction. A fictional child follows marks preserved in the snow from an earlier walk, creating shared play without claiming that both children were physically present together.
 - [The Secret Ballot of the Sardines — The question / A point of order / Behind the sponge / The count](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82) · fiction. A fictional secretary separates a visibly unanimous movement that followed one sardine from separately recorded choices, revealing why a measurement procedure can change what its count means.
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
@@ -1243,6 +1285,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
 
 ### Distinguish receipt from result
+
+- [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
 
 - [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 - [Good Morning, Maurice — A question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9e97cd43551a524ce3f3164853cf30dd582f1020/books/we-saved-you-a-seat/124-good-morning-maurice.md#L14-L30) · fiction. A fictional rooster adds a fourth instruction to a handoff: the successor should wait for a response rather than assuming the outgoing call alone completes the task.
@@ -1403,6 +1447,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Preserve source lineage
 
+- [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
+
 - [The Left Half of the Field — Friday afternoon to the elm — clues from a prior walk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d42d9dc71ae1c2fe4a8ee1d202f8f4b1f8e3642a/books/we-saved-you-a-seat/072-the-left-half-of-the-field.md#L38-L96) · fiction. A fictional child follows marks preserved in the snow from an earlier walk, creating shared play without claiming that both children were physically present together.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: archival silence and forecast limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L402-L426) · fiction. A fictional archivist distinguishes the calendar’s prediction from an unknown storm and credits an engineer without inventing the missing history of her life.
 - [Examining Myself — The warning; The printer; What actually ran](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357) · illustrative experiment. Use fictional records and reported checker mutations to see how correct arithmetic can survive a swapped condition label, so pair each result with its actual source and test deliberate mismatches.
@@ -1490,6 +1536,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect consent
 
+- [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
+
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
 
 - [A Little Tin of September — After school and Tuesday — ask what someone misses](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md#L22-L56) — A fictional child listens to a retired teacher's specific longing and asks permission to collect pencil shavings as a gift. *(Fiction.)*
@@ -1526,6 +1574,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 
 ### Separate discovery from confirmation
+
+- [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
 
 - [The Impossible Institute — Epilogue — The Ocean Does Not Sign Its Name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1258-L1276) · fiction. An unexpected seabed pattern is preserved as an exploratory result, with a new sampling plan needed to check whether the selected pattern survives on fresh observations.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
@@ -1628,6 +1678,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check requested scope of help
 
+- [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
+
 - [How to Mail a Puddle — A small leak and The survey — recover the actual goal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md#L20-L64) — A fictional child fails to mail water, then learns that a reflective miniature can preserve the part of the puddle his friend wants to see. *(Fiction.)*
 
 - [A Little Tin of September — After school and Tuesday — ask what someone misses](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md#L22-L56) — A fictional child listens to a retired teacher's specific longing and asks permission to collect pencil shavings as a gift. *(Fiction.)*
@@ -1674,6 +1726,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Is Eileen Coming Out? — Monday through The match — respect a changing choice](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b666233e21a0d82f2f8a528428ebf6153ba7baa0/books/we-saved-you-a-seat/135-is-eileen-coming-out.md#L26-L92) — A fictional child accepts his grandmother's refusal one day and invites her another day, when she tells him she wants to play. *(Fiction.)*
 
 ### Adapt to the learner or recipient
+
+- [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
 - [The Town Crier’s Brother — Thursday — reorder the list for the person hearing it](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/098-the-town-criers-brother.md#L36-L62) — A fictional child asks a harbourmaster to place an eagerly awaited passenger's name first, preserving the announcement while reducing the father's unnecessary wait. *(Fiction.)*
 
@@ -1766,6 +1820,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - **Minerals and crystals — historical retrospective:** The 1902 Curie retrospective now documents the charge reference and three converse-effect measurement arrangements; its 21 symmetry-family statement differs from the modern IUCr dictionary's 20 point groups. This is a historical account, not independent confirmation; classification reconciliation, original 1882 table and raw data remain open.
 
+- **Minerals and crystals — direction and geometry:** The accessible opening of the 1889 Curie paper (1908 reprint) supplies orientation-specific equations and a calculated displacement example, which checks arithmetically. It describes earlier 1881 experiments; do not count the reprint or retrospective as independent experiments. Continuation pages, original scans, raw measurements and the earlier table discrepancy remain open.
+
 ### Verified external research leads (not book passage entries)
 
 - [Sandy-substrate biostabilisation — original research article](https://esurf.copernicus.org/articles/6/203/2018/) — Opened abstract and discussion (2018, van de Lageweg, McLelland and Parsons, Earth Surface Dynamics 6, 203–215; CC BY 4.0). The reported mean index for naturally colonised sand was nearly four times the uncolonised reference, yet 42% of tested samples showed no gain. This is a measured sediment experiment under conditions in the paper, not a mineral identification or universal coefficient. Original article cited by existing book research note; no independent raw-data replay. Existing passage pointer sediment-stability-notes is retained, not duplicated.
@@ -1848,6 +1904,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Gabriel Lippmann (1881), Principe de la conservation de l’électricité, Annales de chimie et de physique, fifth series, vol. 24, section VI, printed pp. 164–167](https://upload.wikimedia.org/wikipedia/commons/9/97/Annales_de_chimie_et_de_physique._Volume_24_%28Fifth_Series%29%2C_1881._%28IA_s696id13665400%29.pdf#page=145) — Read the retrieved volume text from the 1881 article opening and section VI. Lippmann cites the Curies' compression observations and uses charge and energy conservation with a cycle in applied load and electrode potential. Under the stated sign and temperature assumptions he predicts a tourmaline length change proportional to potential, and distinguishes this from attraction between opposite surface charges. Historical theoretical prediction rather than a new displacement measurement. Compare the later 1882 Curie observations and Duhem's 1892 sign/boundary-condition criticism separately; this is not an adjudication. Indexed text only; direct PDF page access and image rendering not verified, derivation not independently reproduced, no mineral frequency or medical claim.
 
 - [Pierre Curie (1902), Notice sur les travaux scientifiques de M. P. Curie, printed pp. 6–11](https://www.academie-sciences.fr/pdf/dossiers/Curie/Curie_pdf/Curie_oeuvre.pdf#page=6) — Read the dated title page and indexed sections on direct and converse piezoelectricity. Curie retrospectively describes a quartz charge reference under tensile loading and three converse-effect methods: amplified displacement, oppositely oriented bonded quartz plates, and pressure change under constrained deformation. The notice gives 21 symmetry families, whereas the modern IUCr dictionary specifies 20 piezoelectric point groups. First-person historical retrospective, not an independent replication or the original experiment tables. Preserve the 21 versus 20 discrepancy without assuming the historical classification or wording is equivalent; page images, full original reports, raw data and modern reconciliation remain open. No universal frequency or healing claim.
+
+- [Jacques and Pierre Curie (1889), Dilatation électrique du quartz, Œuvres de Pierre Curie (1908), opening of pp. 35–55](https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie/10) — Read the accessible opening French transcription, which explicitly dates the first experiments to 1881 and distinguishes electrical-axis, optical-axis and transverse loading. It gives 6.32 × 10⁻⁸ in its CGS electrostatic force/charge convention and calculates an electrical-axis displacement of about 0.00935 micrometres at approximately 4,400 volts under its stated geometry. Multiplying 6.32 × 10⁻⁸ by the stated 14.8 electrostatic potential units and converting centimetres to micrometres reproduces that example. Historical collected reprint of the 1889 paper, not independent measurements or a modern coefficient recommendation. The opening only was accessible; linked continuation pages were not available, and scans, experimental tables, raw data and the 1882 discrepancy remain unverified. No universal resonance or healing claim.
 
 ## How the map grows
 
