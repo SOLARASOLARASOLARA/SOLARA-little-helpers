@@ -4573,6 +4573,48 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md ; story blob 2f08b834856ecbec8cbc568d309fca1809a008f6; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any prior record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-013",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Back of Uncle Ed",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "family",
+        "empathy",
+        "photography",
+        "design"
+      ],
+      "body": "Complete existing public reading edition. A child changes the family photograph routine to give the tired photographer a chance to sit and laugh. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md ; story blob baf878cf17e12dbb765d3f43068093d1b7da4cee; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any prior record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-142",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Raspberry Scale",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "measurement",
+        "consent",
+        "family",
+        "agency"
+      ],
+      "body": "Complete existing public reading edition. A playful science-fair demonstration changes when a sibling declines to participate; the story distinguishes curiosity from a demand. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md ; story blob 3f7b5bd10c20aa64ca014473510e5318862794fc; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any prior record retained; no additional redistribution or adaptation license."
     }
   ]
 }

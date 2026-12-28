@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 157 passages from 78 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 161 passages from 80 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -151,6 +151,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Design
 
+- [The Back of Uncle Ed — The family portrait and The front of Uncle Ed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L52-L114) · fiction. A fictional child changes who takes the photograph so a relative can sit and laugh, while a second camera records the effort.
+
 - [Turn Left at My Aunt — The aunt chooses a walk — replace the landmark](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2465a3fb04f28cccaa7d2040cb60394a8cf60cc5/books/we-saved-you-a-seat/131-turn-left-at-my-aunt.md#L54-L90) — A fictional child replaces a person used as a navigation landmark with a sign and familiar objects, then observes whether five visitors turn in the intended direction. (Fiction.)
 - [The Boots on My Ceiling — Tuesday to Thursday — two needs, one adjustment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab16619c62bb3d5a0ced47cc72b02436edb78304/books/we-saved-you-a-seat/130-the-boots-on-my-ceiling.md#L20-L64) · fiction. A fictional child explains why her repair disrupted a neighbor, and the neighbor finds a small adjustment that preserves the repair and her own space.
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
@@ -213,6 +215,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
+
+- [The Back of Uncle Ed — The family portrait and The front of Uncle Ed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L52-L114) · fiction. A fictional child changes who takes the photograph so a relative can sit and laugh, while a second camera records the effort.
+
+- [The Back of Uncle Ed — The album and The trouble with ten seconds](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L6-L50) · fiction. A fictional child notices that the recurring family photograph leaves the tired photographer running instead of sharing the moment.
 
 - [How to Mail a Puddle — A small leak and The survey — recover the actual goal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md#L20-L64) — A fictional child fails to mail water, then learns that a reflective miniature can preserve the part of the puddle his friend wants to see. *(Fiction.)*
 
@@ -326,6 +334,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
+
+- [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
+
+- [The Back of Uncle Ed — The family portrait and The front of Uncle Ed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L52-L114) · fiction. A fictional child changes who takes the photograph so a relative can sit and laugh, while a second camera records the effort.
+
+- [The Back of Uncle Ed — The album and The trouble with ten seconds](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L6-L50) · fiction. A fictional child notices that the recurring family photograph leaves the tired photographer running instead of sharing the moment.
 
 - [How to Mail a Puddle — A small leak and The survey — recover the actual goal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md#L20-L64) — A fictional child fails to mail water, then learns that a reflective miniature can preserve the part of the puddle his friend wants to see. *(Fiction.)*
 
@@ -623,6 +639,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Measurement
 
+- [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
+
 - [The Secret Ballot of the Sardines — The question / A point of order / Behind the sponge / The count](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82) · fiction. A fictional secretary separates a visibly unanimous movement that followed one sardine from separately recorded choices, revealing why a measurement procedure can change what its count means.
 - [Examining Myself — The warning; The printer; What actually ran](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357) · illustrative experiment. Use fictional records and reported checker mutations to see how correct arithmetic can survive a swapped condition label, so pair each result with its actual source and test deliberate mismatches.
 
@@ -741,6 +759,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Relationships
 
+- [The Back of Uncle Ed — The album and The trouble with ten seconds](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L6-L50) · fiction. A fictional child notices that the recurring family photograph leaves the tired photographer running instead of sharing the moment.
+
 - [How to Mail a Puddle — A small leak and The survey — recover the actual goal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md#L20-L64) — A fictional child fails to mail water, then learns that a reflective miniature can preserve the part of the puddle his friend wants to see. *(Fiction.)*
 
 - [The Town Crier’s Brother — Thursday — reorder the list for the person hearing it](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/098-the-town-criers-brother.md#L36-L62) — A fictional child asks a harbourmaster to place an eagerly awaited passenger's name first, preserving the announcement while reducing the father's unnecessary wait. *(Fiction.)*
@@ -831,6 +851,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Research methods
 
+- [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
+
 - [Examining Myself — The warning; The printer; What actually ran](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357) · illustrative experiment. Use fictional records and reported checker mutations to see how correct arithmetic can survive a swapped condition label, so pair each result with its actual source and test deliberate mismatches.
 
 - [Examining Myself — My own other left](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L215-L235) · research note. A reported deliberately wrong input exposed checks omitted by a run mode, illustrating why a success message alone cannot establish that validation occurred.
@@ -879,6 +901,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Agency
 
+- [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
+
 - [A Little Tin of September — On the porch and Wednesday — the gift becomes a visit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md#L60-L98) — A fictional grandmother chooses a recurring visit over possession of a treasured scent, and the child adjusts the gift to honor her preference. *(Fiction.)*
 
 - [May I Have This Plate? — A proposal and the long way round — making time for a different need](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/79a8a7f25b9e821a3f44010fa568b4bd53e41ace/books/we-saved-you-a-seat/132-may-i-have-this-plate.md#L50-L94) — A fictional waiter takes four plates one by one, giving their carrier time to notice his daughter's offered hand rather than optimizing the handoff for speed alone. (Fiction.)
@@ -894,6 +918,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Arnold in Winter — Two corks — preserve work while the maker decides](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md#L20-L40) — A fictional aunt protects an unfinished knitting project overnight without making the decision about undoing it for the child. *(Fiction.)*
 
 ### Family
+
+- [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
+
+- [The Back of Uncle Ed — The family portrait and The front of Uncle Ed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L52-L114) · fiction. A fictional child changes who takes the photograph so a relative can sit and laugh, while a second camera records the effort.
+
+- [The Back of Uncle Ed — The album and The trouble with ten seconds](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L6-L50) · fiction. A fictional child notices that the recurring family photograph leaves the tired photographer running instead of sharing the moment.
 
 - [We Say Goodbye at Three — Four o'clock](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b0918c36ae22054bd6e6cbba969a1d0b1ffbd35b/books/we-saved-you-a-seat/128-we-say-goodbye-at-three.md#L83-L111) · fiction. A fictional child reads a thank-you for honoring a guest's quiet departure and helps a parent leave the resting guest undisturbed.
 - [Which Way Is Home? — The long way and Moving day](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/we-saved-you-a-seat/121-which-way-is-home.md#L48-L104) · fiction. A fictional child recreates the small pleasure of carrying bread home by shortening the route, adapting the activity to the tired recipient without demanding the original walk.
@@ -923,6 +953,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Observation
+
+- [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
 
 - [Press Four for the Carpet — The long gallery and Four — notice the learner's real question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L46-L86) — A fictional guide slows down to hear a child's questions, and the child explains the worn carpet that the guide had mistaken for a leak. *(Fiction.)*
 
@@ -1043,6 +1075,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check what measurements determine
 
+- [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
+
 - [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L360-L380) · fiction. A fictional damaged mineral trace supports a possible encoded pattern only partially, so independent comparison with alternative tables does not restore missing readings.
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
@@ -1083,6 +1117,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [The Back of Uncle Ed — The family portrait and The front of Uncle Ed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L52-L114) · fiction. A fictional child changes who takes the photograph so a relative can sit and laugh, while a second camera records the effort.
+
+- [The Back of Uncle Ed — The album and The trouble with ten seconds](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L6-L50) · fiction. A fictional child notices that the recurring family photograph leaves the tired photographer running instead of sharing the moment.
 
 - [Press Four for the Carpet — A new recording — change the viewpoint](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L24-L44) — A fictional child gives an experienced museum guide a different way to look at familiar exhibits, using a specific viewing position and details she can check. *(Fiction.)*
 
@@ -1149,6 +1187,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 4 — What the Century Could Not Remember](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L113-L117) · fiction. A fictional archive distinguishes limited permission to record testimony from permission for subsequent display and keeps unavailable participants and private evidence out of the public exhibit.
 
 ### Distinguish evidence from fiction
+
+- [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
 
 - [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
@@ -1297,6 +1337,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [The Back of Uncle Ed — The family portrait and The front of Uncle Ed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L52-L114) · fiction. A fictional child changes who takes the photograph so a relative can sit and laugh, while a second camera records the effort.
+
+- [The Back of Uncle Ed — The album and The trouble with ten seconds](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L6-L50) · fiction. A fictional child notices that the recurring family photograph leaves the tired photographer running instead of sharing the moment.
+
 - [The Town Crier’s Brother — Thursday — reorder the list for the person hearing it](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/098-the-town-criers-brother.md#L36-L62) — A fictional child asks a harbourmaster to place an eagerly awaited passenger's name first, preserving the announcement while reducing the father's unnecessary wait. *(Fiction.)*
 
 - [Press Four for the Carpet — The long gallery and Four — notice the learner's real question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L46-L86) — A fictional guide slows down to hear a child's questions, and the child explains the worn carpet that the guide had mistaken for a leak. *(Fiction.)*
@@ -1417,6 +1461,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect another person's choice
 
+- [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
+
 - [A Little Tin of September — On the porch and Wednesday — the gift becomes a visit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md#L60-L98) — A fictional grandmother chooses a recurring visit over possession of a treasured scent, and the child adjusts the gift to honor her preference. *(Fiction.)*
 
 - [The Secret Ballot of the Sardines — Friday evening — an individual choice after a collective decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L84-L116) · fiction. A fictional child honors the group's night off while choosing a small voluntary performance herself, showing how a collective decision need not erase an individual's preference.
@@ -1443,6 +1489,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Here Comes My Mum — At the gate and Monday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132) · fiction. A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.
 
 ### Respect consent
+
+- [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
 
 - [A Little Tin of September — After school and Tuesday — ask what someone misses](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md#L22-L56) — A fictional child listens to a retired teacher's specific longing and asks permission to collect pencil shavings as a gift. *(Fiction.)*
 
@@ -1529,6 +1577,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Test rival explanations
+
+- [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
 
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L197-L201) · fiction. A fictional chemical attribution weighs candidate sources, controls, site observations and maintenance records together rather than treating matching color or chemistry as unique identification.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: preserve the failed sample's neighbor](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L302-L310) · fiction. Fictional researchers retain a failed specimen and its neighbor with their mounting order so later tests can investigate handling and apparatus effects.
@@ -1642,6 +1692,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Preserve the purpose while changing the method
 
+- [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
+
+- [The Back of Uncle Ed — The family portrait and The front of Uncle Ed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L52-L114) · fiction. A fictional child changes who takes the photograph so a relative can sit and laugh, while a second camera records the effort.
+
 - [How to Mail a Puddle — A small leak and The survey — recover the actual goal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md#L20-L64) — A fictional child fails to mail water, then learns that a reflective miniature can preserve the part of the puddle his friend wants to see. *(Fiction.)*
 
 - [A Little Tin of September — On the porch and Wednesday — the gift becomes a visit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md#L60-L98) — A fictional grandmother chooses a recurring visit over possession of a treasured scent, and the child adjusts the gift to honor her preference. *(Fiction.)*
@@ -1709,6 +1763,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - **Minerals and crystals — theoretical follow-up:** The 1892 Duhem paper now provides a historical theoretical follow-up and records a disagreement about reciprocity and charge boundary conditions. Only selected text pages read; derivation, original 1882 scan, raw data and adjudication remain open.
 
 - **Minerals and crystals — original theoretical prediction:** The original 1881 Lippmann argument (section VI, printed pp. 164–167) is now text-verified as a distinct theoretical prediction preceding the measured converse effect; compare with Duhem's later criticism without treating that disagreement as settled. Page images, independent derivation, original 1882 scan and raw data remain open.
+
+- **Minerals and crystals — historical retrospective:** The 1902 Curie retrospective now documents the charge reference and three converse-effect measurement arrangements; its 21 symmetry-family statement differs from the modern IUCr dictionary's 20 point groups. This is a historical account, not independent confirmation; classification reconciliation, original 1882 table and raw data remain open.
 
 ### Verified external research leads (not book passage entries)
 
@@ -1790,6 +1846,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Pierre Duhem (1892), Sur la déformation électrique des cristaux, Annales scientifiques de l’École Normale Supérieure, series 3, vol. 9, pp. 167–168 and 175–176](https://www.numdam.org/item/ASENS_1892_3_9__167_0.pdf) — Read indexed text of the opening and closing pages. Duhem places the Curie experiments alongside Lippmann's reciprocity argument and Pockels's earlier theoretical work. He disputes a sign conclusion in Lippmann's treatment, distinguishing internal polarization from actual surface charge and discussing the case of connected metal plates. Historical theoretical argument, not a new measured data table or a verdict on the dispute. Intermediate equations and original page images not checked; no derivation replay, modern sign-convention equivalence or experimental adjudication. The 1882 digitized displacement discrepancy remains unresolved.
 
 - [Gabriel Lippmann (1881), Principe de la conservation de l’électricité, Annales de chimie et de physique, fifth series, vol. 24, section VI, printed pp. 164–167](https://upload.wikimedia.org/wikipedia/commons/9/97/Annales_de_chimie_et_de_physique._Volume_24_%28Fifth_Series%29%2C_1881._%28IA_s696id13665400%29.pdf#page=145) — Read the retrieved volume text from the 1881 article opening and section VI. Lippmann cites the Curies' compression observations and uses charge and energy conservation with a cycle in applied load and electrode potential. Under the stated sign and temperature assumptions he predicts a tourmaline length change proportional to potential, and distinguishes this from attraction between opposite surface charges. Historical theoretical prediction rather than a new displacement measurement. Compare the later 1882 Curie observations and Duhem's 1892 sign/boundary-condition criticism separately; this is not an adjudication. Indexed text only; direct PDF page access and image rendering not verified, derivation not independently reproduced, no mineral frequency or medical claim.
+
+- [Pierre Curie (1902), Notice sur les travaux scientifiques de M. P. Curie, printed pp. 6–11](https://www.academie-sciences.fr/pdf/dossiers/Curie/Curie_pdf/Curie_oeuvre.pdf#page=6) — Read the dated title page and indexed sections on direct and converse piezoelectricity. Curie retrospectively describes a quartz charge reference under tensile loading and three converse-effect methods: amplified displacement, oppositely oriented bonded quartz plates, and pressure change under constrained deformation. The notice gives 21 symmetry families, whereas the modern IUCr dictionary specifies 20 piezoelectric point groups. First-person historical retrospective, not an independent replication or the original experiment tables. Preserve the 21 versus 20 discrepancy without assuming the historical classification or wording is equivalent; page images, full original reports, raw data and modern reconciliation remain open. No universal frequency or healing claim.
 
 ## How the map grows
 
