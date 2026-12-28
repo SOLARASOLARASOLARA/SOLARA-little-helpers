@@ -4440,6 +4440,50 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md ; story blob 3612cb2a82d729d9034e6e8e1f98732825d0630d; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-010",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Night Clerk at the Hotel Deluxe",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "relationships",
+        "memory",
+        "family",
+        "design"
+      ],
+      "body": "Complete existing public reading edition. A child adapts a toy hotel to a tall guest, then reads its register to comfort a sibling during a first sleepover. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md ; story blob 80d0cb8fcf12813e879862143fc030be6cb52781; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication and previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-101",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Going, Going, Wait",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "relationships",
+        "memory",
+        "family",
+        "ethics"
+      ],
+      "body": "Complete existing public reading edition. A family auction using memories instead of money makes room for a young newcomer by creating a memory in the present. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md ; story blob b451c9d3a60cee5cc6ff1629fa92b636df421623; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication and previous record retained; no additional redistribution or adaptation license."
     }
   ]
 }

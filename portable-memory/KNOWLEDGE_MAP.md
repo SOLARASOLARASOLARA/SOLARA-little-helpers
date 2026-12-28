@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 145 passages from 72 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 149 passages from 74 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -134,6 +134,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
+- [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
+
 ### Crystals
 
 - [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
@@ -157,6 +159,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 - [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
+
+- [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
 
 ### Digital preservation
 
@@ -246,6 +250,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
+- [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
+
+- [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
+
+- [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
+
 ### Engineering
 
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: time-dependent sediment assumptions](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L438-L456) · fiction. A fictional engineer recognizes that changing sediment behavior could invalidate a controller model while it is operating, rather than treating the initial model as a permanent fact.
@@ -277,6 +287,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 - [The Things We Chose to Forget — Chapter 5 — The Museum’s Good Reason](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221) · fiction. A fictional exhibit adopts invented examples and public findings in place of protected records while acknowledging that a safe transformation is not guaranteed to have the same educational effect.
+
+- [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
 
 ### Evidence
 
@@ -438,6 +450,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
+- [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
+
+- [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
+
+- [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
+
+- [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+
 ### Frequency response
 
 - [The Impossible Institute — Research Notes — A correction can arrive at the wrong time](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318) · research note. The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.
@@ -596,6 +616,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
 
+- [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
+
+- [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
+
+- [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+
 ### Mineral physics
 
 - [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
@@ -738,6 +764,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
+- [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
+
+- [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
+
+- [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+
 ### Research
 
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: archival silence and forecast limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L402-L426) · fiction. A fictional archivist distinguishes the calendar’s prediction from an unknown storm and credits an engineer without inventing the missing history of her life.
@@ -849,6 +881,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
 
+- [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
+
+- [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
+
+- [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+
 ### Observation
 
 - [Press Four for the Carpet — The long gallery and Four — notice the learner's real question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L46-L86) — A fictional guide slows down to hear a child's questions, and the child explains the worn carpet that the guide had mistaken for a leak. *(Fiction.)*
@@ -945,6 +983,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: time-dependent sediment assumptions](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L438-L456) · fiction. A fictional engineer recognizes that changing sediment behavior could invalidate a controller model while it is operating, rather than treating the initial model as a permanent fact.
 - [One Gran — The amendment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122) · fiction. A trial reveals that an unnoticed routine changes the final amount, so the family records a second reference instead of discarding the first.
 
+- [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
+
+- [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+
 ### Check observation availability
 
 - [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) · fiction. A fictional novice's explanation fails when the reader cannot see the example, showing why access to a reference must be checked rather than assumed.
@@ -1026,6 +1068,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
 
 - [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
+
+- [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
+
+- [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
 
 ### Compare rival explanations
 
@@ -1149,6 +1195,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [A Dog Across the Bay — The phone call through Sunday again](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/009-a-dog-across-the-bay.md#L16-L76) · fiction. A fictional child replaces an interview-like list with a folded paper map and a shared imaginary game that makes conversation with a distant cousin easier.
 
+- [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
+
 ### Keep evidence aligned with the claim
 
 - [The Crowd Goes Mild — The other side of the card](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md#L579-L615) · fiction. A fictional scorekeeper preserves the game score and separately records who supplied each contribution, asking a previously unnamed helper for her name before giving credit.
@@ -1189,6 +1237,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
 
 - [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
+
+- [Going, Going, Wait — Lot two through Lot two, continued](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L26-L82) · fiction. A fictional auction excludes a newcomer who lacks old shared memories until a family member pauses the sale to make a new memory with him.
 
 ### Make measurement instructions repeatable
 
@@ -1241,6 +1291,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
 
 - [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
+
+- [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
 
 ### Preserve disagreement
 
@@ -1333,6 +1385,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
 
 - [An Atlas of Sunday Morning — A correction to the map of Number Sixteen through Visiting hours](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/a36162d3846352cfed3e1f7ef15039822d6f27b7/books/we-saved-you-a-seat/140-an-atlas-of-sunday-morning.md#L42-L112) · fiction. Fictional children make room for their mother to pause her cooking, draw her own imaginary island, and choose when to resume.
+
+- [The Night Clerk at the Hotel Deluxe — Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L58-L104) · fiction. A fictional child offers to read a familiar hotel register to a sibling away from home and follows her request to begin at the first page.
 
 ### Respect choice
 
@@ -1493,6 +1547,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
 
+- [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
+
 ### Respect refusal
 
 - [The Left Half of the Field — Friday morning — choosing whether to accompany](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d42d9dc71ae1c2fe4a8ee1d202f8f4b1f8e3642a/books/we-saved-you-a-seat/072-the-left-half-of-the-field.md#L16-L36) · fiction. A fictional sibling offers to stay, accepts a refusal and helps with a small immediate need instead of demanding a reason for sadness.
@@ -1526,6 +1582,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Arnold in Winter — The fitting — adapt the shape to the wearer](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md#L42-L58) — The fictional knitter learns how to reduce stitches and asks her brother where the extra width would keep him warm. *(Fiction.)*
 - [The Collected Poems of My Father — April and June](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/572a8d2aaebbf8082048921ee20a007cb33adef9/books/we-saved-you-a-seat/137-the-collected-poems-of-my-father.md#L16-L63) · fiction. A fictional father gives his daughter control of the shopping list and finds a place to rest while she watches weddings, making time for her interests without ignoring his own needs.
 
+- [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
+
+- [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
+
 ### Preserve the purpose while changing the method
 
 - [How to Mail a Puddle — A small leak and The survey — recover the actual goal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md#L20-L64) — A fictional child fails to mail water, then learns that a reflective miniature can preserve the part of the puddle his friend wants to see. *(Fiction.)*
@@ -1551,6 +1611,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Theatre Royal, Left Foot — Closed for repairs and A new curtain](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L22-L62) · fiction. A fictional grandmother asks how wide an intentional opening needs to be, then replaces her mistaken repair with a stronger edge that preserves its purpose.
 
 - [The Theatre Royal, Left Foot — The sleeping giant and The morning paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e1b7c13fc8c8d6dc49fc582aa3ee438d865b4ef3/books/we-saved-you-a-seat/139-the-theatre-royal-left-foot.md#L64-L104) · fiction. A fictional child and grandmother take over a tired father's foot-puppet game so the story can continue while he rests.
+
+- [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
 
 ### Check what the observer can actually see
 
@@ -1583,6 +1645,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - The separate 1880 Bulletin report (pp. 90–93, sections 1–5) now supplies historical direction-dependent quartz observations, negative comparison results and explicit measurement limits; page images, accurate quantitative coefficients and independent replication remain open.
 
 - **Minerals and crystals — quantitative historical measurements:** The 1881 pressure-charge report and 1910 treatise text now supply reported numerical values for particular test geometries and force/charge conventions. The earlier quartz values 0.062 and 0.063 differ; later twelve-plate mean 0.0677 is reported, not independently reproduced. Original page images, later primary report, raw readings and independent replication remain open.
+
+- **Minerals and crystals — reciprocal deformation and instrumentation:** The 1882 reciprocal-deformation report now supplies specimen-specific converse-effect displacement measurements and a limited voltage range, with an unresolved digitized table arithmetic discrepancy. A UNIL–EPFL catalog object records the historical compensator and its nonfunctional preservation status. Original scans, raw data, the 1889 thesis excerpt, and independent replication remain open.
 
 ### Verified external research leads (not book passage entries)
 
@@ -1656,6 +1720,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Jacques and Pierre Curie (1881), Lois du dégagement de l’électricité par pression, dans la tourmaline et le quartz, Œuvres de Pierre Curie (1908), pp. 22–25, sections III–V](https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie/06) — Read the French transcription of the collected reprint of the 25 July 1881 Comptes Rendus report (vol. 93, p. 204). For the stated arrangement the authors report charge in CGS electrostatic units for a force of one kilogram weight: 0.0531 for tourmaline and 0.062 for quartz, with the described quartz cut and direction. Their comparison uses known capacitance and a Thomson-Mascart electrometer, controlling moisture and comparing direct weight and lever loading. Reported historical measurements under specific geometry and loading; not a universal material coefficient in SI units or a crystal frequency. The original facsimile and page images were not checked; no raw readings or independent replication.
 
 - [Marie Curie (1910), Traité de radioactivité, vol. 1, printed pp. 104–105](https://upload.wikimedia.org/wikipedia/commons/e/e6/Trait%C3%A9_de_radioactivit%C3%A9_%28IA_traitderadioac01curi%29.pdf#page=132) — Read indexed text of the original treatise on piezoelectric quartz: it reports an earlier K of 0.063 and a later mean of 0.0677 from Jacques Curie's twelve plates under the stated charge/force convention, corresponding to 6.90 × 10⁻⁸ when force is expressed in dynes. The earlier 0.063 differs from the 1881 report's 0.062; preserve both reported values without assuming rounding or a correction. Historical textbook account and retrospective report of measurements, not a new experiment. Page images and the underlying later Jacques Curie report were not independently recovered. No general coefficient, frequency or healing claim inferred.
+
+- [Jacques and Pierre Curie (1882), Déformations électriques du quartz, Œuvres de Pierre Curie (1908), pp. 30–32](https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie%2F08) — Read the full transcription of the 13 November 1882 Comptes Rendus report (vol. 95, p. 914). Two oriented quartz plates were measured indirectly with a lever and microscope; calculated displacements were 0.00048 and 0.00058 mm, while the report gives measured values of 0.00050 and 0.00061 mm. It explicitly limits the voltage range and notes the lack of elasticity coefficients for a separate constrained-deformation method. From the digitized table, 0.0206/40.8 = 0.000505 mm, but 0.0276/46.5 = 0.000594 mm rather than the reported 0.00061 mm; preserve the latter discrepancy as unresolved. Primary historical converse-piezoelectric report through a collected transcription; no facsimile or raw readings inspected. The table discrepancy may reflect transcription or another cause; no correction asserted. Neither a resonant-frequency table nor evidence of healing.
+
+- [UNIL–EPFL Collection of Scientific Instruments, Curie piezo-quartz, inventory 603.0153](https://collection-lhst.epfl.ch/?action=singleObject&id=129) — Read the object description, conservation notes and bibliography. The catalog dates the apparatus to 1890–1914 and describes its use as a charge compensator in radioactivity measurements, using a suitably cut quartz plate under tension. It describes the preserved serial 64 as nonfunctional following repairs to the quartz and identifies a replacement suspension rod and removed mechanism. The bibliography points to Jacques Curie's 1888 article and 1889 thesis excerpt. Institutional historical artifact record, not a functioning contemporary measurement or independent reading of the cited thesis. The object's recorded manufacturing range is not the date of discovery. Photographs not inspected; no resonance or medical claim.
 
 ## How the map grows
 
