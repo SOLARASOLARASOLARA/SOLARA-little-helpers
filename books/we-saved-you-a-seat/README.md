@@ -850,6 +850,12 @@ The leading man has a moustache in ink. The horse is ready. Unfortunately, Gran 
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 140 · [An Atlas of Sunday Morning](140-an-atlas-of-sunday-morning.md)
+
+Every Sunday a new island appears in the frying pan. The mapmaker has a pencil. Dennis has the syrup.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
