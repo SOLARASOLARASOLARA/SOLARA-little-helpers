@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "113 verified passage pointers from 51 books; not exhaustive",
+  "coverage": "115 verified passage pointers from 52 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -2520,6 +2520,51 @@
       "teaches": "A fictional visitor draws the newly discovered walk and invites a local reader to correct her map, making room for another person's knowledge.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2465a3fb04f28cccaa7d2040cb60394a8cf60cc5/books/we-saved-you-a-seat/131-turn-left-at-my-aunt.md#L102-L128"
+    },
+    {
+      "id": "seat-132-kind-repair",
+      "book": "May I Have This Plate?",
+      "section": "The gentleman in black — correcting a mistaken role",
+      "path": "books/we-saved-you-a-seat/132-may-i-have-this-plate.md",
+      "source_commit": "79a8a7f25b9e821a3f44010fa568b4bd53e41ace",
+      "start_line": 8,
+      "end_line": 24,
+      "subjects": [
+        "Fiction",
+        "Hospitality",
+        "Communication",
+        "Empathy"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Compare observations in context"
+      ],
+      "teaches": "A fictional father corrects a guest's mistaken assumption about his role without humiliating him, using a shared joke instead.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/79a8a7f25b9e821a3f44010fa568b4bd53e41ace/books/we-saved-you-a-seat/132-may-i-have-this-plate.md#L8-L24"
+    },
+    {
+      "id": "seat-132-four-plates",
+      "book": "May I Have This Plate?",
+      "section": "A proposal and the long way round — making time for a different need",
+      "path": "books/we-saved-you-a-seat/132-may-i-have-this-plate.md",
+      "source_commit": "79a8a7f25b9e821a3f44010fa568b4bd53e41ace",
+      "start_line": 50,
+      "end_line": 94,
+      "subjects": [
+        "Fiction",
+        "Relationships",
+        "Agency",
+        "Observation"
+      ],
+      "lessons": [
+        "Check requested scope of help",
+        "Respect the learner's pace",
+        "Preserve the purpose while changing the method"
+      ],
+      "teaches": "A fictional waiter takes four plates one by one, giving their carrier time to notice his daughter's offered hand rather than optimizing the handoff for speed alone.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/79a8a7f25b9e821a3f44010fa568b4bd53e41ace/books/we-saved-you-a-seat/132-may-i-have-this-plate.md#L50-L94"
     }
   ],
   "pending_topics": [
@@ -2531,7 +2576,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open; 2007 candidate import discrepancy cross-checked against the earlier official USGS 2008 survey text; 829,000 t is consistent with the 2016 total under its stated sign convention, not a formal correction; 1998 candidate now backed by earlier USGS yearbook text and rendered table, including warehouse stock changes; both candidate explanations supported numerically but neither a formal erratum; historical price discovery: USGS SIR 2012–5188 copper Table 1 now text-verified for 161 annual nominal price labels 1850–2010 and selected values; changing material/market/delivery definitions marked, 1997 vintage discrepancy retained. Full underlying workbook, constant-dollar series and historical transaction records remain unverified.; 1997 and 1999 yearbook Table 1 text recovered: 106.92 in the 1997 edition, 106.95 in the 1998 revised figure and 1999 edition; later SIR 2012 compilation uses 106.92. Published revision lineage clearer; reason for later difference unresolved. No page image from the 1997/1999 reports. Keweenaw regional chronology now extended through 1950 using two opened NPS secondary syntheses: transport and mining technology, industry competition, labor conditions, closures and wartime contracts. Underlying primary records and post-1950 chronology remain open. Regional geology and historical resource provenance now partly recovered: I-2696 and its cited 1978 Wilband report (Tables 3H and 7, original images checked for selected cells); Pewabic subtotal versus reclamation-inclusive production, in-situ ore/grade and historical C confidence rating kept distinct. Current reserve classification, extractable ore, processing recovery and original company returns remain open. NPS post-1950 chronology now partly recovered through the 2006 entry: sulfide mining, closures, environmental cleanup and permit submission. Underlying records and developments after 2006 remain open."
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open; 2007 candidate import discrepancy cross-checked against the earlier official USGS 2008 survey text; 829,000 t is consistent with the 2016 total under its stated sign convention, not a formal correction; 1998 candidate now backed by earlier USGS yearbook text and rendered table, including warehouse stock changes; both candidate explanations supported numerically but neither a formal erratum; historical price discovery: USGS SIR 2012–5188 copper Table 1 now text-verified for 161 annual nominal price labels 1850–2010 and selected values; changing material/market/delivery definitions marked, 1997 vintage discrepancy retained. Full underlying workbook, constant-dollar series and historical transaction records remain unverified.; 1997 and 1999 yearbook Table 1 text recovered: 106.92 in the 1997 edition, 106.95 in the 1998 revised figure and 1999 edition; later SIR 2012 compilation uses 106.92. Published revision lineage clearer; reason for later difference unresolved. No page image from the 1997/1999 reports. Keweenaw regional chronology now extended through 1950 using two opened NPS secondary syntheses: transport and mining technology, industry competition, labor conditions, closures and wartime contracts. Underlying primary records and post-1950 chronology remain open. Regional geology and historical resource provenance now partly recovered: I-2696 and its cited 1978 Wilband report (Tables 3H and 7, original images checked for selected cells); Pewabic subtotal versus reclamation-inclusive production, in-situ ore/grade and historical C confidence rating kept distinct. Current reserve classification, extractable ore, processing recovery and original company returns remain open. NPS post-1950 chronology now partly recovered through the 2006 entry: sulfide mining, closures, environmental cleanup and permit submission. Underlying records and developments after 2006 remain open. Torch Lake environmental aftermath now partly recovered from EPA's actual 2012 partial deletion narrative and site schedule. Construction completion, partial parcel deletion and continued site review are distinct; the NPS interval is retained separately. Full 1992 decision, original sampling records, permit outcome and present exposure/land-use status remain unverified."
     },
     {
       "topic": "Crystals",
@@ -2675,6 +2720,18 @@
       "url": "https://www.nps.gov/kewe/learn/historyculture/copper-mining-timeline-page-4.htm",
       "verified": "Opened the dated entries, last updated July 25, 2024. White Pine starts mining sulfide ore in 1955; C&H closes in 1968. In 1986 the EPA lists Torch Lake and Quincy Smelter sites for Superfund cleanup; the timeline dates remediation to 1998–2004. White Pine stops underground mining in 1997. A 2006 nickel-copper permit submission is reported.",
       "scope": "Regional secondary historical synthesis; distinguishes native-copper mining, sulfide mining, closure, environmental legacy and permit submission. A submission is not evidence of approval or production. Primary mine ledgers, EPA decision/cleanup records, permit outcome and post-2006 developments are not verified."
+    },
+    {
+      "title": "EPA Torch Lake, NPL Partial Site Deletion Narrative (December 24, 2012)",
+      "url": "https://semspub.epa.gov/work/05/633702.pdf#page=1",
+      "verified": "Opened the agency's narrative text, including its account of copper recovery from deposited milling wastes, the 1992 decision for operable units 1 and 3, construction from June 1999 to September 2005, and the removal of three named parcels from the national list on December 24, 2012. The final paragraph identifies residual hazardous substances and continuing periodic review.",
+      "scope": "Agency record of a specific partial deletion, not whole-site deletion or unrestricted use. The earlier NPS timeline's 1998–2004 interval is retained; the sources use different milestone wording and scope, so no silent date correction. PDF page image unavailable; underlying measurements and full decision documents not examined."
+    },
+    {
+      "title": "EPA Torch Lake site profile, cleanup progress and schedule by operable unit",
+      "url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.schedule&id=0503034",
+      "verified": "Opened the Site Milestones and Cleanup Schedule sections (site 0503034). The agency table lists 1986 final listing, September 1998 initial remedial action, September 2005 construction completion, December 2012 partial deletion, and March 2023 five-year review. The opened table distinguishes sitewide and individual operable-unit records; sitewide deletion is marked not yet achieved.",
+      "scope": "Agency administrative database with potentially changing values. Milestones are not interchangeable, and estimates of later actions are not completion evidence. This is a source snapshot, not a current exposure assessment, site-use authorization, or full regulatory record."
     }
   ]
 }
