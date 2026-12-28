@@ -874,6 +874,12 @@ Two mirrors make a whole street of barber shops. When Pearl takes the comb out o
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 144 · [The Lending Library for Dogs](144-the-lending-library-for-dogs.md)
+
+Nell has moved to the coast. Frank can send her their old walk in six flannel pages, if he can work out how to put the front step in the post.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
