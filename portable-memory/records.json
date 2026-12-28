@@ -4126,6 +4126,47 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md ; story blob 680fb1077d6347a3f1357184168c5891e57396be; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Previous record and original publication retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-135",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Is Eileen Coming Out?",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "family",
+        "empathy",
+        "relationships",
+        "agency"
+      ],
+      "body": "Complete existing public reading edition. A child respects his grandmother’s wish to rest on one day, then invites her again on another, and they share the pleasure of being asked to play. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b666233e21a0d82f2f8a528428ebf6153ba7baa0/books/we-saved-you-a-seat/135-is-eileen-coming-out.md ; story blob 3bd34ca79d57f3445a727c23bde6634316de2d00; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-003",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Museum of Small Noises",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "communication",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A curator discovers a broken exhibit but learns why a visitor appreciates its quietness, then changes the label instead of restoring the sound. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/003-the-museum-of-small-noises.md ; story blob 6c9d91498e1b7a24db2b855e855aae0c05020fdc; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
     }
   ]
 }
