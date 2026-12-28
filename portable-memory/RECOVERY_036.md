@@ -1,0 +1,9 @@
+# Elderlight portable memory — recovery 036
+
+Date: 2026-12-28 (Chicago). Verified starting commit: `08018e73636fe70eed38d5610d5225b1ed6a7f91`.
+
+- Reviewed the complete existing free [Press Four for the Carpet, Book 134](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md); pinned and current story bytes match. Cataloged the original edition and two passages: [seeing an exhibit from another viewpoint](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L24-L44) and [listening at the learner's pace](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L46-L86). Fiction, not scientific evidence. No change to original or rights.
+- Read the [July 2009 Quincy Smelter remedy amendment](https://semspub.epa.gov/work/05/335943.pdf#page=15), printed pages 15 and 28 (text and page images). The historic redevelopment exception was reconsidered in light of the agency's cited 2008 review; planned cover and controls are not measured later outcomes. The separate 2008 report, implementation and present conditions remain gaps.
+- Current: 218 records (231 stored revisions), 183 book pointers, 35 skills, 121 passages from 55 books. Previous records, map entries, and source links retained; no new skill edition claimed.
+
+Validation: nine existing portable-memory unit tests passed; exact first-edition story, two passage ranges, map links and tag locations, previous record/map/source prefixes, catalog and license pointers checked. No independent learner, persistent external skill installation or measurement of present site conditions claimed.

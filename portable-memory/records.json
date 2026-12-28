@@ -4065,6 +4065,27 @@
       "source": "Portable skills reference 1.4, section 14; recovered freely shareable teaching card, The lighthouse test (card version SHA-256 5a466e90fcf240d1e169bd8d6dc71354626ad72b78138834ec11c491020c8cca), paraphrased and extended; example in CARRY_THE_LANTERN.md#check-observation-availability; related fiction https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md#L82-L94; original eight-case exercise in portable-memory/examples/observation_time_fixture.py.",
       "status": "documented",
       "limits": "Discrete invented checks assume a reliable single observation and an exact time; a current reading is not automatically accurate or causally informative. Interval coverage, uncertain timestamps, conflicts, persistence assumptions and consequential conditions need further evidence. Eight local fixture classifications matched, not an independently tested learner transfer or environmental assessment."
+    },
+    {
+      "id": "seat-134",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Press Four for the Carpet",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "education",
+        "empathy",
+        "observation",
+        "communication"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/134-press-four-for-the-carpet.md. Its existing series free reading, download and link-sharing notice remains intact.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md ; story blob ecf422c0964011b0b1ef7ed42d8da3ed1708f448; exact first edition and current story bytes match; complete story and series rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only. Fictional teaching and observation example, not empirical evidence; no broader republication license or other reading edition independently verified."
     }
   ]
 }
