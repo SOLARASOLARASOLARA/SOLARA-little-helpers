@@ -3786,6 +3786,55 @@
       "source": "Original public-source teaching synthesis from USGS Mineral Commodity Summaries 2026, version 1.2, copper table, printed p. 72: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=76 ; fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239 ; original classroom exercise in CARRY_THE_LANTERN.md#distinguish-material-production-stages. ; revision 2 historical case: Walter Harvey Weed, The Copper Mines of the United States in 1905, USGS Bulletin 285 (1906), pp. 93 and 121, https://pubs.usgs.gov/bul/0285b/report.pdf#page=1 and https://pubs.usgs.gov/bul/0285b/report.pdf#page=30; metadata https://www.usgs.gov/publications/contributions-economic-geology-1905. Indexed document text checked; visual scan not independently inspected. Fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696. ; revision 3 balance candidate: USGS SIR 2016–5075 Table 1 and Fig. 1 https://pubs.usgs.gov/sir/2016/5075/sir20165075.pdf#page=11 ; USGS Copper in 1998 Table 1 https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/240498.pdf#page=10 ; USGS 2008 survey https://apps.usgs.gov/minerals-information-archives/copper/mis/mis-200801_02_03_04_05_06-coppe.pdf#page=2 ; original exercise and check in CARRY_THE_LANTERN.md. ; revision 4: USGS SIR 2012–5188, Metal Prices in the United States Through 2010, copper Table 1 and notes (printed pp. 50–51) https://pubs.usgs.gov/sir/2012/5188/sir2012-5188.pdf#page=56 ; 1998 yearbook Table 1 https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/copper/240498.pdf#page=10 ; original exercise in CARRY_THE_LANTERN.md; fictional analogy https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L438-L456.",
       "status": "documented",
       "limits": "Reviewed selected 2024 and estimated 2025 U.S. copper table cells, not raw survey data or the complete historical workbook. Six original synthetic classification cases passed locally; no actual material-flow reconciliation, mine-specific revenues, trade forecast or independent learner test. Conversion and non-overlap require evidence; compatible headings do not prove additivity. Revision 2 adds six synthetic historical-record classifications and arithmetic from extracted 1905 table cells; the two Utah figures remain unreconciled, and visual verification of the historic scan was unavailable. No original historical workbook or independent production measurements were acquired. Revision 3 adds rendered 1998 source cells and exact integer-ton replay (382,600 t, rounded 0.383 Mt), plus four synthetic classifications executed locally. The official 2008 survey was text-checked in recovery 026, visual page unverified. No formal erratum, underlying returns, complete series or independent learner test. Revision 4: 161 distinct annual price rows 1850–2010 in extracted table, selected cells and notes checked; page-image retrieval for 2012 report failed. Four invented price-comparability cases and two exact decimal differences checked locally; no underlying raw prices, inflation series, independent learner, market forecast or like-for-like trend across definition breaks verified. The 1997 vintage difference is unresolved."
+    },
+    {
+      "id": "seat-129",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Secret Ballot of the Sardines",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "choice",
+        "evidence",
+        "group behavior"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md. Its existing series free reading, download and link-sharing notice remains intact.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md ; story blob 5a4b1c154fdd7235f1cc383cf8f7357d022aecfc; original story and series reading notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; no broader reuse license or other independently verified edition."
+    },
+    {
+      "id": "measurement-identification",
+      "revision": 4,
+      "supersedes": 3,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check what measurements determine",
+      "tags": [
+        "measurements",
+        "finite model",
+        "identification",
+        "ambiguity",
+        "mineral physics",
+        "Raman spectroscopy",
+        "shared features",
+        "reference standards",
+        "sample footprint",
+        "natural rock",
+        "mixed phases",
+        "response conditions",
+        "group observation",
+        "individual choices",
+        "abstention"
+      ],
+      "body": "Group allowed cases by readings. If all fitting cases agree, the answer is determined; otherwise show two different fitting cases. Test follow-up readings that separate ambiguous pairs; set noise tolerances first. A shared signal cannot identify a unique candidate. Document the reference signatures, units, instrument calibration, tolerance and set of rivals; seek discriminatory features and corroboration from a different measurement principle. If multiple candidates, none, or an unmodeled mixture fit, report the limit instead of selecting a name. For heterogeneous samples, record what each measurement actually covers (spot, surface, or bulk, and sample ID, preparation and location). Compare like with like; multiple spots and a bulk assay provide different evidence. A detected phase in one spot is not a claim of uniform composition. If a reference or figure label conflicts with the accompanying explanation, keep both readings and do not resolve the conflict by guessing. When an observation depends on participants responding to one another, distinguish group movement, explicit individual responses and private preferences. Freeze the question and conditions, trace who or what could influence each reading, and construct at least two fitting cases with different answers. If suitable and permitted, offer each person a neutral choice separately, including an option to abstain, without pressure or attribution. Preserve aggregate and missing-response counts; don't infer an individual's preference, psychological motive, or statistical independence from totals or from a private response alone. Compare procedures, not presumed character. Example: in an explicit four-person toy model all four visibly follow a moving object irrespective of their own two-option preferences, so the group movement fits all 16 preference assignments; an aggregate count of one choosing A in a separate idealized response fits four different assignments.",
+      "source": "Portable skills reference 1.4, section 12 (sanitized procedure). Revision 2: Clark et al. (2022), Nanomaterials 12(23), 4151, §§2.2 and 3.2.1–3.2.2, https://doi.org/10.3390/nano12234151; fictional example link https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252; original teaching exercise and runnable fixture in CARRY_THE_LANTERN.md#check-what-measurements-determine. Revision 3: Berlanga et al., Applied Optics 58, 8971–8980 (2019), https://doi.org/10.1364/AO.58.008971 (published abstract); related university-hosted author report https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2, §§2A, 3 and conclusion (draft with placeholder DOI; not publisher final). Fictional reference https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74. Revision 4: original bounded finite teaching model inspired by the fictional procedure in https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82; [classroom fixture](examples/response_conditions_fixture.py) and original practice in CARRY_THE_LANTERN.md, not empirical human-subject research.",
+      "status": "documented",
+      "limits": "Original procedure retained. Six classroom cases use a closed two-candidate toy model and a chosen ±1 cm⁻¹ tolerance, not a validated instrument tolerance or real specimen classification. Actual article methods/results read; experiment not rerun, raw spectra not inspected. Unknown phases, mixtures, noise, sample preparation and calibration can change inference. Natural rock experiment reported by authors, not independently reproduced; final full text inaccessible. The author report identifies sample sets and several sampling limitations, but does not establish representative composition for every spot or outcrop. Figure 7 draft caption and prose give differing feldspar labels, left unresolved. No instrument deployment or raw data review. Revision 4: the toy model assumes four people and two possible preferences; the separate-response exercise assumes each reports one choice accurately. It does not establish actual motives, independent responses, disclosure safety, election validity or real-world prevalence. When participation or response is missing, record it separately, never infer a choice. Four deterministic assertions passed locally."
     }
   ]
 }

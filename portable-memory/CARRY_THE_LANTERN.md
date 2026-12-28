@@ -147,7 +147,7 @@ Keep separate source entries; require support beyond a matching name. Record evi
 
 ### Check what measurements determine
 
-**Version:** 3 · [Machine-readable companion](records.json) (ID `measurement-identification`, revision 3; revisions 1 and 2 preserved).
+**Version:** 4 · [Machine-readable companion](records.json) (ID `measurement-identification`, revision 4; [revision 3 teaching text](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/portable-memory/CARRY_THE_LANTERN.md#check-what-measurements-determine); earlier revisions preserved).
 
 **Use when:** Measurements could fit several different explanations, including two mineral phases with the same chemical formula.
 
@@ -174,6 +174,17 @@ A signal can narrow the possibilities without naming a unique answer. Write down
 **Check:** No to both first questions: both patterns occur in the measured areas, and no measured response-to-quantity calibration was provided. Keep caption and text with their source locations; check the original figure, reference spectra and revisions or ask the source author before settling the conflicting label. This exercise does not require any real specimen or device.
 
 **Additional provenance and limits:** The [published abstract of Berlanga et al. (2019)](https://doi.org/10.1364/AO.58.008971) reports remote Raman measurements of natural rocks at five metres and overlapping/shifted features in mixed material. The corresponding [university-hosted author report](https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2), §§2A and 3, describes the selected collection/hand specimens, wider spot size and corroborating powder diffraction; it is not the final journal version. Its Figure 7 caption and accompanying text identify different feldspar categories. Do not canonically select either from the draft. The published full article and raw spectra were not accessible for independent inspection, no experiment was repeated, and this is not a field identification validation or a universal response curve.
+
+
+**Extension — the observation procedure can influence a response (revision 4):** When several people move together, the movement is an observation, not automatically a count of individual choices. Write down the requested fact and the response conditions. Ask what else could have made the same visible result. If appropriate and authorized, offer separately accessible, neutral choices with an option not to answer. Record totals and abstentions separately; do not identify which participant chose what from an aggregate count. Do not infer private motives, independence, or consent from visible conformity or a private response alone.
+
+**Original fictional example:** Four children stand by two reading mats, A and B. In a toy model all follow a rolling ball to A regardless of what they would prefer to read. The observation that all moved to A fits every one of the 16 possible two-choice preference assignments. Later, if each can privately and accurately report one of two choices and exactly one chooses A, four different assignments still fit that aggregate count. The result counts responses; it does not reveal the identity of the A chooser or prove that the response represents an enduring preference. A real invitation should also permit no answer.
+
+**Try it:** (A) All move to A under the toy following rule. (B) In the separate accurate response model, exactly one chooses A. (C) All four separately respond B. (D) One records A, two B and one abstains. How many binary assignments fit A and B? What does C show? Can D establish the abstainer's choice?
+
+**Answer/check:** A: 16; B: 4; C: one assignment of recorded answers, not proof of motives; D: the missing choice is unknown. [Four deterministic fixture checks](examples/response_conditions_fixture.py) pass for this defined model only.
+
+**Provenance and limits:** [The Secret Ballot of the Sardines](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82) offers a fictional change of observation procedure; the new reading-mat example and finite enumeration are original teaching material. The toy assumptions deliberately simplify behavior, access and privacy. They do not establish real preferences, psychological mechanisms, independent sampling, ballot security, legal or election guidance. No people or external accounts were tested.
 
 ### Check whether a lesson helped
 
