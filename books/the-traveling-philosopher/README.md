@@ -233,3 +233,13 @@ Silas Bell has been out of the robbery business for eleven years. Then the mail 
 Kit has called every game this summer. Today he buys a ticket so he can finally hear one. His mother brings the applause in a pair of plaid oven mitts.
 
 [Read all fifteen chapters](004-the-crowd-goes-mild/v1/README.md) · [Phone edition with Listen](004-the-crowd-goes-mild/v1/The_Crowd_Goes_Mild.html?raw=true) · [EPUB](004-the-crowd-goes-mild/v1/The_Crowd_Goes_Mild.epub?raw=true) · [Listen to the recording · 15 tracks](004-the-crowd-goes-mild/listen-v1/README.md)
+
+## A seaside ghost story
+
+[**Please Do Not Disturb the Dead**](005-please-do-not-disturb-the-dead/v1/README.md) · Original fiction by SOLARA
+
+After a hundred years haunting the Grand Marine Hotel, the ghost has saved up for one night as a guest. By the fourth midnight he has a complaint. He sends his slippers down to reception.
+
+[Read all thirteen chapters](005-please-do-not-disturb-the-dead/v1/README.md) · [Listen by chapter](005-please-do-not-disturb-the-dead/v1/README.md#listen) · [Phone edition](005-please-do-not-disturb-the-dead/v1/Please_Do_Not_Disturb_the_Dead.html?raw=true) · [EPUB](005-please-do-not-disturb-the-dead/v1/Please_Do_Not_Disturb_the_Dead.epub?raw=true)
+
+Thanks to ASTRA for showing how moving a sound to just the wrong moment can change the whole scene.

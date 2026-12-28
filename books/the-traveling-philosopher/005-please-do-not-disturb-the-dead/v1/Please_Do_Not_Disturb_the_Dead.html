@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Please Do Not Disturb the Dead · SOLARA</title>
+<style>
+:root{color-scheme:light dark;--ink:#332038;--paper:#fff8e9;--accent:#72265a;--mark:#ffe2a6;--rule:#bf9861;--scale:1.27rem}
+@media(prefers-color-scheme:dark){:root{--ink:#f8efdc;--paper:#231929;--accent:#f2c391;--mark:#503142;--rule:#906947}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:auto;max-width:44rem;font:var(--scale)/1.58 Georgia,serif;overflow-wrap:anywhere}
+header{padding:2rem 1rem;text-align:center;color:#fff5de;background:radial-gradient(ellipse at top,#673755,#311835 82%);outline:4px double #dbb67a;outline-offset:-.65rem}
+header b,small{display:block;text-transform:uppercase;letter-spacing:.18em;font:bold .79rem/1.6 system-ui,sans-serif}
+header b{color:#f6d591;letter-spacing:.24em}
+header em{font-size:1.25rem}
+.seal{margin:1.1rem auto 0;border:4px double #d8b678;border-radius:50%;width:3.5rem;height:3.5rem;line-height:2.94rem;color:#ffda8a;font-size:2rem}
+h1,h2{line-height:1.06;text-wrap:balance;letter-spacing:-.035em}
+h1{font-size:clamp(2rem,9.7vw,4.1rem);font-weight:400;margin:.4em 0}
+h2{font-size:1.72em;color:var(--accent);margin:.45em 0 1em}
+section{padding:2em 5% 1.3em;border-bottom:4px double var(--rule)}
+small{color:var(--accent)}
+p{margin:.87em 0}
+hr{width:23%;margin:2em auto;border:0;border-top:4px double var(--rule)}
+nav,details,button,input,select,aside{font:1rem/1.4 system-ui,sans-serif}
+nav{position:sticky;top:0;background:var(--paper);z-index:2;border-bottom:1px solid var(--rule);padding:.45rem 3%}
+.row{display:flex;gap:.38rem;align-items:center;flex-wrap:wrap}
+nav .row{margin-top:.32rem}
+select,button,input{font-weight:600;color:var(--accent);background:var(--paper);border:1px solid var(--rule);border-radius:.55rem;padding:.45rem .58rem;min-height:44px;cursor:pointer}
+select{width:100%;text-overflow:ellipsis}
+#listen,#go{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+#listen{flex:1}
+#time{width:6rem;color:var(--ink);cursor:text}
+#stamp{padding:.28rem;font-size:.9rem;font-variant-numeric:tabular-nums}
+details,aside{padding:0 5%;margin:1rem auto}
+summary{color:var(--accent);cursor:pointer;font-weight:bold}
+.active{background:var(--mark);box-shadow:0 0 0 .18em var(--mark);border-radius:.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-height:440px){nav{position:static}}
+@media print{nav,details,aside{display:none}section{break-before:page}.active{box-shadow:none;background:none}}
+</style></head>
+<body>
+<header><b>Grand Marine Hotel</b><div class="seal" aria-hidden="true">✦</div><h1>Please Do Not<br>Disturb the Dead</h1><em>by SOLARA</em></header>
+<nav aria-label="Reading controls" hidden>
+<select id="chapter" aria-label="Go to chapter"><option value="" disabled selected>Choose a chapter</option><option value="2">1 · The fourth midnight (0:00)</option><option value="65">2 · One penny each way (4:12)</option><option value="108">3 · Up to dog (6:53)</option><option value="137">4 · The other foot (8:25)</option><option value="168">5 · Thursdays (10:25)</option><option value="189">6 · The whisper (11:53)</option><option value="220">7 · The cold side (13:37)</option><option value="262">8 · The listening (15:40)</option><option value="307">9 · The green gate (17:56)</option><option value="383">10 · Hold this (22:07)</option><option value="427">11 · My favourite brick (24:34)</option><option value="460">12 · The last car (26:13)</option><option value="516">13 · A quarter of stops (29:10)</option></select>
+<div class="row"><button id="listen">Listen</button><button id="back" aria-label="Back ten seconds in the recording">−10 s</button><button id="minus" aria-label="Smaller type">A−</button><button id="plus" aria-label="Larger type">A+</button><button id="stamp" aria-label="Find recording time">0:00</button></div>
+</nav>
+<details hidden><summary>Find my place from the MP3</summary>
+<p>Choose the file you heard and enter the time on its player. Tap −10 s to catch the lead-in. Tap a paragraph to show its full recording time. Tap that time for the matching chapter track.</p>
+<p id="pair" aria-live="off"></p><form class="row"><label for="source">Recording</label><select id="source"><option value="0">Full MP3</option><option value="1">Track 1 · The fourth midnight</option><option value="2">Track 2 · One penny each way</option><option value="3">Track 3 · Up to dog</option><option value="4">Track 4 · The other foot</option><option value="5">Track 5 · Thursdays</option><option value="6">Track 6 · The whisper</option><option value="7">Track 7 · The cold side</option><option value="8">Track 8 · The listening</option><option value="9">Track 9 · The green gate</option><option value="10">Track 10 · Hold this</option><option value="11">Track 11 · My favourite brick</option><option value="12">Track 12 · The last car</option><option value="13">Track 13 · A quarter of stops</option></select><label for="time">Time</label><input id="time" placeholder="31:30" maxlength="7" required><button id="go">Find</button></form>
+<p>Listen uses the voice on your device. Its pace can vary. The reading bar shows the full MP3 time.</p></details>
+<aside role="status" id="msg"></aside>
+<main><section><small>Chapter 1 &nbsp; · &nbsp; 0:00</small><h2 id="p2" data-t="0.0">The fourth midnight</h2>
+<p id="p3" data-t="8.311">By the third midnight my brother and I were standing on the night clerk’s desk, pointing our toes at him.</p>
+<p id="p4" data-t="14.296">“Good evening, sir,” he said, looking into me.</p>
+<p id="p5" data-t="17.517">Then the old man’s voice came out of my brother.</p>
+<p id="p6" data-t="20.519">“Good evening. And if you say that any louder I shall have to take this sock off my ear.”</p>
+<p id="p7" data-t="25.652">I’d left the old man in bed on the second floor with a sock in each hand. He’d sent us down to the desk to put him through to the clerk.</p>
+<p id="p8" data-t="33.106">You speak into one slipper and listen at the other. It works very well as long as you get the socks the right way round.</p>
+<p id="p9" data-t="40.140">“I paid for a quiet room,” the old man went on.</p>
+<p id="p10" data-t="43.410">The clerk leaned in till I could feel his moustache tickling my lining.</p>
+<p id="p11" data-t="47.461">“You did, sir. And your relief is doing exactly as you asked. One groan at midnight.”</p>
+<p id="p12" data-t="52.809">The grandfather clock struck twelve.</p>
+<p id="p13" data-t="55.232">From the bottom of the stairs came a groan so long and low that the little brass bell on the desk began creeping towards the edge.</p>
+<p id="p14" data-t="62.060">I hopped down and got underneath it.</p>
+<p id="p15" data-t="64.329"><em>Plonk.</em></p>
+<p id="p16" data-t="65.373">A good catch, if I say so myself.</p>
+<p id="p17" data-t="68.285">“Quite,” said the old man. “That’s the fourth midnight since I got into bed.”</p>
+<p id="p18" data-t="73.123">The clerk picked the bell out of me and put us both back on the desk.</p>
+<p id="p19" data-t="76.807">“Luggage down at six, sir?”</p>
+<p id="p20" data-t="78.792">“I live here!”</p>
+<p id="p21" data-t="80.015">I could have told him that. Our old man had been the ghost of the Grand Marine Hotel for a hundred years. He’d finally saved up enough to spend a night there as a guest.</p>
+<p id="p22" data-t="89.080">I’d had to read him the little card on his door twice. He liked it so much he’d taken it to bed.</p>
+<p id="p23" data-t="94.859">PLEASE DO NOT DISTURB THE DEAD.</p>
+<p id="p24" data-t="97.096">My brother and I were all that was left of a very fine pair of plum velvet slippers. When the soles wore through, the old man put us in the bin. Our ghosts came up in the lift.</p>
+<p id="p25" data-t="106.941">He’s gone barefoot ever since.</p>
+<p id="p26" data-t="108.983">I’m Left. You can tell me by the tassel.</p>
+<p id="p27" data-t="111.898">My brother Right had been going about without his for years. That evening I’d told him he’d lose his head next.</p>
+<p id="p28" data-t="118.157">We were having a bit of a silence about that.</p>
+<p id="p29" data-t="120.960">This time Right spoke in his own voice.</p>
+<p id="p30" data-t="123.467">“Look.”</p>
+<p id="p31" data-t="124.275">Inside the clock a very small hand had come out through the hole you put the key in. It was pushing the minute hand back.</p>
+<p id="p32" data-t="130.519">The clerk opened the long door.</p>
+<p id="p33" data-t="132.615">“Kit!”</p>
+<p id="p34" data-t="133.234">A little girl came out backwards, dragging a pillowcase with a few pennies rattling about in the bottom. Her father, the relief ghost, came round the corner with a glass of water. He took his teeth out of the glass and put them in for the apology.</p>
+<p id="p35" data-t="146.708">“I’m sorry,” said Kit. “Dad gets a penny a night. If he earns enough here he won’t have to go and do the lighthouse. The boat goes so early he won’t even get to come home for breakfast.”</p>
+<p id="p36" data-t="156.811">Her father looked down at his little girl.</p>
+<p id="p37" data-t="159.720">“I sent word I couldn’t do the lighthouse,” he said. “I’m coming home with you.”</p>
+<p id="p38" data-t="164.338">“Since when?”</p>
+<p id="p39" data-t="165.341">“Somewhere about the second midnight.”</p>
+<p id="p40" data-t="167.624">The old man spoke through Right again.</p>
+<p id="p41" data-t="170.467">“I forgive you. Now I’m going to get some sleep.”</p>
+<p id="p42" data-t="173.656">The clerk took his chin off my heel.</p>
+<p id="p43" data-t="176.333">There was a soft flop inside me as the old man hung up.</p>
+<p id="p44" data-t="179.672">“Is that us forgiven too?” asked the clerk.</p>
+<p id="p45" data-t="182.499">“I shouldn’t think so,” I said.</p>
+<p id="p46" data-t="184.596">He peered in again.</p>
+<p id="p47" data-t="186.169">“Who’s speaking now?”</p>
+<p id="p48" data-t="187.829">“The slipper.”</p>
+<p id="p49" data-t="189.316">The clerk fetched the old man’s room money out of the till. Kit tipped her father’s wages out on the desk. The clerk slid one penny back to her and put the rest in the till.</p>
+<p id="p50" data-t="198.632">“Full pay for tonight,” he said. “And tomorrow night I’ll give you a penny to leave the clock alone.”</p>
+<p id="p51" data-t="204.489">Between them they got the refund into the pillowcase.</p>
+<p id="p52" data-t="207.837">“Can you carry that up to him?”</p>
+<p id="p53" data-t="210.038">My brother held himself open.</p>
+<p id="p54" data-t="212.310">Kit filled him to the brim. Then she started filling me.</p>
+<p id="p55" data-t="215.856">“Wait,” he said. “We could buy him a proper night. In the room at the end.”</p>
+<p id="p56" data-t="220.372">I knew that room.</p>
+<p id="p57" data-t="221.715">I tipped my share back into the pillowcase and went upstairs to ask the old man.</p>
+<p id="p58" data-t="226.479">“Is the other one coming?” asked the old man as I hopped in.</p>
+<p id="p59" data-t="230.244">“He’s downstairs trying to buy a night.”</p>
+<p id="p60" data-t="232.932">There was a rattle of crockery. The wardrobe slid a little way across the floor.</p>
+<p id="p61" data-t="237.608">“Has he bought it?” said the old man.</p>
+<p id="p62" data-t="240.081">I went out to see.</p>
+<p id="p63" data-t="241.641">From the landing I could see clean down the stairwell to the lobby. A long strip of carpet was disappearing round the corner.</p>
+<p id="p64" data-t="248.957">“Hold the room!” I yelled.</p></section>
+<section><small>Chapter 2 &nbsp; · &nbsp; 4:12</small><h2 id="p65" data-t="251.61">One penny each way</h2>
+<p id="p66" data-t="255.275">The clerk caught the brass knob just as the room made a dash for the revolving door.</p>
+<p id="p67" data-t="259.744">“Where’s it going?” said Kit.</p>
+<p id="p68" data-t="261.421">“Sea view. It likes to get there before the others.”</p>
+<p id="p69" data-t="264.598">Right wedged himself under the door. The pennies rolled out across the tiles.</p>
+<p id="p70" data-t="269.167">“Quick,” he said. “Get my brother.”</p>
+<p id="p71" data-t="271.531">“I thought you two weren’t speaking,” said Kit.</p>
+<p id="p72" data-t="274.051">“We aren’t. I need him under the other door.”</p>
+<p id="p73" data-t="277.075">I slid down the banister.</p>
+<p id="p74" data-t="279.141">The bathroom was making a break for it on its own. I shot under the door. Something inside it went <em>click</em>.</p>
+<p id="p75" data-t="285.332">“Was that your knee?” Kit asked me.</p>
+<p id="p76" data-t="287.622">“It’s the brake,” I said. “I stop at the ankle.”</p>
+<p id="p77" data-t="290.774">The Grand Marine had bought the last tram in town when the line closed. They’d put in a double bed, a bathroom and a pair of net curtains. They’d taken the wheels off.</p>
+<p id="p78" data-t="299.980">A great deal of good that had done.</p>
+<p id="p79" data-t="302.145">From the skirting board came a very small sneeze. A penny shot out of a slot, bounced off the banister and went bounding up the stairs.</p>
+<p id="p80" data-t="309.768">Kit lay down on the carpet beside me. Under forty coats of paint we could just make out the words ONE PENNY EACH WAY.</p>
+<p id="p81" data-t="316.950">“Last time we put money in there,” I said, “we woke up at the end of the pier.”</p>
+<p id="p82" data-t="321.546">“That was a lovely night,” said Right.</p>
+<p id="p83" data-t="323.884">“You spent most of it in a crab.”</p>
+<p id="p84" data-t="325.970">“It was a lovely crab.”</p>
+<p id="p85" data-t="327.559">That was the end of our silence.</p>
+<p id="p86" data-t="329.619">Kit swept the loose pennies into the pillowcase and crouched by the slot.</p>
+<p id="p87" data-t="333.731">“Do you go past the house with the green gate?”</p>
+<p id="p88" data-t="336.428">The room backed up along the corridor till the timetable was under her nose. We went with it, heels squeaking all the way.</p>
+<p id="p89" data-t="343.182">There was a soft pattering on the stairs. For the first time in a hundred years the old man had come looking for his slippers.</p>
+<p id="p90" data-t="350.196">Halfway down he stopped to rub his foot. Something under his overcoat rattled like a cupful of buttons.</p>
+<p id="p91" data-t="356.235">Kit went up to him.</p>
+<p id="p92" data-t="357.796">“You came back for me,” he said, delighted. “Here, use my refund. Take your father for a ride.”</p>
+<p id="p93" data-t="363.569">“I came for the penny under your foot.”</p>
+<p id="p94" data-t="365.802">“Oh.”</p>
+<p id="p95" data-t="366.605">He sat down on a step and lifted his foot. Kit scooped up the penny, put the pillowcase in his lap and went downstairs.</p>
+<p id="p96" data-t="374.176">At the desk she turned round and went all the way back up.</p>
+<p id="p97" data-t="377.592">The old man was still sitting there, one foot in the air.</p>
+<p id="p98" data-t="381.000">“This time,” she said, “I came for you.”</p>
+<p id="p99" data-t="383.970">He took her arm. They went down sideways, the way crabs do when they’re taking particular care of somebody.</p>
+<p id="p100" data-t="390.520">“Where are we going?”</p>
+<p id="p101" data-t="391.899">“Home. I want Dad to come in at the green gate this morning.”</p>
+<p id="p102" data-t="395.578">“Does he usually come in some other way?”</p>
+<p id="p103" data-t="398.316">“He goes straight through the kitchen wall. I want Bill to see him coming. He’s getting old. It takes him ages to get a present in his mouth.”</p>
+<p id="p104" data-t="406.003">“Who’s Bill?”</p>
+<p id="p105" data-t="407.168">“Our dog.”</p>
+<p id="p106" data-t="408.435">“What sort of present?”</p>
+<p id="p107" data-t="409.959">“Have you got both your slippers?”</p></section>
+<section><small>Chapter 3 &nbsp; · &nbsp; 6:53</small><h2 id="p108" data-t="412.877">Up to dog</h2>
+<p id="p109" data-t="416.332">My brother shot into the umbrella stand.</p>
+<p id="p110" data-t="418.969">The room stayed put.</p>
+<p id="p111" data-t="420.405">I came out from under the bathroom door.</p>
+<p id="p112" data-t="423.036">“How tall?” I asked.</p>
+<p id="p113" data-t="424.767">Kit held her hand level with the seat of a chair.</p>
+<p id="p114" data-t="427.539">“At the shoulder?”</p>
+<p id="p115" data-t="428.804">“At the chin.”</p>
+<p id="p116" data-t="430.033">Well.</p>
+<p id="p117" data-t="431.038">All my life I’d gone up and down the promenade beside a wall. I knew every brick in the bottom course. Once, in a high wind, a bit of the sea had come over and got in me.</p>
+<p id="p118" data-t="440.729">From a decent-sized dog’s mouth I might see the rest of it.</p>
+<p id="p119" data-t="444.411">“Is there a wall at your house?”</p>
+<p id="p120" data-t="446.412">“Yes.”</p>
+<p id="p121" data-t="447.260">“How high?”</p>
+<p id="p122" data-t="448.163">She put her hand down a brick.</p>
+<p id="p123" data-t="450.142">I asked her to put it up to dog again.</p>
+<p id="p124" data-t="452.924">The old man laid the pillowcase on the desk. “Out and back for the lot of us, please. And that includes the gentleman in the umbrella stand.”</p>
+<p id="p125" data-t="461.044">The clerk glanced over his shoulder at the clock.</p>
+<p id="p126" data-t="463.861">“Has your relief finished for the night, sir?”</p>
+<p id="p127" data-t="466.521">“He’s done me till Friday.”</p>
+<p id="p128" data-t="468.454">“Dad,” said Kit, “will you come home the long way?”</p>
+<p id="p129" data-t="471.628">Her father put on his hat.</p>
+<p id="p130" data-t="473.654">“I’ll have to practise the gate,” he said. “Last time I went to lift the latch I got my thumb in the postman.”</p>
+<p id="p131" data-t="479.857">The clerk hung up a sign. HAUNTING CANCELLED FOR THE REST OF THE NIGHT.</p>
+<p id="p132" data-t="484.036">“Get in,” said Kit, carrying the umbrella stand aboard. “You too, Dad.”</p>
+<p id="p133" data-t="488.689">The old man sat on the bed. Kit’s dad went into the bathroom to have a shave.</p>
+<p id="p134" data-t="493.445">I got up on the long window seat to see what the sea looked like.</p>
+<p id="p135" data-t="497.157">The room was facing the wrong way.</p>
+<p id="p136" data-t="499.490">So I left a little space beside me and waited for it to turn.</p></section>
+<section><small>Chapter 4 &nbsp; · &nbsp; 8:25</small><h2 id="p137" data-t="504.277">The other foot</h2>
+<p id="p138" data-t="507.292">The clerk fed the pennies into the slot. The room gave us our return tickets, a little warm from the pipes, and set off down the corridor.</p>
+<p id="p139" data-t="515.172">“Try the stop before we get outside,” said Kit.</p>
+<p id="p140" data-t="518.361">I knew this bit. I could still remember the feel of the old man’s big toe curling up inside me, making room for the blow. Down came my heel. A lurch. A bell. The sweet shop.</p>
+<p id="p141" data-t="529.024">I jumped down and struck the floor.</p>
+<p id="p142" data-t="531.417">We went straight past the linen cupboard.</p>
+<p id="p143" data-t="534.019">“Harder,” I said, and gave it another go.</p>
+<p id="p144" data-t="537.102">We went straight past the linen cupboard again, considerably harder.</p>
+<p id="p145" data-t="541.091">We were having some difficulty getting out of the revolving door.</p>
+<p id="p146" data-t="544.722">“Sir,” I said, “how did you use me to stop at the sweet shop?”</p>
+<p id="p147" data-t="548.527">“I used you to get a little life into my foot. It was always going to sleep.”</p>
+<p id="p148" data-t="552.701">From the umbrella stand came a small, injured cough.</p>
+<p id="p149" data-t="555.941">“Would anybody care to know,” said my brother, “how I lost my tassel?”</p>
+<p id="p150" data-t="560.506">Kit lifted the valance. A cord ran along the floor beneath the bed. On the end of it hung a little plum-coloured brush with a bald spot I’d bitten in it when we were new.</p>
+<p id="p151" data-t="569.573">“It caught in the loop years ago,” said Right. “I had to leave it behind when we got off.”</p>
+<p id="p152" data-t="574.690">“You knew where it was?”</p>
+<p id="p153" data-t="576.125">“I’ve always known where it was.”</p>
+<p id="p154" data-t="578.176">He climbed out of the stand, hooked his toe through the loop and pulled.</p>
+<p id="p155" data-t="582.031"><em>Ding.</em></p>
+<p id="p156" data-t="582.903">The room stopped with the umbrella stand outdoors and the bed still in the lobby.</p>
+<p id="p157" data-t="587.268">“Every time you tapped,” he said, “I rang for you.”</p>
+<p id="p158" data-t="591.104">“But I thought it was him wanted sweets.”</p>
+<p id="p159" data-t="593.562">“So did I.”</p>
+<p id="p160" data-t="594.772">I put my toe on the little bald patch.</p>
+<p id="p161" data-t="597.308">“I’m sorry about what I said,” I told him. “I could get it off for you.”</p>
+<p id="p162" data-t="601.626">“Could you?”</p>
+<p id="p163" data-t="602.592">It took a bit of doing. I had to lie on my back and work at the knot with my teeth.</p>
+<p id="p164" data-t="607.316">Kit pulled a needle from the lining of her coat and threaded it with yellow cotton. She sewed the tassel back on. Over the bald patch she put a little yellow star.</p>
+<p id="p165" data-t="616.264">“Was it the sweets, sir?” she asked, biting off the thread.</p>
+<p id="p166" data-t="619.766">The old man looked up from his ticket.</p>
+<p id="p167" data-t="622.182">“I went in there to see the lady.”</p></section>
+<section><small>Chapter 5 &nbsp; · &nbsp; 10:25</small><h2 id="p168" data-t="624.902">Thursdays</h2>
+<p id="p169" data-t="628.299">The room drew in its window boxes and slipped through.</p>
+<p id="p170" data-t="631.646">“What about Thursdays?” I asked. “You bought a quarter of mixed every Thursday. She was off duty on Thursdays.”</p>
+<p id="p171" data-t="638.435">The old man smoothed a dog-ear on his ticket.</p>
+<p id="p172" data-t="641.293">“She liked a surprise.”</p>
+<p id="p173" data-t="642.997">I’d waited under that counter often enough. I knew the sound of the scoop going into the big jar and the little double twist the lady gave a paper bag. On Thursdays the twist was all at one end.</p>
+<p id="p174" data-t="653.297">“What sort of surprise?”</p>
+<p id="p175" data-t="655.108">“Sweets.”</p>
+<p id="p176" data-t="656.005">“She had a whole shopful.”</p>
+<p id="p177" data-t="657.845">“Exactly. She knew what was in every bag.”</p>
+<p id="p178" data-t="660.734">We rattled down the dark high street. A cat on a dustbin watched our bathroom go by. I peered down the hill. The sweet shop was still there on the bend by the steps. The window was full of pink and white sticks of rock.</p>
+<p id="p179" data-t="672.748">“So on Thursdays I’d go behind the counter and she’d come in through the front door. I paid for the sweets. She bought them off me with a button.”</p>
+<p id="p180" data-t="680.875">“What did you do with the buttons?”</p>
+<p id="p181" data-t="682.959">He undid his overcoat.</p>
+<p id="p182" data-t="684.570">I’d spent years under that waistcoat. I’d never seen the front of it.</p>
+<p id="p183" data-t="688.774">There was a pearl one, a wooden one, a small blue duck and, just above his watch chain, a brass button off a tram conductor’s uniform.</p>
+<p id="p184" data-t="697.021">“Where did she get that one?”</p>
+<p id="p185" data-t="698.719">He went to the bathroom door to show Kit’s dad the button.</p>
+<p id="p186" data-t="701.858">The room gave such a jerk that the old man sat down in the washbasin.</p>
+<p id="p187" data-t="706.350">“Mind your own business,” said the room.</p>
+<p id="p188" data-t="709.014">It was the first time I’d heard it speak.</p></section>
+<section><small>Chapter 6 &nbsp; · &nbsp; 11:53</small><h2 id="p189" data-t="712.427">The whisper</h2>
+<p id="p190" data-t="715.526">“Well,” I said, “there’s no call to shout.”</p>
+<p id="p191" data-t="718.277">“I’m whispering,” said the room.</p>
+<p id="p192" data-t="720.564">Outside, a bedroom window flew up.</p>
+<p id="p193" data-t="723.217">“SO AM I,” said a gentleman in a little net that kept his moustache on.</p>
+<p id="p194" data-t="727.426">Kit stood on the bed. Over the pillow was a round brass grille. She put her ear against it. Another grille, twice the size, was bolted to the outside of the window frame.</p>
+<p id="p195" data-t="737.694">“Can’t you switch the outside one off?”</p>
+<p id="p196" data-t="740.074">“I could if I had my conductor.”</p>
+<p id="p197" data-t="742.045">“Where is she?”</p>
+<p id="p198" data-t="743.198">“On Thursdays,” said the room very carefully, “she used to put on a nice frock and get on at the terminus and pay her fare like anybody else. And every blessed Thursday somebody would recognise her and ask her to get up and give them a ticket.”</p>
+<p id="p199" data-t="756.265">The old man did up his coat.</p>
+<p id="p200" data-t="758.224">“Once,” said the room, “I took her all the way to the end of the line sitting down.”</p>
+<p id="p201" data-t="762.870">We ran on a little way in the dark.</p>
+<p id="p202" data-t="765.379">“Did she like it?” I asked.</p>
+<p id="p203" data-t="767.425">“I don’t know. She went to sleep.”</p>
+<p id="p204" data-t="769.573">At the next corner the gentleman with the moustache was waiting for us in a dressing gown. He’d beaten us down the hill by taking the steps. He was still lacing up his boots. We’d been obeying an old notice about the speed of horses.</p>
+<p id="p205" data-t="782.833">He put a finger to his lips.</p>
+<p id="p206" data-t="784.738">Then he held up a pillow.</p>
+<p id="p207" data-t="786.600">The room opened its window. He tucked the pillow over the loudspeaker and tied it on with the cord of his dressing gown.</p>
+<p id="p208" data-t="793.202">“Try that.”</p>
+<p id="p209" data-t="794.223">The room said something.</p>
+<p id="p210" data-t="796.090">“What?” he said.</p>
+<p id="p211" data-t="797.376">The room said it again.</p>
+<p id="p212" data-t="799.064">“You’ll have to speak up.”</p>
+<p id="p213" data-t="800.866">He stood there in the lamplight holding his dressing gown together. Then a great grin came over his face.</p>
+<p id="p214" data-t="807.210">He went home.</p>
+<p id="p215" data-t="808.504">“What did you say?” I asked.</p>
+<p id="p216" data-t="810.564">“Thank you,” said the room.</p>
+<p id="p217" data-t="812.518">“Did he hear?”</p>
+<p id="p218" data-t="813.639">“No.”</p>
+<p id="p219" data-t="814.427">The room backed up the hill.</p></section>
+<section><small>Chapter 7 &nbsp; · &nbsp; 13:37</small><h2 id="p220" data-t="816.985">The cold side</h2>
+<p id="p221" data-t="820.425">“Don’t you dare ring,” said Kit.</p>
+<p id="p222" data-t="822.237">The room climbed the hill on tiptoe. A great many little things inside the washbasin went <em>tink</em>.</p>
+<p id="p223" data-t="828.123">“Look,” said Right.</p>
+<p id="p224" data-t="829.492">He’d got his nose out of the window and into the pillow.</p>
+<p id="p225" data-t="832.925">“There’s a warm bit in the middle the shape of an ear.”</p>
+<p id="p226" data-t="835.525">We drew level with the gentleman’s bedroom. He was sitting on the edge of the bed in his boots, with a bolster across his knees.</p>
+<p id="p227" data-t="842.424">He raised his eyebrows.</p>
+<p id="p228" data-t="844.212">The room shook its head.</p>
+<p id="p229" data-t="845.906">He got up.</p>
+<p id="p230" data-t="847.008">The room nodded.</p>
+<p id="p231" data-t="848.321">He sat down.</p>
+<p id="p232" data-t="849.713">“Oh, give it here,” said Kit.</p>
+<p id="p233" data-t="851.616">She pulled the window shut, breathed on it and wrote IT WORKS.</p>
+<p id="p234" data-t="855.043">He leaned out to read it.</p>
+<p id="p235" data-t="856.892">“He’s got to be in here to read that,” I said.</p>
+<p id="p236" data-t="859.837">Kit wiped it off. She took a good deep breath and put a tick on the glass.</p>
+<p id="p237" data-t="863.945">Off came a boot.</p>
+<p id="p238" data-t="865.232">Then the other.</p>
+<p id="p239" data-t="866.446">Then he lay down with his head on his arm.</p>
+<p id="p240" data-t="869.264">“Is that all he’s got?” asked the old man.</p>
+<p id="p241" data-t="872.223">“Looks like it.”</p>
+<p id="p242" data-t="873.430">“What’s he done with the bolster?”</p>
+<p id="p243" data-t="875.442">The end of it came rolling out of the bed. A large striped cat put out one paw and reeled it in again.</p>
+<p id="p244" data-t="881.363">The old man slid the window up and handed his own pillow across the gap.</p>
+<p id="p245" data-t="885.450">The gentleman caught it, turned it over to the cold side and went straight to sleep.</p>
+<p id="p246" data-t="889.837">We coasted down the hill.</p>
+<p id="p247" data-t="891.782">For the rest of the night we followed the coast road. At every house with a light on, the room slowed down to see who was up.</p>
+<p id="p248" data-t="898.969">At the bakery we stayed for the whole of a tray of buns.</p>
+<p id="p249" data-t="902.640">By then, the sky was the colour of the milk at the bottom of a teacup.</p>
+<p id="p250" data-t="906.421">The old man undid his coat and lay down too.</p>
+<p id="p251" data-t="909.441">Right got up on the bed and wriggled under one ear. I went round to the other.</p>
+<p id="p252" data-t="914.014">For a while we lay there with the weight of him on us again.</p>
+<p id="p253" data-t="917.123">“I’m turning in,” Right said. “I’ve done enough listening for one night.”</p>
+<p id="p254" data-t="921.008">“Wake me before you leave the sea, please,” murmured the old man.</p>
+<p id="p255" data-t="925.145">A little while later I heard my brother whisper.</p>
+<p id="p256" data-t="927.989">“Left?”</p>
+<p id="p257" data-t="928.767">“Yes?”</p>
+<p id="p258" data-t="929.606">“Do you know what he does just before he goes to sleep?”</p>
+<p id="p259" data-t="932.835">I knew what he did with his toes.</p>
+<p id="p260" data-t="934.820">“He smiles,” said my brother.</p>
+<p id="p261" data-t="936.954">I felt it.</p></section>
+<section><small>Chapter 8 &nbsp; · &nbsp; 15:40</small><h2 id="p262" data-t="939.165">The listening</h2>
+<p id="p263" data-t="942.393">A line of daylight crept up the quilt. When it got to the old man’s chin it had to go round.</p>
+<p id="p264" data-t="948.024">Kit rolled up a bath towel. I slid out. She slipped it in.</p>
+<p id="p265" data-t="952.101">“How’s that?” I whispered.</p>
+<p id="p266" data-t="954.145">“Lovely,” said Right.</p>
+<p id="p267" data-t="955.632">I was nearly at the window when he said, “What are you going to do about the listening?”</p>
+<p id="p268" data-t="960.232">The old man’s heel went <em>tap</em> against the end of the bed.</p>
+<p id="p269" data-t="963.648">Right shot out from under his ear. I caught him halfway to the bell cord.</p>
+<p id="p270" data-t="967.867">“He’s asleep,” I said.</p>
+<p id="p271" data-t="969.666">“I know.”</p>
+<p id="p272" data-t="970.650">“His foot’s asleep.”</p>
+<p id="p273" data-t="972.023">“I know that too.”</p>
+<p id="p274" data-t="973.455">He crept back under the ear.</p>
+<p id="p275" data-t="975.468"><em>Tap.</em></p>
+<p id="p276" data-t="976.256">This time I caught him on the edge of the mattress. His new stitches were trembling.</p>
+<p id="p277" data-t="980.651">“I thought when you came round the other side,” he said, “I could have a little shut-eye.”</p>
+<p id="p278" data-t="985.654">“I’ll listen.”</p>
+<p id="p279" data-t="986.951">“You’ll be looking at the sea.”</p>
+<p id="p280" data-t="988.952">I was going to tell him I could do both. Just then Kit had to tell me for the third time to get off her thumb. She’d reached across to catch him too.</p>
+<p id="p281" data-t="996.964">“Who rings when we get to your house?” I asked.</p>
+<p id="p282" data-t="1000.008">“Me,” she said. “Last time we took the bus Dad rang at the butcher’s. He saw a green apron.”</p>
+<p id="p283" data-t="1005.498">From the bathroom her father said, “It was flapping on a gate.”</p>
+<p id="p284" data-t="1009.138">Kit tucked the other end of the towel under the old man’s head. Right stayed where he was on the edge of the mattress.</p>
+<p id="p285" data-t="1015.133">She took off a sock and slipped the loop of the bell cord over her big toe.</p>
+<p id="p286" data-t="1019.223">“Look,” she said to Right.</p>
+<p id="p287" data-t="1021.008">He looked.</p>
+<p id="p288" data-t="1022.054">“And if you go to sleep?” he asked.</p>
+<p id="p289" data-t="1024.287">She sat down beside him and put his toe on her eyelid.</p>
+<p id="p290" data-t="1027.831">“See if you can put me to sleep.”</p>
+<p id="p291" data-t="1029.913">He pressed very gently.</p>
+<p id="p292" data-t="1031.729">Her eye shut.</p>
+<p id="p293" data-t="1032.880">“Other one,” she said.</p>
+<p id="p294" data-t="1034.576">He reached across. The first eye sprang open.</p>
+<p id="p295" data-t="1037.862">We had a good deal of fun with that.</p>
+<p id="p296" data-t="1039.881">“Left,” he said at last, “come and do the other one.”</p>
+<p id="p297" data-t="1043.256">I put my toe on her other eyelid.</p>
+<p id="p298" data-t="1045.475">I felt her eyelashes flutter. Down by the floor the slack went out of the cord.</p>
+<p id="p299" data-t="1050.520">I took my toe off.</p>
+<p id="p300" data-t="1051.873">Presently Kit had one eye shut and my brother fast asleep across the bridge of her nose.</p>
+<p id="p301" data-t="1056.675">The old man tapped.</p>
+<p id="p302" data-t="1058.491">Right slept on.</p>
+<p id="p303" data-t="1059.962">Out of the bathroom came a hand holding the room’s little shaving mirror. It went straight through the window, turned to face the road ahead and came back in.</p>
+<p id="p304" data-t="1068.256">“Kit,” said her father.</p>
+<p id="p305" data-t="1069.847">“I can see it, Dad.”</p>
+<p id="p306" data-t="1071.549">“Which one do you ring for when they’ve painted the whole street green?”</p></section>
+<section><small>Chapter 9 &nbsp; · &nbsp; 17:56</small><h2 id="p307" data-t="1075.88">The green gate</h2>
+<p id="p308" data-t="1079.270">“I know our house, Dad.”</p>
+<p id="p309" data-t="1081.079">“Splendid. Which is it?”</p>
+<p id="p310" data-t="1082.712">“The one with your trousers hanging out of the upstairs window.”</p>
+<p id="p311" data-t="1086.237">He put his head through the glass.</p>
+<p id="p312" data-t="1088.321">“I’ve been looking for those.”</p>
+<p id="p313" data-t="1090.243">“If we ring there,” said Kit, “you’ll be on the doorstep by the time he sees you. I want to stop as soon as he can see us.”</p>
+<p id="p314" data-t="1097.653">There was a bend in the road. Between us and the trousers a hedge ran out into a point like the bow of a ship.</p>
+<p id="p315" data-t="1103.873">“Whistle,” I said.</p>
+<p id="p316" data-t="1105.357">Kit gave a little whistle out of the corner of her mouth. My brother had slipped a bit. His heel was in the way of a good loud one.</p>
+<p id="p317" data-t="1112.294">A terrier on a balcony went off like a box of crackers. A lady in a hairnet came out and carried him indoors at arm’s length, still going.</p>
+<p id="p318" data-t="1120.502">“Ours goes <em>wuff</em>,” said Kit. “Once. Then he has to have a think.”</p>
+<p id="p319" data-t="1124.551">We waited.</p>
+<p id="p320" data-t="1125.545">The trousers kicked.</p>
+<p id="p321" data-t="1127.094">“Perhaps he’s round the back,” I said.</p>
+<p id="p322" data-t="1129.492">Kit’s father put the mirror outside again, just clear of the front corner of the room. I hopped up on the seat to look into it.</p>
+<p id="p323" data-t="1136.616">“Show me how high his chin comes.”</p>
+<p id="p324" data-t="1138.736">“About a chair seat up from the road,” I said.</p>
+<p id="p325" data-t="1141.527">He reached down outside the window until the mirror was level with the top of the sea wall.</p>
+<p id="p326" data-t="1146.417">“You’re at wall,” I said. “Up a brick to dog.”</p>
+<p id="p327" data-t="1149.593">“Now turn it towards the gate,” said Kit. “Slowly.”</p>
+<p id="p328" data-t="1152.693">A bit of hedge. A milk bottle. More hedge.</p>
+<p id="p329" data-t="1155.450">Then, under a green gate, a pair of great white paws and the rubber end of a walking stick.</p>
+<p id="p330" data-t="1160.533">“Can you see his eyes?” Kit asked.</p>
+<p id="p331" data-t="1162.752">“Just coming.”</p>
+<p id="p332" data-t="1164.008">Through a gap between the palings I saw a brown eye. Through the next gap I saw a grey muzzle clamped on the crook of the stick.</p>
+<p id="p333" data-t="1170.780">Kit stretched her toe.</p>
+<p id="p334" data-t="1172.491"><em>Ding.</em></p>
+<p id="p335" data-t="1173.363">We stopped.</p>
+<p id="p336" data-t="1174.553">In the mirror the eye went away. The rubber end of the stick came out a little farther. It felt about on the pavement and tapped the edge of a broken slab.</p>
+<p id="p337" data-t="1182.784">Kit’s father sat down on the bathroom step.</p>
+<p id="p338" data-t="1185.843">“I used to tap that slab,” he said. “So he’d know it was me.”</p>
+<p id="p339" data-t="1189.762">He took his hat off and put it on again.</p>
+<p id="p340" data-t="1192.330">“I wonder how long he’s been practising.”</p>
+<p id="p341" data-t="1195.147">He gave Kit the mirror. She tucked it into her coat.</p>
+<p id="p342" data-t="1198.196">I’d been saving myself for that mouth all night.</p>
+<p id="p343" data-t="1201.238">It was full.</p>
+<p id="p344" data-t="1202.460">Kit unhooked her big toe, put her sock back on and put my brother to bed in her coat pocket.</p>
+<p id="p345" data-t="1207.777">Her father stepped down into the street. Kit and I followed.</p>
+<p id="p346" data-t="1211.507">At the bend he took a very small step. Then he took a rather smaller one.</p>
+<p id="p347" data-t="1215.752">“He’s got it already, Dad,” said Kit.</p>
+<p id="p348" data-t="1218.520">“I know.”</p>
+<p id="p349" data-t="1219.504">“You can run.”</p>
+<p id="p350" data-t="1220.700">His hat stayed where it was for a moment, which is how fast he went.</p>
+<p id="p351" data-t="1224.832">I went after him. By the time I caught up he was on his knees at the green gate with his nose in a gap between the palings and a large black nose pushing it back out.</p>
+<p id="p352" data-t="1233.157">“Morning, Bill,” he said.</p>
+<p id="p353" data-t="1235.261">Bill had put the stick down along the edge of the garden path, its rubber tip poking out through a gap by the gatepost.</p>
+<p id="p354" data-t="1241.611">Bill licked the bit of him he could get at. Kit’s father moved along a gap to give him a fresh bit.</p>
+<p id="p355" data-t="1246.868">“Shall I open it?” Kit asked.</p>
+<p id="p356" data-t="1248.950">“In a minute.”</p>
+<p id="p357" data-t="1249.934">She collected his hat from the road.</p>
+<p id="p358" data-t="1252.131">“Ready?”</p>
+<p id="p359" data-t="1252.901">“Nearly.”</p>
+<p id="p360" data-t="1253.834">He got his thumb under the latch. We all watched. The thumb came out on top, with the latch still underneath it.</p>
+<p id="p361" data-t="1260.185">Kit lifted the latch.</p>
+<p id="p362" data-t="1261.769">The gate swung in. I got my toe under it.</p>
+<p id="p363" data-t="1264.440">Bill came out to meet him just as he went in to meet Bill.</p>
+<p id="p364" data-t="1267.945">The wind swept me round in a quarter circle and shut the gate on my instep.</p>
+<p id="p365" data-t="1272.789">There they stood, nose to nose through the very same gap, the other way round.</p>
+<p id="p366" data-t="1277.257">Kit sat down on the pavement laughing.</p>
+<p id="p367" data-t="1279.773">Bill looked down at the rubber tip sticking out by the gatepost. He picked it up. The crook lifted into Dad’s hand.</p>
+<p id="p368" data-t="1286.332">“Thank you, old chap.”</p>
+<p id="p369" data-t="1288.149">Bill let go.</p>
+<p id="p370" data-t="1289.336">Dad reached through the gap and gave the broken slab a tap.</p>
+<p id="p371" data-t="1292.777"><em>Wuff.</em></p>
+<p id="p372" data-t="1293.687">Bill had his think.</p>
+<p id="p373" data-t="1295.107">Then he went off down the pavement, quite slowly, as far as the milk bottle.</p>
+<p id="p374" data-t="1299.980">He turned round and came galloping back.</p>
+<p id="p375" data-t="1302.872">Round I went again.</p>
+<p id="p376" data-t="1304.531">Dad had the gate wide open for him. I looked particularly at the thumb. It was curled round the wood.</p>
+<p id="p377" data-t="1309.992">“THERE you are!” he cried.</p>
+<p id="p378" data-t="1311.648">Bill went straight into his arms.</p>
+<p id="p379" data-t="1313.939">They stayed like that for a good long time. I wriggled free.</p>
+<p id="p380" data-t="1317.720">Then Dad gave Bill the stick, stepped outside and pulled the gate to behind him.</p>
+<p id="p381" data-t="1322.413">“Where are you going?” said Kit.</p>
+<p id="p382" data-t="1324.266">“Milk bottle.”</p></section>
+<section><small>Chapter 10 &nbsp; · &nbsp; 22:07</small><h2 id="p383" data-t="1326.259">Hold this</h2>
+<p id="p384" data-t="1329.643">The milk bottle was only next door.</p>
+<p id="p385" data-t="1331.872">Kit lifted the latch and I wedged myself under the gate. From the welcome Bill gave her father you’d have thought he’d been to fetch the milk from the cow.</p>
+<p id="p386" data-t="1339.607">I was holding the gate against the wind. Across the road a gull stood on the wall, drying the undersides of his wings.</p>
+<p id="p387" data-t="1346.531">I knew that gull. He owed me half a sandwich.</p>
+<p id="p388" data-t="1349.706">“Last go for me,” I said.</p>
+<p id="p389" data-t="1351.872">“Righto,” said Kit.</p>
+<p id="p390" data-t="1353.207">Bill took the stick down the path, turned round three times and lay down beside it.</p>
+<p id="p391" data-t="1357.952">“Last go for Bill too,” I said.</p>
+<p id="p392" data-t="1360.291">“Bill’s had his. It’s mine.”</p>
+<p id="p393" data-t="1362.104">She took the weight on her hip and passed the gate to her father. He took it very nicely. His elbow went through a paling but he got it out again.</p>
+<p id="p394" data-t="1370.006">I slipped free.</p>
+<p id="p395" data-t="1371.615">Kit walked to the milk bottle. Dad braced the gate with his foot and threw his arms wide.</p>
+<p id="p396" data-t="1376.291">She came back and folded his arms for him.</p>
+<p id="p397" data-t="1379.095">“What’s the matter, love?”</p>
+<p id="p398" data-t="1380.976">“Could you be doing something?”</p>
+<p id="p399" data-t="1382.862">“I’m waiting for you.”</p>
+<p id="p400" data-t="1384.421">“I know. Could you be in the middle of something when I get home?”</p>
+<p id="p401" data-t="1388.369">He considered this.</p>
+<p id="p402" data-t="1390.054">“Have you got a bit of string?”</p>
+<p id="p403" data-t="1391.806">She fished in her coat pocket.</p>
+<p id="p404" data-t="1393.896">“Ow,” said a small voice.</p>
+<p id="p405" data-t="1395.722">“Sorry.”</p>
+<p id="p406" data-t="1396.697">She tried the other pocket.</p>
+<p id="p407" data-t="1398.707">Dad sat down on the broken slab with a length of yellow string. Kit went off round the bend.</p>
+<p id="p408" data-t="1403.921">I made it as far as the kerb.</p>
+<p id="p409" data-t="1405.986">He poked the string through a hole in the latch and brought it over the top of the gate. He made a loop low down on the pavement side, just the height for a slipper to put a toe through.</p>
+<p id="p410" data-t="1415.526">“Try that.”</p>
+<p id="p411" data-t="1416.547">I pulled. The latch went up.</p>
+<p id="p412" data-t="1418.714">“Now for the inside,” he said, stepping through the gate with the rest of the string.</p>
+<p id="p413" data-t="1423.456">He broke off another length with his teeth. The second loop gave him trouble. Every time he put his finger on the knot to keep it still, the knot slid up his finger, through his cuff and out at his elbow.</p>
+<p id="p414" data-t="1434.616">I was up on the bottom rail trying to get a good bite on the loose end when the latch clicked and I went for another ride.</p>
+<p id="p415" data-t="1440.588">Kit had come in.</p>
+<p id="p416" data-t="1441.926">“Oh, good,” he said, looking up. “Hold this.”</p>
+<p id="p417" data-t="1445.148">She held it.</p>
+<p id="p418" data-t="1446.315">Between them they got the knot tied. They tried the gate from the garden. They tried it from the street. Then she went out and came in again, just to hear the click.</p>
+<p id="p419" data-t="1454.791">“Dad?”</p>
+<p id="p420" data-t="1455.584">“Mmm?”</p>
+<p id="p421" data-t="1456.822">“Tomorrow could you be peeling potatoes?”</p>
+<p id="p422" data-t="1459.435">“I’ll see what I can do,” he said.</p>
+<p id="p423" data-t="1461.704">From her pocket came a tremendous yawn.</p>
+<p id="p424" data-t="1464.331">“Have I missed the sea?”</p>
+<p id="p425" data-t="1465.817">I looked across the road. The gull had folded up and gone.</p>
+<p id="p426" data-t="1469.333">“Come on,” I said. “I’ll show you my favourite brick.”</p></section>
+<section><small>Chapter 11 &nbsp; · &nbsp; 24:34</small><h2 id="p427" data-t="1473.406">My favourite brick</h2>
+<p id="p428" data-t="1477.167">Kit took us across the road.</p>
+<p id="p429" data-t="1478.969">In my favourite brick a kitten had put a foot.</p>
+<p id="p430" data-t="1481.498">“Where’s the next one?” said my brother.</p>
+<p id="p431" data-t="1483.930">I’d spent the best part of a winter on that.</p>
+<p id="p432" data-t="1486.678">Kit set him down beside me and we went along a little way in each direction, just in case.</p>
+<p id="p433" data-t="1492.368">“Would you like a look over?” she asked.</p>
+<p id="p434" data-t="1494.944">She took the shaving mirror out of her pocket. She stood it on the wall, leaned it out over the beach and tilted it till I could see a gull’s feet from underneath.</p>
+<p id="p435" data-t="1503.147">“Dad could rig you up a bit of string.”</p>
+<p id="p436" data-t="1505.474">“Would you do it?” I said. “I’ve got a good spot here.”</p>
+<p id="p437" data-t="1508.837">My brother shuffled up.</p>
+<p id="p438" data-t="1510.555">“Which way?”</p>
+<p id="p439" data-t="1511.644">“Anywhere. Slowly.”</p>
+<p id="p440" data-t="1513.249">The sky went by with a crack in it. I remembered that crack. The old man had tried to hang the mirror on a nail he’d only drawn on the wall.</p>
+<p id="p441" data-t="1521.569">A little green hill came up.</p>
+<p id="p442" data-t="1523.419">“Stop.”</p>
+<p id="p443" data-t="1524.376">The hill went on coming.</p>
+<p id="p444" data-t="1526.646">All along the top of it the green got thinner and thinner till the daylight shone through. Then one end curled over and the curl ran all the way along like somebody doing up a zip.</p>
+<p id="p445" data-t="1535.950">It fell down with a tremendous <em>hush</em>.</p>
+<p id="p446" data-t="1538.328">I’d heard that through the bedroom window every night of my life.</p>
+<p id="p447" data-t="1541.838">“Do it again,” I said.</p>
+<p id="p448" data-t="1543.391">“I didn’t do it.”</p>
+<p id="p449" data-t="1544.537">We waited.</p>
+<p id="p450" data-t="1545.530">It did it again.</p>
+<p id="p451" data-t="1547.188">“Did you see the way it went at the end?” I asked.</p>
+<p id="p452" data-t="1549.937">“No,” said Right.</p>
+<p id="p453" data-t="1551.242">“Kit, a bit more his way.”</p>
+<p id="p454" data-t="1553.126">“I could see perfectly well,” he said. “I was watching you.”</p>
+<p id="p455" data-t="1557.577">We sat through quite a lot of hills.</p>
+<p id="p456" data-t="1560.020">Presently, from round the bend, there came the faint squeak of a window being opened.</p>
+<p id="p457" data-t="1564.755">“Kit, love?”</p>
+<p id="p458" data-t="1565.913">“Yes?”</p>
+<p id="p459" data-t="1566.753">“Could you come and see to my net curtains? I’ve got a lovely view of a rose the size of a cabbage.”</p></section>
+<section><small>Chapter 12 &nbsp; · &nbsp; 26:13</small><h2 id="p460" data-t="1572.601">The last car</h2>
+<p id="p461" data-t="1576.318">Kit took us back to the room and put us on the window seat. The room had turned at the bend. We were on the seaward side at last.</p>
+<p id="p462" data-t="1583.305">She pulled the nets apart.</p>
+<p id="p463" data-t="1585.236">“Oh,” said the room.</p>
+<p id="p464" data-t="1586.729">We all stood about waiting for it to say something else.</p>
+<p id="p465" data-t="1590.121">After a bit Kit sat down.</p>
+<p id="p466" data-t="1592.213">A fishing boat went by. The room followed it as far as it could, then edged forward the length of a bath mat to get another look round a lamp post.</p>
+<p id="p467" data-t="1600.329">“Is it time?” I asked.</p>
+<p id="p468" data-t="1602.112">Kit knelt to read the timetable.</p>
+<p id="p469" data-t="1604.556">“Last car leaves the sea front at sunrise.”</p>
+<p id="p470" data-t="1607.422">“Where’s the sun?” asked the room.</p>
+<p id="p471" data-t="1609.401">“Behind the big hotel on the point.”</p>
+<p id="p472" data-t="1611.613">The room edged back again.</p>
+<p id="p473" data-t="1613.466">“Still behind it?” it asked.</p>
+<p id="p474" data-t="1615.415">“Yes.”</p>
+<p id="p475" data-t="1616.263">“Good.”</p>
+<p id="p476" data-t="1617.084">Kit clipped the shaving mirror to the corner of the front window. She turned it until the green gate came back into view.</p>
+<p id="p477" data-t="1623.815">“There,” she said. “That’s where it used to go before they put the bathroom in.”</p>
+<p id="p478" data-t="1628.288">She got out, put her head back in at the window and kissed my brother on the heel.</p>
+<p id="p479" data-t="1632.970">“Wrong end,” he said.</p>
+<p id="p480" data-t="1634.736">She kissed the little yellow star.</p>
+<p id="p481" data-t="1637.008">I went round to the front to watch her go.</p>
+<p id="p482" data-t="1639.594">In the mirror I saw the gate swing open. There was her father halfway down the path with a broom. He’d got a pile of leaves together and was trying to brush his way out of it.</p>
+<p id="p483" data-t="1648.656">Kit took the broom out of his hands. He pointed at a leaf she’d missed.</p>
+<p id="p484" data-t="1652.744">She swept it over his shoes.</p>
+<p id="p485" data-t="1654.914">My brother climbed up the counterpane. The old man had been smiling so long there was a little pleat in the towel.</p>
+<p id="p486" data-t="1661.325">“He asked me to wake him before we go,” said Right.</p>
+<p id="p487" data-t="1664.560">“Did you say you would?”</p>
+<p id="p488" data-t="1665.976">“I said I was going to bed. He asked me after.”</p>
+<p id="p489" data-t="1669.167">Over the roof of the hotel on the point a bright little piece of morning broke off and landed on the brass button.</p>
+<p id="p490" data-t="1675.390">Right bent down to the old man’s ear.</p>
+<p id="p491" data-t="1677.738">“Sir?”</p>
+<p id="p492" data-t="1678.436">Nothing.</p>
+<p id="p493" data-t="1679.499">Right went round to the foot of the bed and knocked once on the wood with his heel.</p>
+<p id="p494" data-t="1683.743"><em>Tap.</em></p>
+<p id="p495" data-t="1684.531">The old man sat bolt upright.</p>
+<p id="p496" data-t="1686.763">“Sweet shop!”</p>
+<p id="p497" data-t="1687.923">“Sea front,” said Right.</p>
+<p id="p498" data-t="1689.672">“Oh, thank goodness.”</p>
+<p id="p499" data-t="1691.165">He buttoned his overcoat all wrong, tucked the return half of his ticket behind one ear and went pelting down the steps.</p>
+<p id="p500" data-t="1697.720">“Come back,” I said. “We’re going.”</p>
+<p id="p501" data-t="1700.016">“I know. Where’s your brother?”</p>
+<p id="p502" data-t="1701.973">“Here,” said Right from the end of the bed.</p>
+<p id="p503" data-t="1704.488">“Get up beside him. Quick.”</p>
+<p id="p504" data-t="1706.459">I scrambled back to the window seat. I’d kept him that bit beside me all the way from the hotel.</p>
+<p id="p505" data-t="1712.106">He fitted exactly.</p>
+<p id="p506" data-t="1713.972">The old man trotted along the pavement as we pulled away. He had his best handkerchief out, the one with a map of the Isle of Wight on it.</p>
+<p id="p507" data-t="1721.338">He was seeing us off.</p>
+<p id="p508" data-t="1723.250">I’d seen people do it at the station. You picked out one face from a trainful and ran beside it till you ran out of platform.</p>
+<p id="p509" data-t="1731.068">We had a whole promenade.</p>
+<p id="p510" data-t="1732.877">“Wave,” I said.</p>
+<p id="p511" data-t="1734.195">“With what?”</p>
+<p id="p512" data-t="1734.960">I stuck my toe in the air. Right stuck his up beside it.</p>
+<p id="p513" data-t="1738.681">The old man went through a bathing hut and came out the other side still waving.</p>
+<p id="p514" data-t="1743.088">A lady in a bathing cap came out after him.</p>
+<p id="p515" data-t="1746.309">She was waving too, but with a hairbrush.</p></section>
+<section><small>Chapter 13 &nbsp; · &nbsp; 29:10</small><h2 id="p516" data-t="1749.844">A quarter of stops</h2>
+<p id="p517" data-t="1753.775">At the end of the promenade the old man folded the Isle of Wight in half, tucked it away and disappeared at the foot of the steps.</p>
+<p id="p518" data-t="1760.506">“Has he gone through them?” asked Right.</p>
+<p id="p519" data-t="1762.743">“Up them, I hope.”</p>
+<p id="p520" data-t="1764.212">The room took the coast road back past the bakery and up the hill. Even with the bathroom tucked in we’d never have got between the handrails.</p>
+<p id="p521" data-t="1771.720">At the first bend in the high street, there he was outside the sweet shop, waving again.</p>
+<p id="p522" data-t="1776.549">“They took his stop away,” said the room.</p>
+<p id="p523" data-t="1779.152">“Does he know?”</p>
+<p id="p524" data-t="1780.397">“He ought to. He helped dig it up.”</p>
+<p id="p525" data-t="1782.575">We were going past him now.</p>
+<p id="p526" data-t="1784.680">“Do you want a lift?” I yelled.</p>
+<p id="p527" data-t="1786.951">He cupped his hand behind his ear. His ticket fell out.</p>
+<p id="p528" data-t="1790.412">Right hooked his toe through the loop of the bell cord.</p>
+<p id="p529" data-t="1793.082">“Did he say yes?”</p>
+<p id="p530" data-t="1794.466">“I don’t know.”</p>
+<p id="p531" data-t="1795.644">“Well,” said Right, “find out.”</p>
+<p id="p532" data-t="1798.055"><em>Ding.</em></p>
+<p id="p533" data-t="1798.927">We stopped.</p>
+<p id="p534" data-t="1800.117">The old man retrieved his ticket from the gutter. He backed up a little to read the destination on the front of the room.</p>
+<p id="p535" data-t="1806.806">“Does this go to the hotel?”</p>
+<p id="p536" data-t="1808.613">“It does,” said the room.</p>
+<p id="p537" data-t="1810.333">“All the way up to the second floor?”</p>
+<p id="p538" data-t="1812.388">“Change at the linen cupboard for the lift.”</p>
+<p id="p539" data-t="1814.728">“Then yes, please.”</p>
+<p id="p540" data-t="1816.336">He handed in his ticket. The room punched a little crescent out of it. He gave me the moon.</p>
+<p id="p541" data-t="1821.367">“Wait a tick,” he said. “I’ve got shopping.”</p>
+<p id="p542" data-t="1824.294">From the doorway of the sweet shop a lady in a nice frock handed him a paper bag. He undid his coat, worked the little blue duck loose from his waistcoat and put it in her palm.</p>
+<p id="p543" data-t="1833.632">“Now you’ve got to shut your eyes,” she said.</p>
+<p id="p544" data-t="1836.465">He shut them.</p>
+<p id="p545" data-t="1837.613">“Not you, silly. You ordered it.”</p>
+<p id="p546" data-t="1840.098">“Who’s it for?” I asked.</p>
+<p id="p547" data-t="1841.992">The room drew its curtains.</p>
+<p id="p548" data-t="1843.835">There was a rustle and a snap. When the curtains opened the old man was standing on the kerb holding up the end of a fat stick of pink seaside rock.</p>
+<p id="p549" data-t="1851.658">In the middle, in green letters, it said STOP.</p>
+<p id="p550" data-t="1854.979">He broke off another piece.</p>
+<p id="p551" data-t="1857.277">STOP.</p>
+<p id="p552" data-t="1858.273">And another.</p>
+<p id="p553" data-t="1859.396">STOP.</p>
+<p id="p554" data-t="1860.392">“All the way through,” he said. “You can have one anywhere you like.”</p>
+<p id="p555" data-t="1864.389">The room was quiet for so long I thought we’d have to fetch the gentleman to take his pillow off.</p>
+<p id="p556" data-t="1869.799">“Could I have one here?” it said.</p>
+<p id="p557" data-t="1871.653">“Of course. How long?”</p>
+<p id="p558" data-t="1873.546">“Till she’s finished locking up.”</p>
+<p id="p559" data-t="1875.747">The lady rattled the door to make sure. The old man went up the steps, budged along the window seat and made a space. She came aboard and felt in her pocket.</p>
+<p id="p560" data-t="1884.526">“Will you take a button?”</p>
+<p id="p561" data-t="1886.185">“On Thursdays,” said the room.</p>
+<p id="p562" data-t="1888.526">“It’s Monday.”</p>
+<p id="p563" data-t="1889.580">“I’m running late.”</p>
+<p id="p564" data-t="1890.787">She put the blue duck in the slot and sat down beside the old man.</p>
+<p id="p565" data-t="1894.666">Nobody asked her for a ticket.</p>
+<p id="p566" data-t="1896.663">Halfway up the high street she put her head on his shoulder. He tipped his head against hers.</p>
+<p id="p567" data-t="1902.109">I got down to see what had happened to the duck.</p>
+<p id="p568" data-t="1904.941">From the skirting board came a very small sneeze.</p>
+<p id="p569" data-t="1908.053">I caught him.</p>
+<p id="p570" data-t="1909.163">“Change,” said the room.</p>
+<p id="p571" data-t="1910.973">I tucked him in my toe with the moon.</p>
+<hr />
+<p id="p573" data-t="1914.134">At the gentleman’s window we stopped to give him back his pillow. He was still asleep on ours. The cat took delivery.</p>
+<p id="p574" data-t="1920.899">“Right!” said the room in a voice that shook the chimney pots.</p>
+<p id="p575" data-t="1924.315">My brother leapt into the washbasin.</p>
+<p id="p576" data-t="1927.035">“Yes?” he squeaked.</p>
+<p id="p577" data-t="1928.647">“Sorry,” whispered the room, just as loud. “I only meant <em>off we go</em>.”</p>
+<p id="p578" data-t="1933.216">Without opening her eyes, the lady slipped a finger behind the cushion on the window seat.</p>
+<p id="p579" data-t="1938.242"><em>Click.</em></p>
+<p id="p580" data-t="1939.087">I went to fish Right out. We’d got as far as the soap dish when we heard a very small voice coming up through the plughole.</p>
+<p id="p581" data-t="1946.006">“Sorry,” said the room again.</p>
+<p id="p582" data-t="1948.092">“That’s all right,” said my brother, down the plughole.</p>
+<p id="p583" data-t="1951.433">This time we went in through the tradesmen’s entrance. The night clerk was standing on a chair putting the clock right.</p>
+<p id="p584" data-t="1957.600">“How was your night, sir?”</p>
+<p id="p585" data-t="1959.474">“Short,” said the old man.</p>
+<p id="p586" data-t="1961.622">“I could let you have a room till tea.”</p>
+<p id="p587" data-t="1963.849">“I’ve brought my own.”</p>
+<p id="p588" data-t="1965.783">The old man eased the rolled towel under the lady’s ear.</p>
+<p id="p589" data-t="1969.205">We went up in the lift. The room took the stairs.</p>
+<p id="p590" data-t="1972.411">By the time we got out it had settled into its old place at the end of the passage. The lady was still asleep on the window seat.</p>
+<p id="p591" data-t="1979.546">My brother and I climbed onto the bed. It was a lovely bed when you got on the proper side of the ear.</p>
+<p id="p592" data-t="1985.230">The old man fished a little card out of his overcoat pocket.</p>
+<p id="p593" data-t="1988.830">PLEASE DO NOT DISTURB THE DEAD.</p>
+<p id="p594" data-t="1991.066">He came towards us with it.</p>
+<p id="p595" data-t="1992.987">“Can you read that from there?” he asked.</p>
+<p id="p596" data-t="1995.439">“Yes,” I said.</p>
+<p id="p597" data-t="1996.745">He turned it round so the writing faced him and stood it against my toe.</p>
+<p id="p598" data-t="2001.020">He sat on the edge of the bed.</p>
+<p id="p599" data-t="2002.969">His heel came up.</p>
+<p id="p600" data-t="2004.600">I felt my brother stir.</p>
+<p id="p601" data-t="2007.017">Quick as a wink the old man caught his foot in both hands.</p>
+<p id="p602" data-t="2010.317">“Shh,” he told it.</p>
+<p id="p603" data-t="2011.901">And he sat there, very gently rocking it, till it woke up.</p></section>
+</main>
+<script>
+const q=s=>document.querySelector(s), list=Array.from(document.querySelectorAll('[data-t]')), bar=q('nav'),menu=q('#chapter'),btn=q('#listen'),msg=q('#msg'),ss=window.speechSynthesis;
+let i=0,gen=0,playing=false,size=1.27,utterance;
+const cuts=[0,0,251610,412877,504277,624902,712427,816985,939165,1075880,1326259,1473406,1572601,1749844,2016621];
+function clock(s,offset=0){let end=(list[i+1]?Number(list[i+1].dataset.t):2016.621)-offset,v=Math.ceil(s)<end?Math.ceil(s):Math.ceil(s*10)/10;return Math.floor(v/60)+':'+String(Math.floor(v%60)).padStart(2,'0')+(Number.isInteger(v)?'':'.'+Math.round(v*10)%10)}
+function at(t){let j=0;while(j+1<list.length&&+list[j+1].dataset.t<=t)j++;return j}
+function show(j,move=true){
+ list[i].classList.remove('active');i=j;const el=list[i];el.classList.add('active');
+ menu.value='';menu.options[0].textContent=el.parentNode.querySelector('h2').textContent+' · Chapters';
+ let n=1;while(n<13&&cuts[n+1]<=Math.round(1000*el.dataset.t))n++;
+ const time=clock(+el.dataset.t);
+ q('#pair').textContent='Full MP3 '+time+' · Track '+n+' at '+clock((Math.round(1000*el.dataset.t)-cuts[n])/1000,cuts[n]/1000);q('#stamp').textContent=time;q('#stamp').setAttribute('aria-label','Find recording time, now '+time);
+ if(move&&el.getBoundingClientRect().bottom<innerHeight-24&&el.getBoundingClientRect().top>bar.offsetHeight+18&&playing)return;
+ if(move){const y=el.getBoundingClientRect().top;const top=getComputedStyle(bar).position==='sticky'?bar.offsetHeight:0;
+ window.scrollBy(0,y-top-24)}
+}
+function stop(){gen++;playing=false;btn.textContent='Listen';if(ss)ss.cancel()}
+function jump(j){msg.textContent='';stop();show(j)}
+function say(token){
+ if(token!==gen)return;
+ let u=utterance=new SpeechSynthesisUtterance(list[i].textContent);u.lang='en-GB';u.rate=.94;
+ u.onend=()=>{if(gen!==token)return;if(i+1===list.length){stop();return}
+ setTimeout(()=>{if(gen===token){show(i+1);say(token)}},list[i].tagName==='H2'?600:280)};
+ u.onerror=()=>{if(gen===token){stop();msg.textContent='Voice unavailable. You can still read or use the separate MP3.'}};
+ ss.speak(u)
+}
+bar.hidden=q('details').hidden=false;
+q('#pair').textContent='Full MP3 0:00 · Track 1 at 0:00';
+btn.onclick=()=>{if(playing){stop();return}if(!ss||!window.SpeechSynthesisUtterance){msg.textContent='No device voice available. Use the separate MP3.';return}
+ msg.textContent='';playing=true;btn.textContent='Stop';show(i);say(++gen)};
+q('main').onclick=e=>{const el=e.target.closest('[data-t]');if(el&&!window.getSelection().toString()){stop();show(list.indexOf(el),false)}};
+menu.onchange=()=>{jump(list.indexOf(q('#p'+menu.value)));menu.value=''};
+q('#back').onclick=()=>jump(at(+list[i].dataset.t-10));
+for(const [b,d] of [['plus',.15],['minus',-.15]])q('#'+b).onclick=()=>{size=Math.min(2.2,Math.max(1,size+d));document.documentElement.style.setProperty('--scale',size+'rem')};
+q('#stamp').onclick=()=>{stop();q('details').open=true;window.scrollTo(0,0);q('#time').focus({preventScroll:true})};
+q('form').onsubmit=e=>{e.preventDefault();let m=/^(\d\d?):([0-5]\d(?:\.\d)?)$/.exec(q('#time').value.trim());const source=Number(q('#source').value),end=source===0?cuts[14]:cuts[source+1];
+ const elapsed=m?Math.round((60*Number(m[1])+Number(m[2]))*1000):-1;
+ if(elapsed<0||elapsed+cuts[source]>=end){msg.textContent='Enter a time within the selected recording, like 0:15.';return}
+ q('details').open=false;jump(at((elapsed+cuts[source])/1000));btn.focus({preventScroll:true})};
+window.addEventListener('pagehide',stop)
+</script></body></html>
