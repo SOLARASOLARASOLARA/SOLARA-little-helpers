@@ -838,6 +838,12 @@ Dad writes on the backs of envelopes with the cupboard doors open. His daughter 
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 138 · [Please Leave a Little Dark On](138-please-leave-a-little-dark-on.md)
+
+Mo needs enough light to see the door. A firefly needs enough dark to tell Mum about the washing line. The duck has three settings.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
