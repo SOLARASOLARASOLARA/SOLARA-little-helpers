@@ -6,11 +6,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 165 passages from 82 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 170 passages from 85 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [Please Do Not Disturb the Dead — Hold this — accessible latch](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L843-L865) · fiction. A fictional gate is adapted with reachable loops and checked from both sides so a small visitor need not depend on someone else to leave.
+
+- [The Belly of the Whale — Small print through By return post](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/015-the-belly-of-the-whale.md#L32-L94) · fiction. A fictional family replaces tiny lettering with a readable signal and a shared symbol, then receives specific confirmation from the intended reader.
 
 - [The Laughing End of Mr Pike — Thursday and the stalls — change the delivery route](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md#L40-L72) — A fictional child moves a wheelbarrow and sends pictures under a fence, then checks whether a seated neighbor can actually see them. *(Fiction.)*
 
@@ -66,6 +70,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Communication
+
+- [Please Do Not Disturb the Dead — The other foot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L303-L363) · fiction. A fictional repeated heel-tap fails when the unseen brother no longer pulls the bell cord, revealing a mistaken causal attribution.
+
+- [The Barber at the Far End — Saturday and The last customer](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md#L36-L96) · fiction. A fictional daughter notices her father's conversational exhaustion and turns the barber's routine into a quiet act of care.
+
+- [The Belly of the Whale — Small print through By return post](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/015-the-belly-of-the-whale.md#L32-L94) · fiction. A fictional family replaces tiny lettering with a readable signal and a shared symbol, then receives specific confirmation from the intended reader.
 
 - [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
@@ -153,6 +163,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Design
 
+- [Please Do Not Disturb the Dead — Hold this — accessible latch](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L843-L865) · fiction. A fictional gate is adapted with reachable loops and checked from both sides so a small visitor need not depend on someone else to leave.
+
+- [The Belly of the Whale — Small print through By return post](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/015-the-belly-of-the-whale.md#L32-L94) · fiction. A fictional family replaces tiny lettering with a readable signal and a shared symbol, then receives specific confirmation from the intended reader.
+
 - [The Back of Uncle Ed — The family portrait and The front of Uncle Ed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L52-L114) · fiction. A fictional child changes who takes the photograph so a relative can sit and laugh, while a second camera records the effort.
 
 - [Turn Left at My Aunt — The aunt chooses a walk — replace the landmark](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2465a3fb04f28cccaa7d2040cb60394a8cf60cc5/books/we-saved-you-a-seat/131-turn-left-at-my-aunt.md#L54-L90) — A fictional child replaces a person used as a navigation landmark with a sign and familiar objects, then observes whether five visitors turn in the intended direction. (Fiction.)
@@ -224,6 +238,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Empathy
 
+- [The Barber at the Far End — Saturday and The last customer](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md#L36-L96) · fiction. A fictional daughter notices her father's conversational exhaustion and turns the barber's routine into a quiet act of care.
+
 - [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
@@ -291,6 +307,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Engineering
 
+- [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
+
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: time-dependent sediment assumptions](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L438-L456) · fiction. A fictional engineer recognizes that changing sediment behavior could invalidate a controller model while it is operating, rather than treating the initial model as a permanent fact.
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
 - [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
@@ -324,6 +342,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
 
 ### Evidence
+
+- [Please Do Not Disturb the Dead — The other foot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L303-L363) · fiction. A fictional repeated heel-tap fails when the unseen brother no longer pulls the bell cord, revealing a mistaken causal attribution.
 
 - [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
 
@@ -692,6 +712,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Mineral physics
 
+- [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
+
 - [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
 - [The Impossible Institute — Research Notes — Where the invention begins; Physical memory; Different kinds of memory](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1290-L1310) · research note. The book discusses cited studies of history-dependent materials and explains why they do not establish its invented crystal, a universal recorder or consciousness; the cited studies concern cyclic memory, not mineral healing.
@@ -704,6 +726,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Minerals
+
+- [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
 
 - [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Chapter One — An Accident In A Cup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L146-L160) · fiction. An imagined mineral experiment contrasts ordinary geological traces of formation or deformation with the much stronger fictional claim of recovering an ordered loading history.
@@ -780,6 +804,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [The Barber at the Far End — Saturday and The last customer](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md#L36-L96) · fiction. A fictional daughter notices her father's conversational exhaustion and turns the barber's routine into a quiet act of care.
 
 - [The Back of Uncle Ed — The album and The trouble with ten seconds](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L6-L50) · fiction. A fictional child notices that the recurring family photograph leaves the tired photographer running instead of sharing the moment.
 
@@ -873,6 +899,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Research methods
 
+- [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
+
+- [Please Do Not Disturb the Dead — The other foot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L303-L363) · fiction. A fictional repeated heel-tap fails when the unseen brother no longer pulls the bell cord, revealing a mistaken causal attribution.
+
 - [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
 
 - [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
@@ -928,6 +958,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learned to Teach — A topic gives you a territory; Find the reader, the action, and the finish](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learned-to-teach/BOOK.md#L384-L409) · instruction. Turn a broad topic into a useful task by identifying the reader, action and completion criteria.
 
 ### Agency
+
+- [Please Do Not Disturb the Dead — Hold this — accessible latch](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L843-L865) · fiction. A fictional gate is adapted with reachable loops and checked from both sides so a small visitor need not depend on someone else to leave.
 
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
 
@@ -1036,6 +1068,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check applicability
 
+- [Please Do Not Disturb the Dead — Hold this — accessible latch](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L843-L865) · fiction. A fictional gate is adapted with reachable loops and checked from both sides so a small visitor need not depend on someone else to leave.
+
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: time-dependent sediment assumptions](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L438-L456) · fiction. A fictional engineer recognizes that changing sediment behavior could invalidate a controller model while it is operating, rather than treating the initial model as a permanent fact.
 - [Examining Myself — My own other left](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L215-L235) · research note. A reported deliberately wrong input exposed checks omitted by a run mode, illustrating why a success message alone cannot establish that validation occurred.
 
@@ -1051,6 +1085,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Hundredth Seed — 092. Radio Station 7½: Broadcasting from the Stone Age](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-hundredth-seed/BOOK.md#L132-L156) · fiction. A fictional time-crossing encounter compares a rock feature and changed river channel, and leaves the identity of a later archaeological image uncertain.
 
 ### Check coverage before generalizing
+
+- [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
 
 - [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
 
@@ -1079,6 +1115,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Every Receipt Has a Shore — Chapter 7 — What the Rate Bought](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) · fiction. Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.
 
 ### Check hidden assumptions
+
+- [Please Do Not Disturb the Dead — The other foot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L303-L363) · fiction. A fictional repeated heel-tap fails when the unseen brother no longer pulls the bell cord, revealing a mistaken causal attribution.
 
 - [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
 
@@ -1156,6 +1194,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare perspectives
 
+- [The Barber at the Far End — Saturday and The last customer](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md#L36-L96) · fiction. A fictional daughter notices her father's conversational exhaustion and turns the barber's routine into a quiet act of care.
+
+- [The Belly of the Whale — Small print through By return post](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/015-the-belly-of-the-whale.md#L32-L94) · fiction. A fictional family replaces tiny lettering with a readable signal and a shared symbol, then receives specific confirmation from the intended reader.
+
 - [The Back of Uncle Ed — The family portrait and The front of Uncle Ed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L52-L114) · fiction. A fictional child changes who takes the photograph so a relative can sit and laugh, while a second camera records the effort.
 
 - [The Back of Uncle Ed — The album and The trouble with ten seconds](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/013-the-back-of-uncle-ed.md#L6-L50) · fiction. A fictional child notices that the recurring family photograph leaves the tired photographer running instead of sharing the moment.
@@ -1228,6 +1270,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish evidence from fiction
 
+- [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
+
 - [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
 
 - [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
@@ -1238,6 +1282,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — Companion game — Switch places](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105) · fiction. A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.
 
 ### Distinguish evidence from inference
+
+- [Please Do Not Disturb the Dead — The other foot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L303-L363) · fiction. A fictional repeated heel-tap fails when the unseen brother no longer pulls the bell cord, revealing a mistaken causal attribution.
 
 - [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
 
@@ -1331,6 +1377,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Keep missing evidence visible
+
+- [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
 
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: archival silence and forecast limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L402-L426) · fiction. A fictional archivist distinguishes the calendar’s prediction from an unknown storm and credits an engineer without inventing the missing history of her life.
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: competing models](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L94-L100) · fiction. A fictional watershed model compares ground elevations, floodplain changes and levee conditions while preserving a missing gauge reading.
@@ -1536,6 +1584,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect consent
 
+- [The Barber at the Far End — Saturday and The last customer](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md#L36-L96) · fiction. A fictional daughter notices her father's conversational exhaustion and turns the barber's routine into a quiet act of care.
+
 - [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
@@ -1587,6 +1637,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 
 ### Separate observation from conclusion
+
+- [Please Do Not Disturb the Dead — The other foot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L303-L363) · fiction. A fictional repeated heel-tap fails when the unseen brother no longer pulls the bell cord, revealing a mistaken causal attribution.
 
 - [The Secret Ballot of the Sardines — The question / A point of order / Behind the sponge / The count](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82) · fiction. A fictional secretary separates a visibly unanimous movement that followed one sardine from separately recorded choices, revealing why a measurement procedure can change what its count means.
 - [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
@@ -1677,6 +1729,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 9 — The Pilot That Did Not Help Everyone — corrected placement count and budget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-fifteen/BOOK.md#L223-L229) · fiction. A fictional service replaces referral counts with verified usable placements and records unspent funds separately from commitments and unmet need, rather than claiming savings.
 
 ### Check requested scope of help
+
+- [Please Do Not Disturb the Dead — Hold this — accessible latch](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L843-L865) · fiction. A fictional gate is adapted with reachable loops and checked from both sides so a small visitor need not depend on someone else to leave.
 
 - [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
@@ -1779,6 +1833,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — The blacksmith and A little farther](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L54-L102) · fiction. An impossible mountain hinge replaces an imagined eleven-mile move, showing how an alternative fictional mechanism serves the same purpose without claiming real geological feasibility.
 
 ### Check what the observer can actually see
+
+- [Please Do Not Disturb the Dead — Hold this — accessible latch](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L843-L865) · fiction. A fictional gate is adapted with reachable loops and checked from both sides so a small visitor need not depend on someone else to leave.
+
+- [The Belly of the Whale — Small print through By return post](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/015-the-belly-of-the-whale.md#L32-L94) · fiction. A fictional family replaces tiny lettering with a readable signal and a shared symbol, then receives specific confirmation from the intended reader.
 
 - [The Laughing End of Mr Pike — The stalls — a different sign of laughter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md#L82-L94) — A fictional child notices movement and listens to the neighbor's explanation, rather than treating the absence of the usual audible laugh as proof he did not enjoy the pictures. *(Fiction.)*
 

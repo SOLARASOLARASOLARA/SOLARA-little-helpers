@@ -4677,6 +4677,64 @@
       "source": "Portable skills reference 1.4 §13; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358; https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426; original public Education.py/JSON replay, and fictional two-color guide exercise.",
       "status": "tested",
       "limits": "Scripted finite examples and negative replay control only. Proposed learner comparison not run; no actual human or model learning, durable retention, or causal lesson effect demonstrated."
+    },
+    {
+      "id": "seat-015",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Belly of the Whale",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "communication",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A kite carries a child's thanks in large letters and a shared symbol; the recipient returns a postcard. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/015-the-belly-of-the-whale.md ; text blob 6d1c29960444995c9dc664c372c84c67c1641c36; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or behavioral evidence. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-143",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Barber at the Far End",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "communication",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A tired barber is given a turn in the chair, and a small imagined reflection receives a note. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md ; text blob 8e847f0d33f8f1893c23f364c8e98b7ba38ce70b; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or behavioral evidence. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "book-traveling-philosopher-005",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Please Do Not Disturb the Dead",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "evidence",
+        "agency",
+        "communication"
+      ],
+      "body": "Complete existing thirteen-chapter original seaside ghost comedy by SOLARA. The series lists phone and EPUB editions and thirteen audio tracks. Free to read aloud and share noncommercially with credit.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md ; text blob 975a4ad72bef1611ac2c81a252ca86f5bcb05499; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; optional editions and audio listed, not independently rendered, played or verified in full; narration source credit retained."
     }
   ]
 }

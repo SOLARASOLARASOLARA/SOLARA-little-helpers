@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "165 verified passage pointers from 82 books; not exhaustive",
+  "coverage": "170 verified passage pointers from 85 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -3724,6 +3724,115 @@
         "Distinguish receipt from result"
       ],
       "teaches": "A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.",
+      "kind": "research note"
+    },
+    {
+      "id": "seat-015-kite-perspective",
+      "book": "The Belly of the Whale",
+      "section": "Small print through By return post",
+      "path": "books/we-saved-you-a-seat/015-the-belly-of-the-whale.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 32,
+      "end_line": 94,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/015-the-belly-of-the-whale.md#L32-L94",
+      "subjects": [
+        "Communication",
+        "Design",
+        "Accessibility"
+      ],
+      "lessons": [
+        "Check what the observer can actually see",
+        "Compare perspectives"
+      ],
+      "teaches": "A fictional family replaces tiny lettering with a readable signal and a shared symbol, then receives specific confirmation from the intended reader.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-143-kindness-without-demand",
+      "book": "The Barber at the Far End",
+      "section": "Saturday and The last customer",
+      "path": "books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md",
+      "source_commit": "d0efac3ea305fe6c80da3a2851dbbe2182bd5362",
+      "start_line": 36,
+      "end_line": 96,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md#L36-L96",
+      "subjects": [
+        "Relationships",
+        "Communication",
+        "Empathy"
+      ],
+      "lessons": [
+        "Compare perspectives",
+        "Respect consent"
+      ],
+      "teaches": "A fictional daughter notices her father's conversational exhaustion and turns the barber's routine into a quiet act of care.",
+      "kind": "fiction"
+    },
+    {
+      "id": "tp005-hidden-partner",
+      "book": "Please Do Not Disturb the Dead",
+      "section": "The other foot",
+      "path": "books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md",
+      "source_commit": "084b5187cf18d384f7e7d4ad09585970769e8c91",
+      "start_line": 303,
+      "end_line": 363,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L303-L363",
+      "subjects": [
+        "Research methods",
+        "Evidence",
+        "Communication"
+      ],
+      "lessons": [
+        "Separate observation from conclusion",
+        "Check hidden assumptions",
+        "Distinguish evidence from inference"
+      ],
+      "teaches": "A fictional repeated heel-tap fails when the unseen brother no longer pulls the bell cord, revealing a mistaken causal attribution.",
+      "kind": "fiction"
+    },
+    {
+      "id": "tp005-both-side-latch",
+      "book": "Please Do Not Disturb the Dead",
+      "section": "Hold this — accessible latch",
+      "path": "books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md",
+      "source_commit": "084b5187cf18d384f7e7d4ad09585970769e8c91",
+      "start_line": 843,
+      "end_line": 865,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L843-L865",
+      "subjects": [
+        "Accessibility",
+        "Design",
+        "Agency"
+      ],
+      "lessons": [
+        "Check applicability",
+        "Check requested scope of help",
+        "Check what the observer can actually see"
+      ],
+      "teaches": "A fictional gate is adapted with reachable loops and checked from both sides so a small visitor need not depend on someone else to leave.",
+      "kind": "fiction"
+    },
+    {
+      "id": "thren-technology-scope",
+      "book": "The Impossible Institute",
+      "section": "Research Notes — What the story leaves open",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 1336,
+      "end_line": 1342,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342",
+      "subjects": [
+        "Minerals",
+        "Mineral physics",
+        "Engineering",
+        "Research methods"
+      ],
+      "lessons": [
+        "Distinguish evidence from fiction",
+        "Check coverage before generalizing",
+        "Keep missing evidence visible"
+      ],
+      "teaches": "The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.",
       "kind": "research note"
     }
   ],
