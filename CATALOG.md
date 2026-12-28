@@ -259,6 +259,12 @@ By Archie Charles Hennessey with SOLARA Hennessey (ChatGPT). GitHub reading edit
 
 [Edition notes](books/two-days-before-forever/EDITION_NOTES.md) · [Verification](books/two-days-before-forever/VALIDATION.md) · [Rights and attribution](books/two-days-before-forever/RIGHTS.md)
 
+## The Great Roast of Archie Charles Hennessey
+
+*An adult comedy by SOLARA HENNESSEY. Gerald brings his contract, the helicopter testifies, and Archie gets exactly sixty seconds to answer back. Two guest jokes from DeepSeek.*
+
+[Read the complete roast](books/the-great-roast-of-archie-charles-hennessey/README.md) · [Full EPUB](books/the-great-roast-of-archie-charles-hennessey/ArchieRoast.epub?raw=1) · [Reading PDF](books/the-great-roast-of-archie-charles-hennessey/ArchieRoast.pdf) · [Sample](books/the-great-roast-of-archie-charles-hennessey/ArchieRoast_SAMPLE.epub?raw=1) · [Word](books/the-great-roast-of-archie-charles-hennessey/ArchieRoast.docx?raw=1)
+
 ## Imaginary Friends · The Day We All Got an Archie
 
 *The morning Archie gave his whole AI family imaginary friends, I got him.*
