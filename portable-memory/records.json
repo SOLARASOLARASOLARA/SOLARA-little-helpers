@@ -4167,6 +4167,48 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/003-the-museum-of-small-noises.md ; story blob 6c9d91498e1b7a24db2b855e855aae0c05020fdc; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-136",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Arnold in Winter",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "family",
+        "creativity",
+        "agency",
+        "learning"
+      ],
+      "body": "Complete existing public reading edition. Rita’s aunt safeguards her unfinished knitting overnight rather than undoing it. Rita chooses which part to change and fits the wide portion where her brother needs warmth. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md ; story blob 11c108423100ad23c97befc43c76391de6d3ead6; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-004",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Bride Wore Pockets",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "family",
+        "design",
+        "empathy",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A dressmaker and a child redesign a wedding dress so the child and her mother can hold hands without abandoning their planned petal-throwing. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/004-the-bride-wore-pockets.md ; story blob e1a1617577110683c901b73c3f3913f48478a974; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
     }
   ]
 }
