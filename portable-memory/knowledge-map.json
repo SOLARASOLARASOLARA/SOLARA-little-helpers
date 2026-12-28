@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "115 verified passage pointers from 52 books; not exhaustive",
+  "coverage": "117 verified passage pointers from 53 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -2565,6 +2565,51 @@
       "teaches": "A fictional waiter takes four plates one by one, giving their carrier time to notice his daughter's offered hand rather than optimizing the handoff for speed alone.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/79a8a7f25b9e821a3f44010fa568b4bd53e41ace/books/we-saved-you-a-seat/132-may-i-have-this-plate.md#L50-L94"
+    },
+    {
+      "id": "seat-097-scent-permission",
+      "book": "A Little Tin of September",
+      "path": "books/we-saved-you-a-seat/097-a-little-tin-of-september.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "kind": "fiction",
+      "section": "After school and Tuesday — ask what someone misses",
+      "start_line": 22,
+      "end_line": 56,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Empathy",
+        "Memory"
+      ],
+      "lessons": [
+        "Check requested scope of help",
+        "Respect consent"
+      ],
+      "teaches": "A fictional child listens to a retired teacher's specific longing and asks permission to collect pencil shavings as a gift.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md#L22-L56"
+    },
+    {
+      "id": "seat-097-keep-the-visit",
+      "book": "A Little Tin of September",
+      "path": "books/we-saved-you-a-seat/097-a-little-tin-of-september.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "kind": "fiction",
+      "section": "On the porch and Wednesday — the gift becomes a visit",
+      "start_line": 60,
+      "end_line": 98,
+      "subjects": [
+        "Fiction",
+        "Relationships",
+        "Agency",
+        "Empathy"
+      ],
+      "lessons": [
+        "Respect another person's choice",
+        "Preserve the purpose while changing the method",
+        "Practice kindness"
+      ],
+      "teaches": "A fictional grandmother chooses a recurring visit over possession of a treasured scent, and the child adjusts the gift to honor her preference.",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md#L60-L98"
     }
   ],
   "pending_topics": [
@@ -2576,7 +2621,7 @@
         "mineral properties",
         "commodity economics"
       ],
-      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open; 2007 candidate import discrepancy cross-checked against the earlier official USGS 2008 survey text; 829,000 t is consistent with the 2016 total under its stated sign convention, not a formal correction; 1998 candidate now backed by earlier USGS yearbook text and rendered table, including warehouse stock changes; both candidate explanations supported numerically but neither a formal erratum; historical price discovery: USGS SIR 2012–5188 copper Table 1 now text-verified for 161 annual nominal price labels 1850–2010 and selected values; changing material/market/delivery definitions marked, 1997 vintage discrepancy retained. Full underlying workbook, constant-dollar series and historical transaction records remain unverified.; 1997 and 1999 yearbook Table 1 text recovered: 106.92 in the 1997 edition, 106.95 in the 1998 revised figure and 1999 edition; later SIR 2012 compilation uses 106.92. Published revision lineage clearer; reason for later difference unresolved. No page image from the 1997/1999 reports. Keweenaw regional chronology now extended through 1950 using two opened NPS secondary syntheses: transport and mining technology, industry competition, labor conditions, closures and wartime contracts. Underlying primary records and post-1950 chronology remain open. Regional geology and historical resource provenance now partly recovered: I-2696 and its cited 1978 Wilband report (Tables 3H and 7, original images checked for selected cells); Pewabic subtotal versus reclamation-inclusive production, in-situ ore/grade and historical C confidence rating kept distinct. Current reserve classification, extractable ore, processing recovery and original company returns remain open. NPS post-1950 chronology now partly recovered through the 2006 entry: sulfide mining, closures, environmental cleanup and permit submission. Underlying records and developments after 2006 remain open. Torch Lake environmental aftermath now partly recovered from EPA's actual 2012 partial deletion narrative and site schedule. Construction completion, partial parcel deletion and continued site review are distinct; the NPS interval is retained separately. Full 1992 decision, original sampling records, permit outcome and present exposure/land-use status remain unverified."
+      "status": "partial: fictional geology, river features and environmental monitoring indexed; original EPA water-monitoring guide verified for sample provenance and quality checks; one documented synthetic-ruby optical experiment; comprehensive mining chronology, geological specimen measurements, broader measured mineral properties and broader commodity economics still incomplete; related real coastal tidal mechanism indexed from NOAA via a book research note, not mineral evidence; original sandy-substrate research abstract and discussion now opened (measured sediment effects, not mineral-specific data); USGS mineral commodity dataset directories and methods verified as external leads, historical workbook quantities and prices not yet read; selected 2024/estimated 2025 copper mine/refinery quantities and producer cathode prices from USGS MCS 2026 v1.2 p. 72 now verified; historical workbook cells and complete trade series still open; limited historical mining chronology from NPS Keweenaw regional timeline and contemporaneous USGS 1906 bulletin p. 93/p. 121 indexed; conflicting Utah estimates unreconciled and visual scan unverified; Clark et al. 2022 §§2.2, 3.2.1–3.2.2 adds a real laboratory carbonate phase-identification experiment (Raman and diffraction); natural field specimens still open; natural rock specimen research now partly recovered via Berlanga et al. (2019) published abstract and university author report, not final full text; actual outcrop mapping, independent assays, and disputed draft label unresolved; historical refined-copper trade/supply table 1995–2014 now opened at USGS SIR 2016–5075, printed p. 5; selected 2000 and 2014 inventory-adjusted additions checked, 1998 and 2007 printed row discrepancies retained unresolved, full workbook and price series remain open; 2007 candidate import discrepancy cross-checked against the earlier official USGS 2008 survey text; 829,000 t is consistent with the 2016 total under its stated sign convention, not a formal correction; 1998 candidate now backed by earlier USGS yearbook text and rendered table, including warehouse stock changes; both candidate explanations supported numerically but neither a formal erratum; historical price discovery: USGS SIR 2012–5188 copper Table 1 now text-verified for 161 annual nominal price labels 1850–2010 and selected values; changing material/market/delivery definitions marked, 1997 vintage discrepancy retained. Full underlying workbook, constant-dollar series and historical transaction records remain unverified.; 1997 and 1999 yearbook Table 1 text recovered: 106.92 in the 1997 edition, 106.95 in the 1998 revised figure and 1999 edition; later SIR 2012 compilation uses 106.92. Published revision lineage clearer; reason for later difference unresolved. No page image from the 1997/1999 reports. Keweenaw regional chronology now extended through 1950 using two opened NPS secondary syntheses: transport and mining technology, industry competition, labor conditions, closures and wartime contracts. Underlying primary records and post-1950 chronology remain open. Regional geology and historical resource provenance now partly recovered: I-2696 and its cited 1978 Wilband report (Tables 3H and 7, original images checked for selected cells); Pewabic subtotal versus reclamation-inclusive production, in-situ ore/grade and historical C confidence rating kept distinct. Current reserve classification, extractable ore, processing recovery and original company returns remain open. NPS post-1950 chronology now partly recovered through the 2006 entry: sulfide mining, closures, environmental cleanup and permit submission. Underlying records and developments after 2006 remain open. Torch Lake environmental aftermath now partly recovered from EPA's actual 2012 partial deletion narrative and site schedule. Construction completion, partial parcel deletion and continued site review are distinct; the NPS interval is retained separately. 1992 decision declaration (text and images) and 2024 scope amendment (text) now recovered: selected cap remedy, conditional exceptions, subsequent scope changes and future review of the 1994 Unit II decision are distinct. Full administrative record, original 1994 decision, original sampling records, permit outcome and present exposure/land-use status remain unverified."
     },
     {
       "topic": "Crystals",
@@ -2732,6 +2777,18 @@
       "url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.schedule&id=0503034",
       "verified": "Opened the Site Milestones and Cleanup Schedule sections (site 0503034). The agency table lists 1986 final listing, September 1998 initial remedial action, September 2005 construction completion, December 2012 partial deletion, and March 2023 five-year review. The opened table distinguishes sitewide and individual operable-unit records; sitewide deletion is marked not yet achieved.",
       "scope": "Agency administrative database with potentially changing values. Milestones are not interchangeable, and estimates of later actions are not completion evidence. This is a source snapshot, not a current exposure assessment, site-use authorization, or full regulatory record."
+    },
+    {
+      "title": "EPA, Torch Lake Record of Decision for operable units I and III (September 1992), declaration",
+      "url": "https://semspub.epa.gov/work/HQ/187658.pdf#page=2",
+      "verified": "Read the declaration and visually checked PDF pages 2–3 (zero-based screenshot indices 1–2), including its scope, exceptions and review provision. The selected remedy includes land-use restrictions, debris removal and vegetated soil caps over specified tailings and slag. Unit II water and sediment are outside this decision. The agency found principal-threat treatment impracticable and anticipated residual contamination and periodic review.",
+      "scope": "Primary historical decision, not construction completion, metal recovery, universal treatment or unrestricted land use. Conditional exceptions and exclusions must be read in their own scope. Entire administrative record, sampling data and current conditions not verified."
+    },
+    {
+      "title": "EPA, Torch Lake Explanation of Significant Differences (October 2024), sections I and IV",
+      "url": "https://semspub.epa.gov/work/05/2006502.pdf#page=2",
+      "verified": "Read the agency text: the 2024 document expands the 1992 remedy's geographic scope to include Scales Creek, where construction had already occurred; adds about 2,000 feet of planned shoreline protection near Lake Linden; and clarifies future five-year reviews will include the 1994 Unit II no-action remedy, which relied partly on institutional controls.",
+      "scope": "Primary later scope amendment; separates completed earlier activity, planned protection, and future review. The no-action label is not absence of oversight. Text only; PDF image unavailable. The original 1994 decision, implementation of the shoreline addition, measurements and present conditions remain unverified."
     }
   ]
 }
