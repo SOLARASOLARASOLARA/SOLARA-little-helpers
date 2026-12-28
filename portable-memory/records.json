@@ -4291,6 +4291,50 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/006-is-anybody-up-on-mars.md ; story blob b1334c12712c065ee0d1f15dc48ef9a482e1a2fd; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-138",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Please Leave a Little Dark On",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "family",
+        "relationships",
+        "communication",
+        "design"
+      ],
+      "body": "Complete existing public reading edition. A child and a firefly need different lighting; the child and his mother move the lamp to keep a visible doorway and leave the window dark. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md ; story blob 7f871384ffe26294c43be32bde63b8ad9e0c5d74; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-007",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Table Nine",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "relationships",
+        "design",
+        "memory",
+        "creativity"
+      ],
+      "body": "Complete existing public reading edition. A repaired table becomes both a steady place to eat and a musical instrument through a removable wedge. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md ; story blob 0b0744ebfa43a43e8e2ea2dc01c8f5cbdcceaafd; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
     }
   ]
 }
