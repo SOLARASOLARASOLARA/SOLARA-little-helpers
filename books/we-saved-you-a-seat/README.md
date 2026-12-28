@@ -820,6 +820,12 @@ Gran knows every word of the museum’s audio tour. She recorded it. Kit’s ver
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 135 · [Is Eileen Coming Out?](135-is-eileen-coming-out.md)
+
+Stan goes out the back door and rings his own front bell. He’s come to call for the girl in the photograph. He’s read the warning on the back.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
