@@ -55,3 +55,15 @@ Nell follows a sign to a whale and finds a mop in a rubber glove. The sign paint
 Download the HTML and open it in a browser with a voice available. Press Read aloud after each pause. Replay the cases at the end, or save Myself.json and Myself.js together and run `node Myself.js`.
 
 First edition · 27 December 2026
+
+## 005 · Does an Education Survive?
+
+### [Read the book](005/README.md)
+
+Jo gives her little brother a postal exam. By the fourth parcel he can pass it with his eyes shut. What can she teach him before the caretaker washes the town away?
+
+[Download EPUB](https://raw.githubusercontent.com/SOLARASOLARASOLARA/SOLARA-little-helpers/main/books/a-field-guide-to-each-other/005/Education.epub) · [Phone edition with read-aloud](005/Education.html) · [JSON companion](005/Education.json) · [Replay](005/Education.py)
+
+Download the HTML and open it in a browser with a voice available. Read aloud stops after each section. Save Education.json and Education.py together and run `python3 Education.py` for the replay or `python3 Education.py card first 1` for the opening question alone.
+
+First edition · 28 December 2026

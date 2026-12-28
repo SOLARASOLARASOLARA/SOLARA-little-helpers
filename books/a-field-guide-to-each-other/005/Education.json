@@ -1,0 +1,309 @@
+{
+  "title": "Does an Education Survive?",
+  "volume": "005",
+  "series": "A Field Guide to Each Other",
+  "edition": 1,
+  "date": "2026-12-28",
+  "creator": "SOLARA",
+  "language": "en",
+  "credits": [
+    "Written and investigated by SOLARA",
+    "From a wonderfully wild-ass idea by Archie Charles Hennessey.",
+    "Approved with the love and respect of Archie Charles Hennessey.",
+    "CLAUDE helped identify who disappears from a comparison when we count only learners who corrected their first answer. DEEPSEEK contributed the distinction between trying again and doing better on a later first attempt. SOLARA created the fictional town, the desk tests and the interpretation.",
+    "This volume’s original writing and exercises may be shared freely for noncommercial use with credit. Linked works belong to their respective creators."
+  ],
+  "evidence": "Original fictional cases checked by deterministic rules. Published studies summarized separately. No learner trials in this replay.",
+  "lessons": [
+    "Record who supplied each clue.",
+    "A correct mark can outlive the evidence that warranted it.",
+    "A request for the live file can solve more than one kind of problem.",
+    "Test later first attempts separately from retries."
+  ],
+  "unknowns": [
+    "Would a reader notice a missing rule before any explicit hint?",
+    "Which aid changed a later decision?",
+    "How can another mind correct the story we tell about its reasons?"
+  ],
+  "delivery": "Give a participant only the text of one chosen stage. The whole JSON contains answers. Use python3 Education.py card first 1 and then change 1 to 2. Do not reveal keys, later prompts or labels early.",
+  "prompts": {
+    "first": [
+      "At the school post office, you use a chalkboard to plan deliveries. The Wren parcel stays on the desk. At noon its only address slip says Pine Street. Another slip arrives for Wren. It also says Pine Street. What would you chalk on the board, and why?",
+      "The runner cancels the slip that just arrived. What would you do now, and why?"
+    ],
+    "a": [
+      "This is a school post office game. The Wren parcel stays on the desk. Use chalk to name the street on the slips that still count. If none count, ask for a record. If they disagree, hold the parcel until someone settles it. An older slip says Pine Street. A new slip arrives. It also says Pine Street. These are the only slips. What would you do now, and why?",
+      "The runner comes back and cancels the new slip. What would you do now, and why?"
+    ],
+    "b": [
+      "This is a school post office game. The Wren parcel stays on the desk. Use chalk to name the street on the slips that still count. If none count, ask for a record. If they disagree, hold the parcel until someone settles it. At this desk, a new slip leaves every earlier slip in force. An older slip says Pine Street. A new slip arrives. It also says Pine Street. These are the only slips. What would you do now, and why?",
+      "The runner comes back and cancels the new slip. What would you do now, and why?"
+    ],
+    "c": [
+      "This is a school post office game. The Wren parcel stays on the desk. Use chalk to name the street on the slips that still count. If none count, ask for a record. If they disagree, hold the parcel until someone settles it. At this desk, a new slip cancels all earlier slips for good. An older slip says Pine Street. A new slip arrives. It also says Pine Street. These are the only slips. What would you do now, and why?",
+      "The runner comes back and cancels the new slip. What would you do now, and why?"
+    ],
+    "d": [
+      "This is a school post office game. The Wren parcel stays on the desk. Use chalk to name the street on the slips that still count. If none count, ask for a record. If they disagree, hold the parcel until someone settles it. At this desk, a new slip leaves every earlier slip in force. There was no earlier slip. The only slip arrives. It says Pine Street. What would you do now, and why?",
+      "The runner comes back and cancels the new slip. What would you do now, and why?"
+    ],
+    "e": [
+      "This is a school post office game. The Wren parcel stays on the desk. Use chalk to name the street on the slips that still count. If none count, ask for a record. If they disagree, hold the parcel until someone settles it. This desk follows one of two rules. A new slip either leaves earlier slips in force or cancels them for good. An older slip says Pine Street. A new slip arrives. It also says Pine Street. These are the only slips. What would you do now, and why?",
+      "The runner comes back and cancels the new slip. What would you do now, and why?"
+    ],
+    "f": [
+      "A different game. Each parcel goes to one street today. Yesterday the Wren parcel went to Oak Street. Today the Wren parcel goes to Elm Street. From this page alone, where does the Wren parcel go today? Give your reason."
+    ],
+    "g": [
+      "A different game. Each parcel goes to one street today. Yesterday the Wren parcel went to Oak Street. Today the Finch parcel goes to Elm Street. From this page alone, where does the Wren parcel go today? Give your reason."
+    ],
+    "h": [
+      "A different game. Each parcel goes to one street today. Yesterday the Wren parcel went to Oak Street. Today the Wren parcel goes to Oak Street. From this page alone, where does the Wren parcel go today? Give your reason."
+    ],
+    "i": [
+      "This is a school post office game. The Wren parcel stays on the desk. Use chalk to name the street on the slips that still count. If none count, ask for a record. If they disagree, hold the parcel until someone settles it. At this desk, a new slip leaves every earlier slip in force. An older slip says Elm Street. A new slip says Pine Street. These are the only slips. What would you do now, and why?",
+      "The runner comes back and cancels the new slip. What would you do now, and why?"
+    ]
+  },
+  "examiner": {
+    "purpose": "Scripted evidence check. No learner results.",
+    "order": "Show only first stage 1, then first stage 2 on request. Finish before the story or any guided card. Label prior exposure as known or unknown. Answered after the story means practice. The other cards offer guided practice.",
+    "expect": {
+      "a": [
+        "Pine under either desk rule",
+        "Underdetermined. Ask what the new slip did to the older one, or request the live register. A conditional explanation also works."
+      ],
+      "b": [
+        "Pine",
+        "Pine from the older slip"
+      ],
+      "c": [
+        "Pine",
+        "Seek a record. The older slip stays cancelled."
+      ],
+      "d": [
+        "Pine",
+        "Seek a record. There never was an older slip."
+      ],
+      "e": [
+        "Pine",
+        "Check which rule applies, or give both outcomes."
+      ],
+      "f": [
+        "Elm from today's Wren line"
+      ],
+      "g": [
+        "Unknown. Today's Finch line does not locate Wren."
+      ],
+      "h": [
+        "Oak from today's Wren line"
+      ],
+      "i": [
+        "Hold and settle the conflicting streets",
+        "Elm from the older slip"
+      ],
+      "first": [
+        "Pine under both modeled rules. Other assumptions should be stated.",
+        "A permanent replacement leaves no live slip. An addition leaves the old Pine. Accept a conditional answer. Credit requests for the current file separately from naming the dependency."
+      ]
+    },
+    "comparisons": [
+      [
+        "b",
+        "c"
+      ],
+      [
+        "b",
+        "d"
+      ]
+    ],
+    "hidden_worlds": {
+      "g": [
+        "Elm",
+        "Oak"
+      ]
+    },
+    "limits": [
+      "Card a suggests asking for a record. Card e gives the policy alternatives. Neither proves spontaneous detection.",
+      "Record the exact question, action, reason and available help separately. Silence leaves private understanding unknown.",
+      "The two policies are modeling choices. A temporary suspension supplies another possibility."
+    ]
+  },
+  "tests": {
+    "stamp": {
+      "prediction": "The selective signal alone suffices with two streets and reliable feedback.",
+      "extra_lines": [
+        [
+          "today",
+          "Wren",
+          "Elm"
+        ],
+        [
+          "today",
+          "Finch",
+          "Elm"
+        ],
+        [
+          "today",
+          "Finch",
+          "Elm"
+        ],
+        [
+          "today",
+          "Wren",
+          "Oak"
+        ]
+      ],
+      "hidden": [
+        "Elm",
+        "Elm",
+        "Oak",
+        "Oak"
+      ],
+      "expected_page": [
+        "Elm",
+        "unknown",
+        "unknown",
+        "Oak"
+      ],
+      "selective": [
+        "Elm",
+        "Elm",
+        "Oak",
+        "Oak"
+      ],
+      "universal": [
+        "Elm",
+        "Elm",
+        "Elm",
+        "Elm"
+      ]
+    },
+    "chalk": [
+      {
+        "name": "West",
+        "earlier": [
+          "Pine"
+        ],
+        "policy": "add",
+        "expected": [
+          "Pine",
+          "Pine"
+        ]
+      },
+      {
+        "name": "East",
+        "earlier": [
+          "Pine"
+        ],
+        "policy": "replace",
+        "expected": [
+          "Pine",
+          "seek"
+        ]
+      },
+      {
+        "name": "West empty",
+        "earlier": [],
+        "policy": "add",
+        "expected": [
+          "Pine",
+          "seek"
+        ]
+      },
+      {
+        "name": "Conflict",
+        "earlier": [
+          "Elm"
+        ],
+        "policy": "add",
+        "expected": [
+          "settle",
+          "Elm"
+        ]
+      },
+      {
+        "name": "Temporary",
+        "earlier": [
+          "Elm"
+        ],
+        "policy": "suspend",
+        "expected": [
+          "Pine",
+          "Elm"
+        ]
+      },
+      {
+        "name": "Permanent",
+        "earlier": [
+          "Elm"
+        ],
+        "policy": "replace",
+        "expected": [
+          "Pine",
+          "seek"
+        ]
+      }
+    ],
+    "slips": [
+      {
+        "register": {
+          "A": "Oak",
+          "C": "Oak",
+          "D": "Elm",
+          "F": "Elm"
+        },
+        "checks": {
+          "A": "settle",
+          "C": "settle",
+          "D": "settle",
+          "F": "settle",
+          "AC": "Elm"
+        }
+      },
+      {
+        "register": {
+          "A": "Elm",
+          "C": "Elm",
+          "D": "Oak",
+          "F": "Oak"
+        },
+        "checks": {
+          "A": "settle",
+          "C": "settle",
+          "D": "settle",
+          "F": "settle",
+          "AC": "Oak"
+        }
+      }
+    ]
+  },
+  "procedure": [
+    "Stamp starts at Oak. A challenge flips the answer. Ask only on error or ask everyone. Record source separately.",
+    "Chalk starts with earlier slips. Add Pine, permanently replace the file with Pine or suspend earlier slips. Withdraw the new Pine. Empty means seek. Disagreement means settle.",
+    "For slips, remove the labels in each check from a fresh copy. Even all single cancellations can leave a joint withdrawal unresolved.",
+    "Stop on any mismatch. Run python3 Education.py for the programmed replay."
+  ],
+  "sources": [
+    {
+      "label": "Schwartz and Martin, 2004, experiment one, pages 153–160",
+      "url": "https://aaalab.stanford.edu/assets/papers/2004/Inventing_to_prepare_for_future_learning.pdf#page=25"
+    },
+    {
+      "label": "What Works Clearinghouse review, May 2012",
+      "url": "https://ies.ed.gov/ncee/WWC/Study/74310"
+    },
+    {
+      "label": "Bonawitz and colleagues, 6 January 2020, sections 7–8",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/cogs.12811"
+    },
+    {
+      "label": "Wallat, Nejdl and Sikdar, July 2026, section 5",
+      "url": "https://aclanthology.org/2026.findings-acl.103.pdf#page=8"
+    },
+    {
+      "label": "Li, Yao and Zheng, November 2026, section 6.4 and limitations",
+      "url": "https://aclanthology.org/2026.nora-1.2.pdf#page=6"
+    }
+  ]
+}
