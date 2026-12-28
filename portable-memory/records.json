@@ -4335,6 +4335,48 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md ; story blob 0b0744ebfa43a43e8e2ea2dc01c8f5cbdcceaafd; pinned and current story bytes match; complete story and reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; any previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-008",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Wind’s Nightgown",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "design",
+        "observation",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A schoolgirl connects a wind's interrupted sleep to falling apples and enlists the other girls to catch the fruit before it lands. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md ; story blob 98250e73e78a05ee40e115cb34b87cfc1f8072a6; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
+    },
+    {
+      "id": "seat-100",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Hundredth Chair",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "creativity",
+        "learning",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. Children write and read a mystery so their usual reader can participate as a newcomer, sharing the uncertainty and fun of guessing. Use the series shelf for reading rights.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md ; story blob 25d30b6de6bc43c25c12bf30dfc918670a11bbd1; pinned and current story bytes match; complete story and reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or measured behavioral evidence. Original publication retained; previous record retained; no additional redistribution or adaptation license."
     }
   ]
 }

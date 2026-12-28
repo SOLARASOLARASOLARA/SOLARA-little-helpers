@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 138 passages from 67 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 141 passages from 69 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -124,6 +124,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
 
+- [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
+
 ### Crystals
 
 - [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
@@ -143,6 +145,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
+
+- [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Digital preservation
 
@@ -217,6 +221,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — A note on the windowsill, In pencil, underneath and On the back](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L6-L44) — Two fictional neighbors explain why the same light helps one feel secure but obstructs the other's communication. *(Fiction.)*
 
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
+
+- [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
+
+- [The Wind’s Nightgown — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L84-L114) — A fictional thank-you and a separate small birthday scene show how a quiet act of help can leave observable traces without explaining every detail of the helper. *(Fiction.)*
+
+- [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
 
 ### Engineering
 
@@ -396,6 +406,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
 
+- [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
+
+- [The Wind’s Nightgown — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L84-L114) — A fictional thank-you and a separate small birthday scene show how a quiet act of help can leave observable traces without explaining every detail of the helper. *(Fiction.)*
+
+- [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
+
 ### Frequency response
 
 - [The Impossible Institute — Research Notes — A correction can arrive at the wrong time](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318) · research note. The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.
@@ -491,6 +507,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
 - [Arnold in Winter — Two corks — preserve work while the maker decides](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md#L20-L40) — A fictional aunt protects an unfinished knitting project overnight without making the decision about undoing it for the child. *(Fiction.)*
+
+- [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
 
 ### Literature
 
@@ -678,6 +696,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
 
+- [The Wind’s Nightgown — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L84-L114) — A fictional thank-you and a separate small birthday scene show how a quiet act of help can leave observable traces without explaining every detail of the helper. *(Fiction.)*
+
+- [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
+
 ### Research
 
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: archival silence and forecast limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L402-L426) · fiction. A fictional archivist distinguishes the calendar’s prediction from an unknown storm and credits an engineer without inventing the missing history of her life.
@@ -803,6 +825,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Collected Poems of My Father — This morning and His latest work](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/572a8d2aaebbf8082048921ee20a007cb33adef9/books/we-saved-you-a-seat/137-the-collected-poems-of-my-father.md#L73-L113) · fiction. A fictional bride recognizes how her father made room for her as a child and turns toward another child whose view is blocked.
 
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
+
+- [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
+
+- [The Wind’s Nightgown — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L84-L114) — A fictional thank-you and a separate small birthday scene show how a quiet act of help can leave observable traces without explaining every detail of the helper. *(Fiction.)*
 
 ### Prediction
 
@@ -935,6 +961,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 - [Here Comes My Mum — At the gate and Monday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132) · fiction. A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.
 
+- [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
+
 ### Compare perspectives
 
 - [Press Four for the Carpet — A new recording — change the viewpoint](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L24-L44) — A fictional child gives an experienced museum guide a different way to look at familiar exhibits, using a specific viewing position and details she can check. *(Fiction.)*
@@ -948,6 +976,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — A note on the windowsill, In pencil, underneath and On the back](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L6-L44) — Two fictional neighbors explain why the same light helps one feel secure but obstructs the other's communication. *(Fiction.)*
 
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
+
+- [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
 
 ### Compare rival explanations
 
@@ -1108,6 +1138,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
 
+- [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
+
 ### Make measurement instructions repeatable
 
 - [One Gran — Saturday afternoon](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60) · fiction. A familiar baker's informal quantity becomes a marked reference that another person can use.
@@ -1149,6 +1181,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Is Anybody Up on Mars? — Tuesday night, Wednesday afternoon and the early edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/006-is-anybody-up-on-mars.md#L46-L138) · fiction. A fictional sister accepts her brother's request for company without demanding an explanation, then takes her own turn inventing the bedtime news.
 
 - [Table Nine — A small engagement and The man with the ruler](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/007-table-nine.md#L74-L116) — A fictional musician and a friend preserve both a steady breakfast table and its musical function with a removable wedge. *(Fiction.)*
+
+- [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
+
+- [The Wind’s Nightgown — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L84-L114) — A fictional thank-you and a separate small birthday scene show how a quiet act of help can leave observable traces without explaining every detail of the helper. *(Fiction.)*
+
+- [The Hundredth Chair — Saturday at eleven through The solution](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/100-the-hundredth-chair.md#L24-L88) — Fictional children let a practiced storyteller become an unspoiled audience member and enjoy making her own guess. *(Fiction.)*
 
 ### Preserve disagreement
 
@@ -1322,6 +1360,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/the-impossible-institute-book-one/BOOK.md#L262-L290) · fiction. An invented crystal's defect-pinning hypothesis leads to a freshly specified test whose restricted result is not a general material recorder or evidence of consciousness.
 
+- [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
+
 ### Test restored access boundaries
 
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
@@ -1465,6 +1505,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day They Stole the Ship — The postcard, theft and view from Picnic Rock](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/005-the-day-they-stole-the-ship.md#L14-L70) · fiction. A fictional captain learns what her ship looks like underway when her crew gives her a shore-side vantage point.
 - [The Collected Poems of My Father — This morning and His latest work](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/572a8d2aaebbf8082048921ee20a007cb33adef9/books/we-saved-you-a-seat/137-the-collected-poems-of-my-father.md#L73-L113) · fiction. A fictional bride recognizes how her father made room for her as a child and turns toward another child whose view is blocked.
 
+- [The Wind’s Nightgown — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L84-L114) — A fictional thank-you and a separate small birthday scene show how a quiet act of help can leave observable traces without explaining every detail of the helper. *(Fiction.)*
+
 ## Topics still being recovered
 
 - Minerals, geology and mineral physics: the fictional mineral and its invented defect-pinning experiment in *The Impossible Institute*, along with related research notes on physical memory, general frequency response and sandy substrates are discoverable. A fictional watershed story also offers a lesson about ground elevation and missing measurements; a separate time-crossing story compares imagined rock features and a changed river channel, without authentic geological or archaeological observations. The Cost of a Beautiful Number explicitly marks its stained stone and coastal attribution as fictional; its nonfiction note links the [EPA volunteer quality assurance guide](https://www.epa.gov/sites/default/files/2015-06/documents/vol_qapp.pdf#page=30), whose printed page 22 was checked for split and replicate samples. That is real water-monitoring method guidance, not mineral identification or an actual geology study. A separate research note on astronomical timing links [NOAA's spring/neap tide explanation](https://oceanservice.noaa.gov/facts/springtide.html), checked against the source: larger average tidal ranges near new and full moons are a real Earth mechanism, not evidence about individual storms, mineral properties or the novel's invented planet. These are not demonstrated thren technology or measured geological observations. A separate historical passage from *The Sun on Trial* now links to research on synthetic ruby: the indexed abstract of [Maiman's 1960 report](https://doi.org/10.1038/187493a0) identifies chromium in corundum and reports optical emission at 694.3 nm. This is a specific optical experiment, not a general crystal frequency or healing measurement; the full article was not independently opened.
@@ -1473,6 +1515,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - Economics: fictional public-finance, procurement, invoice reconciliation, distinct obligations, payment reserves, inventory readiness, resource capacity, cost-comparison, alternative land-use funding, delayed-payment costs, shared-resource allocation, staffing and closure-metric trade-offs, and unresolved worker compensation, the difference between receiving a file and having funds and authority to pay, the difference between unspent funds and genuine savings, and explicitly funded contributions with deferred spending are indexed, not real commodity-market data or legal guidance. Selected real copper table cells and a contemporaneous historical report are now linked separately below. Two historical Utah estimates remain unreconciled; this is not a complete commodity-market history. The historical refined-copper supply table for 1995–2014 is now linked below, including two visually verified unresolved arithmetic discrepancies and two comparison rows. Earlier USGS sources support candidate explanations for both the 1998 and 2007 rows; the original printed figures remain visible and no formal errata are verified. The published copper-price compilation now provides 161 annual nominal observations from 1850–2010; its material, grade, market and delivery basis change across intervals. Selected prices and notes are text-verified, page rendering unverified, and the 1997 difference between publication vintages remains unresolved. The 1997 and 1999 yearbooks now document 106.92 and 106.95 cents/lb respectively; the revised 1998 figure and 1999 edition agree, but the later compilation's use of 106.92 is not explained. A full underlying historical price and trade workbook, transaction records and constant-dollar series are still open. Earlier research may be missing from the present public archive; no claim of absence is made, and private research is not indexed here.
 
 - The 1880 Curie pressure-induced polarization report (1908 collected reprint transcription) and the IUCr piezoelectricity definition now establish a separate, symmetry-dependent electromechanical discovery path; original facsimile, numerical coefficients, raw measurements and broader historical beliefs remain open.
+
+- The separate 1880 Bulletin report (pp. 90–93, sections 1–5) now supplies historical direction-dependent quartz observations, negative comparison results and explicit measurement limits; page images, accurate quantitative coefficients and independent replication remain open.
 
 ### Verified external research leads (not book passage entries)
 
@@ -1540,6 +1584,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Jacques and Pierre Curie (1880), pressure-induced electrical polarization in crystalline materials, Œuvres de Pierre Curie (1908), pp. 6–9, sections 1–2](https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie/02) — Read the complete French transcription of the 1908 collected reprint of the 1880 Comptes Rendus report (vol. 91, pp. 294–295). The authors describe pressure changes along suitable crystal axes producing opposite electrical signs on opposite faces, and reversal on unloading after neutralization; quartz and tourmaline were among the materials tested. The described arrangement uses parallel faces, insulated tin foil and a Thomson electrometer. An editorial footnote in the 1908 collection distinguishes mechanical polarization under uneven heating from uniform-temperature pyroelectricity. Historical report of a specific electromechanical measurement, not a claim of fixed crystal frequency, universal behavior or healing. The original 1880 publication's opening page was separately located, but the original facsimile and 1908 page images were not inspected for this full text; no numerical replay or independent experiment.
 
 - [International Union of Crystallography, Online Dictionary of Crystallography: Piezoelectricity](https://dictionary.iucr.org/Piezoelectricity) — Read the dictionary definition and symmetry discussion: direct piezoelectricity connects applied mechanical stress with polarization; the converse connects electric field with strain. It distinguishes the linear effect from quadratic electrostriction and limits the direct effect by crystal symmetry (20 point groups; quartz class 32). Modern authoritative definitional cross-check, not a measured specimen dataset or historical primary report. The effect is material-, orientation- and condition-dependent; no universal crystal frequency, healing property or numerical coefficient is inferred.
+
+- [Jacques and Pierre Curie (1880), Développement par compression de l’électricité polaire dans les cristaux hémièdres à faces inclinées, Bulletin de la Société minéralogique de France 3(4), pp. 90–93](https://patrimoine.sorbonne-universite.fr/medias/2b/e4/51/29/2be45129-a2c0-462d-8202-cee7a47e0a6a/files/GH_000512_001_pdf.pdf#page=91) — Read the digitized 1880 Bulletin text, sections 1–5, and cross-checked its journal identification against Persée (DOI 10.3406/bulmi.1880.1564). The authors report direction-dependent effects for quartz, no response along its principal axis in their setup, and no detected action in selected comparison materials under the first procedure. They note uncertain weaker responses in other directions, no exact pressure/charge measurements at that stage, and possible friction interference in a separate question. Historical primary report of a particular experimental arrangement, distinct from the Comptes Rendus report previously indexed through its 1908 reprint. Text recovered; PDF page-image rendering failed. Not a numerical coefficient table, replication, general claim about all loading conditions or healing evidence. The authors' historical thermal comparison should be read alongside the later editorial qualification and modern symmetry definition.
 
 ## How the map grows
 
