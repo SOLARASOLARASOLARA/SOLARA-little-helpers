@@ -4021,6 +4021,50 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/097-a-little-tin-of-september.md ; Story blob 4389965157a6c872057f8eef0ffd028f77ffd008; exact edition and current story bytes matched; series README and public reading notice reviewed",
       "status": "documented",
       "limits": "Pointer to the existing complete work, not a new edition or clinical memory evidence. Fictional examples; prior record and original publication retained."
+    },
+    {
+      "id": "seat-133",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Laughing End of Mr Pike",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "accessibility",
+        "empathy",
+        "communication",
+        "observation"
+      ],
+      "body": "Read the complete original public story at books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md. Its existing series free reading, download and link-sharing notice remains intact.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md ; story blob dc76419c3df9ac2c8d898a80161dc562793ba3e8; actual first edition and current story bytes match; complete story and series rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only. Fictional observations, not disability or medical evidence; no broader republication license or other reading edition independently verified."
+    },
+    {
+      "id": "observation-availability",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check observation availability",
+      "tags": [
+        "forecast",
+        "time",
+        "cutoff",
+        "release",
+        "evidence",
+        "scope",
+        "target time",
+        "counterexample",
+        "teach-back"
+      ],
+      "body": "When a claim concerns a specific time or decision, separate evidence available at the decision cutoff from what that evidence establishes about the target time. Verify source identity and exact issued version; require the latest contributing sample no later than release, and release no later than decision. If timing or version is uncertain, leave availability open. Then name the event, target interval, observation kind, and plausible changes between the observed and target times. Ask whether the observation could be true while the claim is false. Unless an independently justified persistence model or observation covers the target interval, keep later status open; a promise to check is not a result. Seek an authorized, time-matched observation and retain contradictory observations, then teach back with a decisive change, missing evidence and irrelevant change. Example: a toy gate photographed open at tick 4 may be closed at tick 8; a time-matched reading can distinguish the state, while a different paint label cannot.",
+      "source": "Portable skills reference 1.4, section 14; recovered freely shareable teaching card, The lighthouse test (card version SHA-256 5a466e90fcf240d1e169bd8d6dc71354626ad72b78138834ec11c491020c8cca), paraphrased and extended; example in CARRY_THE_LANTERN.md#check-observation-availability; related fiction https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md#L82-L94; original eight-case exercise in portable-memory/examples/observation_time_fixture.py.",
+      "status": "documented",
+      "limits": "Discrete invented checks assume a reliable single observation and an exact time; a current reading is not automatically accurate or causally informative. Interval coverage, uncertain timestamps, conflicts, persistence assumptions and consequential conditions need further evidence. Eight local fixture classifications matched, not an independently tested learner transfer or environmental assessment."
     }
   ]
 }

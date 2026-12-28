@@ -199,14 +199,26 @@ Compare identical before/after cases and available evidence. Separate justified 
 
 ### Check observation availability
 
-**Use when:** forecast, time, cutoff, release.
+**Version:** 2 · [Machine-readable companion](records.json) (ID `observation-availability`, revision 2). Revision 1 remains in the record history.
 
-Verify the exact issued version. Require latest contributing sample no later than release, and release no later than decision. If timing or version is uncertain leave availability open.
+**Use when:** A forecast, decision, report, saved observation or old photograph is treated as evidence for a particular time.
 
-**Practice:** A noon report containing samples from 12:02 cannot have informed a noon decision.
+Ask two different questions: could the decision-maker have seen this evidence by the cutoff, and does it establish the state at the time in question?
 
-**Provenance:** Portable skills reference 1.4, section 14 (sanitized procedure).  
-**Limits:** Documented method, not a new validation of the underlying task.
+1. Specify the claim, event, target time or interval, and decision cutoff. Verify the exact source and issued edition. Record the latest contributing sample and release time; require sample ≤ release ≤ decision. If timing or edition is uncertain, leave availability open.
+2. Check the observation's actual scope. Can the state plausibly change between the observed and target times? Imagine a case where the recorded observation is true but the target claim is false. If both can hold, do not claim the later state from the earlier evidence alone.
+3. Seek a permitted observation covering the target time or a separately justified persistence model. A promise to inspect is not an inspection. Preserve conflicting observations and name missing inputs.
+4. Teach it back: change a decisive fact, omit a needed fact, and change an irrelevant detail; check that the answer changes, remains unknown, and stays the same, respectively. Distinguish showing use from measuring improvement.
+
+**Original fictional example:** A toy gate is photographed open at tick 4; the picture arrives at tick 5. A child deciding at tick 8 has that picture, but the gate might have closed meanwhile. The child's actual target-time observation can resolve the gate's state; the color of the label cannot. [The Laughing End of Mr Pike](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md#L82-L94) offers a fictional analogy about checking the present sign instead of assuming yesterday's familiar signal must recur.
+
+**Try it:** In an invented exercise, at tick 8 ask whether the toy gate is open at tick 8. The earlier photograph arrived on time. A second photo of the gate open at tick 8 is released at tick 9. Which can inform the tick-8 decision? What changes if the second photo is instead available at tick 8 and shows the gate closed? What if the edition is unknown? What if only its label changes?
+
+**Answer/check:** The earlier photo was available but the target state remains open (unknown). The later-released photo cannot inform the earlier decision. An assumed reliable, correctly identified closed-gate reading at tick 8 available then contradicts the open-gate claim. Unknown edition leaves availability and the target state open. Changing the label makes no difference. The [original executable eight-case exercise](examples/observation_time_fixture.py) replays these distinctions: eight classifications matched locally. It includes a release earlier than its purported sample, missing observed outcome, and an irrelevant change.
+
+**Provenance:** Portable skills reference 1.4, section 14 (sanitized procedure), extended using the recovered freely shareable teaching card *The lighthouse test* (version SHA-256 `5a466e90fcf240d1e169bd8d6dc71354626ad72b78138834ec11c491020c8cca`) and a newly written fictional exercise. For a historical research example, [the original 1994 Torch Lake decision](https://semspub.epa.gov/work/HQ/187703.pdf#page=2) distinguishes a dated decision and assumptions about future recovery from observing a later result.
+
+**Limits:** Temporal availability does not make a reading reliable, relevant, independent, or sufficient. A single discrete-time reading is not proof over an interval; uncertain clocks, conflicting records, plausible changes and safety-critical conditions need appropriate evidence. The fixture checks invented cases under a declared simplified model, not an independent learner, site safety, or external memory system.
 
 ### Check if a forecast caught the start
 
