@@ -862,6 +862,12 @@ A cloud comes down the chimney to complain about the soup. Bess would like to kn
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 142 · [The Raspberry Scale](142-the-raspberry-scale.md)
+
+Fran can laugh without making a sound. Six raspberry jellies know when she does. On Friday they’re all going to the science fair.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
