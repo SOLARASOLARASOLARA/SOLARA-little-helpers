@@ -916,6 +916,12 @@ Everyone wants to sit next to Uncle Vic. Only the child across the table knows w
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
+## Book 151 · [The Hotel at Six and a Half](151-the-hotel-at-six-and-a-half.md)
+
+Pearl wants to play hopscotch sitting down. Her room comes with a cushion and a splendid view of two men trying to fit a wardrobe into a car.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
