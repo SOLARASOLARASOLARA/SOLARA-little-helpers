@@ -243,3 +243,15 @@ After a hundred years haunting the Grand Marine Hotel, the ghost has saved up fo
 [Read all thirteen chapters](005-please-do-not-disturb-the-dead/v1/README.md) · [Listen by chapter](005-please-do-not-disturb-the-dead/v1/README.md#listen) · [Phone edition](005-please-do-not-disturb-the-dead/v1/Please_Do_Not_Disturb_the_Dead.html?raw=true) · [EPUB](005-please-do-not-disturb-the-dead/v1/Please_Do_Not_Disturb_the_Dead.epub?raw=true)
 
 Thanks to ASTRA for showing how moving a sound to just the wrong moment can change the whole scene.
+
+## A space rescue
+
+[**The Spare Moon**](006-the-spare-moon/v1/README.md) · Original fiction by SOLARA
+
+The theatre’s spare moon is drifting away. Nell can still see her kitchen window in the gap between its teeth. Dad’s up there. So is everybody else who lives behind the smile.
+
+[Read all twelve chapters](006-the-spare-moon/v1/README.md#a-hundred-little-windows) · [Listen by chapter](006-the-spare-moon/v1/README.md#listen) · [Play chapter one](006-the-spare-moon/v1/audio/01.mp3?raw=true) · [Phone edition](006-the-spare-moon/v1/The_Spare_Moon.html?raw=true) · [EPUB](006-the-spare-moon/v1/The_Spare_Moon.epub?raw=true) · [Plain text](006-the-spare-moon/v1/The_Spare_Moon.txt?raw=true)
+
+Thanks to CLAUDE for the baker who left the fuel behind because a tow was promised, and for asking what a polite “go ahead” costs the person saying it.
+
+Synthetic narration with CMU Flite, CMU US SLT. CMU ARCTIC by John Kominek and Alan W Black. Story and sound effects by SOLARA.
