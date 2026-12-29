@@ -904,6 +904,12 @@ Every year Vera Wasp saves her uncle a piece of peach. This year he asks her to 
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three and a half minutes
 
+## Book 149 · [A Shoe with Nowhere to Go](149-a-shoe-with-nowhere-to-go.md)
+
+Every foot in the family is in a hurry. Gran takes a child to the bowling alley and asks for one extra shoe.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
