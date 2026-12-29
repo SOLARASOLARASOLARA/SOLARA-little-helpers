@@ -4925,6 +4925,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/018-the-last-train-to-bed.md ; text blob 0c743e633b42ac69e1ba97407fb55a7eaa63690e; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-147",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How Wide Is a Waltz?",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "design",
+        "measurement"
+      ],
+      "body": "Complete existing public reading edition. A moving crew measures the space required by a couple's familiar dance before deciding where the furniture should go. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/001d27d0d32ecd68e3b40efe114e6d73f37b57c4/books/we-saved-you-a-seat/147-how-wide-is-a-waltz.md ; text blob ecc0afbb439026c21d8d06894e29e686ac1ca9b6; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-107",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Disappearance of Mr. Bloom",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "relationships",
+        "kindness"
+      ],
+      "body": "Complete existing public reading edition. A child and a helpful audience member adapt a magic show to give a tired volunteer time to rest. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md ; text blob 57b485a043f829b5a5751b1aecc78ce72e8505ba; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
