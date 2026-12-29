@@ -898,6 +898,12 @@ Kit has put a waltz on the moving list. Before the sofa comes upstairs, the move
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three and a half minutes
 
+## Book 148 · [The Picnic Moves West](148-the-picnic-moves-west.md)
+
+Every year Vera Wasp saves her uncle a piece of peach. This year he asks her to save him the walk home.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
