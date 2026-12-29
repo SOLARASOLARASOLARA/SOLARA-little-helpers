@@ -910,6 +910,12 @@ Every foot in the family is in a hurry. Gran takes a child to the bowling alley 
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
+## Book 150 · [The Seat Opposite Uncle Vic](150-the-seat-opposite-uncle-vic.md)
+
+Everyone wants to sit next to Uncle Vic. Only the child across the table knows when the cinema is open.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
