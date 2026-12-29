@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 174 passages from 87 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 177 passages from 89 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -72,6 +72,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Communication
+
+- [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
+
+- [A Correction in Very Large Type — A letter to the editor through Tuesday’s paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md#L30-L102) · fiction. A fictional young editor learns why an accurate detail can mislead without context and distributes a correction as prominently as the original headline.
 
 - [The Lending Library for Dogs — Four O’Clock and A telephone call from the coast](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L50-L96) · fiction. A fictional child's last scented page changes from a place marker to shared time, illustrating the difference between a location and the experience associated with it.
 
@@ -201,6 +205,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Economics
 
+- [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
+
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 - [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
@@ -243,6 +249,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
 
 - [The Barber at the Far End — Saturday and The last customer](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md#L36-L96) · fiction. A fictional daughter notices her father's conversational exhaustion and turns the barber's routine into a quiet act of care.
 
@@ -333,6 +341,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Environmental restoration
 
+- [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
+
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 
 ### Environmental science
@@ -350,6 +360,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
 
 ### Evidence
+
+- [A Correction in Very Large Type — A letter to the editor through Tuesday’s paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md#L30-L102) · fiction. A fictional young editor learns why an accurate detail can mislead without context and distributes a correction as prominently as the original headline.
 
 - [The Case of the Missing Flashes — The investigation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md#L34-L68) · fiction. A fictional child changes the porch-light condition and observes flashes returning, distinguishing failure to see a signal from its disappearance.
 
@@ -632,6 +644,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Journalism
 
+- [A Correction in Very Large Type — A letter to the editor through Tuesday’s paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md#L30-L102) · fiction. A fictional young editor learns why an accurate detail can mislead without context and distributes a correction as prominently as the original headline.
+
 - [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 
 ### Land use
@@ -804,6 +818,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Public finance
 
+- [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
+
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 - [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
@@ -822,6 +838,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
 
 - [The Lending Library for Dogs — Four O’Clock and A telephone call from the coast](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L50-L96) · fiction. A fictional child's last scented page changes from a place marker to shared time, illustrating the difference between a location and the experience associated with it.
 
@@ -1222,6 +1240,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare perspectives
 
+- [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
+
+- [A Correction in Very Large Type — A letter to the editor through Tuesday’s paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md#L30-L102) · fiction. A fictional young editor learns why an accurate detail can mislead without context and distributes a correction as prominently as the original headline.
+
 - [The Lending Library for Dogs — Four O’Clock and A telephone call from the coast](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L50-L96) · fiction. A fictional child's last scented page changes from a place marker to shared time, illustrating the difference between a location and the experience associated with it.
 
 - [The Barber at the Far End — Saturday and The last customer](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md#L36-L96) · fiction. A fictional daughter notices her father's conversational exhaustion and turns the barber's routine into a quiet act of care.
@@ -1267,6 +1289,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Upstairs Portion — A small complaint and A change in the neighbourhood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md#L6-L56) · fiction. A fictional cook investigates a complaint by asking what the customer can see from a chimney and tests whether a new neighboring chimney explains the mistaken meal.
 
 ### Correct at comparable prominence
+
+- [A Correction in Very Large Type — A letter to the editor through Tuesday’s paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md#L30-L102) · fiction. A fictional young editor learns why an accurate detail can mislead without context and distributes a correction as prominently as the original headline.
 
 - [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 
@@ -1362,6 +1386,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish payment from readiness
 
+- [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
+
 - [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
 
 ### Distinguish receipt from result
@@ -1423,6 +1449,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Keep obligations separately identifiable
+
+- [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
 
 - [The Price of a Generation — Chapter 2 — Three Accounts and a Key](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L73-L91) · fiction. A fictional settlement audit separates debtors, creditors and the basis of each obligation rather than hiding unpaid bills in a net total.
 - [The Price of a Generation — Chapter 10 — The Account That Stayed Open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319) · fiction. A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.
@@ -1569,6 +1597,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Report unresolved obligations
 
+- [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
+
 - [The Price of a Generation — Chapter 10 — The Account That Stayed Open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319) · fiction. A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.
 - [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 - [The Question We Kept — Chapter 9 — The Pilot That Did Not Help Everyone — corrected placement count and budget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-fifteen/BOOK.md#L223-L229) · fiction. A fictional service replaces referral counts with verified usable placements and records unspent funds separately from commitments and unmet need, rather than claiming savings.
@@ -1617,6 +1647,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Here Comes My Mum — At the gate and Monday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132) · fiction. A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.
 
 ### Respect consent
+
+- [A Correction in Very Large Type — A letter to the editor through Tuesday’s paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md#L30-L102) · fiction. A fictional young editor learns why an accurate detail can mislead without context and distributes a correction as prominently as the original headline.
 
 - [The Barber at the Far End — Saturday and The last customer](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d0efac3ea305fe6c80da3a2851dbbe2182bd5362/books/we-saved-you-a-seat/143-the-barber-at-the-far-end.md#L36-L96) · fiction. A fictional daughter notices her father's conversational exhaustion and turns the barber's routine into a quiet act of care.
 
@@ -1770,6 +1802,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check requested scope of help
 
+- [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
+
 - [Please Do Not Disturb the Dead — Hold this — accessible latch](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L843-L865) · fiction. A fictional gate is adapted with reachable loops and checked from both sides so a small visitor need not depend on someone else to leave.
 
 - [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
@@ -1841,6 +1875,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — The blacksmith and A little farther](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L54-L102) · fiction. An impossible mountain hinge replaces an imagined eleven-mile move, showing how an alternative fictional mechanism serves the same purpose without claiming real geological feasibility.
 
 ### Preserve the purpose while changing the method
+
+- [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
 
 - [The Lending Library for Dogs — Four O’Clock and A telephone call from the coast](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L50-L96) · fiction. A fictional child's last scented page changes from a place marker to shared time, illustrating the difference between a location and the experience associated with it.
 
@@ -1924,7 +1960,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - **Minerals and crystals — historical retrospective:** The 1902 Curie retrospective now documents the charge reference and three converse-effect measurement arrangements; its 21 symmetry-family statement differs from the modern IUCr dictionary's 20 point groups. This is a historical account, not independent confirmation; classification reconciliation, original 1882 table and raw data remain open.
 
-- **Minerals and crystals — direction and geometry:** The accessible opening of the 1889 Curie paper (1908 reprint) supplies orientation-specific equations and a calculated displacement example, which checks arithmetically. It describes earlier 1881 experiments; do not count the reprint or retrospective as independent experiments. Continuation pages, original scans, raw measurements and the earlier table discrepancy remain open.
+- **Minerals and crystals — direction and geometry:** The accessible opening of the 1889 Curie paper (1908 reprint) supplies orientation-specific equations and a calculated displacement example, which checks arithmetically. It describes earlier 1881 experiments; do not count the reprint or retrospective as independent experiments. Page images of the 1908 reprint, pp. 35–37, now checked: p. 37 scan resolves a missing V in the transverse equation's digital transcription; an apparent axis-letter discrepancy between opening prose, figure and p. 37 remains. Later pages, original journal scan, raw measurements and the earlier table discrepancy remain open.
 
 ### Verified external research leads (not book passage entries)
 
@@ -2009,7 +2045,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Pierre Curie (1902), Notice sur les travaux scientifiques de M. P. Curie, printed pp. 6–11](https://www.academie-sciences.fr/pdf/dossiers/Curie/Curie_pdf/Curie_oeuvre.pdf#page=6) — Read the dated title page and indexed sections on direct and converse piezoelectricity. Curie retrospectively describes a quartz charge reference under tensile loading and three converse-effect methods: amplified displacement, oppositely oriented bonded quartz plates, and pressure change under constrained deformation. The notice gives 21 symmetry families, whereas the modern IUCr dictionary specifies 20 piezoelectric point groups. First-person historical retrospective, not an independent replication or the original experiment tables. Preserve the 21 versus 20 discrepancy without assuming the historical classification or wording is equivalent; page images, full original reports, raw data and modern reconciliation remain open. No universal frequency or healing claim.
 
-- [Jacques and Pierre Curie (1889), Dilatation électrique du quartz, Œuvres de Pierre Curie (1908), opening of pp. 35–55](https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie/10) — Read the accessible opening French transcription, which explicitly dates the first experiments to 1881 and distinguishes electrical-axis, optical-axis and transverse loading. It gives 6.32 × 10⁻⁸ in its CGS electrostatic force/charge convention and calculates an electrical-axis displacement of about 0.00935 micrometres at approximately 4,400 volts under its stated geometry. Multiplying 6.32 × 10⁻⁸ by the stated 14.8 electrostatic potential units and converting centimetres to micrometres reproduces that example. Historical collected reprint of the 1889 paper, not independent measurements or a modern coefficient recommendation. The opening only was accessible; linked continuation pages were not available, and scans, experimental tables, raw data and the 1882 discrepancy remain unverified. No universal resonance or healing claim.
+- [Jacques and Pierre Curie (1889), Dilatation électrique du quartz, Œuvres de Pierre Curie (1908), opening of pp. 35–55](https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie/10) — Read the accessible opening French transcription, which explicitly dates the first experiments to 1881 and distinguishes electrical-axis, optical-axis and transverse loading. It gives 6.32 × 10⁻⁸ in its CGS electrostatic force/charge convention and calculates an electrical-axis displacement of about 0.00935 micrometres at approximately 4,400 volts under its stated geometry. Multiplying 6.32 × 10⁻⁸ by the stated 14.8 electrostatic potential units and converting centimetres to micrometres reproduces that example. On 2026-12-28, the page images of the 1908 reprint, printed pp. 35–37, and their transcriptions were inspected. Page 37's printed transverse-displacement equation includes V in both expressions: δ = −K(L/e)V = −6.32 × 10⁻⁸(L/e)V, with δ in centimetres and V in electrostatic units. The pinned transcription omits V in the first expression, though its second expression includes it. The scan resolves that transcription omission; the printed opening's AB axis label appears inconsistent with Fig. 1 and p. 37, so the axis-letter discrepancy remains flagged rather than silently corrected. Page 37 pinned text: https://fr.wikisource.org/w/index.php?oldid=7854898&title=Page%3ACurie_-_%C5%92uvres_de_Pierre_Curie%2C_1908.djvu%2F67 ; page image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Curie_-_%C5%92uvres_de_Pierre_Curie%2C_1908.djvu/page67-1920px-Curie_-_%C5%92uvres_de_Pierre_Curie%2C_1908.djvu.jpg. Historical collected reprint of the 1889 paper, not independent measurements or a modern coefficient recommendation. Scans and text of printed pp. 35–37 inspected; continuation pp. 38–39 inaccessible via the available search route. Original journal pages, full experimental tables, raw measurements, axis-letter discrepancy and the 1882 numerical discrepancy remain unverified. No universal resonance or healing claim.
 
 ## How the map grows
 

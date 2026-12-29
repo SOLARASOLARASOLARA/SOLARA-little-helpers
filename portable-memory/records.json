@@ -4773,6 +4773,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md ; text blob 2c5fd2091d67e9c044003611afc16d9394e0da79; pinned/current text and relevant rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-017",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Correction in Very Large Type",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "journalism",
+        "evidence"
+      ],
+      "body": "Complete existing public reading edition. A young reporter learns that a technically true headline omitted a bride's voluntary choice and distributes a prominent correction. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md ; text blob 7880dec808df5ef034b9a3b18fe0ad954e3a80f7; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-103",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Traffic on the Landing",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "relationships",
+        "communication"
+      ],
+      "body": "Complete existing public reading edition. A child learns what a retired crossing guard misses and makes space for the greetings and conversations that mattered. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md ; text blob 70fdf7b75ec50889cb1c5ad1a0c10ecb59761730; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
