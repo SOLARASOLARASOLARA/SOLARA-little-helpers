@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "222 verified passage pointers from 117 books; not exhaustive",
+  "coverage": "225 verified passage pointers from 119 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -5028,6 +5028,74 @@
       "teaches": "A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68"
+    },
+    {
+      "id": "eight-oh-three-sound-rehearsal",
+      "book": "The Eight Oh Three",
+      "section": "The sound department through A small technical difficulty",
+      "path": "books/we-saved-you-a-seat/030-the-eight-oh-three.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 21,
+      "end_line": 55,
+      "subjects": [
+        "Fiction",
+        "Creativity",
+        "Learning",
+        "Relationships"
+      ],
+      "lessons": [
+        "Compare alternatives before committing",
+        "Learn from unexpected teachers"
+      ],
+      "teaches": "Two fictional children compare several ordinary sound-making objects and involve someone with relevant experience when they cannot make the whistle themselves.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/030-the-eight-oh-three.md#L21-L55"
+    },
+    {
+      "id": "other-ninety-nine-shared-practice",
+      "book": "The Other Ninety-Nine",
+      "section": "The book through The long way home",
+      "path": "books/we-saved-you-a-seat/155-the-other-ninety-nine.md",
+      "source_commit": "6db315018636164ea4c2ce741be990edabaeaaf0",
+      "start_line": 24,
+      "end_line": 62,
+      "subjects": [
+        "Fiction",
+        "Education",
+        "Learning",
+        "Relationships"
+      ],
+      "lessons": [
+        "Make a low-pressure practice opportunity",
+        "Respect the learner's pace"
+      ],
+      "teaches": "In this story a shared spelling routine becomes a collection of imaginative sentences, and a sibling lets the learner choose what to tell their father after a setback.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L24-L62"
+    },
+    {
+      "id": "other-ninety-nine-beyond-score",
+      "book": "The Other Ninety-Nine",
+      "section": "The lambing shed through The last word",
+      "path": "books/we-saved-you-a-seat/155-the-other-ninety-nine.md",
+      "source_commit": "6db315018636164ea4c2ce741be990edabaeaaf0",
+      "start_line": 64,
+      "end_line": 122,
+      "subjects": [
+        "Fiction",
+        "Education",
+        "Empathy",
+        "Human behavior",
+        "Relationships"
+      ],
+      "lessons": [
+        "Check coverage before generalizing",
+        "Respect refusal",
+        "Practice kindness"
+      ],
+      "teaches": "A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122"
     }
   ],
   "pending_topics": [
