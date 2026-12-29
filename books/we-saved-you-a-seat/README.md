@@ -928,6 +928,12 @@ The universe arrives at school in a van. Ned wants to know if a squeeze can go a
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
+## Book 153 · [The Forecast for Little Wick](153-the-forecast-for-little-wick.md)
+
+Grandma’s fishing village is missing a bit of sky. The weather office opens for business with an old envelope and a pepper mill.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
