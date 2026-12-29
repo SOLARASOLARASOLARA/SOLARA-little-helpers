@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 243 passages from 130 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 245 passages from 131 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -100,6 +100,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Communication
 
+- [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
+
 - [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
 
 - [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
@@ -190,6 +192,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Creativity
+
+- [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
 
 - [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
@@ -616,6 +620,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
+
+- [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
 
 - [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
 
@@ -1048,6 +1056,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learning
 
+- [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
+
 - [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
 
 - [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
@@ -1298,6 +1308,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
+
+- [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
 
 - [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
@@ -2272,6 +2286,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
+
 - [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
 
 - [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
@@ -2776,6 +2792,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to the learner or recipient
 
+- [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
+
 - [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
 - [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
@@ -2818,6 +2836,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — The blacksmith and A little farther](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L54-L102) · fiction. An impossible mountain hinge replaces an imagined eleven-mile move, showing how an alternative fictional mechanism serves the same purpose without claiming real geological feasibility.
 
 ### Preserve the purpose while changing the method
+
+- [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
 
 - [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
 
@@ -2912,6 +2932,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learn from unexpected teachers
 
+- [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
+
 - [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
 
 - [The Eight Oh Three — The sound department through A small technical difficulty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/030-the-eight-oh-three.md#L21-L55) · fiction. Two fictional children compare several ordinary sound-making objects and involve someone with relevant experience when they cannot make the whistle themselves.
@@ -2921,6 +2943,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
 ### Ask what is actually needed
+
+- [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
 
 - [The Applause in Lane Three — A question of arrangements through The length](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L40-L102) · fiction. A fictional swimmer asks for a ceremony on her own terms, and her companions adapt the entrance, speech and prize.
 
@@ -2947,6 +2971,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
 
 ## Topics still being recovered
+
+- **Mining history — category transfers and net revisions:** The 1908 refinery summary and 1909 breakdown now identify a 43,262,285 lb difference in the reported 1908 domestic refinery totals: opposing 26,786,485 lb category changes match the later note’s electrolytically refined Lake quantity, while the casting row accounts arithmetically for the net change. The earlier 1907 subtotal matches the 1910 edition. Specific causes, original page images, other-origin classification and underlying data remain unresolved; no corrected physical output selected.
 
 - **Mining history — reproduced journal table and later government series:** The 1906 Michigan report's rendered PDF p. 42 confirms its 1905 Utah figure 51,950,789 lb and its 1906 figure 49,712,000 lb as a reproduced journal series, not an independent measurement. The later USGS 1909 state table reports 58,153,393 and 50,329,119 lb in the smelter series, and the 1905/1906 column sums match its published totals. This narrows transcription and provenance questions but does not establish the original journal cell, actual mine output, or comparability of the competing series; page image for the USGS table and underlying returns remain open. The January 1908 Commercial West report separately lists 1906 Utah mine and smelter production, with a 6,264,457 lb difference; both reported national columns sum correctly. This is attributed to the Geological Survey, not independent confirmation; the original 1906 government table and page image remain open. The 1915 USGS report distinguishes classified copper-bearing ore recovery from all-source copper; its 1906 retrospective tonnage and rounded yield imply 900,000,000 lb, not an independently measured or directly comparable all-source total. Original 1906 table and exact definitions remain open. The indexed 1910 and 1915 USGS retrospective tables agree on 1906 and 1907 mine and smelter series but disagree on refinery figures by 9,700,000 lb and 42,350,963 lb respectively. The printed images, underlying returns and cause of these differences remain open; do not choose between the values yet.
 
@@ -3095,6 +3121,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [USGS, Mineral Resources of the United States, 1910, Part I, Copper, printed p. 169](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1910-metals.pdf#page=169) — The indexed retrospective table reports 1906 domestic-ore copper at 916,971,387 lb (mine), 917,805,682 lb (smelter), and 887,682,387 lb (refinery); its 1907 refinery entry is 784,271,427 lb. Surrounding text discusses reporting-stage timing, stock changes, assay content and byproduct recovery. Historical reported series; not an independent output measurement. The 1915 edition lists different refinery values for 1906 and 1907. Retain both as printed-data leads; the page image and original returns are still needed to exclude transcription errors or identify revisions.
 
 - [USGS, Mineral Resources of the United States, 1915, Part I (Metals), Copper, printed p. 661](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1915-metals.pdf#page=765) — The indexed 1906–1915 table repeats the 1910 report’s 1906 and 1907 mine and smelter values, but gives refinery values of 897,382,387 lb (1906) and 826,622,390 lb (1907). These exceed the 1910 report’s refinery entries by 9,700,000 lb and 42,350,963 lb; the indexed 1908–1910 refinery values agree. This is a comparison of two retrospective USGS tables, not independent measurements or proof of a particular revision. The text explains general differences between reporting stages, but no specific explanation for these two discrepancies was located. The page images, underlying returns and primary 1906 table remain open.
+
+- [USGS, Mineral Resources of the United States, 1908, Part I, Copper, printed p. 186](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1908-metals.pdf#page=186) — Indexed summary gives 1907 domestic-origin refinery production 784,271,427 lb, and 1908 875,849,129 lb; both sums of three listed categories are exact. The 1907 value agrees with the 1910 report, while the 1908 value is 43,262,285 lb below the 1909/1910/1915 reports. The 1907 and 1908 mine and smelter figures match the corresponding later tables. Earlier historical report, not an independent measurement. The extracted component arithmetic helps trace the reported values, not establish physical output; page image was inaccessible and no cause of the later differences is established.
+
+- [USGS, Mineral Resources of the United States, 1909, Part I, Copper, printed pp. 174–175 (primary refined copper by origin)](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1909-metals.pdf#page=175) — Indexed 1908 domestic-origin components are 629,392,864 lb electrolytic, 222,289,584 Lake and 67,428,966 casting; their sum is 919,111,414. Comparing the same named rows in the 1908 edition yields −26,786,485, +26,786,485 and +43,262,285 lb. The 1909 note includes 26,786,485 lb electrolytically refined material in the 1908 Lake figure and includes exported unrefined blister in casting. The reported domestic-and-foreign total rises 42,262,285 lb; implied foreign-origin subtotal falls 1,000,000 lb. This exact opposite pair is consistent with reassignment of the Lake quantity, not proof of how the earlier total was constructed. Casting accounts arithmetically for the net domestic change, but its note does not quantify the cause of that difference. Reported classifications, not independently observed refining; original page images, company returns and reconciliation of the 1906/1907 figures remain open.
 
 ## How the map grows
 
