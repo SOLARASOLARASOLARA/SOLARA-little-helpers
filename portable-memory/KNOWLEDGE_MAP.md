@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 198 passages from 102 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 201 passages from 104 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -84,6 +84,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Communication
+
+- [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 
 - [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
 
@@ -191,6 +193,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Design
 
+- [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
+
 - [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
 
 - [The Bend in the Cake — The complaint through A small repair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md#L20-L92) · fiction. A fictional mapmaker checks the route people actually use, asks why it bends and changes a representation to account for shade and rest.
@@ -230,6 +234,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 
 ### Economics
+
+- [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
@@ -287,6 +293,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
 - [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
 
@@ -446,6 +454,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
+
+- [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
+
+- [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
@@ -660,6 +674,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Governance
 
+- [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
+
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
@@ -765,6 +781,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
 
 ### Learning
+
+- [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 
 - [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
 
@@ -925,6 +943,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Procurement
 
+- [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
+
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
@@ -974,6 +994,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
 - [The Bend in the Cake — The complaint through A small repair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md#L20-L92) · fiction. A fictional mapmaker checks the route people actually use, asks why it bends and changes a representation to account for shade and rest.
 
@@ -1119,6 +1141,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Resource planning
 
+- [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
+
 - [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
 - [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
@@ -1214,6 +1238,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Observation
 
+- [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
+
 - [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
 
 - [The Last Train to Bed — A passenger through The morning report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/018-the-last-train-to-bed.md#L36-L98) · fiction. Fiction shows a changed work schedule interrupting a shared ritual; the children preserve its meaning by relocating a tiny light and discover what their father can see from a different viewpoint.
@@ -1266,6 +1292,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 ### Adapt to different abilities
+
+- [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 
 - [When Walter Came Home — The rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/112-when-walter-came-home.md#L68-L92) · fiction. The twins change one participant's role so he can contribute in a way that suits him.
 - [Dear Horse, Please Come Home — Chapter 10 — Abilene: the letterbox](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7b40d19db5e2e4ed9a18ea6682ea8d74a4007c2a/books/the-traveling-philosopher/003-dear-horse-please-come-home/v1/README.md#L1113-L1134) · fiction. A fictional correspondent adapts the height of a mailbox to its intended users rather than assuming the earlier arrangement fits everyone.
@@ -1360,6 +1388,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check scope of authority
 
+- [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
+
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
 
 - [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
@@ -1433,6 +1463,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
 - [The Last Train to Bed — A passenger through The morning report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/018-the-last-train-to-bed.md#L36-L98) · fiction. Fiction shows a changed work schedule interrupting a shared ritual; the children preserve its meaning by relocating a tiny light and discover what their father can see from a different viewpoint.
 
@@ -1578,6 +1610,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish funding from authorization
 
+- [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
+
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
 - [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 - [The Last Signatures — Chapter 5 — A File Is Not a Signature](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/hennesseyism-book-fourteen/BOOK.md#L153-L173) · fiction. A fictional succession rehearsal separates receiving a claimant's file from assuming an obligation, providing funds and having authority to pay.
@@ -1603,6 +1637,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
 
 ### Distinguish receipt from result
+
+- [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
@@ -1720,6 +1756,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
+
+- [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
 - [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
 
@@ -2053,6 +2093,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Verify usable resource availability
 
+- [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
+
 - [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
 
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
@@ -2094,6 +2136,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
 
 ### Respect refusal
+
+- [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
 
@@ -2153,6 +2197,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — The blacksmith and A little farther](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L54-L102) · fiction. An impossible mountain hinge replaces an imagined eleven-mile move, showing how an alternative fictional mechanism serves the same purpose without claiming real geological feasibility.
 
 ### Preserve the purpose while changing the method
+
+- [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 
 - [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
 
@@ -2245,6 +2291,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - The 1880 Curie pressure-induced polarization report (1908 collected reprint transcription) and the IUCr piezoelectricity definition now establish a separate, symmetry-dependent electromechanical discovery path; original facsimile, numerical coefficients, raw measurements and broader historical beliefs remain open.
 
 - The separate 1880 Bulletin report (pp. 90–93, sections 1–5) now supplies historical direction-dependent quartz observations, negative comparison results and explicit measurement limits; page images, accurate quantitative coefficients and independent replication remain open.
+
+- **Mining history — later copper compilation:** The April 1975 Utah Bulletin 106 table 26 now supplies a later compilation of 1904 and 1905 copper output and aggregate value; assuming short tons, the 1905 value converts to 57,298,000 pounds, closer to the contemporary narrative. Ton subtype for these rows, underlying yearbooks, page image and final reconciliation remain unverified.
 
 - **Mining history — copper estimate lineage:** The 1905 Michigan mining report identifies the Engineering & Mining Journal as the source of its revised table; the matching Utah figure of 51,950,789 pounds is a lineage clue, not independent production confirmation. Original journal table, source returns and reconciled final quantity remain open.
 
@@ -2348,6 +2396,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Theophrastus, History of Stones, John Hill translation and notes, second edition (1774), §§L–LIII and printed p. 125; §§LVIII–LIX and note 54; printed pp. 146–149](https://en.wikisource.org/w/index.php?title=Theophrastus%27s_History_of_Stones/History_of_Stones&oldid=11972883) — Read the 1774 title page, §§L–LIII of the English translation, and the printed p. 125 scan and transcription. The ancient account attributes attraction of light objects and thin pieces of metal to lapis lyncurius, reports a supposed animal origin, compares it with amber, and separately describes a stone attracting iron. Hill's eighteenth-century annotation challenges the identification with belemnites using the described seal-making use and texture, and warns that later writers copied earlier accounts. Pinned p. 125 text: https://en.wikisource.org/w/index.php?title=Page:Theophrastus_-_History_of_Stones_-_Hill_(1774).djvu/141&oldid=11678683 ; page image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu/page141-500px-Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu.jpg. At the same pinned translation, §§LVIII–LIX report costly agate and an unnamed gem found at Lampsacus gold mines and sent to Tyre for seal engraving. Hill's note 54 explicitly treats the gem's identity as unknown and offers agate as a conjecture based on textual proximity. Read displayed page images for printed pp. 146–149, including Greek text on pp. 146 and 148 and English translation/annotations on pp. 147 and 149. Hill also distinguishes the eighteenth-century trade name of Mocho stones from their actual extraction origin, calling the named place a shipping point, and describes ancient attributions of supposed powers to some agates without endorsing them. Pinned p. 147 transcription: https://en.wikisource.org/w/index.php?title=Page:Theophrastus_-_History_of_Stones_-_Hill_(1774).djvu/163&oldid=11932273 ; pinned p. 149 transcription: https://en.wikisource.org/w/index.php?title=Page:Theophrastus_-_History_of_Stones_-_Hill_(1774).djvu/165&oldid=11835844 ; displayed scans: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu/page163-500px-Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu.jpg and https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu/page165-500px-Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu.jpg. Historical textual testimony and later editorial interpretation, not authenticated specimens, modern mineral identification, measured attraction, biological origin or healing efficacy. The apparent identification and competing explanations remain open; independent Greek translation, further page scans, independent experimental evidence and historical prevalence of the belief have not been checked. The additional passages are literary testimony about value, reported extraction, transport and workmanship, not a price series, verified mine record, authenticated trade transaction or identified specimen. The relevant displayed page images are now checked, not an independent ancient-language translation or verification of Hill's claims about specific places, merchant routes, beliefs or mineral origins. No primary shipment records, price amounts or identified specimens were found.
 
 - [Michigan, Mining and Mineral Statistics, 1905, copper production table (PDF page 35)](https://www.michigan.gov/-/media/Project/Websites/egle/Documents/Programs/GRMD/Catalog/06/GIMDL-MS1905.PDF?rev=bb1165f2b0b1423b9c340e9312220c80#page=35) — Read indexed text of the table and introductory source note. The report attributes the revised figures to the Engineering & Mining Journal; Utah is listed at 51,950,789 pounds for 1905 and 47,062,889 for 1904. The 1905 value matches the introductory USGS Bulletin 285 table rather than its Utah narrative estimate of 57,267,000 pounds. Historical statistical reporting with an explicitly named prior source; the matching figure is not independent corroboration of actual production. The original journal table, source returns, page image and final reconciliation remain unverified. Do not select a canonical quantity.
+
+- [Carlton H. Stowe (compiler), Utah Mineral Industry Statistics through 1973, Bulletin 106 (April 1975), table 26, printed pp. 46–49](https://ugspub.nr.utah.gov/publications/bulletins/B-106.pdf#page=52) — Read title page, opening table units, printed p. 47 historical rows and closing source note (U.S. Bureau of Mines Minerals Yearbooks). Copper production is listed as 23,209 tons in 1904 and 28,649 tons in 1905; the 1905 reported value is $8,938,000. If 'tons' in these rows means 2,000-pound short tons, 28,649 converts to 57,298,000 pounds, 31,000 above the 57,267,000 estimate in the 1906 USGS narrative and 5,347,211 above its introductory 51,950,789 table estimate. Later historical compilation, not a primary production return or independent confirmation. Table 26 does not explicitly define the ton subtype for these rows in the accessible text; a different table labels a later copper series short tons. The conversion remains conditional, the value is aggregate reported value rather than a transaction price, and the underlying yearbook series, image and reconciliation are unverified.
 
 ## How the map grows
 

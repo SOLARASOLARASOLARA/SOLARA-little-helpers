@@ -5077,6 +5077,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md ; text blob 6454c6c459e30c48ef90069a41cfadcdc09fdbf2; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-150",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Seat Opposite Uncle Vic",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "empathy",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A child notices an exhausted entertainer, gives him a break by closing the view of the performance, then offers a turn from the audience's side. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md ; text blob c50dccc025864a5de67367dbce35de9f98e20624; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-020",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Port Side of a Sandwich",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "communication",
+        "learning"
+      ],
+      "body": "Complete existing public reading edition. A ferry tradition survives a captain's retirement when passengers take over a playful visual greeting while the new captain continues his work. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md ; text blob 935caf9db30f24c580bdd253666b83421ffe3e52; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition, maritime procedure or evidence of depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
