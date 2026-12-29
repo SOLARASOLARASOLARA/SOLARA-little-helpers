@@ -6,11 +6,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 216 passages from 113 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 219 passages from 115 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
 - [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
 
@@ -94,6 +96,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Communication
 
+- [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
+
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
 - [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
@@ -173,6 +177,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Creativity
 
+- [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
+
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
@@ -214,6 +220,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Design
+
+- [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
 - [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
 
@@ -343,6 +351,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
+
+- [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
 
 - [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
 
@@ -528,6 +540,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
+
+- [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
+
+- [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
 
 - [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
 
@@ -858,6 +876,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Human behavior
 
+- [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
+
 - [Can Your Pig Read? — Back to the action through One last question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md#L42-L116) · fiction. A fictional hog-calling contest illustrates how an apparent reading response can share a competing explanation in a familiar chair sound, without establishing whether the animal reads.
 
 - [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
@@ -1136,6 +1156,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
+
+- [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
+
+- [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
 
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
@@ -1617,6 +1643,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check what measurements determine
 
+- [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
+
 - [How Wide Is a Waltz? — A trial fitting through Three weeks later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/001d27d0d32ecd68e3b40efe114e6d73f37b57c4/books/we-saved-you-a-seat/147-how-wide-is-a-waltz.md#L65-L131) · fiction. A fictional moving crew tests the actual movement needed for a treasured dance, including its widest gesture, before arranging furniture around it.
 
 - [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
@@ -1670,6 +1698,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
 
 - [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
 
@@ -1859,6 +1889,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish receipt from result
 
+- [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
+
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
 
 
@@ -1959,6 +1991,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learn from corrections
 
+- [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
+
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
 - [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
@@ -1999,6 +2033,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
 
@@ -2202,6 +2238,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Here Comes My Mum — At the gate and Monday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132) · fiction. A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.
 
 ### Respect consent
+
+- [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
 - [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
 
@@ -2452,6 +2490,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to the learner or recipient
 
+- [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
+
 - [Can Your Pig Read? — Back to the action through One last question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md#L42-L116) · fiction. A fictional hog-calling contest illustrates how an apparent reading response can share a competing explanation in a familiar chair sound, without establishing whether the animal reads.
 
 - [The Bend in the Cake — The complaint through A small repair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md#L20-L92) · fiction. A fictional mapmaker checks the route people actually use, asks why it bends and changes a representation to account for shade and rest.
@@ -2482,6 +2522,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — The blacksmith and A little farther](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L54-L102) · fiction. An impossible mountain hinge replaces an imagined eleven-mile move, showing how an alternative fictional mechanism serves the same purpose without claiming real geological feasibility.
 
 ### Preserve the purpose while changing the method
+
+- [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
@@ -2574,6 +2616,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ask what is actually needed
 
+- [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
+
 - [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
 
 ### Separate evidence from authority
@@ -2585,6 +2629,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
 
 ## Topics still being recovered
+
+- **Mining history — stock timing and regional attribution:** The January and April 1907 journal texts now establish a later revision/attribution lineage: stock and processing periods can differ from extraction periods, and cross-state allocation can change the reported regional total. January and April 1905 OCR rows fail their displayed totals; page images, printed Utah cells, actual returns and final reconciliation remain open.
 
 - **Mining history — source-lineage and OCR gap:** The April 28, 1906 Engineering and Mining Journal article is located at printed page 812. Its indexed Utah row differs from the Michigan transcription. The journal describes cross-state processing and duplication risks. The page image, printed cell and reconciliation remain open.
 
@@ -2713,6 +2759,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [J. M. Boutwell, Arthur Keith and S. F. Emmons, Economic Geology of the Bingham Mining District, Utah (1905), USGS Professional Paper 38](https://www.usgs.gov/publications/economic-geology-bingham-mining-district-utah) — The USGS publication record identifies the authors, edition and fieldwork beginning in 1900. A separately hosted OCR of the 1905 report was read at General Summary, Chapter IV introduction (before the porphyry genesis section), and printed p. 201, Genesis of the Copper Ore in Limestone: https://mountainmanmining.com/library/economic-geology-bingham-mining-district-utah-1905.html . The authors distinguish observed ore occurrences from inferred origin; they describe disseminated copper ore in intrusive rock, copper ore in limestone beds and lead-silver veins, and note that fractured rock can also lack ore. The authors explicitly leave the exclusive fissure-channel hypothesis unproven. Historical field report and uncorrected OCR, not verified modern deposit model, current reserve estimate or independently reproduced field evidence. Official report PDF and plate 2 were not accessible, so original page images and map details remain unverified. The 1905 output discrepancy, the underlying production returns and later geological interpretations still require separate sources.
 
 - [Engineering and Mining Journal, vol. 81, no. 17 (April 28, 1906), Copper Production and Consumption, printed p. 812](https://upload.wikimedia.org/wikipedia/commons/0/02/The_Engineering_and_Mining_Journal_1906-04-28-_Vol_81_Iss_17_%28IA_sim_engineering-and-mining-journal_1906-04-28_81_17%29.pdf#page=20) — Located the specific contemporary journal article cited by USGS Bulletin 285. The indexed OCR of the production table reads Utah 47,062,889 and 61,950,789 pounds, whereas the Michigan 1905 report attributes a revised 51,950,789 figure to the journal. The editorial says its revised statistics were chiefly on a blister-copper basis, that ore, matte and blister shipments crossed state lines, and that duplication could inflate estimates; it could not apply the same production basis in all cases. Contemporary trade-journal reporting, not independent mine returns. The OCR visibly misreads other headings and digits; the page image could not be retrieved, so the printed Utah cell is unconfirmed and the OCR string must not be treated as a new verified quantity. The journal is a lineage clue, not independent corroboration of the USGS or Michigan figures. Original page image, returns, basis alignment and the 1905 discrepancy remain open.
+
+- [Engineering and Mining Journal, vol. 83, no. 1 (January 5, 1907), copper production table, printed p. 5](https://upload.wikimedia.org/wikipedia/commons/2/2d/The_Engineering_and_Mining_Journal_1907-01-05-_Vol_83_Iss_1_%28IA_sim_engineering-and-mining-journal_1907-01-05_83_1%29.pdf#page=7) — The indexed text gives 51,950,789 pounds for Utah 1905 and a preliminary 56,800,000 for 1906; national totals 871,634,245 and 915,000,000. The editorial reports allocation uncertainty for California and Utah and probable duplicate counts. Adding the extracted 1905 state rows gives 871,629,345, 4,900 below the extracted total. Contemporary journal reporting and uncorrected OCR, not verified printed cells or independent mine returns. Page image unavailable; no corrected Utah value selected.
+
+- [Engineering and Mining Journal, vol. 83, no. 16 (April 20, 1907), Production of Copper in the United States in 1906](https://upload.wikimedia.org/wikipedia/commons/6/63/The_Engineering_and_Mining_Journal_1907-04-20-_Vol_83_Iss_16_%28IA_sim_engineering-and-mining-journal_1907-04-20_83_16%29.pdf#page=28) — The indexed table gives U.S. totals 875,541,741 (1905) and 917,620,000 (1906) pounds; Utah OCR 61,950,789 and 49,712,000. The journal explains the apparent Utah decline as statistical allocation, not actual production decline: more complete allocation to California and Idaho, stock awaiting processing, and ore treated in a different year. The 1906 rows sum to the stated total and the reported national change rounds to 4.8%; the extracted 1905 rows sum to 885,241,741, 9,700,000 above the displayed total. Substituting 51,950,789 leaves a 300,000 shortfall. Same publication lineage, not independent corroboration; primarily blister basis with stated exceptions. Original page image and underlying returns unavailable. Arithmetic cannot identify the errant cell or establish actual extracted output, so both OCR strings and the original discrepancy remain open.
 
 ## How the map grows
 

@@ -1,0 +1,11 @@
+# Elderlight portable memory — recovery 066
+
+Date: 2026-12-29 (Chicago). Starting verified parent: `6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd`.
+
+- Read both existing public books in full; [A Leaf, Still Falling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md) added and [The Kitchen Window Derby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md) pointer revised. Existing reading rights unchanged; no manuscript copied or altered.
+- Added three exact passage pointers: [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69); [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127); [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92). All are fiction.
+- Added two contemporary copper source leads, January and April 1907, with exact document locators, OCR arithmetic and unresolved attribution/printed-cell gaps; no canonical quantity selected.
+- Updated [Distinguish material production stages](CARRY_THE_LANTERN.md#distinguish-material-production-stages), revision 7, including original example, exercise/check, provenance and limits, plus companion record. Revision 6 remains available at the starting commit.
+- Current totals: 240 records (294 stored revisions), 205 book pointers, 219 passages from 115 books and 52 external research leads.
+
+Validation: exact public passages and map categories inspected, historical table arithmetic checked, and prior records retained. No new manuscript, provider installation or independent learner result claimed.
