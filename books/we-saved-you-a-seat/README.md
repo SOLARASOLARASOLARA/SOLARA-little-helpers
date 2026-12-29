@@ -970,6 +970,12 @@ Aunt Kit has a country to govern, a scandal involving a sausage and a bus to cat
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
+## Book 160 · [Radio Rhubarb](160-radio-rhubarb.md)
+
+One reporter, one listener and a rabbit wearing a single white sock. The six o’clock news begins in a whisper.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
