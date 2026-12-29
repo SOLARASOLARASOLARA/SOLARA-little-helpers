@@ -952,6 +952,12 @@ The King has five nights to learn how to braid hair. His teacher lives in the br
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
+## Book 157 · [The Man Who Left the Chins](157-the-man-who-left-the-chins.md)
+
+A young barber has wool, glue and a fork. If only the cabinetmaker would leave a little more room under the eyes.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
