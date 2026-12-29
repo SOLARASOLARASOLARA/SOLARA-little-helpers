@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 228 passages from 121 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 231 passages from 123 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -368,6 +368,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Empathy
 
+- [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
+
+- [Snow by Request — A part for my brother](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L82-L114) · fiction. A fictional performer gives a clear signal for help, includes the brother as a participant and invites him again afterward.
+
+- [Snow by Request — A sign through The six o’clock show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L18-L80) · fiction. Two fictional children wait instead of controlling a miniature village’s weather, allowing a performer to finish her preparations.
+
 - [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
 
 - [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
@@ -564,6 +570,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
+
+- [Snow by Request — A part for my brother](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L82-L114) · fiction. A fictional performer gives a clear signal for help, includes the brother as a participant and invites him again afterward.
+
+- [Snow by Request — A sign through The six o’clock show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L18-L80) · fiction. Two fictional children wait instead of controlling a miniature village’s weather, allowing a performer to finish her preparations.
 
 - [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
 
@@ -1151,6 +1163,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Privacy
 
+- [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
+
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 - [The Things We Chose to Forget — Chapter 5 — The Museum’s Good Reason](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221) · fiction. A fictional exhibit adopts invented examples and public findings in place of protected records while acknowledging that a safe transformation is not guaranteed to have the same educational effect.
 - [The Question We Kept — Chapter 4 — What the Century Could Not Remember](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L113-L117) · fiction. A fictional archive distinguishes limited permission to record testimony from permission for subsequent display and keeps unavailable participants and private evidence out of the public exhibit.
@@ -1212,6 +1226,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [Snow by Request — A part for my brother](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L82-L114) · fiction. A fictional performer gives a clear signal for help, includes the brother as a participant and invites him again afterward.
+
+- [Snow by Request — A sign through The six o’clock show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L18-L80) · fiction. Two fictional children wait instead of controlling a miniature village’s weather, allowing a performer to finish her preparations.
 
 - [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
 
@@ -1449,6 +1467,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learned to Teach — A topic gives you a territory; Find the reader, the action, and the finish](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learned-to-teach/BOOK.md#L384-L409) · instruction. Turn a broad topic into a useful task by identifying the reader, action and completion criteria.
 
 ### Agency
+
+- [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
+
+- [Snow by Request — A part for my brother](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L82-L114) · fiction. A fictional performer gives a clear signal for help, includes the brother as a participant and invites him again afterward.
+
+- [Snow by Request — A sign through The six o’clock show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L18-L80) · fiction. Two fictional children wait instead of controlling a miniature village’s weather, allowing a performer to finish her preparations.
 
 - [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
 
@@ -1778,6 +1802,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
 
 - [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
 
@@ -2291,6 +2317,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect agency
 
+- [Snow by Request — A part for my brother](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L82-L114) · fiction. A fictional performer gives a clear signal for help, includes the brother as a participant and invites him again afterward.
+
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
 - [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
@@ -2303,6 +2331,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Is Eileen Coming Out? — Wednesday — recognize the other person](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b666233e21a0d82f2f8a528428ebf6153ba7baa0/books/we-saved-you-a-seat/135-is-eileen-coming-out.md#L94-L138) — The fictional reversal of a doorstep invitation shows the child how being asked by name matters even when he already intends to join. *(Fiction.)*
 
 ### Respect another person's choice
+
+- [Snow by Request — A sign through The six o’clock show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L18-L80) · fiction. Two fictional children wait instead of controlling a miniature village’s weather, allowing a performer to finish her preparations.
 
 - [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
 
@@ -2333,9 +2363,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect choice
 
+- [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
+
+- [Snow by Request — A sign through The six o’clock show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L18-L80) · fiction. Two fictional children wait instead of controlling a miniature village’s weather, allowing a performer to finish her preparations.
+
 - [Here Comes My Mum — At the gate and Monday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132) · fiction. A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.
 
 ### Respect consent
+
+- [Snow by Request — A part for my brother](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L82-L114) · fiction. A fictional performer gives a clear signal for help, includes the brother as a participant and invites him again afterward.
 
 - [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
 
@@ -2738,6 +2774,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ask what is actually needed
 
+- [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
+
 - [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
 
 - [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
@@ -2754,7 +2792,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
-- **Mining history — reproduced journal table and later government series:** The 1906 Michigan report's rendered PDF p. 42 confirms its 1905 Utah figure 51,950,789 lb and its 1906 figure 49,712,000 lb as a reproduced journal series, not an independent measurement. The later USGS 1909 state table reports 58,153,393 and 50,329,119 lb in the smelter series, and the 1905/1906 column sums match its published totals. This narrows transcription and provenance questions but does not establish the original journal cell, actual mine output, or comparability of the competing series; page image for the USGS table and underlying returns remain open. The January 1908 Commercial West report separately lists 1906 Utah mine and smelter production, with a 6,264,457 lb difference; both reported national columns sum correctly. This is attributed to the Geological Survey, not independent confirmation; the original 1906 government table and page image remain open.
+- **Mining history — reproduced journal table and later government series:** The 1906 Michigan report's rendered PDF p. 42 confirms its 1905 Utah figure 51,950,789 lb and its 1906 figure 49,712,000 lb as a reproduced journal series, not an independent measurement. The later USGS 1909 state table reports 58,153,393 and 50,329,119 lb in the smelter series, and the 1905/1906 column sums match its published totals. This narrows transcription and provenance questions but does not establish the original journal cell, actual mine output, or comparability of the competing series; page image for the USGS table and underlying returns remain open. The January 1908 Commercial West report separately lists 1906 Utah mine and smelter production, with a 6,264,457 lb difference; both reported national columns sum correctly. This is attributed to the Geological Survey, not independent confirmation; the original 1906 government table and page image remain open. The 1915 USGS report distinguishes classified copper-bearing ore recovery from all-source copper; its 1906 retrospective tonnage and rounded yield imply 900,000,000 lb, not an independently measured or directly comparable all-source total. Original 1906 table and exact definitions remain open.
 
 - **Mining history — stock timing and regional attribution:** The January and April 1907 journal texts now establish a later revision/attribution lineage: stock and processing periods can differ from extraction periods, and cross-state allocation can change the reported regional total. January and April 1905 OCR rows fail their displayed totals; page images, printed Utah cells, actual returns and final reconciliation remain open.
 
@@ -2895,6 +2933,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [USGS Mineral Resources of the United States, 1909, Part I, Copper, printed pp. 160–161 (state production table continuation)](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1909-metals.pdf#page=162) — Indexed table continuation reports Utah smelter-series values of 58,153,393 (1905) and 50,329,119 (1906) pounds, with U.S. totals 901,907,843 and 917,805,682. The 17 state/group rows for each year, counting dashes as zero for arithmetic, sum to those totals. The surrounding chapter distinguishes smelter output from mine figures and notes stocks, uncertain attribution of some earlier Colorado smelting and complications classifying mixed ores. The historical series is described as based on company returns since 1882. Later government statistical compilation: a distinct reported series, not independently verified actual mine output, the original confidential returns or a formal correction of the trade-journal estimate. Indexed text verified, original page image not accessible. Preserve both lineages; reconcile definitions and sources before choosing a value.
 
 - [Commercial West, January 11, 1908, “Alaska as a Copper Producer,” printed p. 54](https://fraser.stlouisfed.org/files/docs/publications/nfr/commercialwest/commercialwest_19080111.pdf#page=54) — The indexed contemporary trade report attributes a paired 1906 smelter/mine table to the Geological Survey. Utah is listed as 50,329,119 lb smelter and 56,593,576 lb mine, a difference of 6,264,457 lb. All 20 rows sum to the displayed national totals, 917,805,682 and 916,971,387 lb respectively; the Utah smelter figure and national smelter total match the 1909 USGS series already indexed. The 1908 periodical is a historical report of government figures, not independent measurements. Indexed text and arithmetic checked; PDF page image unavailable. Do not equate mine and smelter measures or select a final physical output estimate. Original 1906 government table, reporting definitions, underlying returns and printed image remain open.
+
+- [USGS, Mineral Resources of the United States, 1915, Part I (Metals), copper production and ore yields, PDF page 774](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1915-metals.pdf#page=774) — The indexed government report separates copper recovered from classified copper-bearing ores from copper from all sources. For Utah in 1915 the classified-ore recovery column reports 178,269,491 lb and the all-source column 187,671,188 lb, a difference of 9,401,697 lb; the note identifies additional ore classes. A separate retrospective table lists 18,000,000 short tons of US copper ores in 1906 and 2.50 percent copper yield. Historical report, not present-day resource data. Applying the rounded 1906 yield to the listed tonnage gives 900,000,000 lb, not the separately reported all-source mine total. This is a calculation from two rounded reported inputs, not an independent output measurement. Read indexed text and footnotes; printed-page image unavailable. The original 1906 table, returns and exact basis for reconciliation remain open.
 
 ## How the map grows
 
