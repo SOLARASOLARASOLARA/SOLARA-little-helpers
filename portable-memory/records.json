@@ -4887,6 +4887,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/105-a-tree-for-mr-perch.md ; text blob a7f6502b6f6bd08b0c27111af64014b00c1fb964; pinned/current text and relevant rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-106",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Mile Twenty-Seven",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "relationships",
+        "kindness"
+      ],
+      "body": "Complete existing public reading edition. A child returns the care received by runners to a tired volunteer, adapting a water stop into a place to finish the day. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/106-mile-twenty-seven.md ; text blob 0641998a0b55fe6bd89f9a9a5bc7e86501ad7d39; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-018",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Last Train to Bed",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "relationships",
+        "observation"
+      ],
+      "body": "Complete existing public reading edition. Two children relocate a miniature railway house so their father, now working evenings, can see its familiar light and a new view. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/018-the-last-train-to-bed.md ; text blob 0c743e633b42ac69e1ba97407fb55a7eaa63690e; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
