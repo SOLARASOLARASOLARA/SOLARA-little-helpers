@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 210 passages from 110 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 213 passages from 112 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -171,6 +171,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Creativity
 
+- [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
+
+
 - [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
 
 
@@ -207,6 +210,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Design
+
+- [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
+
 
 - [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
 
@@ -258,6 +264,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 
 ### Economics
+
+- [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
+
 
 - [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
 
@@ -426,6 +435,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Environmental monitoring
 
+- [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
+
+
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
 
 
@@ -463,6 +475,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Evidence
 
+- [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
+
+
 - [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
 
 
@@ -499,6 +514,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
+
+
+- [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
+
+
+- [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
+
 
 - [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
 
@@ -746,6 +770,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Governance
 
+- [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
+
+
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
 
 
@@ -856,6 +883,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
 
 ### Learning
+
+- [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
+
+
+- [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
+
 
 - [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
 
@@ -1081,6 +1114,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
+
+
+- [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
+
 
 - [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
 
@@ -1401,6 +1440,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to different abilities
 
+- [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
+
+
 - [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
 
 
@@ -1444,6 +1486,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check coverage before generalizing
 
+- [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
+
+
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: monitoring coverage and corrections](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L263-L267) · fiction. A fictional reporting rule requires a coverage review for new infrastructure, preserves old time series, and keeps failures, uncertainty and corrections connected to public findings.
 
 - [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
@@ -1457,6 +1502,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: sample season and coverage](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L568-L590) · fiction. An imagined harbor study observes changed sediment biology after an earlier seasonal survey, distinguishing a reason to investigate from a measured foundation or damping coefficient.
 
 ### Check evidence
+
+- [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
+
 
 - [The Bend in the Cake — The complaint through A small repair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md#L20-L92) · fiction. A fictional mapmaker checks the route people actually use, asks why it bends and changes a representation to account for shade and rest.
 
@@ -1507,6 +1555,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) · fiction. A fictional novice's explanation fails when the reader cannot see the example, showing why access to a reference must be checked rather than assumed.
 
 ### Check scope of authority
+
+- [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
+
 
 - [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
 
@@ -1589,6 +1640,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
+
 
 - [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
 
@@ -1773,6 +1827,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish receipt from result
 
+- [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
+
+
 - [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
 
 
@@ -1868,6 +1925,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learn from corrections
 
+- [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
+
+
 - [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
 
 
@@ -1903,6 +1963,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
+
 
 - [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
 
@@ -2473,8 +2536,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
 
+### Check the requested scope of help
+
+- [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
 
 ## Topics still being recovered
+
+- **Mining history — source-lineage and OCR gap:** The April 28, 1906 Engineering and Mining Journal article is located at printed page 812. Its indexed Utah row differs from the Michigan transcription. The journal describes cross-state processing and duplication risks. The page image, printed cell and reconciliation remain open.
 
 - **Mining history — Bingham geology and limits of inference:** The 1905 Bingham Professional Paper 38 publication record and selected OCR sections now supply historical geological observations and explicitly qualified ore-genesis hypotheses. Official original page images, maps, underlying field records, later interpretation and the 1905 statewide output reconciliation remain open.
 
@@ -2599,6 +2667,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [USGS, Mineral Resources of the United States, 1915, Part I (Metals), Copper — Utah, printed pp. 710–711](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1915-metals.pdf#page=814) — Read indexed text on printed pp. 710–711: Utah's reported blister copper output was 175,177,695 pounds in 1915 and 160,589,660 in 1914. A separate district table gives Bingham output at 165,000,000 pounds in 1915. The report distinguishes limestone replacement ore from mineralization distributed through altered porphyry and quartzite. It links the working grade of replacement ore to the copper price and reports 1915 yield of about 2.10 percent copper for that ore type. Contemporary historical report, not current mineral resource or reserve data. State blister output, district output, ore grade, contained metal and recovery are different measures. The district table's production-stage definition, underlying returns, original 1905 table, visual scans and reconciliation of the conflicting 1905 statewide estimates remain unverified.
 
 - [J. M. Boutwell, Arthur Keith and S. F. Emmons, Economic Geology of the Bingham Mining District, Utah (1905), USGS Professional Paper 38](https://www.usgs.gov/publications/economic-geology-bingham-mining-district-utah) — The USGS publication record identifies the authors, edition and fieldwork beginning in 1900. A separately hosted OCR of the 1905 report was read at General Summary, Chapter IV introduction (before the porphyry genesis section), and printed p. 201, Genesis of the Copper Ore in Limestone: https://mountainmanmining.com/library/economic-geology-bingham-mining-district-utah-1905.html . The authors distinguish observed ore occurrences from inferred origin; they describe disseminated copper ore in intrusive rock, copper ore in limestone beds and lead-silver veins, and note that fractured rock can also lack ore. The authors explicitly leave the exclusive fissure-channel hypothesis unproven. Historical field report and uncorrected OCR, not verified modern deposit model, current reserve estimate or independently reproduced field evidence. Official report PDF and plate 2 were not accessible, so original page images and map details remain unverified. The 1905 output discrepancy, the underlying production returns and later geological interpretations still require separate sources.
+
+- [Engineering and Mining Journal, vol. 81, no. 17 (April 28, 1906), Copper Production and Consumption, printed p. 812](https://upload.wikimedia.org/wikipedia/commons/0/02/The_Engineering_and_Mining_Journal_1906-04-28-_Vol_81_Iss_17_%28IA_sim_engineering-and-mining-journal_1906-04-28_81_17%29.pdf#page=20) — Located the specific contemporary journal article cited by USGS Bulletin 285. The indexed OCR of the production table reads Utah 47,062,889 and 61,950,789 pounds, whereas the Michigan 1905 report attributes a revised 51,950,789 figure to the journal. The editorial says its revised statistics were chiefly on a blister-copper basis, that ore, matte and blister shipments crossed state lines, and that duplication could inflate estimates; it could not apply the same production basis in all cases. Contemporary trade-journal reporting, not independent mine returns. The OCR visibly misreads other headings and digits; the page image could not be retrieved, so the printed Utah cell is unconfirmed and the OCR string must not be treated as a new verified quantity. The journal is a lineage clue, not independent corroboration of the USGS or Michigan figures. Original page image, returns, basis alignment and the 1905 discrepancy remain open.
 
 ## How the map grows
 

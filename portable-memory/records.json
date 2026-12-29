@@ -5229,6 +5229,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md ; text blob 99c297b65c32ee5565ad6b62ef739a8cdb7f9404; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-153",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Forecast for Little Wick",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "creativity",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A child makes a weather game with a missing puzzle piece and learns why sitting together matters more than completing the puzzle at once. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md ; text blob 6f2234f9731429b1fdb1a12e41cabbc893e1e1d2; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-025",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Jug for Two",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "design",
+        "learning"
+      ],
+      "body": "Complete existing public reading edition. A pottery customer demonstrates an unexpected use of a dribbling jug, leading to a different commission. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md ; text blob b2ff7c1295f7ea523c33b60b2833cec62648a785; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
