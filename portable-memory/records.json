@@ -4849,6 +4849,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md ; text blob 08c96483da2465b23fef098bc13990c3a49cd330; pinned/current text and relevant rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-146",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Up You Come, Grandad",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "relationships",
+        "empathy"
+      ],
+      "body": "Complete existing public reading edition. A child and her family use the rise of a canal lock to recreate a familiar affectionate ritual for her grandfather. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4bc0bc56d95db6c9bd93f861db9b72ef93d2241/books/we-saved-you-a-seat/146-up-you-come-grandad.md ; text blob 7e5a45236dd41efa6a2629bdd4c431e2efad1756; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-105",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Tree for Mr. Perch",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "relationships",
+        "creativity"
+      ],
+      "body": "Complete existing public reading edition. A child and aunt adapt a familiar aquarium visit into a shared, changing paper-tree ritual. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/105-a-tree-for-mr-perch.md ; text blob a7f6502b6f6bd08b0c27111af64014b00c1fb964; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
