@@ -892,6 +892,12 @@ Rose would like to pick up her grandad. The water at Lock Nine is happy to help,
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 147 · [How Wide Is a Waltz?](147-how-wide-is-a-waltz.md)
+
+Kit has put a waltz on the moving list. Before the sofa comes upstairs, the movers need to know how much room it takes.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
