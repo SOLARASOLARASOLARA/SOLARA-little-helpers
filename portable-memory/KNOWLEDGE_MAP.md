@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 234 passages from 125 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 237 passages from 127 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -178,6 +178,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Creativity
+
+- [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
+
+- [Aunt Dot in the Spoon — The answer through Hold still](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md#L24-L88) · fiction. A fictional child changes an idea for including the photographer after learning that she wants to keep taking pictures.
 
 - [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
 
@@ -373,6 +377,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
+
+- [The Applause in Lane Three — A question of arrangements through The length](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L40-L102) · fiction. A fictional swimmer asks for a ceremony on her own terms, and her companions adapt the entrance, speech and prize.
+
+- [Aunt Dot in the Spoon — The answer through Hold still](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md#L24-L88) · fiction. A fictional child changes an idea for including the photographer after learning that she wants to keep taking pictures.
 
 - [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
 
@@ -580,6 +590,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
+
+- [The Applause in Lane Three — A question of arrangements through The length](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L40-L102) · fiction. A fictional swimmer asks for a ceremony on her own terms, and her companions adapt the entrance, speech and prize.
+
+- [Aunt Dot in the Spoon — The answer through Hold still](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md#L24-L88) · fiction. A fictional child changes an idea for including the photographer after learning that she wants to keep taking pictures.
 
 - [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
 
@@ -1243,6 +1259,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Relationships
 
+- [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
+
+- [The Applause in Lane Three — A question of arrangements through The length](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L40-L102) · fiction. A fictional swimmer asks for a ceremony on her own terms, and her companions adapt the entrance, speech and prize.
+
+- [Aunt Dot in the Spoon — The answer through Hold still](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md#L24-L88) · fiction. A fictional child changes an idea for including the photographer after learning that she wants to keep taking pictures.
+
 - [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
 
 - [The Sea Is Late — Half past four through The job](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md#L34-L82) · fiction. A fictional sibling separates a shared goal from its location and helps rebuild a castle where the children can watch the sea arrive.
@@ -1487,6 +1509,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learned to Teach — A topic gives you a territory; Find the reader, the action, and the finish](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learned-to-teach/BOOK.md#L384-L409) · instruction. Turn a broad topic into a useful task by identifying the reader, action and completion criteria.
 
 ### Agency
+
+- [The Applause in Lane Three — A question of arrangements through The length](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L40-L102) · fiction. A fictional swimmer asks for a ceremony on her own terms, and her companions adapt the entrance, speech and prize.
 
 - [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
 
@@ -2178,6 +2202,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
+
 - [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
 
 - [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
@@ -2670,6 +2696,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to the learner or recipient
 
+- [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
+
+- [The Applause in Lane Three — A question of arrangements through The length](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L40-L102) · fiction. A fictional swimmer asks for a ceremony on her own terms, and her companions adapt the entrance, speech and prize.
+
+- [Aunt Dot in the Spoon — The answer through Hold still](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md#L24-L88) · fiction. A fictional child changes an idea for including the photographer after learning that she wants to keep taking pictures.
+
 - [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
 
 - [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
@@ -2807,6 +2839,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
 ### Ask what is actually needed
+
+- [The Applause in Lane Three — A question of arrangements through The length](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L40-L102) · fiction. A fictional swimmer asks for a ceremony on her own terms, and her companions adapt the entrance, speech and prize.
+
+- [Aunt Dot in the Spoon — The answer through Hold still](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md#L24-L88) · fiction. A fictional child changes an idea for including the photographer after learning that she wants to keep taking pictures.
 
 - [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
 

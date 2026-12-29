@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "234 verified passage pointers from 125 books; not exhaustive",
+  "coverage": "237 verified passage pointers from 127 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -5299,6 +5299,72 @@
       "teaches": "A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112"
+    },
+    {
+      "id": "aunt-dot-include-the-photographer",
+      "book": "Aunt Dot in the Spoon",
+      "section": "The answer through Hold still",
+      "path": "books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 24,
+      "end_line": 88,
+      "subjects": [
+        "Fiction",
+        "Creativity",
+        "Empathy",
+        "Relationships"
+      ],
+      "lessons": [
+        "Ask what is actually needed",
+        "Adapt to the learner or recipient"
+      ],
+      "teaches": "A fictional child changes an idea for including the photographer after learning that she wants to keep taking pictures.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md#L24-L88"
+    },
+    {
+      "id": "lane-three-quiet-celebration",
+      "book": "The Applause in Lane Three",
+      "section": "A question of arrangements through The length",
+      "path": "books/we-saved-you-a-seat/158-the-applause-in-lane-three.md",
+      "source_commit": "f600f6c3861e5723f2adf86a70a5bf65f662b6e7",
+      "start_line": 40,
+      "end_line": 102,
+      "subjects": [
+        "Fiction",
+        "Empathy",
+        "Relationships",
+        "Agency"
+      ],
+      "lessons": [
+        "Ask what is actually needed",
+        "Adapt to the learner or recipient"
+      ],
+      "teaches": "A fictional swimmer asks for a ceremony on her own terms, and her companions adapt the entrance, speech and prize.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L40-L102"
+    },
+    {
+      "id": "lane-three-underwater-applause",
+      "book": "The Applause in Lane Three",
+      "section": "Under the surface",
+      "path": "books/we-saved-you-a-seat/158-the-applause-in-lane-three.md",
+      "source_commit": "f600f6c3861e5723f2adf86a70a5bf65f662b6e7",
+      "start_line": 104,
+      "end_line": 130,
+      "subjects": [
+        "Fiction",
+        "Creativity",
+        "Empathy",
+        "Relationships"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Adapt to the learner or recipient"
+      ],
+      "teaches": "A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130"
     }
   ],
   "pending_topics": [

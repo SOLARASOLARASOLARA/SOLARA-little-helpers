@@ -5567,6 +5567,46 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md ; text blob cf72fd008894a3d0db6128195c6d121096992c43; pinned/current text and series reading notice reviewed.",
       "status": "documented",
       "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
+    },
+    {
+      "id": "seat-035",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Aunt Dot in the Spoon",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "learning",
+        "empathy",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A child notices the family photographer is absent from the album and finds a way to include her without taking away the job she enjoys. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md ; text blob 3f06b30b0f7a0e1c8c59513cf137fd08c4534d15; pinned/current text and series reading notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
+    },
+    {
+      "id": "seat-158",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Applause in Lane Three",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "learning",
+        "empathy",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. June learns to swim a length and asks for a grand but very quiet ceremony; her companions find a way to celebrate on her terms. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md ; text blob f3c429c9450158cfd916fe6e34db98d0ecc269a2; pinned/current text and series reading notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
     }
   ]
 }
