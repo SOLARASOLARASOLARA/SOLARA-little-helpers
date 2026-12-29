@@ -886,6 +886,12 @@ You can’t see France from the old lighthouse. You can see Mum with her yellow 
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 146 · [Up You Come, Grandad](146-up-you-come-grandad.md)
+
+Rose would like to pick up her grandad. The water at Lock Nine is happy to help, although it will have to lift eleven pots of geraniums as well.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
