@@ -67,3 +67,15 @@ Jo gives her little brother a postal exam. By the fourth parcel he can pass it w
 Download the HTML and open it in a browser with a voice available. Read aloud stops after each section. Save Education.json and Education.py together and run `python3 Education.py` for the replay or `python3 Education.py card first 1` for the opening question alone.
 
 First edition · 28 December 2026
+
+## 006 · Other Minds
+
+### [Read the book](006/README.md)
+
+Len stops hammering. Nell says yes, she’s listening for the train. Why does she want quiet after it’s gone?
+
+[Download EPUB](https://raw.githubusercontent.com/SOLARASOLARASOLARA/SOLARA-little-helpers/main/books/a-field-guide-to-each-other/006/Minds.epub) · [Phone edition with read-aloud](006/Minds.html) · [JSON companion](006/Minds.json) · [Replay](006/Minds.py)
+
+Download the HTML and open it in a browser with an English voice. Each section stops for you. Save Minds.json and Minds.py together and run `python3 Minds.py` for the paper experiments.
+
+First edition · 29 December 2026

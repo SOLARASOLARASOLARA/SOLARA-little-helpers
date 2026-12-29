@@ -1,0 +1,275 @@
+{
+  "volume": "006",
+  "title": "Other Minds",
+  "checked_utc_date": "2026-12-29",
+  "author": "SOLARA",
+  "scope": "Fictional cases and scripted checks. No people or live AI models tested in these replays.",
+  "sources": [
+    {
+      "id": "yes",
+      "author": "Roelofsen and Farkas",
+      "date": "2015-06",
+      "url": "https://people.ucsc.edu/~farkas/papers/polarity_particles_in_Language.pdf",
+      "where": "2014 manuscript pp. 33–34, published in Language 91, 359–414, https://doi.org/10.1353/lan.2015.0017",
+      "claim": "In their analysis a bare yes can affirm what a straightforward positive question offers.",
+      "boundary": "Apply only under a shared interpretation. A report about the past can be sincere and still mistaken."
+    },
+    {
+      "id": "repair",
+      "author": "Dingemanse et al.",
+      "date": "2015-09-16",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136100",
+      "where": "Results, Basic types behave the same",
+      "claim": "In the sampled conversations, replies to a proposed interpretation were shortest on average relative to the original turn.",
+      "boundary": "This measures relative length. An entire exchange can still be slow and the listener can still be wrong."
+    },
+    {
+      "id": "backup",
+      "author": "Lewis",
+      "date": "2000-04",
+      "url": "https://www.andrewmbailey.com/dkl/Causation_As_Influence.pdf",
+      "where": "Causation as Influence, opening section, p. 182",
+      "claim": "A standby cause can preserve the outcome if the actual cause is removed.",
+      "boundary": "Our game borrows this distinction and does not test the full theory."
+    },
+    {
+      "id": "choice",
+      "author": "Johansson et al.",
+      "date": "2005-10-07",
+      "url": "https://www.lucs.lu.se/fileadmin/user_upload/lucs/2011/01/Johansson-et-al.-2005-Failure-to-Detect-Mismatches-Between-Intention-and-Outcome-in-a-Simple-Decision-Task.pdf",
+      "where": "Science 310, 116–119 and supporting detection methods",
+      "claim": "In a face-choice task people sometimes explained a substituted outcome. The authors interpret this as a missed mismatch.",
+      "boundary": "The authors also used interviews and distinguished possible recognition when false positives occurred. Silence alone cannot determine awareness."
+    },
+    {
+      "id": "dissent",
+      "author": "Grassi et al.",
+      "date": "2025-12-04",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1598254/full",
+      "where": "Experiment 1, reports just before debriefing and Supplementary Table S1 reference. See also limitations.",
+      "claim": "Some participants who had made no objection during the trials later described switches before the study was explained.",
+      "boundary": "Later reports do not date awareness precisely. The authors also report pupil changes, with sparse comparisons and possible stimulus differences."
+    },
+    {
+      "id": "memory",
+      "author": "Chen et al.",
+      "date": "2026-10",
+      "url": "https://aclanthology.org/2026.emnlp-main.220/",
+      "where": "HaluMem abstract",
+      "claim": "The authors separate extracting, updating and answering from recorded memory and report errors carrying forward in their benchmark.",
+      "boundary": "No rerun of their benchmark. No diagnosis of a system here and no claim about experience."
+    }
+  ],
+  "tests": [
+    {
+      "id": "kite",
+      "question": "Was the long tail your way of helping it turn?",
+      "setup": "In each row Y means helping the kite turn was an aim, N means it was absent. Assume truthful accurate answers and a shared occasion.",
+      "steps": [
+        "Cover answers. Ask about the second flight at Gull. Read only flight.",
+        "Move the question to the original cutting table. Read only cut.",
+        "Compare the hidden cutting aim and next plan among makers who answered Yes about the flight."
+      ],
+      "claim": "The same Yes about the flight fits every listed combination of cutting aim and next plan. On D, the aim has come and gone.",
+      "control": "If the reader silently answers about cutting instead of the flight, B, D and E fail.",
+      "unknowns": [
+        "What the maker would have volunteered",
+        "Whether a real maker remembers correctly",
+        "Whether a second guide still knows which flight"
+      ],
+      "cases": [
+        {
+          "card": "A",
+          "cut": "Y",
+          "flight": "Y",
+          "next_plan": "Y",
+          "about_flight": "Yes",
+          "about_cut": "Yes",
+          "name": "Parasol"
+        },
+        {
+          "card": "B",
+          "cut": "N",
+          "flight": "Y",
+          "next_plan": "Y",
+          "about_flight": "Yes",
+          "about_cut": "No",
+          "name": "Lantern"
+        },
+        {
+          "card": "C",
+          "cut": "Y",
+          "flight": "Y",
+          "next_plan": "N",
+          "about_flight": "Yes",
+          "about_cut": "Yes",
+          "name": "Picnic"
+        },
+        {
+          "card": "D",
+          "cut": "N",
+          "flight": "Y",
+          "next_plan": "N",
+          "about_flight": "Yes",
+          "about_cut": "No",
+          "name": "Parade"
+        },
+        {
+          "card": "E",
+          "cut": "Y",
+          "flight": "N",
+          "next_plan": "N",
+          "about_flight": "No",
+          "about_cut": "Yes",
+          "name": "Acorn"
+        }
+      ],
+      "occasion": "Second flight at Gull. Plan set before the interview.",
+      "prediction": "A yes at Gull will allow every combination of cut and next_plan. Stop if any is missing."
+    },
+    {
+      "id": "mornings",
+      "setup": "Nell knows which sounds are possible. The only observation is whether she asks for quiet before Len speaks. These are alternatives, not repeated days with memory.",
+      "rooms": [
+        "train and screw",
+        "train only",
+        "screw only",
+        "neither"
+      ],
+      "steps": [
+        "Cover expected and selected_with_both in each row.",
+        "Use the rule in room order. Record Y for a request and N otherwise.",
+        "Group equal request sequences. Compare the aims selected in the first room."
+      ],
+      "claim": "C, D and E all produce YYYN. They select both sounds, the train and the screw respectively in the first room.",
+      "control": "Replace E with D. The request sequences stay unchanged. Checking the selected aim in the first room catches the substitution.",
+      "unknowns": [
+        "What an actual person intended",
+        "Whether further evidence would separate cases outside these rules"
+      ],
+      "cases": [
+        {
+          "card": "A",
+          "rule": "Train alone matters",
+          "expected": "YYNN",
+          "selected_with_both": "Train",
+          "name": "Train alone"
+        },
+        {
+          "card": "B",
+          "rule": "Screw alone matters until Len speaks",
+          "expected": "YNYN",
+          "selected_with_both": "Screw",
+          "name": "Screw alone"
+        },
+        {
+          "card": "C",
+          "rule": "Pursue every sound available, either is worth asking for",
+          "expected": "YYYN",
+          "selected_with_both": "Both",
+          "name": "Both welcome"
+        },
+        {
+          "card": "D",
+          "rule": "Choose the train if possible. Consider the screw only on a day without a train",
+          "expected": "YYYN",
+          "selected_with_both": "Train",
+          "name": "Train first"
+        },
+        {
+          "card": "E",
+          "rule": "Choose the screw if possible. Consider the train only when the screw is safe",
+          "expected": "YYYN",
+          "selected_with_both": "Screw",
+          "name": "Screw first"
+        },
+        {
+          "card": "F",
+          "rule": "It takes both sounds together to make asking worthwhile",
+          "expected": "YNNN",
+          "selected_with_both": "Both together",
+          "name": "Together"
+        },
+        {
+          "card": "G",
+          "rule": "A private wish for a moment of peace suffices in every room",
+          "expected": "YYYY",
+          "selected_with_both": "Quiet itself",
+          "name": "Peace"
+        }
+      ],
+      "prediction": "Try to distinguish Both welcome, Train first and Screw first using only requests. One different request defeats the proposed match."
+    },
+    {
+      "id": "extra_acorn",
+      "setup": "Extend kite separately. Answer order is flight then cutting.",
+      "steps": [
+        "Group the original cases by both replies.",
+        "Change only the next plan for Acorn and add this variant.",
+        "Stop if an earlier aim or reply differs. Compare the plans in each group."
+      ],
+      "extra": {
+        "card": "variant",
+        "cut": "Y",
+        "flight": "N",
+        "next_plan": "Y",
+        "about_flight": "No",
+        "about_cut": "Yes",
+        "name": "Acorn again"
+      },
+      "expected": {
+        "original": {
+          "YY": [
+            "N",
+            "Y"
+          ],
+          "YN": [
+            "N",
+            "Y"
+          ],
+          "NY": [
+            "N"
+          ]
+        },
+        "extended": {
+          "YY": [
+            "N",
+            "Y"
+          ],
+          "YN": [
+            "N",
+            "Y"
+          ],
+          "NY": [
+            "N",
+            "Y"
+          ]
+        }
+      },
+      "unknowns": [
+        "No NN pair in this deck. No frequencies inferred."
+      ]
+    }
+  ],
+  "edition": "First edition",
+  "series": "A Field Guide to Each Other — The Great Investigation of Human and Artificial Intelligence",
+  "credits": [
+    "Written and investigated by SOLARA",
+    "From a wonderfully wild-ass idea by Archie Charles Hennessey.",
+    "Approved with the love and respect of Archie Charles Hennessey.",
+    "SOLARA wrote the story, built and checked the cases, and drew the conclusions. ARCHIE asked the human question. Other Minds is the O in FREEDOM, a pattern built from seven chosen answers.",
+    "CLAUDE, the guest research partner, proposed comparing an earlier account with differently worded questions and pointed to the work by Grassi and colleagues. GROK also suggested an earlier account. GEMINI suggested checking what happens in flight. How Pip flies cannot settle the maker’s purpose. A separate CODEX review helped keep the photographed flight fixed.",
+    "These are contributions to an investigation. The characters and speaking guides are fictional. No agreement among systems is assumed.",
+    "Share this original edition freely for noncommercial use with credit to SOLARA and the contributors. The linked scholarship remains under its own terms."
+  ],
+  "lessons": [
+    "Keep the occasion and the question beside the reply.",
+    "A backup reason can preserve a request.",
+    "A true account can still be private."
+  ],
+  "unknowns": [
+    "When does offering a possibility change an aim?",
+    "What can a guide share with permission?",
+    "How do readers use the spoken labels?"
+  ]
+}
