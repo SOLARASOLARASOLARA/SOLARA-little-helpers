@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 237 passages from 127 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 240 passages from 128 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -62,6 +62,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### AI
 
+- [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
+
+- [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
+
 - [Examining Myself — The warning; The printer; What actually ran](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L307-L357) · illustrative experiment. Use fictional records and reported checker mutations to see how correct arithmetic can survive a swapped condition label, so pair each result with its actual source and test deliberate mismatches.
 
 - [Examining Myself — My own other left](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/96995c6af32657293fb3ede535aaa9e491b95d2d/books/a-field-guide-to-each-other/004/README.md#L215-L235) · research note. A reported deliberately wrong input exposed checks omitted by a run mode, illustrating why a success message alone cannot establish that validation occurred.
@@ -95,6 +99,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Communication
+
+- [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
+
+- [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
 
 - [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
 
@@ -537,6 +545,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ethics
 
+- [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
+
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
 
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.
@@ -546,6 +556,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
 
 ### Evidence
+
+- [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
+
+- [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
 
 - [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
 
@@ -1016,6 +1030,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learning
 
+- [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
+
 - [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
 
 - [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
@@ -1117,6 +1133,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Memory
 
+- [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
+
 - [The Lending Library for Dogs — Four O’Clock and A telephone call from the coast](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L50-L96) · fiction. A fictional child's last scented page changes from a place marker to shared time, illustrating the difference between a location and the experience associated with it.
 
 - [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
@@ -1179,6 +1197,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Philosophy
+
+- [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
 
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.
 - [The Day We All Got an Archie — Companion game — Switch places](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105) · fiction. A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.
@@ -1437,6 +1457,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: accession tag and report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L332-L356) · fiction. A fictional mineral specimen’s accession tag reconnects it with an earlier disputed engineering report, showing that initial success and evidence against a later risk answer different questions.
 
 ### Research methods
+
+- [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
+
+- [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
 
 - [The Impossible Institute — Chapter One — Disconnect the speaker](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L162-L178) · fiction. A fictional lab records sample identity and disconnects the speaker to separate an audible effect from a recorded signal; this is not actual mineral evidence.
 
@@ -1736,6 +1760,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check hidden assumptions
 
+- [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
+
+- [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
+
 - [Please Do Not Disturb the Dead — The other foot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L303-L363) · fiction. A fictional repeated heel-tap fails when the unseen brother no longer pulls the bell cord, revealing a mistaken causal attribution.
 
 - [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
@@ -1921,6 +1949,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare rival explanations
 
+- [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
+
+- [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
+
 - [Can Your Pig Read? — Back to the action through One last question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md#L42-L116) · fiction. A fictional hog-calling contest illustrates how an apparent reading response can share a competing explanation in a familiar chair sound, without establishing whether the animal reads.
 
 - [Every Receipt Has a Shore — Chapter 6 — Two Bids, One Kitchen](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L201-L217) · fiction. A fictional procurement review distinguishes a shared typo and legitimate administrative help from documented coordination, then separates a contract finding from a criminal judgment.
@@ -1990,6 +2022,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — Companion game — Switch places](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105) · fiction. A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.
 
 ### Distinguish evidence from inference
+
+- [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
 
 - [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
 
@@ -2102,6 +2136,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Keep evidence aligned with the claim
+
+- [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
+
+- [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
 
 - [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
 
@@ -2316,6 +2354,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Arnold in Winter — Two corks — preserve work while the maker decides](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md#L20-L40) — A fictional aunt protects an unfinished knitting project overnight without making the decision about undoing it for the child. *(Fiction.)*
 
 ### Preserve source lineage
+
+- [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
 
 - [Does an Education Survive? — The chalk and The little book of ready answers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L360-L380) · illustrative experiment. Identical current marks or memorized single-change answers diverge after cancellation when prior records or update rules differ.
 
@@ -2619,6 +2659,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 9 — The Pilot That Did Not Help Everyone — corrected placement count and budget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-fifteen/BOOK.md#L223-L229) · fiction. A fictional service replaces referral counts with verified usable placements and records unspent funds separately from commitments and unmet need, rather than claiming savings.
 
 ### Check requested scope of help
+
+- [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
 
 - [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
 

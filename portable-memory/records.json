@@ -5607,6 +5607,59 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md ; text blob f3c429c9450158cfd916fe6e34db98d0ecc269a2; pinned/current text and series reading notice reviewed.",
       "status": "documented",
       "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
+    },
+    {
+      "id": "field-guide-006",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Other Minds",
+      "tags": [
+        "reading",
+        "book",
+        "AI",
+        "philosophy",
+        "fiction",
+        "communication",
+        "evidence"
+      ],
+      "body": "Complete original public reading edition. Fiction, interpretation, scripted finite examples and reported research are distinguished; the two guides and proposed human comparison are not live trials. Original edition may be shared freely for noncommercial use with credit to SOLARA and contributors; linked scholarship retains its own terms.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md ; reading blob 6ff1349f4ab95a14d630c836a99bc01cb6d47962; companion JSON 32b3a8e28c5f9270eceb4e82a4cb04b10f108a58; replay source fa24d5742df9b972c6f40680d277df1d69436223; EPUB 6e9cb51d562f483c0bf0d651b1f8fbbe30526e5d; publication commit verified.",
+      "status": "documented",
+      "limits": "Reading pointer only. Offline replay and altered-control test checked; EPUB CRC/XML and selected text and credits checked, not device rendered or heard. Book research summaries not independently re-evaluated."
+    },
+    {
+      "id": "measurement-identification",
+      "revision": 5,
+      "supersedes": 4,
+      "kind": "skill",
+      "visibility": "public",
+      "title": "Check what measurements determine",
+      "tags": [
+        "measurements",
+        "finite model",
+        "identification",
+        "ambiguity",
+        "mineral physics",
+        "Raman spectroscopy",
+        "shared features",
+        "reference standards",
+        "sample footprint",
+        "natural rock",
+        "mixed phases",
+        "response conditions",
+        "group observation",
+        "individual choices",
+        "abstention",
+        "confirmation scope",
+        "time-bound answer",
+        "future plan"
+      ],
+      "body": "Group allowed cases by readings. If all fitting cases agree, the answer is determined; otherwise show two different fitting cases. Test follow-up readings that separate ambiguous pairs; set noise tolerances first. A shared signal cannot identify a unique candidate. Document the reference signatures, units, instrument calibration, tolerance and set of rivals; seek discriminatory features and corroboration from a different measurement principle. If multiple candidates, none, or an unmodeled mixture fit, report the limit instead of selecting a name. For heterogeneous samples, record what each measurement actually covers (spot, surface, or bulk, and sample ID, preparation and location). Compare like with like; multiple spots and a bulk assay provide different evidence. A detected phase in one spot is not a claim of uniform composition. If a reference or figure label conflicts with the accompanying explanation, keep both readings and do not resolve the conflict by guessing. When an observation depends on participants responding to one another, distinguish group movement, explicit individual responses and private preferences. Freeze the question and conditions, trace who or what could influence each reading, and construct at least two fitting cases with different answers. If suitable and permitted, offer each person a neutral choice separately, including an option to abstain, without pressure or attribution. Preserve aggregate and missing-response counts; don't infer an individual's preference, psychological motive, or statistical independence from totals or from a private response alone. Compare procedures, not presumed character. Example: in an explicit four-person toy model all four visibly follow a moving object irrespective of their own two-option preferences, so the group movement fits all 16 preference assignments; an aggregate count of one choosing A in a separate idealized response fits four different assignments. When a person confirms a proposed interpretation, bind the reply to the exact question, referent, speaker and time it concerns. Keep the prompt and reply together; mark earlier intent and later plans as unasked unless independently supported. Asking can change what the speaker is considering. Construct rival histories giving the same observed reply, and ask an open, neutral follow-up only if the distinction matters and is permitted. Example: both a child who planned a blue lantern yesterday and a child who just chose blue can answer yes about today; neither answer establishes tomorrow’s color.",
+      "source": "Portable skills reference 1.4, section 12 (sanitized procedure). Revision 2: Clark et al. (2022), Nanomaterials 12(23), 4151, §§2.2 and 3.2.1–3.2.2, https://doi.org/10.3390/nano12234151; fictional example link https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252; original teaching exercise and runnable fixture in CARRY_THE_LANTERN.md#check-what-measurements-determine. Revision 3: Berlanga et al., Applied Optics 58, 8971–8980 (2019), https://doi.org/10.1364/AO.58.008971 (published abstract); related university-hosted author report https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2, §§2A, 3 and conclusion (draft with placeholder DOI; not publisher final). Fictional reference https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74. Revision 4: original bounded finite teaching model inspired by the fictional procedure in https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82; [classroom fixture](examples/response_conditions_fixture.py) and original practice in CARRY_THE_LANTERN.md, not empirical human-subject research. Revision 5: Other Minds, first reading edition, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L73-L147 and https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L245; public scripted https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/Minds.py and https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/Minds.json; original lantern exercise in Carry the Lantern. Existing book is the reading edition, not an additional license over it.",
+      "status": "documented",
+      "limits": "Original procedure retained. Six classroom cases use a closed two-candidate toy model and a chosen ±1 cm⁻¹ tolerance, not a validated instrument tolerance or real specimen classification. Actual article methods/results read; experiment not rerun, raw spectra not inspected. Unknown phases, mixtures, noise, sample preparation and calibration can change inference. Natural rock experiment reported by authors, not independently reproduced; final full text inaccessible. The author report identifies sample sets and several sampling limitations, but does not establish representative composition for every spot or outcrop. Figure 7 draft caption and prose give differing feldspar labels, left unresolved. No instrument deployment or raw data review. Revision 4: the toy model assumes four people and two possible preferences; the separate-response exercise assumes each reports one choice accurately. It does not establish actual motives, independent responses, disclosure safety, election validity or real-world prevalence. When participation or response is missing, record it separately, never infer a choice. Four deterministic assertions passed locally. Revision 5: deterministic finite-card exercises in Other Minds, including a deliberately added counterexample, reproduced; altered expected control rejected. Not a test of actual people, awareness, future preferences, provider handoff or consent. A sincere answer may still be mistaken; ordinary shared yes can be useful at its exact scope."
     }
   ]
 }

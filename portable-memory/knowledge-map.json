@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "237 verified passage pointers from 127 books; not exhaustive",
+  "coverage": "240 verified passage pointers from 128 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -5365,6 +5365,75 @@
       "teaches": "A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130"
+    },
+    {
+      "id": "field-guide-006-mornings",
+      "book": "Other Minds",
+      "section": "Four mornings at the window through The spy’s notebook",
+      "path": "books/a-field-guide-to-each-other/006/README.md",
+      "source_commit": "ab0689449436f0dccdca2fdf4f3c658f5d030b57",
+      "start_line": 97,
+      "end_line": 147,
+      "subjects": [
+        "AI",
+        "Evidence",
+        "Research methods",
+        "Communication"
+      ],
+      "lessons": [
+        "Compare rival explanations",
+        "Check hidden assumptions",
+        "Distinguish evidence from inference"
+      ],
+      "teaches": "A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.",
+      "kind": "illustrative experiment",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147"
+    },
+    {
+      "id": "field-guide-006-acorn",
+      "book": "Other Minds",
+      "section": "The ribbon drawer through The other Acorn",
+      "path": "books/a-field-guide-to-each-other/006/README.md",
+      "source_commit": "ab0689449436f0dccdca2fdf4f3c658f5d030b57",
+      "start_line": 171,
+      "end_line": 219,
+      "subjects": [
+        "Evidence",
+        "Research methods",
+        "Learning",
+        "Philosophy"
+      ],
+      "lessons": [
+        "Check hidden assumptions",
+        "Keep evidence aligned with the claim",
+        "Compare rival explanations"
+      ],
+      "teaches": "An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.",
+      "kind": "illustrative experiment",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219"
+    },
+    {
+      "id": "field-guide-006-two-guides",
+      "book": "Other Minds",
+      "section": "Two guides and a photograph",
+      "path": "books/a-field-guide-to-each-other/006/README.md",
+      "source_commit": "ab0689449436f0dccdca2fdf4f3c658f5d030b57",
+      "start_line": 221,
+      "end_line": 245,
+      "subjects": [
+        "AI",
+        "Communication",
+        "Ethics",
+        "Memory"
+      ],
+      "lessons": [
+        "Preserve source lineage",
+        "Keep evidence aligned with the claim",
+        "Check requested scope of help"
+      ],
+      "teaches": "Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.",
+      "kind": "instruction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245"
     }
   ],
   "pending_topics": [

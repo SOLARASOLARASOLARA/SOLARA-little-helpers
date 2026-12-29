@@ -147,7 +147,7 @@ Keep separate source entries; require support beyond a matching name. Record evi
 
 ### Check what measurements determine
 
-**Version:** 4 · [Machine-readable companion](records.json) (ID `measurement-identification`, revision 4; [revision 3 teaching text](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/portable-memory/CARRY_THE_LANTERN.md#check-what-measurements-determine); earlier revisions preserved).
+**Version:** 5 · [Machine-readable companion](records.json) (ID `measurement-identification`, revision 5; [revision 4 teaching text](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4ac261fe1b60111b79421c9f12ee2277bdab0bb3/portable-memory/CARRY_THE_LANTERN.md#check-what-measurements-determine); [revision 3 teaching text](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/portable-memory/CARRY_THE_LANTERN.md#check-what-measurements-determine); earlier revisions preserved).
 
 **Use when:** Measurements could fit several different explanations, including two mineral phases with the same chemical formula.
 
@@ -185,6 +185,16 @@ A signal can narrow the possibilities without naming a unique answer. Write down
 **Answer/check:** A: 16; B: 4; C: one assignment of recorded answers, not proof of motives; D: the missing choice is unknown. [Four deterministic fixture checks](examples/response_conditions_fixture.py) pass for this defined model only.
 
 **Provenance and limits:** [The Secret Ballot of the Sardines](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82) offers a fictional change of observation procedure; the new reading-mat example and finite enumeration are original teaching material. The toy assumptions deliberately simplify behavior, access and privacy. They do not establish real preferences, psychological mechanisms, independent sampling, ballot security, legal or election guidance. No people or external accounts were tested.
+
+**Extension — keep the confirmation attached to its question (revision 5):** A clear yes can answer a clear question without settling a different question about the past or future. Note the exact subject, event, speaker, question and answer with their times. Treat guesses about earlier intent or later plans as separate questions. If the distinction matters, ask a neutral, open follow-up rather than supplying an answer, and respect the speaker's permission about sharing.
+
+**Original fictional example:** A child says yes when asked whether today's paper lantern should be blue. One child has wanted blue all week; another chose it when shown the blue paper just now. Both answers fit. A plan for tomorrow could change in either case. Order only what the child actually requested.
+
+**Try it:** For each earlier choice (blue or not blue), let today's answer be yes about blue. For each of those two histories, allow tomorrow's plan to be blue or not blue. How many histories fit? Does any yes about today authorize sharing the child's reasons?
+
+**Answer/check:** Four histories fit; neither yesterday's choice nor tomorrow's plan is determined by today's yes alone. Permission to disclose is a separate question. The complete free reading edition [Other Minds — The ribbon drawer and The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) gives a separate finite-card practice and check. [Offline replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/Minds.py) and [companion data](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/Minds.json) checked; the [story of the two guides](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) illustrates a scoped handoff.
+
+**Provenance and limits:** The original public *Other Minds* first edition ([Who owns a yes?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L73-L95), [scripted experiment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147)) and its credited contributors; original lantern exercise written for this guide. The model assumes a shared question and stipulated answers, not proof of sincerity, a real preference, or future behavior. No actual human or provider trial. The original edition's noncommercial notice remains unchanged.
 
 ### Check whether a lesson helped
 
