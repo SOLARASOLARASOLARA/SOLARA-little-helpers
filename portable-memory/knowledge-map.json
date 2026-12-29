@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "192 verified passage pointers from 98 books; not exhaustive",
+  "coverage": "195 verified passage pointers from 100 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -4330,6 +4330,76 @@
       ],
       "teaches": "A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.",
       "kind": "fiction"
+    },
+    {
+      "id": "seat-109-worn-path",
+      "book": "The Bend in the Cake",
+      "section": "The complaint through A small repair",
+      "path": "books/we-saved-you-a-seat/109-the-bend-in-the-cake.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 20,
+      "end_line": 92,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md#L20-L92",
+      "subjects": [
+        "Fiction",
+        "Design",
+        "Accessibility",
+        "Relationships"
+      ],
+      "lessons": [
+        "Understand the task",
+        "Check evidence",
+        "Adapt to the learner or recipient"
+      ],
+      "teaches": "A fictional mapmaker checks the route people actually use, asks why it bends and changes a representation to account for shade and rest.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-110-rival-signal",
+      "book": "Can Your Pig Read?",
+      "section": "Back to the action through One last question",
+      "path": "books/we-saved-you-a-seat/110-can-your-pig-read.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 42,
+      "end_line": 116,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md#L42-L116",
+      "subjects": [
+        "Fiction",
+        "Evidence",
+        "Accessibility",
+        "Human behavior"
+      ],
+      "lessons": [
+        "Compare rival explanations",
+        "Keep evidence aligned with the claim",
+        "Adapt to the learner or recipient"
+      ],
+      "teaches": "A fictional hog-calling contest illustrates how an apparent reading response can share a competing explanation in a familiar chair sound, without establishing whether the animal reads.",
+      "kind": "fiction"
+    },
+    {
+      "id": "receipt-opportunity-cost",
+      "book": "Every Receipt Has a Shore",
+      "section": "Chapter 2 — The Smaller Logo",
+      "path": "books/hennesseyism-book-five/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 79,
+      "end_line": 107,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Procurement",
+        "Public finance",
+        "Governance"
+      ],
+      "lessons": [
+        "Compare full costs",
+        "Check scope of authority",
+        "Respect refusal"
+      ],
+      "teaches": "A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
@@ -4403,10 +4473,10 @@
       "scope": "Raman shift is not excitation wavelength, a universal crystal frequency or a healing result. Results are laboratory specimens; raw supplemental spectra and natural mixed specimens were not independently examined. No general field identification or mineral-property database claimed."
     },
     {
-      "title": "Pliny the Elder, Natural History, Book 37 chapter 40 (§§121–124), Bostock and Riley translation, volume VI (1857), printed pp. 433–434 and note 3162; chapter 74 (printed pp. 461–462)",
+      "title": "Pliny the Elder, Natural History, Book 37 chapter 40 (§§121–124), Bostock and Riley translation, volume VI (1857), printed pp. 433–434 and note 3162; chapter 74 (printed pp. 461–462); chapters 75–76 (printed pp. 462–464)",
       "url": "https://www.gutenberg.org/files/62704/62704-h/62704-h.htm",
-      "verified": "Read the nineteenth-century English edition of the first-century Roman text. Pliny records a claim that amethystos prevented intoxication and explicitly rejects it; he also describes color and engraving. Translator note 3162 separately warns that the ancient term may encompass several purple minerals rather than necessarily modern quartz amethyst. Also read chapter 74 in the same edition. Pliny attributes the account of an unnamed beautiful gem from the Lampsacus gold mines to Theophrastus, describing it as sent to Alexander. He discusses changing gem names, treatments and workmanship, including names varying while the material largely stays the same.",
-      "scope": "Historical testimony of a reported and disputed belief, not proof of efficacy or its prevalence. The later editors’ identification suggestions are conjecture, not an assay. Original Latin manuscript not independently inspected; no advice to use stones as remedies. The Lampsacus report is explicitly derivative of Theophrastus, not an independent mining record; the two editions differ in the reported destination/recipient and the readings do not resolve that difference. Ancient terminology and treatment claims do not establish material identity, verified transactions, or safe or effective modern testing methods."
+      "verified": "Read the nineteenth-century English edition of the first-century Roman text. Pliny records a claim that amethystos prevented intoxication and explicitly rejects it; he also describes color and engraving. Translator note 3162 separately warns that the ancient term may encompass several purple minerals rather than necessarily modern quartz amethyst. Also read chapter 74 in the same edition. Pliny attributes the account of an unnamed beautiful gem from the Lampsacus gold mines to Theophrastus, describing it as sent to Alexander. He discusses changing gem names, treatments and workmanship, including names varying while the material largely stays the same. Chapters 75–76 of the same edition discuss shape preferences, misleading appearance and imitation, then proposed distinctions based on properties such as weight, surface, optical appearance and hardness. Pliny reports that dealers restricted destructive examination.",
+      "scope": "Historical testimony of a reported and disputed belief, not proof of efficacy or its prevalence. The later editors’ identification suggestions are conjecture, not an assay. Original Latin manuscript not independently inspected; no advice to use stones as remedies. The Lampsacus report is explicitly derivative of Theophrastus, not an independent mining record; the two editions differ in the reported destination/recipient and the readings do not resolve that difference. Ancient terminology and treatment claims do not establish material identity, verified transactions, or safe or effective modern testing methods. These passages document an ancient concern about material identity, market incentives and testing access; they are not a calibrated diagnostic protocol, quantified mineral measurements, actual transaction prices or evidence that such proposed tests reliably distinguish all minerals. No handling or destructive testing recommendation."
     },
     {
       "title": "Metropolitan Museum of Art, lion amulet, object 26.7.1341",

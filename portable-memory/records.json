@@ -5001,6 +5001,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md ; text blob dbf6ef6904cd22b5d0724e21fc158cf07f6b5d8e; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-109",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Bend in the Cake",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "design",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A child discovers the path two relatives actually use, follows it to understand why it bends, and repairs a model of the town to include it. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md ; text blob 4e53fab242084be4f4b3406fafd409c555963f75; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-110",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Can Your Pig Read?",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "accessibility",
+        "evidence"
+      ],
+      "body": "Complete existing public reading edition. A child helps a tired competitor join in while a familiar chair sound provides a rival explanation for a pig's apparent reading ability. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md ; text blob 33fe2b016d9b609abbe5910f76d03e4b0b379527; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
