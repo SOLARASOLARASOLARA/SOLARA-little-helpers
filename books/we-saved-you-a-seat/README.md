@@ -940,6 +940,12 @@ Four mice can deliver a leaf to Mole in a matter of minutes. It’s the falling 
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
+## Book 155 · [The Other Ninety-Nine](155-the-other-ninety-nine.md)
+
+A farm kid gets one word at the spelling bee. Her little brother takes the other ninety-nine out to the lambing shed.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
