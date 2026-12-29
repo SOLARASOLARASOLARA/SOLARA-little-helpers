@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "207 verified passage pointers from 108 books; not exhaustive",
+  "coverage": "210 verified passage pointers from 110 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -4679,6 +4679,75 @@
         "Check scope of authority"
       ],
       "teaches": "A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-152-route-participation",
+      "book": "The Orbit of a Squeeze",
+      "section": "The space walk through The report",
+      "path": "books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md",
+      "source_commit": "e074449d0c0bc6532c538af68b1a2129a17a7fb7",
+      "start_line": 60,
+      "end_line": 158,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158",
+      "subjects": [
+        "Fiction",
+        "Accessibility",
+        "Design",
+        "Relationships"
+      ],
+      "lessons": [
+        "Adapt to different abilities",
+        "Respect refusal",
+        "Practice kindness"
+      ],
+      "teaches": "A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-024-repair-communication",
+      "book": "The High Wire Act",
+      "section": "Thursday through Sunday",
+      "path": "books/we-saved-you-a-seat/024-the-high-wire-act.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 32,
+      "end_line": 92,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92",
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Relationships",
+        "Creativity"
+      ],
+      "lessons": [
+        "Respect refusal",
+        "Practice kindness",
+        "Learn from corrections"
+      ],
+      "teaches": "A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.",
+      "kind": "fiction"
+    },
+    {
+      "id": "receipt-model-missing-cost",
+      "book": "Every Receipt Has a Shore",
+      "section": "Epilogue — The Person Waiting",
+      "path": "books/hennesseyism-book-five/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 325,
+      "end_line": 343,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Evidence",
+        "Learning"
+      ],
+      "lessons": [
+        "Compare full costs",
+        "Keep evidence aligned with the claim",
+        "Keep obligations separately identifiable"
+      ],
+      "teaches": "A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.",
       "kind": "fiction"
     }
   ],

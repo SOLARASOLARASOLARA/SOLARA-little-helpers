@@ -5191,6 +5191,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md ; text blob a198fbb99a87084c26cda45935d1178c076e30a3; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-152",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Orbit of a Squeeze",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "accessibility",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A child reroutes a hand-squeeze game beyond a planetarium tent to include a participant who prefers ordinary speed. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md ; text blob f38f04c741445f22684f8b9d0c90111f19bdbcdf; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-024",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The High Wire Act",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "communication",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A child and aunt exchange drawings, adjust the picture after a request and repair a torn postcard together. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md ; text blob 99c297b65c32ee5565ad6b62ef739a8cdb7f9404; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }

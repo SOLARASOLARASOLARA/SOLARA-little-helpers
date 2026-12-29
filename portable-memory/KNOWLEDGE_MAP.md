@@ -6,11 +6,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 207 passages from 108 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 210 passages from 110 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
+
 
 - [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
 
@@ -91,6 +94,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Communication
 
+- [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
+
+
 - [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 
 - [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
@@ -165,6 +171,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Creativity
 
+- [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
+
+
 - [A Tree for Mr. Perch — Summer through Autumn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/105-a-tree-for-mr-perch.md#L26-L64) · fiction. A fictional aunt changes the viewing position and joins a child’s evolving paper-tree routine rather than requiring a tiring posture or a different activity.
 
 - [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
@@ -198,6 +207,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Design
+
+- [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
+
 
 - [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
 
@@ -246,6 +258,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 
 ### Economics
+
+- [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
+
 
 - [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
 
@@ -448,6 +463,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Evidence
 
+- [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
+
+
 - [Can Your Pig Read? — Back to the action through One last question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md#L42-L116) · fiction. A fictional hog-calling contest illustrates how an apparent reading response can share a competing explanation in a familiar chair sound, without establishing whether the animal reads.
 
 - [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
@@ -481,6 +499,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
+
+
+- [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
+
+
+- [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
+
 
 - [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
 
@@ -830,6 +857,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learning
 
+- [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
+
+
 - [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
 
 
@@ -1051,6 +1081,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
+
+
+- [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
+
 
 - [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
 
@@ -1365,6 +1401,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to different abilities
 
+- [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
+
+
 - [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
 
 
@@ -1520,6 +1559,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 ### Compare full costs
+
+- [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
+
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
@@ -1778,6 +1820,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Keep evidence aligned with the claim
 
+- [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
+
+
 - [Can Your Pig Read? — Back to the action through One last question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md#L42-L116) · fiction. A fictional hog-calling contest illustrates how an apparent reading response can share a competing explanation in a familiar chair sound, without establishing whether the animal reads.
 
 - [Every Receipt Has a Shore — Chapter 6 — Two Bids, One Kitchen](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L201-L217) · fiction. A fictional procurement review distinguishes a shared typo and legitimate administrative help from documented coordination, then separates a contract finding from a criminal judgment.
@@ -1802,6 +1847,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Keep obligations separately identifiable
 
+- [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
+
+
 - [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
 
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
@@ -1819,6 +1867,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Learn from corrections
+
+- [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
+
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
@@ -1852,6 +1903,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
+
+
+- [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
+
 
 - [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
 
@@ -2250,6 +2307,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
 
 ### Respect refusal
+
+- [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
+
+
+- [The Orbit of a Squeeze — The space walk through The report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e074449d0c0bc6532c538af68b1a2129a17a7fb7/books/we-saved-you-a-seat/152-the-orbit-of-a-squeeze.md#L60-L158) · fiction. A fictional child changes the route of a shared hand-squeeze game so a participant who prefers the ordinary pace can remain outside the tent and originate the next round.
+
 
 - [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
 
