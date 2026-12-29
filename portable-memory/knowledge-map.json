@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "189 verified passage pointers from 97 books; not exhaustive",
+  "coverage": "192 verified passage pointers from 98 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -4259,6 +4259,77 @@
       ],
       "teaches": "A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.",
       "kind": "fiction"
+    },
+    {
+      "id": "seat-148-join-the-journey",
+      "book": "The Picnic Moves West",
+      "section": "An interview on the garden path through The evening edition",
+      "path": "books/we-saved-you-a-seat/148-the-picnic-moves-west.md",
+      "source_commit": "201d987b92affabd83d68317fe83f2dfca186dee",
+      "start_line": 47,
+      "end_line": 126,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126",
+      "subjects": [
+        "Fiction",
+        "Empathy",
+        "Accessibility",
+        "Relationships"
+      ],
+      "lessons": [
+        "Understand the task",
+        "Practice kindness",
+        "Adapt to the learner or recipient",
+        "Preserve the purpose while changing the method"
+      ],
+      "teaches": "A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-108-notice-the-missing-pleasure",
+      "book": "How to Lose a Blueberry",
+      "section": "How to be helpful through How to lose one",
+      "path": "books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 28,
+      "end_line": 68,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68",
+      "subjects": [
+        "Fiction",
+        "Human behavior",
+        "Relationships"
+      ],
+      "lessons": [
+        "Understand the task",
+        "Practice kindness",
+        "Respect consent"
+      ],
+      "teaches": "Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.",
+      "kind": "fiction"
+    },
+    {
+      "id": "receipt-distinct-settlements",
+      "book": "Every Receipt Has a Shore",
+      "section": "Chapter 10 — The Last Open Line",
+      "path": "books/hennesseyism-book-five/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 299,
+      "end_line": 311,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311",
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Procurement",
+        "Public finance",
+        "Evidence"
+      ],
+      "lessons": [
+        "Check for double counting",
+        "Keep obligations separately identifiable",
+        "Check evidence",
+        "Check scope of authority"
+      ],
+      "teaches": "A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.",
+      "kind": "fiction"
     }
   ],
   "pending_topics": [
@@ -4332,10 +4403,10 @@
       "scope": "Raman shift is not excitation wavelength, a universal crystal frequency or a healing result. Results are laboratory specimens; raw supplemental spectra and natural mixed specimens were not independently examined. No general field identification or mineral-property database claimed."
     },
     {
-      "title": "Pliny the Elder, Natural History, Book 37 chapter 40 (§§121–124), Bostock and Riley translation, volume VI (1857), printed pp. 433–434 and note 3162",
+      "title": "Pliny the Elder, Natural History, Book 37 chapter 40 (§§121–124), Bostock and Riley translation, volume VI (1857), printed pp. 433–434 and note 3162; chapter 74 (printed pp. 461–462)",
       "url": "https://www.gutenberg.org/files/62704/62704-h/62704-h.htm",
-      "verified": "Read the nineteenth-century English edition of the first-century Roman text. Pliny records a claim that amethystos prevented intoxication and explicitly rejects it; he also describes color and engraving. Translator note 3162 separately warns that the ancient term may encompass several purple minerals rather than necessarily modern quartz amethyst.",
-      "scope": "Historical testimony of a reported and disputed belief, not proof of efficacy or its prevalence. The later editors’ identification suggestions are conjecture, not an assay. Original Latin manuscript not independently inspected; no advice to use stones as remedies."
+      "verified": "Read the nineteenth-century English edition of the first-century Roman text. Pliny records a claim that amethystos prevented intoxication and explicitly rejects it; he also describes color and engraving. Translator note 3162 separately warns that the ancient term may encompass several purple minerals rather than necessarily modern quartz amethyst. Also read chapter 74 in the same edition. Pliny attributes the account of an unnamed beautiful gem from the Lampsacus gold mines to Theophrastus, describing it as sent to Alexander. He discusses changing gem names, treatments and workmanship, including names varying while the material largely stays the same.",
+      "scope": "Historical testimony of a reported and disputed belief, not proof of efficacy or its prevalence. The later editors’ identification suggestions are conjecture, not an assay. Original Latin manuscript not independently inspected; no advice to use stones as remedies. The Lampsacus report is explicitly derivative of Theophrastus, not an independent mining record; the two editions differ in the reported destination/recipient and the readings do not resolve that difference. Ancient terminology and treatment claims do not establish material identity, verified transactions, or safe or effective modern testing methods."
     },
     {
       "title": "Metropolitan Museum of Art, lion amulet, object 26.7.1341",

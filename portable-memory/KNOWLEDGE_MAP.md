@@ -6,11 +6,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 189 passages from 97 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 192 passages from 98 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
 
 - [A Tree for Mr. Perch — Summer through Autumn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/105-a-tree-for-mr-perch.md#L26-L64) · fiction. A fictional aunt changes the viewing position and joins a child’s evolving paper-tree routine rather than requiring a tiring posture or a different activity.
 
@@ -217,6 +219,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Economics
 
+- [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
+
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
 
 - [Every Receipt Has a Shore — Chapter 6 — Two Bids, One Kitchen](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L201-L217) · fiction. A fictional procurement review distinguishes a shared typo and legitimate administrative help from documented coordination, then separates a contract finding from a criminal judgment.
@@ -265,6 +269,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
 
 - [The Disappearance of Mr. Bloom — The feet through The encore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md#L50-L128) · fiction. A fictional child and audience member turn an interrupted magic trick into a rest break, preserving the performance without pressing the tired volunteer.
 
@@ -389,6 +395,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Evidence
 
+- [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
+
 - [Every Receipt Has a Shore — Chapter 6 — Two Bids, One Kitchen](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L201-L217) · fiction. A fictional procurement review distinguishes a shared typo and legitimate administrative help from documented coordination, then separates a contract finding from a criminal judgment.
 
 - [A Correction in Very Large Type — A letter to the editor through Tuesday’s paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md#L30-L102) · fiction. A fictional young editor learns why an accurate detail can mislead without context and distributes a correction as prominently as the original headline.
@@ -418,6 +426,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
+
+- [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
+
+- [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
 
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
 
@@ -666,6 +680,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Human behavior
 
+- [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
+
 - [The Disappearance of Mr. Bloom — The feet through The encore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md#L50-L128) · fiction. A fictional child and audience member turn an interrupted magic trick into a rest break, preserving the performance without pressing the tired volunteer.
 
 - [Mile Twenty-Seven — After the finish through Mile twenty-seven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/106-mile-twenty-seven.md#L56-L102) · fiction. A fictional child returns a volunteer's familiar care in a new situation, then accepts that a resting place can become the finish rather than another stop.
@@ -867,6 +883,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Procurement
 
+- [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
+
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
 
 - [Every Receipt Has a Shore — Chapter 6 — Two Bids, One Kitchen](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L201-L217) · fiction. A fictional procurement review distinguishes a shared typo and legitimate administrative help from documented coordination, then separates a contract finding from a criminal judgment.
@@ -885,6 +903,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cost of a Beautiful Number — Chapter 6 — The Engineer Was Right: custody and split samples](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) · fiction. A fictional review retains a contaminated sample's failure record and distinguishes multiple laboratory reports on one divided sample from separate field evidence.
 
 ### Public finance
+
+- [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
 
 - [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
 
@@ -906,6 +926,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
+
+- [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
 
 - [The Disappearance of Mr. Bloom — The feet through The encore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md#L50-L128) · fiction. A fictional child and audience member turn an interrupted magic trick into a rest break, preserving the performance without pressing the tired volunteer.
 
@@ -1234,6 +1258,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check evidence
 
+- [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
+
 - [Every Receipt Has a Shore — Chapter 6 — Two Bids, One Kitchen](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L201-L217) · fiction. A fictional procurement review distinguishes a shared typo and legitimate administrative help from documented coordination, then separates a contract finding from a criminal judgment.
 
 - [Does an Education Survive? — The stamp](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L341-L358) · illustrative experiment. A deterministic two-choice exercise separates correct answers inferred from an examiner's selective cue from those supported by the page alone.
@@ -1249,6 +1275,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 
 ### Check for double counting
+
+- [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
 
 - [Every Receipt Has a Shore — Chapter 7 — What the Rate Bought](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) · fiction. Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.
 
@@ -1277,6 +1305,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) · fiction. A fictional novice's explanation fails when the reader cannot see the example, showing why access to a reference must be checked rather than assumed.
 
 ### Check scope of authority
+
+- [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
 
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
 
@@ -1570,6 +1600,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Keep obligations separately identifiable
 
+- [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
+
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
 
 - [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
@@ -1612,6 +1644,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
+
+- [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
 
 - [The Disappearance of Mr. Bloom — The feet through The encore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md#L50-L128) · fiction. A fictional child and audience member turn an interrupted magic trick into a rest break, preserving the performance without pressing the tired volunteer.
 
@@ -1780,6 +1816,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect consent
 
+- [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
+
 - [Up You Come, Grandad — A Friday in October through At the top](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4bc0bc56d95db6c9bd93f861db9b72ef93d2241/books/we-saved-you-a-seat/146-up-you-come-grandad.md#L48-L110) · fiction. A fictional family asks whether a grandfather wants a familiar gesture, adapts it using a canal lock and leaves room for his request to linger; it is a story, not lock-operation guidance.
 
 - [A Correction in Very Large Type — A letter to the editor through Tuesday’s paper](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/017-a-correction-in-very-large-type.md#L30-L102) · fiction. A fictional young editor learns why an accurate detail can mislead without context and distributes a correction as prominently as the original headline.
@@ -1913,6 +1951,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Understand the task
 
+- [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
+
+- [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
+
 - [How Wide Is a Waltz? — A trial fitting through Three weeks later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/001d27d0d32ecd68e3b40efe114e6d73f37b57c4/books/we-saved-you-a-seat/147-how-wide-is-a-waltz.md#L65-L131) · fiction. A fictional moving crew tests the actual movement needed for a treasured dance, including its widest gesture, before arranging furniture around it.
 
 - [The Best Bit of the Digger — A choice of seats](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/we-saved-you-a-seat/127-the-best-bit-of-the-digger.md#L42-L70) · fiction. A fictional grandfather pauses when a child refuses several proposed changes and asks what the child actually wants, allowing both to enjoy the outing.
@@ -1997,6 +2039,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to the learner or recipient
 
+- [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
+
 - [The Disappearance of Mr. Bloom — The feet through The encore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md#L50-L128) · fiction. A fictional child and audience member turn an interrupted magic trick into a rest break, preserving the performance without pressing the tired volunteer.
 
 - [Mile Twenty-Seven — After the finish through Mile twenty-seven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/106-mile-twenty-seven.md#L56-L102) · fiction. A fictional child returns a volunteer's familiar care in a new situation, then accepts that a resting place can become the finish rather than another stop.
@@ -2021,6 +2065,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — The blacksmith and A little farther](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L54-L102) · fiction. An impossible mountain hinge replaces an imagined eleven-mile move, showing how an alternative fictional mechanism serves the same purpose without claiming real geological feasibility.
 
 ### Preserve the purpose while changing the method
+
+- [The Picnic Moves West — An interview on the garden path through The evening edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md#L47-L126) · fiction. A fictional reporter asks what a slow traveler actually misses, moves a shared event and walks home with him instead of merely saving a portion of food.
 
 - [The Disappearance of Mr. Bloom — The feet through The encore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md#L50-L128) · fiction. A fictional child and audience member turn an interrupted magic trick into a rest break, preserving the performance without pressing the tired volunteer.
 
@@ -2136,7 +2182,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Clark et al. (2022), The Kinetics of Aragonite Formation from Solution via Amorphous Calcium Carbonate, §§2.2 and 3.2.1–3.2.2](https://doi.org/10.3390/nano12234151) — Opened original methods and results. Both calcium carbonate forms have a reported Raman band at 1085 cm⁻¹; reported lattice bands include 281 cm⁻¹ (calcite) and 206 cm⁻¹ (aragonite). Raman readout used 633 nm excitation and calibration with a silicon reference; X-ray diffraction independently supported aragonite in the crystallized laboratory samples. Raman shift is not excitation wavelength, a universal crystal frequency or a healing result. Results are laboratory specimens; raw supplemental spectra and natural mixed specimens were not independently examined. No general field identification or mineral-property database claimed.
 
-- [Pliny the Elder, Natural History, Book 37 chapter 40 (§§121–124), Bostock and Riley translation, volume VI (1857), printed pp. 433–434 and note 3162](https://www.gutenberg.org/files/62704/62704-h/62704-h.htm) — Read the nineteenth-century English edition of the first-century Roman text. Pliny records a claim that amethystos prevented intoxication and explicitly rejects it; he also describes color and engraving. Translator note 3162 separately warns that the ancient term may encompass several purple minerals rather than necessarily modern quartz amethyst. Historical testimony of a reported and disputed belief, not proof of efficacy or its prevalence. The later editors’ identification suggestions are conjecture, not an assay. Original Latin manuscript not independently inspected; no advice to use stones as remedies.
+- [Pliny the Elder, Natural History, Book 37 chapter 40 (§§121–124), Bostock and Riley translation, volume VI (1857), printed pp. 433–434 and note 3162; chapter 74 (printed pp. 461–462)](https://www.gutenberg.org/files/62704/62704-h/62704-h.htm) — Read the nineteenth-century English edition of the first-century Roman text. Pliny records a claim that amethystos prevented intoxication and explicitly rejects it; he also describes color and engraving. Translator note 3162 separately warns that the ancient term may encompass several purple minerals rather than necessarily modern quartz amethyst. Also read chapter 74 in the same edition. Pliny attributes the account of an unnamed beautiful gem from the Lampsacus gold mines to Theophrastus, describing it as sent to Alexander. He discusses changing gem names, treatments and workmanship, including names varying while the material largely stays the same. Historical testimony of a reported and disputed belief, not proof of efficacy or its prevalence. The later editors’ identification suggestions are conjecture, not an assay. Original Latin manuscript not independently inspected; no advice to use stones as remedies. The Lampsacus report is explicitly derivative of Theophrastus, not an independent mining record; the two editions differ in the reported destination/recipient and the readings do not resolve that difference. Ancient terminology and treatment claims do not establish material identity, verified transactions, or safe or effective modern testing methods.
 - [Metropolitan Museum of Art, lion amulet, object 26.7.1341](https://www.metmuseum.org/art/collection/search/552209) — Opened museum object record: Egypt, Middle Kingdom, reign of Senwosret I (ca. 1961–1917 BCE), cataloged as amethyst; record identifies the inscribed royal name and epithet. Evidence of a cataloged carved object and inscription from a different time and place. The record does not establish its bearer’s personal beliefs, therapeutic purpose, clinical benefit or a connection to Pliny's later report. No independent mineral assay or inscription reading.
 
 - [Berlanga et al. (2019), Remote Raman spectroscopy of natural rocks — published abstract and related university author report](https://doi.org/10.1364/AO.58.008971) — Opened the publisher abstract and the related [university-hosted author report](https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2), §§2A, 3 and conclusion. The abstract reports observations of natural igneous, metamorphic and sedimentary specimens at 5 m; overlapping phases can shift and broaden features. The author report describes selected collection specimens, including hand samples, and comparison with powder X-ray diffraction. It distinguishes microscopic spots from larger-area observations. Original reported experiment on natural specimens, not a field survey of an outcrop. Author report has a placeholder DOI and is not the final paper; its Figure 7 caption and text differ about the feldspar identity. Preserve that discrepancy without choosing. Final full article and raw spectra not inspected; no independent specimen test or general frequency/health claim.

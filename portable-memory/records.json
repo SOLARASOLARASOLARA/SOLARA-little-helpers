@@ -4963,6 +4963,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/107-the-disappearance-of-mr-bloom.md ; text blob 57b485a043f829b5a5751b1aecc78ce72e8505ba; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-148",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Picnic Moves West",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "accessibility",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A garden reporter learns that saving food for a late-arriving guest is not the same as including him in the shared experience, and moves the picnic so he can choose and join the walk home. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/201d987b92affabd83d68317fe83f2dfca186dee/books/we-saved-you-a-seat/148-the-picnic-moves-west.md ; text blob fd81c181b5c99869ce7209e9d6f3a60dcabb037d; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-108",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How to Lose a Blueberry",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "relationships",
+        "kindness"
+      ],
+      "body": "Complete existing public reading edition. Two children notice that picking every berry for their aunt also takes away a small pleasure, and leave her a branch to discover. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md ; text blob dbf6ef6904cd22b5d0724e21fc158cf07f6b5d8e; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
