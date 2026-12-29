@@ -880,6 +880,12 @@ Nell has moved to the coast. Frank can send her their old walk in six flannel pa
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
+## Book 145 · [The Lady Who Waved Back](145-the-lady-who-waved-back.md)
+
+You can’t see France from the old lighthouse. You can see Mum with her yellow duster. On Sunday it’s her turn to go up.
+
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
