@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 219 passages from 115 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 222 passages from 117 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -96,6 +96,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Communication
 
+- [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
+
 - [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
 
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
@@ -177,6 +179,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Creativity
 
+- [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
+
 - [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
 
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
@@ -220,6 +224,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Design
+
+- [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
+
+- [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
 
 - [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
@@ -351,6 +359,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
 
 - [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
@@ -540,6 +550,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
+
+- [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
+
+- [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
 
 - [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
 
@@ -876,6 +892,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Human behavior
 
+- [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
+
 - [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
 
 - [Can Your Pig Read? — Back to the action through One last question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md#L42-L116) · fiction. A fictional hog-calling contest illustrates how an apparent reading response can share a competing explanation in a familiar chair sound, without establishing whether the animal reads.
@@ -925,6 +943,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
 
 ### Learning
+
+- [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
 
 - [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
 
@@ -1156,6 +1176,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
+
+- [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
 
 - [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
 
@@ -1699,6 +1723,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare perspectives
 
+- [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
+
 - [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
 
 - [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
@@ -1889,6 +1915,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish receipt from result
 
+- [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
+
 - [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
 
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
@@ -2033,6 +2061,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
 
 - [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
@@ -2383,6 +2413,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Understand the task
 
+- [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
+
 - [The Bend in the Cake — The complaint through A small repair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md#L20-L92) · fiction. A fictional mapmaker checks the route people actually use, asks why it bends and changes a representation to account for shade and rest.
 
 - [How to Lose a Blueberry — How to be helpful through How to lose one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/108-how-to-lose-a-blueberry.md#L28-L68) · fiction. Fiction illustrates noticing that completing a task for someone can remove a valued experience, and leaving them an opportunity to participate.
@@ -2397,6 +2429,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Good Morning, Maurice — A question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9e97cd43551a524ce3f3164853cf30dd582f1020/books/we-saved-you-a-seat/124-good-morning-maurice.md#L14-L30) · fiction. A fictional rooster adds a fourth instruction to a handoff: the successor should wait for a response rather than assuming the outgoing call alone completes the task.
 
 ### Verify actual capability
+
+- [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
 
 - [The Last Signatures — Chapter 5 — A File Is Not a Signature](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/hennesseyism-book-fourteen/BOOK.md#L153-L173) · fiction. A fictional succession rehearsal separates receiving a claimant's file from assuming an obligation, providing funds and having authority to pay.
 - [Elbows for Ernest — From inside the coat / The inspector](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/093-elbows-for-ernest.md#L18-L46) · fiction. A fictional scarecrow and crow separate what the outstretched sleeves seem able to do from what direct inspection and a movement test establish.
@@ -2421,6 +2455,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 9 — The Pilot That Did Not Help Everyone — corrected placement count and budget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-fifteen/BOOK.md#L223-L229) · fiction. A fictional service replaces referral counts with verified usable placements and records unspent funds separately from commitments and unmet need, rather than claiming savings.
 
 ### Check requested scope of help
+
+- [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
 
 - [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
 
@@ -2523,6 +2559,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Preserve the purpose while changing the method
 
+- [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
+
 - [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
@@ -2612,9 +2650,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learn from unexpected teachers
 
+- [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
+
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
 ### Ask what is actually needed
+
+- [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
 
 - [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
 
@@ -2629,6 +2671,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
 
 ## Topics still being recovered
+
+- **Mining history — reproduced journal table and later government series:** The 1906 Michigan report's rendered PDF p. 42 confirms its 1905 Utah figure 51,950,789 lb and its 1906 figure 49,712,000 lb as a reproduced journal series, not an independent measurement. The later USGS 1909 state table reports 58,153,393 and 50,329,119 lb in the smelter series, and the 1905/1906 column sums match its published totals. This narrows transcription and provenance questions but does not establish the original journal cell, actual mine output, or comparability of the competing series; page image for the USGS table and underlying returns remain open.
 
 - **Mining history — stock timing and regional attribution:** The January and April 1907 journal texts now establish a later revision/attribution lineage: stock and processing periods can differ from extraction periods, and cross-state allocation can change the reported regional total. January and April 1905 OCR rows fail their displayed totals; page images, printed Utah cells, actual returns and final reconciliation remain open.
 
@@ -2763,6 +2807,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Engineering and Mining Journal, vol. 83, no. 1 (January 5, 1907), copper production table, printed p. 5](https://upload.wikimedia.org/wikipedia/commons/2/2d/The_Engineering_and_Mining_Journal_1907-01-05-_Vol_83_Iss_1_%28IA_sim_engineering-and-mining-journal_1907-01-05_83_1%29.pdf#page=7) — The indexed text gives 51,950,789 pounds for Utah 1905 and a preliminary 56,800,000 for 1906; national totals 871,634,245 and 915,000,000. The editorial reports allocation uncertainty for California and Utah and probable duplicate counts. Adding the extracted 1905 state rows gives 871,629,345, 4,900 below the extracted total. Contemporary journal reporting and uncorrected OCR, not verified printed cells or independent mine returns. Page image unavailable; no corrected Utah value selected.
 
 - [Engineering and Mining Journal, vol. 83, no. 16 (April 20, 1907), Production of Copper in the United States in 1906](https://upload.wikimedia.org/wikipedia/commons/6/63/The_Engineering_and_Mining_Journal_1907-04-20-_Vol_83_Iss_16_%28IA_sim_engineering-and-mining-journal_1907-04-20_83_16%29.pdf#page=28) — The indexed table gives U.S. totals 875,541,741 (1905) and 917,620,000 (1906) pounds; Utah OCR 61,950,789 and 49,712,000. The journal explains the apparent Utah decline as statistical allocation, not actual production decline: more complete allocation to California and Idaho, stock awaiting processing, and ore treated in a different year. The 1906 rows sum to the stated total and the reported national change rounds to 4.8%; the extracted 1905 rows sum to 885,241,741, 9,700,000 above the displayed total. Substituting 51,950,789 leaves a 300,000 shortfall. Same publication lineage, not independent corroboration; primarily blister basis with stated exceptions. Original page image and underlying returns unavailable. Arithmetic cannot identify the errant cell or establish actual extracted output, so both OCR strings and the original discrepancy remain open.
+
+- [Michigan Mines and Mineral Statistics, 1906, copper table, PDF p. 42](https://www.michigan.gov/-/media/Project/Websites/egle/Documents/Programs/GRMD/Catalog/06/GIMDL-MS1906.PDF?rev=61d7edd1cde94c45af30c36598eca5e4#page=42) — Text and rendered page 42 visually checked. The table attributes its revised numbers to Engineering and Mining Journal; the Utah row reads 47,062,889 (1904), 51,950,789 (1905) and 49,712,000 (1906) pounds. The twelve 1905 rows sum to 875,241,741, 300,000 below the journal's extracted April 1907 national total; 1906 rows sum to 917,620,000. Contemporary reproduced table, not independent evidence of physical mine output. Confirms the 51,950,789 reading in this Michigan edition, not the original journal cell; the journal's own scan and discrepancy remain open.
+
+- [USGS Mineral Resources of the United States, 1909, Part I, Copper, printed pp. 160–161 (state production table continuation)](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1909-metals.pdf#page=162) — Indexed table continuation reports Utah smelter-series values of 58,153,393 (1905) and 50,329,119 (1906) pounds, with U.S. totals 901,907,843 and 917,805,682. The 17 state/group rows for each year, counting dashes as zero for arithmetic, sum to those totals. The surrounding chapter distinguishes smelter output from mine figures and notes stocks, uncertain attribution of some earlier Colorado smelting and complications classifying mixed ores. The historical series is described as based on company returns since 1882. Later government statistical compilation: a distinct reported series, not independently verified actual mine output, the original confidential returns or a formal correction of the trade-journal estimate. Indexed text verified, original page image not accessible. Preserve both lineages; reconcile definitions and sources before choosing a value.
 
 ## How the map grows
 
