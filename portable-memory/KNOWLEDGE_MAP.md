@@ -6,11 +6,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 201 passages from 104 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 204 passages from 106 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
+
 
 - [Can Your Pig Read? — Back to the action through One last question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md#L42-L116) · fiction. A fictional hog-calling contest illustrates how an apparent reading response can share a competing explanation in a familiar chair sound, without establishing whether the animal reads.
 
@@ -193,6 +196,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Design
 
+- [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
+
+
 - [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 
 - [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
@@ -234,6 +240,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 
 ### Economics
+
+- [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
+
 
 - [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
@@ -293,6 +302,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
+
 
 - [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
@@ -387,6 +399,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Environmental monitoring
 
+- [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
+
+
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: monitoring coverage and corrections](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L263-L267) · fiction. A fictional reporting rule requires a coverage review for new infrastructure, preserves old time series, and keeps failures, uncertainty and corrections connected to public findings.
 
 - [The Cost of a Beautiful Number — An Empty Place in a Good Plan](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L67-L87) · fiction. A fictional change in the monitored area illustrates why old valid measurements cannot automatically describe an expanded area.
@@ -454,6 +469,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
+
+
+- [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
+
+
+- [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
+
 
 - [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
@@ -674,6 +698,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Governance
 
+- [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
+
+
 - [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
@@ -781,6 +808,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
 
 ### Learning
+
+- [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
+
 
 - [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 
@@ -995,6 +1025,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Relationships
 
+- [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
+
+
 - [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
 - [The Bend in the Cake — The complaint through A small repair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md#L20-L92) · fiction. A fictional mapmaker checks the route people actually use, asks why it bends and changes a representation to account for shade and rest.
@@ -1140,6 +1173,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Resource planning
+
+- [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
+
 
 - [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
@@ -1292,6 +1328,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 ### Adapt to different abilities
+
+- [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
+
 
 - [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 
@@ -1464,6 +1503,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare perspectives
 
+- [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
+
+
 - [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
 - [The Last Train to Bed — A passenger through The morning report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/018-the-last-train-to-bed.md#L36-L98) · fiction. Fiction shows a changed work schedule interrupting a shared ritual; the children preserve its meaning by relocating a tiny light and discover what their father can see from a different viewpoint.
@@ -1584,6 +1626,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — Companion game — Switch places](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105) · fiction. A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.
 
 ### Distinguish evidence from inference
+
+- [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
+
 
 - [Please Do Not Disturb the Dead — The other foot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L303-L363) · fiction. A fictional repeated heel-tap fails when the unseen brother no longer pulls the bell cord, revealing a mistaken causal attribution.
 
@@ -1757,6 +1802,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
+
+
+- [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
+
+
 - [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 
 - [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
@@ -1878,6 +1929,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: blind identification scope](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252) · fiction. A fictional mineral experiment hides treatment labels, includes controls, and limits scoring to a defined pattern library rather than claiming to recover arbitrary histories.
 
 ### Report unresolved obligations
+
+- [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
+
 
 - [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
 
@@ -2281,7 +2335,22 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Upstairs Portion — A small complaint and A change in the neighbourhood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md#L6-L56) · fiction. A fictional cook investigates a complaint by asking what the customer can see from a chimney and tests whether a new neighboring chimney explains the mistaken meal.
 - [The Upstairs Portion — Table seven and What the cook ordered](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md#L58-L120) · fiction. A fictional host sews a large visible table number, adjusts the pepper pot and shares lunch, adapting the route and experience to an unusual guest's viewpoint.
 
+### Learn from unexpected teachers
+
+- [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
+
+### Ask what is actually needed
+
+- [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
+
+### Separate evidence from authority
+
+- [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
+
+
 ## Topics still being recovered
+
+- **Mining history — production stages and working grade:** The USGS 1915 Metals report, printed pp. 710–711, now supplies historical statewide blister-copper output, a district production table and descriptions of Bingham ore types and working-grade economics. The district table's production stage, underlying returns, page images and reconciliation of the 1905 estimates remain open.
 
 - Minerals, geology and mineral physics: the fictional mineral and its invented defect-pinning experiment in *The Impossible Institute*, along with related research notes on physical memory, general frequency response and sandy substrates are discoverable. A fictional watershed story also offers a lesson about ground elevation and missing measurements; a separate time-crossing story compares imagined rock features and a changed river channel, without authentic geological or archaeological observations. The Cost of a Beautiful Number explicitly marks its stained stone and coastal attribution as fictional; its nonfiction note links the [EPA volunteer quality assurance guide](https://www.epa.gov/sites/default/files/2015-06/documents/vol_qapp.pdf#page=30), whose printed page 22 was checked for split and replicate samples. That is real water-monitoring method guidance, not mineral identification or an actual geology study. A separate research note on astronomical timing links [NOAA's spring/neap tide explanation](https://oceanservice.noaa.gov/facts/springtide.html), checked against the source: larger average tidal ranges near new and full moons are a real Earth mechanism, not evidence about individual storms, mineral properties or the novel's invented planet. These are not demonstrated thren technology or measured geological observations. A separate historical passage from *The Sun on Trial* now links to research on synthetic ruby: the indexed abstract of [Maiman's 1960 report](https://doi.org/10.1038/187493a0) identifies chromium in corundum and reports optical emission at 694.3 nm. This is a specific optical experiment, not a general crystal frequency or healing measurement; the full article was not independently opened.
 - Historical beliefs and materials history: passages from *The Sun on Trial* point to archaeological objects, cultural imagery, ritual practices and an ancient literary reference to a transparent material. Those book passages do not identify a particular crystal species or establish crystal-healing beliefs. Two separate external leads below now connect a disputed ancient claim to its exact textual source and a distinct cataloged amethyst amulet to its own earlier object record; do not conflate the periods, objects or claims. Theophrastus's ancient account in Hill's 1774 translation now supplies a distinct historical comparison of lapis lyncurius, amber and iron-attracting stone; the p. 125 scan and later editorial disagreement were checked. Ancient identification, asserted origin, mechanism, independent measurements and prevalence of the belief remain open. The same pinned translation (§§LVIII–LIX and Hill note 54) adds ancient literary testimony about gem value, a reported mine find and seal manufacture; the gem identity and price, production and trade quantities remain unverified. The printed pp. 146–149 images in Hill's 1774 edition are now checked. Hill's note distinguishes a shipping-point trade name from extraction origin and labels alleged agate powers as attributed beliefs, not established effects. The actual trade routes, specimen origin, independent Greek translation and quantitative data remain open.
@@ -2398,6 +2467,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Michigan, Mining and Mineral Statistics, 1905, copper production table (PDF page 35)](https://www.michigan.gov/-/media/Project/Websites/egle/Documents/Programs/GRMD/Catalog/06/GIMDL-MS1905.PDF?rev=bb1165f2b0b1423b9c340e9312220c80#page=35) — Read indexed text of the table and introductory source note. The report attributes the revised figures to the Engineering & Mining Journal; Utah is listed at 51,950,789 pounds for 1905 and 47,062,889 for 1904. The 1905 value matches the introductory USGS Bulletin 285 table rather than its Utah narrative estimate of 57,267,000 pounds. Historical statistical reporting with an explicitly named prior source; the matching figure is not independent corroboration of actual production. The original journal table, source returns, page image and final reconciliation remain unverified. Do not select a canonical quantity.
 
 - [Carlton H. Stowe (compiler), Utah Mineral Industry Statistics through 1973, Bulletin 106 (April 1975), table 26, printed pp. 46–49](https://ugspub.nr.utah.gov/publications/bulletins/B-106.pdf#page=52) — Read title page, opening table units, printed p. 47 historical rows and closing source note (U.S. Bureau of Mines Minerals Yearbooks). Copper production is listed as 23,209 tons in 1904 and 28,649 tons in 1905; the 1905 reported value is $8,938,000. If 'tons' in these rows means 2,000-pound short tons, 28,649 converts to 57,298,000 pounds, 31,000 above the 57,267,000 estimate in the 1906 USGS narrative and 5,347,211 above its introductory 51,950,789 table estimate. Later historical compilation, not a primary production return or independent confirmation. Table 26 does not explicitly define the ton subtype for these rows in the accessible text; a different table labels a later copper series short tons. The conversion remains conditional, the value is aggregate reported value rather than a transaction price, and the underlying yearbook series, image and reconciliation are unverified.
+
+- [USGS, Mineral Resources of the United States, 1915, Part I (Metals), Copper — Utah, printed pp. 710–711](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1915-metals.pdf#page=814) — Read indexed text on printed pp. 710–711: Utah's reported blister copper output was 175,177,695 pounds in 1915 and 160,589,660 in 1914. A separate district table gives Bingham output at 165,000,000 pounds in 1915. The report distinguishes limestone replacement ore from mineralization distributed through altered porphyry and quartzite. It links the working grade of replacement ore to the copper price and reports 1915 yield of about 2.10 percent copper for that ore type. Contemporary historical report, not current mineral resource or reserve data. State blister output, district output, ore grade, contained metal and recovery are different measures. The district table's production-stage definition, underlying returns, original 1905 table, visual scans and reconciliation of the conflicting 1905 statewide estimates remain unverified.
 
 ## How the map grows
 

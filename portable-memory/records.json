@@ -5115,6 +5115,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md ; text blob 935caf9db30f24c580bdd253666b83421ffe3e52; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition, maritime procedure or evidence of depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-021",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Cheapest Seat in the House",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "learning",
+        "reciprocity"
+      ],
+      "body": "Complete existing public reading edition. A child finds an alternative listening seat, and a professional singer and a family member teach each other verses. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md ; text blob fd040e670c5808aa940a498875988d511ea44ead; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-022",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Please Ring for Rain",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "accessibility",
+        "resource planning"
+      ],
+      "body": "Complete existing public reading edition. A girl uses a limited watering can to make a narrow route for a snail visiting his sister, then considers an unintended consequence for another garden resident. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md ; text blob 9d5a550c27d4bddd7e5e349473bcbcb0936627e4; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
