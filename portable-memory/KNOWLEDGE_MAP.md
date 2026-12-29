@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 213 passages from 112 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 216 passages from 113 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -94,6 +94,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Communication
 
+- [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
+
 - [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
 
 
@@ -170,6 +172,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Creativity
+
+- [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
 
@@ -264,6 +268,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 
 ### Economics
+
+- [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
+
+- [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
 
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
 
@@ -435,6 +443,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Environmental monitoring
 
+- [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
+
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
 
 
@@ -475,6 +485,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Evidence
 
+- [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
+
+- [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
+
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
 
 
@@ -514,6 +528,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
+
+- [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
+
+- [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
 
@@ -769,6 +789,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: sample season and coverage](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L568-L590) · fiction. An imagined harbor study observes changed sediment biology after an earlier seasonal survey, distinguishing a reason to investigate from a measured foundation or damping coefficient.
 
 ### Governance
+
+- [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
 
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
 
@@ -1115,6 +1137,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Relationships
 
+- [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
+
 - [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
 
 
@@ -1299,6 +1323,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [A Person Between Maps — Chapter 7 — A Draft for the Boat Home: crew compensation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-three/BOOK.md#L193-L205) · fiction. A fictional proposal recognizes workers who lack ownership title but leaves valuation, funding, appeal and authorization unresolved rather than treating recognition as payment.
 
 ### Sampling
+
+- [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
 
 - [The Cost of a Beautiful Number — Chapter 6 — The Engineer Was Right: custody and split samples](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) · fiction. A fictional review retains a contaminated sample's failure record and distinguishes multiple laboratory reports on one divided sample from separate field evidence.
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L197-L201) · fiction. A fictional chemical attribution weighs candidate sources, controls, site observations and maintenance records together rather than treating matching color or chemistry as unique identification.
@@ -1556,6 +1582,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check scope of authority
 
+- [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
+
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
 
 
@@ -1610,6 +1638,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 ### Compare full costs
+
+- [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
 
 - [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
 
@@ -1771,6 +1801,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish evidence from inference
 
+- [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
+
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
 
 
@@ -1904,6 +1936,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Keep obligations separately identifiable
 
+- [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
+
 - [Every Receipt Has a Shore — Epilogue — The Person Waiting](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L325-L343) · fiction. A fictional classroom model exposes an omitted administrative cost and distinguishes an authorized public rate from unrelated private records and a later meeting.
 
 
@@ -1924,6 +1958,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Learn from corrections
+
+- [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
 - [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
 
@@ -2123,6 +2159,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect agency
 
+- [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
+
 - [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
 
 - [Turn Left at My Aunt — The aunt chooses a walk — replace the landmark](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2465a3fb04f28cccaa7d2040cb60394a8cf60cc5/books/we-saved-you-a-seat/131-turn-left-at-my-aunt.md#L54-L90) — A fictional child replaces a person used as a navigation landmark with a sign and familiar objects, then observes whether five visitors turn in the intended direction. (Fiction.)
@@ -2201,6 +2239,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Retain invalidated evidence
 
+- [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
+
 - [The Cost of a Beautiful Number — Chapter 6 — The Engineer Was Right: custody and split samples](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) · fiction. A fictional review retains a contaminated sample's failure record and distinguishes multiple laboratory reports on one divided sample from separate field evidence.
 
 ### Separate accepted and disputed claims
@@ -2275,6 +2315,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Test rival explanations
+
+- [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
 
 - [The Impossible Institute — Chapter One — Disconnect the speaker](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L162-L178) · fiction. A fictional lab records sample identity and disconnects the speaker to separate an audible effect from a recorded signal; this is not actual mineral evidence.
 
@@ -2440,6 +2482,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — The blacksmith and A little farther](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L54-L102) · fiction. An impossible mountain hinge replaces an imagined eleven-mile move, showing how an alternative fictional mechanism serves the same purpose without claiming real geological feasibility.
 
 ### Preserve the purpose while changing the method
+
+- [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
 
 - [The Port Side of a Sandwich — Wednesday through Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/020-the-port-side-of-a-sandwich.md#L40-L108) · fiction. A fictional ferry crew and passengers preserve a shared greeting by changing who makes the signal, allowing the retired captain to rest and the new captain to keep working.
 

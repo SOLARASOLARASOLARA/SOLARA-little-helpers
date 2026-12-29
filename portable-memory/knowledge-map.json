@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "213 verified passage pointers from 112 books; not exhaustive",
+  "coverage": "216 verified passage pointers from 113 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -4819,6 +4819,76 @@
       ],
       "teaches": "A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.",
       "kind": "fiction"
+    },
+    {
+      "id": "marzipan-timing-choice",
+      "book": "The Great Marzipan",
+      "section": "Saturday afternoon through The extra",
+      "path": "books/we-saved-you-a-seat/026-the-great-marzipan.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 34,
+      "end_line": 96,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Creativity",
+        "Relationships"
+      ],
+      "lessons": [
+        "Respect agency",
+        "Learn from corrections",
+        "Preserve the purpose while changing the method"
+      ],
+      "teaches": "A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96"
+    },
+    {
+      "id": "generation-incident-loss-evidence",
+      "book": "The Price of a Generation",
+      "section": "Chapter 6 — A Line on the Water",
+      "path": "books/hennesseyism-book-ten/BOOK.md",
+      "source_commit": "12e3e7821d98de697d63fb1bc579ea7efd2cca2a",
+      "start_line": 197,
+      "end_line": 207,
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Environmental monitoring",
+        "Sampling",
+        "Evidence"
+      ],
+      "lessons": [
+        "Test rival explanations",
+        "Retain invalidated evidence",
+        "Keep obligations separately identifiable"
+      ],
+      "teaches": "A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207"
+    },
+    {
+      "id": "generation-measure-and-side-costs",
+      "book": "The Price of a Generation",
+      "section": "Chapter 8 — The Benefit They Could Stop",
+      "path": "books/hennesseyism-book-ten/BOOK.md",
+      "source_commit": "12e3e7821d98de697d63fb1bc579ea7efd2cca2a",
+      "start_line": 249,
+      "end_line": 267,
+      "subjects": [
+        "Fiction",
+        "Economics",
+        "Governance",
+        "Evidence"
+      ],
+      "lessons": [
+        "Check scope of authority",
+        "Compare full costs",
+        "Distinguish evidence from inference"
+      ],
+      "teaches": "A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267"
     }
   ],
   "pending_topics": [

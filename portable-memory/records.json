@@ -5267,6 +5267,25 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md ; text blob b2ff7c1295f7ea523c33b60b2833cec62648a785; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-026",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Great Marzipan",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "communication",
+        "creativity"
+      ],
+      "body": "Complete existing public reading edition. A fictional stage assistant and magician share timing through an agreed cue rather than interrupting the performer. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md ; text blob 046e8af872a7e1dfbd6c429bb2a665ce0a6e8f06; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
