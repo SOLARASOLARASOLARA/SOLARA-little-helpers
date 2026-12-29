@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 231 passages from 123 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 234 passages from 125 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -179,6 +179,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Creativity
 
+- [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
+
 - [The Eight Oh Three — The sound department through A small technical difficulty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/030-the-eight-oh-three.md#L21-L55) · fiction. Two fictional children compare several ordinary sound-making objects and involve someone with relevant experience when they cannot make the whistle themselves.
 
 - [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
@@ -226,6 +228,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Design
+
+- [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
+
+- [The Sea Is Late — Half past four through The job](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md#L34-L82) · fiction. A fictional sibling separates a shared goal from its location and helps rebuild a castle where the children can watch the sea arrive.
 
 - [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
 
@@ -367,6 +373,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
+
+- [The Sea Is Late — Half past four through The job](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md#L34-L82) · fiction. A fictional sibling separates a shared goal from its location and helps rebuild a castle where the children can watch the sea arrive.
 
 - [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
 
@@ -570,6 +580,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
+
+- [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
+
+- [The Sea Is Late — Half past four through The job](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md#L34-L82) · fiction. A fictional sibling separates a shared goal from its location and helps rebuild a castle where the children can watch the sea arrive.
 
 - [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
 
@@ -1227,6 +1243,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Relationships
 
+- [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
+
+- [The Sea Is Late — Half past four through The job](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md#L34-L82) · fiction. A fictional sibling separates a shared goal from its location and helps rebuild a castle where the children can watch the sea arrive.
+
 - [Snow by Request — A part for my brother](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L82-L114) · fiction. A fictional performer gives a clear signal for help, includes the brother as a participant and invites him again afterward.
 
 - [Snow by Request — A sign through The six o’clock show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L18-L80) · fiction. Two fictional children wait instead of controlling a miniature village’s weather, allowing a performer to finish her preparations.
@@ -1468,6 +1488,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Agency
 
+- [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
+
 - [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
 
 - [Snow by Request — A part for my brother](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L82-L114) · fiction. A fictional performer gives a clear signal for help, includes the brother as a participant and invites him again afterward.
@@ -1535,6 +1557,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Observation
 
+- [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
+
 - [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
 
 - [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
@@ -1591,6 +1615,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 ### Adapt to different abilities
+
+- [The Sea Is Late — Half past four through The job](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md#L34-L82) · fiction. A fictional sibling separates a shared goal from its location and helps rebuild a castle where the children can watch the sea arrive.
 
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
 
@@ -2152,6 +2178,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
+
+- [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
+
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
 
 - [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
@@ -2564,6 +2594,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check requested scope of help
 
+- [The Man Who Left the Chins — The customer in the good suit](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L78-L112) · fiction. A fictional child offers a manageable service instead of attempting a more difficult job, and thanks the cabinetmaker for earlier help.
+
 - [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
 
 - [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
@@ -2637,6 +2669,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Is Eileen Coming Out? — Monday through The match — respect a changing choice](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b666233e21a0d82f2f8a528428ebf6153ba7baa0/books/we-saved-you-a-seat/135-is-eileen-coming-out.md#L26-L92) — A fictional child accepts his grandmother's refusal one day and invites her another day, when she tells him she wants to play. *(Fiction.)*
 
 ### Adapt to the learner or recipient
+
+- [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
 
 - [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
 
@@ -2774,6 +2808,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ask what is actually needed
 
+- [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
+
+- [The Sea Is Late — Half past four through The job](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md#L34-L82) · fiction. A fictional sibling separates a shared goal from its location and helps rebuild a castle where the children can watch the sea arrive.
+
 - [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
 
 - [One Window, Please — The patient through The estimate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L6-L56) · fiction. A fictional repairer discovers that a technically sound object does not meet the user's desired experience and asks how much change is needed.
@@ -2792,7 +2830,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
-- **Mining history — reproduced journal table and later government series:** The 1906 Michigan report's rendered PDF p. 42 confirms its 1905 Utah figure 51,950,789 lb and its 1906 figure 49,712,000 lb as a reproduced journal series, not an independent measurement. The later USGS 1909 state table reports 58,153,393 and 50,329,119 lb in the smelter series, and the 1905/1906 column sums match its published totals. This narrows transcription and provenance questions but does not establish the original journal cell, actual mine output, or comparability of the competing series; page image for the USGS table and underlying returns remain open. The January 1908 Commercial West report separately lists 1906 Utah mine and smelter production, with a 6,264,457 lb difference; both reported national columns sum correctly. This is attributed to the Geological Survey, not independent confirmation; the original 1906 government table and page image remain open. The 1915 USGS report distinguishes classified copper-bearing ore recovery from all-source copper; its 1906 retrospective tonnage and rounded yield imply 900,000,000 lb, not an independently measured or directly comparable all-source total. Original 1906 table and exact definitions remain open.
+- **Mining history — reproduced journal table and later government series:** The 1906 Michigan report's rendered PDF p. 42 confirms its 1905 Utah figure 51,950,789 lb and its 1906 figure 49,712,000 lb as a reproduced journal series, not an independent measurement. The later USGS 1909 state table reports 58,153,393 and 50,329,119 lb in the smelter series, and the 1905/1906 column sums match its published totals. This narrows transcription and provenance questions but does not establish the original journal cell, actual mine output, or comparability of the competing series; page image for the USGS table and underlying returns remain open. The January 1908 Commercial West report separately lists 1906 Utah mine and smelter production, with a 6,264,457 lb difference; both reported national columns sum correctly. This is attributed to the Geological Survey, not independent confirmation; the original 1906 government table and page image remain open. The 1915 USGS report distinguishes classified copper-bearing ore recovery from all-source copper; its 1906 retrospective tonnage and rounded yield imply 900,000,000 lb, not an independently measured or directly comparable all-source total. Original 1906 table and exact definitions remain open. The indexed 1910 and 1915 USGS retrospective tables agree on 1906 and 1907 mine and smelter series but disagree on refinery figures by 9,700,000 lb and 42,350,963 lb respectively. The printed images, underlying returns and cause of these differences remain open; do not choose between the values yet.
 
 - **Mining history — stock timing and regional attribution:** The January and April 1907 journal texts now establish a later revision/attribution lineage: stock and processing periods can differ from extraction periods, and cross-state allocation can change the reported regional total. January and April 1905 OCR rows fail their displayed totals; page images, printed Utah cells, actual returns and final reconciliation remain open.
 
@@ -2935,6 +2973,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Commercial West, January 11, 1908, “Alaska as a Copper Producer,” printed p. 54](https://fraser.stlouisfed.org/files/docs/publications/nfr/commercialwest/commercialwest_19080111.pdf#page=54) — The indexed contemporary trade report attributes a paired 1906 smelter/mine table to the Geological Survey. Utah is listed as 50,329,119 lb smelter and 56,593,576 lb mine, a difference of 6,264,457 lb. All 20 rows sum to the displayed national totals, 917,805,682 and 916,971,387 lb respectively; the Utah smelter figure and national smelter total match the 1909 USGS series already indexed. The 1908 periodical is a historical report of government figures, not independent measurements. Indexed text and arithmetic checked; PDF page image unavailable. Do not equate mine and smelter measures or select a final physical output estimate. Original 1906 government table, reporting definitions, underlying returns and printed image remain open.
 
 - [USGS, Mineral Resources of the United States, 1915, Part I (Metals), copper production and ore yields, PDF page 774](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1915-metals.pdf#page=774) — The indexed government report separates copper recovered from classified copper-bearing ores from copper from all sources. For Utah in 1915 the classified-ore recovery column reports 178,269,491 lb and the all-source column 187,671,188 lb, a difference of 9,401,697 lb; the note identifies additional ore classes. A separate retrospective table lists 18,000,000 short tons of US copper ores in 1906 and 2.50 percent copper yield. Historical report, not present-day resource data. Applying the rounded 1906 yield to the listed tonnage gives 900,000,000 lb, not the separately reported all-source mine total. This is a calculation from two rounded reported inputs, not an independent output measurement. Read indexed text and footnotes; printed-page image unavailable. The original 1906 table, returns and exact basis for reconciliation remain open.
+
+- [USGS, Mineral Resources of the United States, 1910, Part I, Copper, printed p. 169](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1910-metals.pdf#page=169) — The indexed retrospective table reports 1906 domestic-ore copper at 916,971,387 lb (mine), 917,805,682 lb (smelter), and 887,682,387 lb (refinery); its 1907 refinery entry is 784,271,427 lb. Surrounding text discusses reporting-stage timing, stock changes, assay content and byproduct recovery. Historical reported series; not an independent output measurement. The 1915 edition lists different refinery values for 1906 and 1907. Retain both as printed-data leads; the page image and original returns are still needed to exclude transcription errors or identify revisions.
+
+- [USGS, Mineral Resources of the United States, 1915, Part I (Metals), Copper, printed p. 661](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1915-metals.pdf#page=765) — The indexed 1906–1915 table repeats the 1910 report’s 1906 and 1907 mine and smelter values, but gives refinery values of 897,382,387 lb (1906) and 826,622,390 lb (1907). These exceed the 1910 report’s refinery entries by 9,700,000 lb and 42,350,963 lb; the indexed 1908–1910 refinery values agree. This is a comparison of two retrospective USGS tables, not independent measurements or proof of a particular revision. The text explains general differences between reporting stages, but no specific explanation for these two discrepancies was located. The page images, underlying returns and primary 1906 table remain open.
 
 ## How the map grows
 

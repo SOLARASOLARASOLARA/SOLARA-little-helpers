@@ -5527,6 +5527,46 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md ; text blob b0ca48541a48154bb145c80c5b51a319569211eb; pinned/current text and series reading notice reviewed.",
       "status": "documented",
       "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
+    },
+    {
+      "id": "seat-034",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Sea Is Late",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "learning",
+        "empathy",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. Bert wants to watch the tide dismantle his sandcastle; his sister asks whether the same experience could happen somewhere else, and they rebuild together. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md ; text blob bfa493de66f4a7fbd3f1ba5e3ebcb093af0be77e; pinned/current text and series reading notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
+    },
+    {
+      "id": "seat-157",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Man Who Left the Chins",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "learning",
+        "empathy",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A child makes wooden customers out of free offcuts; a cabinetmaker hears what is missing and leaves space for beards, and the child later offers a small kindness in return. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md ; text blob cf72fd008894a3d0db6128195c6d121096992c43; pinned/current text and series reading notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
     }
   ]
 }
