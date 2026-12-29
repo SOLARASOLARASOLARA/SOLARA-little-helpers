@@ -5153,6 +5153,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md ; text blob 9d5a550c27d4bddd7e5e349473bcbcb0936627e4; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-151",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Hotel at Six and a Half",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "accessibility",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A hopscotch player creates a resting place within the game, allowing a tired friend to participate without interruption. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md ; text blob e350ba342334bfd8f689482b21f58f56f238e1f5; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-023",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Best Human in Show",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "learning",
+        "empathy"
+      ],
+      "body": "Complete existing public reading edition. A dog show becomes a human contest, and a quiet act of patient companionship changes what the judge values. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md ; text blob a198fbb99a87084c26cda45935d1178c076e30a3; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }

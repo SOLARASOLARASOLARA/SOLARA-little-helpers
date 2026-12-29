@@ -6,11 +6,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 204 passages from 106 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 207 passages from 108 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
+
 
 - [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
 
@@ -196,6 +199,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Design
 
+- [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
+
+
 - [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
 
 
@@ -240,6 +246,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 
 ### Economics
+
+- [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
+
 
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
 
@@ -302,6 +311,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
+
 
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
@@ -469,6 +481,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
+
+
+- [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
+
+
+- [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
+
 
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
 
@@ -809,6 +830,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learning
 
+- [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
+
+
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
 
@@ -973,6 +997,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Procurement
 
+- [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
+
+
 - [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
@@ -1024,6 +1051,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
+
+
+- [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
+
 
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
@@ -1173,6 +1206,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Resource planning
+
+- [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
+
 
 - [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
 
@@ -1329,6 +1365,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to different abilities
 
+- [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
+
+
+- [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
+
+
 - [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
 
 
@@ -1427,6 +1469,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check scope of authority
 
+- [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
+
+
 - [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
@@ -1502,6 +1547,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
+
 
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
@@ -1683,6 +1731,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish receipt from result
 
+- [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
+
+
 - [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
@@ -1801,6 +1852,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [Best Human in Show — The bridge through The decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/023-best-human-in-show.md#L54-L110) · fiction. A fictional dog describes overcoming fear through unhurried companionship; the judge learns to value patience and adopts the example.
+
+
+- [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
+
 
 - [Please Ring for Rain — The journey through Local showers](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/022-please-ring-for-rain.md#L32-L100) · fiction. A fictional girl asks how wide a snail's wet path must be and uses limited water to meet that need, then receives a complaint about an unintended effect.
 
@@ -2046,6 +2103,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Separate obligations from spending
 
+- [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
+
+
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 
 ### Separate observation from conclusion
@@ -2190,6 +2250,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
 
 ### Respect refusal
+
+- [The Hotel at Six and a Half — Reception through Room service](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ae8b24076af25d33623ac75d68485149c3900a35/books/we-saved-you-a-seat/151-the-hotel-at-six-and-a-half.md#L22-L130) · fiction. A fictional player adapts the rules of hopscotch so a tired participant can rest within the shared activity and choose when to receive company.
+
 
 - [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
@@ -2350,6 +2413,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
+- **Mining history — Bingham geology and limits of inference:** The 1905 Bingham Professional Paper 38 publication record and selected OCR sections now supply historical geological observations and explicitly qualified ore-genesis hypotheses. Official original page images, maps, underlying field records, later interpretation and the 1905 statewide output reconciliation remain open.
+
 - **Mining history — production stages and working grade:** The USGS 1915 Metals report, printed pp. 710–711, now supplies historical statewide blister-copper output, a district production table and descriptions of Bingham ore types and working-grade economics. The district table's production stage, underlying returns, page images and reconciliation of the 1905 estimates remain open.
 
 - Minerals, geology and mineral physics: the fictional mineral and its invented defect-pinning experiment in *The Impossible Institute*, along with related research notes on physical memory, general frequency response and sandy substrates are discoverable. A fictional watershed story also offers a lesson about ground elevation and missing measurements; a separate time-crossing story compares imagined rock features and a changed river channel, without authentic geological or archaeological observations. The Cost of a Beautiful Number explicitly marks its stained stone and coastal attribution as fictional; its nonfiction note links the [EPA volunteer quality assurance guide](https://www.epa.gov/sites/default/files/2015-06/documents/vol_qapp.pdf#page=30), whose printed page 22 was checked for split and replicate samples. That is real water-monitoring method guidance, not mineral identification or an actual geology study. A separate research note on astronomical timing links [NOAA's spring/neap tide explanation](https://oceanservice.noaa.gov/facts/springtide.html), checked against the source: larger average tidal ranges near new and full moons are a real Earth mechanism, not evidence about individual storms, mineral properties or the novel's invented planet. These are not demonstrated thren technology or measured geological observations. A separate historical passage from *The Sun on Trial* now links to research on synthetic ruby: the indexed abstract of [Maiman's 1960 report](https://doi.org/10.1038/187493a0) identifies chromium in corundum and reports optical emission at 694.3 nm. This is a specific optical experiment, not a general crystal frequency or healing measurement; the full article was not independently opened.
@@ -2469,6 +2534,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Carlton H. Stowe (compiler), Utah Mineral Industry Statistics through 1973, Bulletin 106 (April 1975), table 26, printed pp. 46–49](https://ugspub.nr.utah.gov/publications/bulletins/B-106.pdf#page=52) — Read title page, opening table units, printed p. 47 historical rows and closing source note (U.S. Bureau of Mines Minerals Yearbooks). Copper production is listed as 23,209 tons in 1904 and 28,649 tons in 1905; the 1905 reported value is $8,938,000. If 'tons' in these rows means 2,000-pound short tons, 28,649 converts to 57,298,000 pounds, 31,000 above the 57,267,000 estimate in the 1906 USGS narrative and 5,347,211 above its introductory 51,950,789 table estimate. Later historical compilation, not a primary production return or independent confirmation. Table 26 does not explicitly define the ton subtype for these rows in the accessible text; a different table labels a later copper series short tons. The conversion remains conditional, the value is aggregate reported value rather than a transaction price, and the underlying yearbook series, image and reconciliation are unverified.
 
 - [USGS, Mineral Resources of the United States, 1915, Part I (Metals), Copper — Utah, printed pp. 710–711](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1915-metals.pdf#page=814) — Read indexed text on printed pp. 710–711: Utah's reported blister copper output was 175,177,695 pounds in 1915 and 160,589,660 in 1914. A separate district table gives Bingham output at 165,000,000 pounds in 1915. The report distinguishes limestone replacement ore from mineralization distributed through altered porphyry and quartzite. It links the working grade of replacement ore to the copper price and reports 1915 yield of about 2.10 percent copper for that ore type. Contemporary historical report, not current mineral resource or reserve data. State blister output, district output, ore grade, contained metal and recovery are different measures. The district table's production-stage definition, underlying returns, original 1905 table, visual scans and reconciliation of the conflicting 1905 statewide estimates remain unverified.
+
+- [J. M. Boutwell, Arthur Keith and S. F. Emmons, Economic Geology of the Bingham Mining District, Utah (1905), USGS Professional Paper 38](https://www.usgs.gov/publications/economic-geology-bingham-mining-district-utah) — The USGS publication record identifies the authors, edition and fieldwork beginning in 1900. A separately hosted OCR of the 1905 report was read at General Summary, Chapter IV introduction (before the porphyry genesis section), and printed p. 201, Genesis of the Copper Ore in Limestone: https://mountainmanmining.com/library/economic-geology-bingham-mining-district-utah-1905.html . The authors distinguish observed ore occurrences from inferred origin; they describe disseminated copper ore in intrusive rock, copper ore in limestone beds and lead-silver veins, and note that fractured rock can also lack ore. The authors explicitly leave the exclusive fissure-channel hypothesis unproven. Historical field report and uncorrected OCR, not verified modern deposit model, current reserve estimate or independently reproduced field evidence. Official report PDF and plate 2 were not accessible, so original page images and map details remain unverified. The 1905 output discrepancy, the underlying production returns and later geological interpretations still require separate sources.
 
 ## How the map grows
 
