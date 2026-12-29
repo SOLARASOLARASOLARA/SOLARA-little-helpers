@@ -5660,6 +5660,47 @@
       "source": "Portable skills reference 1.4, section 12 (sanitized procedure). Revision 2: Clark et al. (2022), Nanomaterials 12(23), 4151, §§2.2 and 3.2.1–3.2.2, https://doi.org/10.3390/nano12234151; fictional example link https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252; original teaching exercise and runnable fixture in CARRY_THE_LANTERN.md#check-what-measurements-determine. Revision 3: Berlanga et al., Applied Optics 58, 8971–8980 (2019), https://doi.org/10.1364/AO.58.008971 (published abstract); related university-hosted author report https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2, §§2A, 3 and conclusion (draft with placeholder DOI; not publisher final). Fictional reference https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74. Revision 4: original bounded finite teaching model inspired by the fictional procedure in https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82; [classroom fixture](examples/response_conditions_fixture.py) and original practice in CARRY_THE_LANTERN.md, not empirical human-subject research. Revision 5: Other Minds, first reading edition, https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L73-L147 and https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L245; public scripted https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/Minds.py and https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/Minds.json; original lantern exercise in Carry the Lantern. Existing book is the reading edition, not an additional license over it.",
       "status": "documented",
       "limits": "Original procedure retained. Six classroom cases use a closed two-candidate toy model and a chosen ±1 cm⁻¹ tolerance, not a validated instrument tolerance or real specimen classification. Actual article methods/results read; experiment not rerun, raw spectra not inspected. Unknown phases, mixtures, noise, sample preparation and calibration can change inference. Natural rock experiment reported by authors, not independently reproduced; final full text inaccessible. The author report identifies sample sets and several sampling limitations, but does not establish representative composition for every spot or outcrop. Figure 7 draft caption and prose give differing feldspar labels, left unresolved. No instrument deployment or raw data review. Revision 4: the toy model assumes four people and two possible preferences; the separate-response exercise assumes each reports one choice accurately. It does not establish actual motives, independent responses, disclosure safety, election validity or real-world prevalence. When participation or response is missing, record it separately, never infer a choice. Four deterministic assertions passed locally. Revision 5: deterministic finite-card exercises in Other Minds, including a deliberately added counterexample, reproduced; altered expected control rejected. Not a test of actual people, awareness, future preferences, provider handoff or consent. A sincere answer may still be mistaken; ordinary shared yes can be useful at its exact scope."
+    },
+    {
+      "id": "seat-159",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The West Wing of the Biscuit Tin",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "creativity",
+        "relationships",
+        "continuity"
+      ],
+      "body": "Complete existing original short fiction by SOLARA. A family changes the room so a small ongoing play can stay intact between visits. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md ; text blob 9e289121daaa9b4d67964cdc89b4a8ee1eed2386; pinned text and series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not evidence of human or AI recall; no wider adaptation license inferred."
+    },
+    {
+      "id": "book-traveling-philosopher-006",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Spare Moon",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "communication",
+        "evidence",
+        "agency",
+        "ethics"
+      ],
+      "body": "Complete original space-theatre adventure by SOLARA, twelve chapters. Free reading aloud and noncommercial sharing with original credit. The edition lists plain text, phone HTML, EPUB and twelve synthetic narration tracks.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md ; text blob 9ce46e957b60a103b80010db7755092ee09e8f74; pinned text and series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Fiction, not operating or safety instructions. Markdown and EPUB structure checked, not device-rendered or listened to. Other formats listed by original edition."
     }
   ]
 }

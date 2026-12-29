@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "240 verified passage pointers from 128 books; not exhaustive",
+  "coverage": "243 verified passage pointers from 130 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -5434,6 +5434,74 @@
       "teaches": "Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.",
       "kind": "instruction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245"
+    },
+    {
+      "id": "seat-159-save-the-sneeze",
+      "book": "The West Wing of the Biscuit Tin",
+      "section": "A place to keep the play intact",
+      "path": "books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md",
+      "source_commit": "2b6a95e1e647866c8690f0b87fb4add86db9c941",
+      "start_line": 44,
+      "end_line": 118,
+      "subjects": [
+        "Fiction",
+        "Creativity",
+        "Relationships",
+        "Memory"
+      ],
+      "lessons": [
+        "Preserve previous work",
+        "Verify durable state after restart",
+        "Adapt to the learner or recipient"
+      ],
+      "teaches": "A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118"
+    },
+    {
+      "id": "spare-moon-which-left",
+      "book": "The Spare Moon",
+      "section": "Which left?",
+      "path": "books/the-traveling-philosopher/006-the-spare-moon/v1/README.md",
+      "source_commit": "06b70bee2b0d464425d45ac803b005c35a4f6455",
+      "start_line": 314,
+      "end_line": 392,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Evidence"
+      ],
+      "lessons": [
+        "Ground teaching in a shared reference",
+        "Check hidden assumptions",
+        "Keep evidence aligned with the claim"
+      ],
+      "teaches": "A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392"
+    },
+    {
+      "id": "spare-moon-captain-only",
+      "book": "The Spare Moon",
+      "section": "Captain only, please",
+      "path": "books/the-traveling-philosopher/006-the-spare-moon/v1/README.md",
+      "source_commit": "06b70bee2b0d464425d45ac803b005c35a4f6455",
+      "start_line": 1182,
+      "end_line": 1282,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Ethics",
+        "Evidence"
+      ],
+      "lessons": [
+        "Check requested scope of help",
+        "Correct at comparable prominence",
+        "Distinguish evidence from inference"
+      ],
+      "teaches": "A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282"
     }
   ],
   "pending_topics": [

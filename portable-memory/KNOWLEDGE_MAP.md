@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 240 passages from 128 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 243 passages from 130 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -100,6 +100,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Communication
 
+- [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
+
+- [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
+
 - [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
 
 - [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
@@ -186,6 +190,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Creativity
+
+- [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
 - [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
 
@@ -545,6 +551,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ethics
 
+- [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
+
 - [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
 
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
@@ -556,6 +564,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
 
 ### Evidence
+
+- [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
+
+- [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
 
 - [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
 
@@ -604,6 +616,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
+
+- [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
+
+- [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
 - [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
 
@@ -1133,6 +1151,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Memory
 
+- [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
+
 - [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
 
 - [The Lending Library for Dogs — Four O’Clock and A telephone call from the coast](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L50-L96) · fiction. A fictional child's last scented page changes from a place marker to shared time, illustrating the difference between a location and the experience associated with it.
@@ -1278,6 +1298,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
 - [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
 
@@ -1760,6 +1782,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check hidden assumptions
 
+- [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
+
 - [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
 
 - [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
@@ -1964,6 +1988,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Correct at comparable prominence
 
+- [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
+
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
 
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: monitoring coverage and corrections](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L263-L267) · fiction. A fictional reporting rule requires a coverage review for new infrastructure, preserves old time series, and keeps failures, uncertainty and corrections connected to public findings.
@@ -2022,6 +2048,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — Companion game — Switch places](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105) · fiction. A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.
 
 ### Distinguish evidence from inference
+
+- [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
 
 - [Other Minds — Four mornings at the window through The spy’s notebook](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L97-L147) · illustrative experiment. A finite invented request-signal game shows that alternate reasons can produce identical visible choices while selected aims differ.
 
@@ -2119,6 +2147,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ground teaching in a shared reference
 
+- [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
+
 - [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
 
 - [Press Four for the Carpet — A new recording — change the viewpoint](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L24-L44) — A fictional child gives an experienced museum guide a different way to look at familiar exhibits, using a specific viewing position and details she can check. *(Fiction.)*
@@ -2136,6 +2166,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Keep evidence aligned with the claim
+
+- [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
 
 - [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
 
@@ -2341,6 +2373,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: competing reviews](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696) · fiction. Three fictional teams disagree about system stability and sediment uncertainty; a cautious report preserves the unsettled findings rather than declaring either failure or safety.
 
 ### Preserve previous work
+
+- [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
@@ -2641,6 +2675,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Verify durable state after restart
 
+- [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
+
 - [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 
 ### Verify usable resource availability
@@ -2659,6 +2695,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 9 — The Pilot That Did Not Help Everyone — corrected placement count and budget](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-fifteen/BOOK.md#L223-L229) · fiction. A fictional service replaces referral counts with verified usable placements and records unspent funds separately from commitments and unmet need, rather than claiming savings.
 
 ### Check requested scope of help
+
+- [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
 
 - [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
 
@@ -2737,6 +2775,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Is Eileen Coming Out? — Monday through The match — respect a changing choice](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b666233e21a0d82f2f8a528428ebf6153ba7baa0/books/we-saved-you-a-seat/135-is-eileen-coming-out.md#L26-L92) — A fictional child accepts his grandmother's refusal one day and invites her another day, when she tells him she wants to play. *(Fiction.)*
 
 ### Adapt to the learner or recipient
+
+- [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
 - [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
 
