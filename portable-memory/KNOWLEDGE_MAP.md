@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 225 passages from 119 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 228 passages from 121 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -339,6 +339,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Education
 
+- [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
+
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
 
 - [The Other Ninety-Nine — The book through The long way home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L24-L62) · fiction. In this story a shared spelling routine becomes a collection of imaginative sentences, and a sibling lets the learner choose what to tell their father after a setback.
@@ -365,6 +367,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
+
+- [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
 
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
 
@@ -558,6 +564,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
+
+- [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
+
+- [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
 
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
 
@@ -960,6 +972,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learning
 
+- [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
+
+- [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
+
 - [The Other Ninety-Nine — The book through The long way home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L24-L62) · fiction. In this story a shared spelling routine becomes a collection of imaginative sentences, and a sibling lets the learner choose what to tell their father after a setback.
 
 - [The Eight Oh Three — The sound department through A small technical difficulty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/030-the-eight-oh-three.md#L21-L55) · fiction. Two fictional children compare several ordinary sound-making objects and involve someone with relevant experience when they cannot make the whistle themselves.
@@ -1197,6 +1213,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Relationships
 
+- [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
+
+- [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
+
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
 
 - [The Other Ninety-Nine — The book through The long way home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L24-L62) · fiction. In this story a shared spelling routine becomes a collection of imaginative sentences, and a sibling lets the learner choose what to tell their father after a setback.
@@ -1430,6 +1450,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Agency
 
+- [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
+
+- [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
+
 - [Please Do Not Disturb the Dead — Hold this — accessible latch](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/084b5187cf18d384f7e7d4ad09585970769e8c91/books/the-traveling-philosopher/005-please-do-not-disturb-the-dead/v1/README.md#L843-L865) · fiction. A fictional gate is adapted with reachable loops and checked from both sides so a small visitor need not depend on someone else to leave.
 
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
@@ -1486,6 +1510,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Observation
+
+- [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
 
 - [The Seat Opposite Uncle Vic — One wet Sunday through The late show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/28fb7ce506a17b741f9556b18363b9905a02408c/books/we-saved-you-a-seat/150-the-seat-opposite-uncle-vic.md#L58-L152) · fiction. A fictional child notices a performer needs a break, shields him from an expected performance, and later lets him experience the show as an audience member.
 
@@ -1752,6 +1778,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
 
 - [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
 
@@ -2049,6 +2077,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learn from corrections
 
+- [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
+
 - [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
 
 - [The Great Marzipan — Saturday afternoon through The extra](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/026-the-great-marzipan.md#L34-L96) · fiction. A fictional stage assistant gives the performer control of the timing by agreeing on a hidden cue, retaining the shared act without taking its quiet moment away.
@@ -2065,6 +2095,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
 
 ### Make a low-pressure practice opportunity
+
+- [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
 
 - [The Other Ninety-Nine — The book through The long way home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L24-L62) · fiction. In this story a shared spelling routine becomes a collection of imaginative sentences, and a sibling lets the learner choose what to tell their father after a setback.
 
@@ -2272,6 +2304,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect another person's choice
 
+- [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
+
 - [Up You Come, Grandad — A Friday in October through At the top](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4bc0bc56d95db6c9bd93f861db9b72ef93d2241/books/we-saved-you-a-seat/146-up-you-come-grandad.md#L48-L110) · fiction. A fictional family asks whether a grandfather wants a familiar gesture, adapts it using a canal lock and leaves room for his request to linger; it is a story, not lock-operation guidance.
 
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
@@ -2302,6 +2336,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Here Comes My Mum — At the gate and Monday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/we-saved-you-a-seat/120-here-comes-my-mum.md#L98-L132) · fiction. A fictional child changes a conspicuous public cheer into a quiet greeting suited to a tired parent, illustrating how the same welcome can be adapted to the situation.
 
 ### Respect consent
+
+- [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
 
 - [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
@@ -2523,6 +2559,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect refusal
 
+- [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
+
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
 
 - [The High Wire Act — Thursday through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/024-the-high-wire-act.md#L32-L92) · fiction. A fictional exchange of drawings changes after the recipient asks to be put down, then a torn postcard becomes a shared repair and a way to communicate without requiring words.
@@ -2655,6 +2693,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check what the observer can actually see
 
+- [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
+
 - [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
 
 - [The Last Train to Bed — A passenger through The morning report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/018-the-last-train-to-bed.md#L36-L98) · fiction. Fiction shows a changed work schedule interrupting a shared ritual; the children preserve its meaning by relocating a tiny light and discover what their father can see from a different viewpoint.
@@ -2688,6 +2728,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learn from unexpected teachers
 
+- [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
+
 - [The Eight Oh Three — The sound department through A small technical difficulty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/030-the-eight-oh-three.md#L21-L55) · fiction. Two fictional children compare several ordinary sound-making objects and involve someone with relevant experience when they cannot make the whistle themselves.
 
 - [One Window, Please — The fitting through The view](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md#L58-L104) · fiction. A fictional maker tests an adapted object with the recipient and joins her viewpoint instead of assuming his long experience answers every question.
@@ -2712,7 +2754,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
-- **Mining history — reproduced journal table and later government series:** The 1906 Michigan report's rendered PDF p. 42 confirms its 1905 Utah figure 51,950,789 lb and its 1906 figure 49,712,000 lb as a reproduced journal series, not an independent measurement. The later USGS 1909 state table reports 58,153,393 and 50,329,119 lb in the smelter series, and the 1905/1906 column sums match its published totals. This narrows transcription and provenance questions but does not establish the original journal cell, actual mine output, or comparability of the competing series; page image for the USGS table and underlying returns remain open.
+- **Mining history — reproduced journal table and later government series:** The 1906 Michigan report's rendered PDF p. 42 confirms its 1905 Utah figure 51,950,789 lb and its 1906 figure 49,712,000 lb as a reproduced journal series, not an independent measurement. The later USGS 1909 state table reports 58,153,393 and 50,329,119 lb in the smelter series, and the 1905/1906 column sums match its published totals. This narrows transcription and provenance questions but does not establish the original journal cell, actual mine output, or comparability of the competing series; page image for the USGS table and underlying returns remain open. The January 1908 Commercial West report separately lists 1906 Utah mine and smelter production, with a 6,264,457 lb difference; both reported national columns sum correctly. This is attributed to the Geological Survey, not independent confirmation; the original 1906 government table and page image remain open.
 
 - **Mining history — stock timing and regional attribution:** The January and April 1907 journal texts now establish a later revision/attribution lineage: stock and processing periods can differ from extraction periods, and cross-state allocation can change the reported regional total. January and April 1905 OCR rows fail their displayed totals; page images, printed Utah cells, actual returns and final reconciliation remain open.
 
@@ -2851,6 +2893,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Michigan Mines and Mineral Statistics, 1906, copper table, PDF p. 42](https://www.michigan.gov/-/media/Project/Websites/egle/Documents/Programs/GRMD/Catalog/06/GIMDL-MS1906.PDF?rev=61d7edd1cde94c45af30c36598eca5e4#page=42) — Text and rendered page 42 visually checked. The table attributes its revised numbers to Engineering and Mining Journal; the Utah row reads 47,062,889 (1904), 51,950,789 (1905) and 49,712,000 (1906) pounds. The twelve 1905 rows sum to 875,241,741, 300,000 below the journal's extracted April 1907 national total; 1906 rows sum to 917,620,000. Contemporary reproduced table, not independent evidence of physical mine output. Confirms the 51,950,789 reading in this Michigan edition, not the original journal cell; the journal's own scan and discrepancy remain open.
 
 - [USGS Mineral Resources of the United States, 1909, Part I, Copper, printed pp. 160–161 (state production table continuation)](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1909-metals.pdf#page=162) — Indexed table continuation reports Utah smelter-series values of 58,153,393 (1905) and 50,329,119 (1906) pounds, with U.S. totals 901,907,843 and 917,805,682. The 17 state/group rows for each year, counting dashes as zero for arithmetic, sum to those totals. The surrounding chapter distinguishes smelter output from mine figures and notes stocks, uncertain attribution of some earlier Colorado smelting and complications classifying mixed ores. The historical series is described as based on company returns since 1882. Later government statistical compilation: a distinct reported series, not independently verified actual mine output, the original confidential returns or a formal correction of the trade-journal estimate. Indexed text verified, original page image not accessible. Preserve both lineages; reconcile definitions and sources before choosing a value.
+
+- [Commercial West, January 11, 1908, “Alaska as a Copper Producer,” printed p. 54](https://fraser.stlouisfed.org/files/docs/publications/nfr/commercialwest/commercialwest_19080111.pdf#page=54) — The indexed contemporary trade report attributes a paired 1906 smelter/mine table to the Geological Survey. Utah is listed as 50,329,119 lb smelter and 56,593,576 lb mine, a difference of 6,264,457 lb. All 20 rows sum to the displayed national totals, 917,805,682 and 916,971,387 lb respectively; the Utah smelter figure and national smelter total match the 1909 USGS series already indexed. The 1908 periodical is a historical report of government figures, not independent measurements. Indexed text and arithmetic checked; PDF page image unavailable. Do not equate mine and smelter measures or select a final physical output estimate. Original 1906 government table, reporting definitions, underlying returns and printed image remain open.
 
 ## How the map grows
 

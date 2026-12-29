@@ -5447,6 +5447,46 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md ; text blob 1aff0a46b9ee366ac31e7127d3e964688c0a6ba3; pinned/current text and series reading notice reviewed.",
       "status": "documented",
       "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
+    },
+    {
+      "id": "seat-031",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "About Face",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "learning",
+        "empathy",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A parade leader changes the band’s orientation so the person who normally sweeps up behind it can see the performance; they learn about each other’s perspective. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md ; text blob 326b1c3ae17e3358391742f835f2a150d602f729; pinned/current text and series reading notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
+    },
+    {
+      "id": "seat-156",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Mop’s First Ball",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "learning",
+        "empathy",
+        "relationships"
+      ],
+      "body": "Complete existing public reading edition. A fictional king practices braiding with a willing teacher, learns to stop on request and carries the lesson into helping his granddaughter. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md ; text blob a9f4ce2e0263895c3e133ed628159926a60674de; pinned/current text and series reading notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; fictional events are not evidence, and no separate reuse or adaptation license is inferred."
     }
   ]
 }
