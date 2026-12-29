@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 195 passages from 100 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 198 passages from 102 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -43,6 +43,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Upstairs Portion — Table seven and What the cook ordered](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md#L58-L120) · fiction. A fictional host sews a large visible table number, adjusts the pepper pot and shares lunch, adapting the route and experience to an unusual guest's viewpoint.
 
 ### Accounting
+
+- [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
 - [The Price of a Generation — Chapter 2 — Three Accounts and a Key](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L73-L91) · fiction. A fictional settlement audit separates debtors, creditors and the basis of each obligation rather than hiding unpaid bills in a net total.
 - [The Price of a Generation — Chapter 10 — The Account That Stayed Open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319) · fiction. A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.
@@ -82,6 +84,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Communication
+
+- [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
 
 - [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
 
@@ -187,6 +191,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Design
 
+- [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
+
 - [The Bend in the Cake — The complaint through A small repair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/109-the-bend-in-the-cake.md#L20-L92) · fiction. A fictional mapmaker checks the route people actually use, asks why it bends and changes a representation to account for shade and rest.
 
 - [How Wide Is a Waltz? — A trial fitting through Three weeks later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/001d27d0d32ecd68e3b40efe114e6d73f37b57c4/books/we-saved-you-a-seat/147-how-wide-is-a-waltz.md#L65-L131) · fiction. A fictional moving crew tests the actual movement needed for a treasured dance, including its widest gesture, before arranging furniture around it.
@@ -225,6 +231,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Economics
 
+- [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
+
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
 
 - [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
@@ -256,6 +264,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Education
+
+- [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
 
 - [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
 
@@ -436,6 +446,12 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
+
+- [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
+
+- [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
 
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
 
@@ -644,6 +660,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Governance
 
+- [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
+
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
 
 - [Every Receipt Has a Shore — Chapter 5 — The Refusal on the Quay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L173-L187) · fiction. A fictional supplier-score review separates declined offers, accepted jobs and actual breaches, preserves aggregate capacity information and notifies recipients of the incorrect score.
@@ -689,6 +707,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 4 — The day the sun went out: surviving manuscripts](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L161-L169) · historical discussion. The book describes lost originals, translation and complementary surviving manuscripts, showing why catalog titles alone cannot establish that two historical witnesses duplicate one another.
 
 ### Hospitality
+
+- [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
 
 - [May I Have This Plate? — The gentleman in black — correcting a mistaken role](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/79a8a7f25b9e821a3f44010fa568b4bd53e41ace/books/we-saved-you-a-seat/132-may-i-have-this-plate.md#L8-L24) — A fictional father corrects a guest's mistaken assumption about his role without humiliating him, using a shared joke instead. (Fiction.)
 - [The Boots on My Ceiling — Friday to Sunday — help becomes an invitation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab16619c62bb3d5a0ced47cc72b02436edb78304/books/we-saved-you-a-seat/130-the-boots-on-my-ceiling.md#L66-L108) · fiction. A fictional neighbor offers a practical comfort and then a voluntary invitation, illustrating how a small accommodation can become a relationship without demanding repayment.
@@ -745,6 +765,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
 
 ### Learning
+
+- [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
 
 - [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
 
@@ -902,6 +924,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
 
 ### Procurement
+
+- [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
 
@@ -1190,6 +1214,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Observation
 
+- [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
+
 - [The Last Train to Bed — A passenger through The morning report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/018-the-last-train-to-bed.md#L36-L98) · fiction. Fiction shows a changed work schedule interrupting a shared ritual; the children preserve its meaning by relocating a tiny light and discover what their father can see from a different viewpoint.
 
 - [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
@@ -1381,6 +1407,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare full costs
 
+- [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
+
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
 
 - [Every Receipt Has a Shore — Chapter 8 — The Vote That Removed a Desk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L249-L259) · fiction. A fictional purchasing trial loses its apparent savings when waiting and correction costs are counted, and keeps the unrecorded work unknown rather than treating it as free.
@@ -1476,6 +1504,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Design for a reader
 
+- [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
+
 - [The Lending Library for Dogs — How to borrow a book and How to read one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L6-L20) · fiction. A fictional lending library changes desk height, reading medium and page-turn signal to suit its unusual readers.
 
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
@@ -1486,6 +1516,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
 
 ### Distinguish availability from permission
+
+- [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
 
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared resources](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L158-L174) · fiction. A fictional island distinguishes freely available, reserved and damaged shared boats from a keepsake whose owner can decline a request.
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
@@ -1572,6 +1604,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish receipt from result
 
+- [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
+
 - [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
 
 - [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
@@ -1654,10 +1688,14 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learn from corrections
 
+- [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
+
 - [Turn Left at My Aunt — Walk number seven — a visitor asks for a correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2465a3fb04f28cccaa7d2040cb60394a8cf60cc5/books/we-saved-you-a-seat/131-turn-left-at-my-aunt.md#L102-L128) — A fictional visitor draws the newly discovered walk and invites a local reader to correct her map, making room for another person's knowledge. (Fiction.)
 - [The Library That Learns How to Remember — The learning cycle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learns/BOOK.md#L196-L206) · instruction. Turn a discrepancy into a bounded change with baseline, regression checks, a decision, rollback and a versioned handoff.
 
 ### Make a low-pressure practice opportunity
+
+- [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
 
 - [A Full House — The house opens at six](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/we-saved-you-a-seat/115-a-full-house.md#L52-L76) · fiction. A fictional musician is offered a small, private opportunity to begin, with no demand to perform the whole piece.
 
@@ -1676,6 +1714,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 
 ### Practice independently
+
+- [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
 
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
@@ -1745,6 +1785,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: competing reviews](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696) · fiction. Three fictional teams disagree about system stability and sediment uncertainty; a cautious report preserves the unsettled findings rather than declaring either failure or safety.
 
 ### Preserve previous work
+
+- [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: monitoring coverage and corrections](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L263-L267) · fiction. A fictional reporting rule requires a coverage review for new infrastructure, preserves old time series, and keeps failures, uncertainty and corrections connected to public findings.
 
@@ -2011,6 +2053,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Verify usable resource availability
 
+- [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
+
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
 
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
@@ -2160,6 +2204,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check what the observer can actually see
 
+- [A Shoe with Nowhere to Go — Our lane through A very good score](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md#L48-L128) · fiction. A fictional learner receives time to practice on a stationary shoe, requests a different viewpoint and repeats the completed knot rather than relying on a demonstration alone.
+
 - [The Last Train to Bed — A passenger through The morning report](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/018-the-last-train-to-bed.md#L36-L98) · fiction. Fiction shows a changed work schedule interrupting a shared ritual; the children preserve its meaning by relocating a tiny light and discover what their father can see from a different viewpoint.
 
 - [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
@@ -2199,6 +2245,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - The 1880 Curie pressure-induced polarization report (1908 collected reprint transcription) and the IUCr piezoelectricity definition now establish a separate, symmetry-dependent electromechanical discovery path; original facsimile, numerical coefficients, raw measurements and broader historical beliefs remain open.
 
 - The separate 1880 Bulletin report (pp. 90–93, sections 1–5) now supplies historical direction-dependent quartz observations, negative comparison results and explicit measurement limits; page images, accurate quantitative coefficients and independent replication remain open.
+
+- **Mining history — copper estimate lineage:** The 1905 Michigan mining report identifies the Engineering & Mining Journal as the source of its revised table; the matching Utah figure of 51,950,789 pounds is a lineage clue, not independent production confirmation. Original journal table, source returns and reconciled final quantity remain open.
 
 - **Minerals and crystals — quantitative historical measurements:** The 1881 pressure-charge report and 1910 treatise text now supply reported numerical values for particular test geometries and force/charge conventions. The earlier quartz values 0.062 and 0.063 differ; later twelve-plate mean 0.0677 is reported, not independently reproduced. Original page images, later primary report, raw readings and independent replication remain open.
 
@@ -2298,6 +2346,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Jacques and Pierre Curie (1889), Dilatation électrique du quartz, Œuvres de Pierre Curie (1908), opening of pp. 35–55](https://fr.wikisource.org/wiki/%C5%92uvres_de_Pierre_Curie/10) — Read the accessible opening French transcription, which explicitly dates the first experiments to 1881 and distinguishes electrical-axis, optical-axis and transverse loading. It gives 6.32 × 10⁻⁸ in its CGS electrostatic force/charge convention and calculates an electrical-axis displacement of about 0.00935 micrometres at approximately 4,400 volts under its stated geometry. Multiplying 6.32 × 10⁻⁸ by the stated 14.8 electrostatic potential units and converting centimetres to micrometres reproduces that example. On 2026-12-28, the page images of the 1908 reprint, printed pp. 35–37, and their transcriptions were inspected. Page 37's printed transverse-displacement equation includes V in both expressions: δ = −K(L/e)V = −6.32 × 10⁻⁸(L/e)V, with δ in centimetres and V in electrostatic units. The pinned transcription omits V in the first expression, though its second expression includes it. The scan resolves that transcription omission; the printed opening's AB axis label appears inconsistent with Fig. 1 and p. 37, so the axis-letter discrepancy remains flagged rather than silently corrected. Page 37 pinned text: https://fr.wikisource.org/w/index.php?oldid=7854898&title=Page%3ACurie_-_%C5%92uvres_de_Pierre_Curie%2C_1908.djvu%2F67 ; page image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Curie_-_%C5%92uvres_de_Pierre_Curie%2C_1908.djvu/page67-1920px-Curie_-_%C5%92uvres_de_Pierre_Curie%2C_1908.djvu.jpg. Historical collected reprint of the 1889 paper, not independent measurements or a modern coefficient recommendation. Scans and text of printed pp. 35–37 inspected; continuation pp. 38–39 inaccessible via the available search route. Original journal pages, full experimental tables, raw measurements, axis-letter discrepancy and the 1882 numerical discrepancy remain unverified. No universal resonance or healing claim.
 
 - [Theophrastus, History of Stones, John Hill translation and notes, second edition (1774), §§L–LIII and printed p. 125; §§LVIII–LIX and note 54; printed pp. 146–149](https://en.wikisource.org/w/index.php?title=Theophrastus%27s_History_of_Stones/History_of_Stones&oldid=11972883) — Read the 1774 title page, §§L–LIII of the English translation, and the printed p. 125 scan and transcription. The ancient account attributes attraction of light objects and thin pieces of metal to lapis lyncurius, reports a supposed animal origin, compares it with amber, and separately describes a stone attracting iron. Hill's eighteenth-century annotation challenges the identification with belemnites using the described seal-making use and texture, and warns that later writers copied earlier accounts. Pinned p. 125 text: https://en.wikisource.org/w/index.php?title=Page:Theophrastus_-_History_of_Stones_-_Hill_(1774).djvu/141&oldid=11678683 ; page image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu/page141-500px-Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu.jpg. At the same pinned translation, §§LVIII–LIX report costly agate and an unnamed gem found at Lampsacus gold mines and sent to Tyre for seal engraving. Hill's note 54 explicitly treats the gem's identity as unknown and offers agate as a conjecture based on textual proximity. Read displayed page images for printed pp. 146–149, including Greek text on pp. 146 and 148 and English translation/annotations on pp. 147 and 149. Hill also distinguishes the eighteenth-century trade name of Mocho stones from their actual extraction origin, calling the named place a shipping point, and describes ancient attributions of supposed powers to some agates without endorsing them. Pinned p. 147 transcription: https://en.wikisource.org/w/index.php?title=Page:Theophrastus_-_History_of_Stones_-_Hill_(1774).djvu/163&oldid=11932273 ; pinned p. 149 transcription: https://en.wikisource.org/w/index.php?title=Page:Theophrastus_-_History_of_Stones_-_Hill_(1774).djvu/165&oldid=11835844 ; displayed scans: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu/page163-500px-Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu.jpg and https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu/page165-500px-Theophrastus_-_History_of_Stones_-_Hill_%281774%29.djvu.jpg. Historical textual testimony and later editorial interpretation, not authenticated specimens, modern mineral identification, measured attraction, biological origin or healing efficacy. The apparent identification and competing explanations remain open; independent Greek translation, further page scans, independent experimental evidence and historical prevalence of the belief have not been checked. The additional passages are literary testimony about value, reported extraction, transport and workmanship, not a price series, verified mine record, authenticated trade transaction or identified specimen. The relevant displayed page images are now checked, not an independent ancient-language translation or verification of Hill's claims about specific places, merchant routes, beliefs or mineral origins. No primary shipment records, price amounts or identified specimens were found.
+
+- [Michigan, Mining and Mineral Statistics, 1905, copper production table (PDF page 35)](https://www.michigan.gov/-/media/Project/Websites/egle/Documents/Programs/GRMD/Catalog/06/GIMDL-MS1905.PDF?rev=bb1165f2b0b1423b9c340e9312220c80#page=35) — Read indexed text of the table and introductory source note. The report attributes the revised figures to the Engineering & Mining Journal; Utah is listed at 51,950,789 pounds for 1905 and 47,062,889 for 1904. The 1905 value matches the introductory USGS Bulletin 285 table rather than its Utah narrative estimate of 57,267,000 pounds. Historical statistical reporting with an explicitly named prior source; the matching figure is not independent corroboration of actual production. The original journal table, source returns, page image and final reconciliation remain unverified. Do not select a canonical quantity.
 
 ## How the map grows
 

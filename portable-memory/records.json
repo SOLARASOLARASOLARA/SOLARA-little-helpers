@@ -5039,6 +5039,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/110-can-your-pig-read.md ; text blob 33fe2b016d9b609abbe5910f76d03e4b0b379527; pinned/current text and relevant series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-149",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Shoe with Nowhere to Go",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "education",
+        "learning"
+      ],
+      "body": "Complete existing public reading edition. A child practices tying a spare shoe without hurry, asks to see a hidden movement, demonstrates the skill repeatedly, and later helps a learner in return. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/e266b2c3eb8a754f9a8eb256819ad854edf50a69/books/we-saved-you-a-seat/149-a-shoe-with-nowhere-to-go.md ; text blob 90a23ea526271d93fc443c06e52ab9eb11ce7f6c; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-019",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Third Mitten",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "hospitality",
+        "communication"
+      ],
+      "body": "Complete existing public reading edition. A lost-and-found attendant changes both the permission label and the placement of a donated mitten, allowing someone to recognize it as a gift. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md ; text blob 6454c6c459e30c48ef90069a41cfadcdc09fdbf2; pinned/current text and relevant series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }
