@@ -946,6 +946,12 @@ A farm kid gets one word at the spelling bee. Her little brother takes the other
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
+## Book 156 · [The Mop’s First Ball](156-the-mops-first-ball.md)
+
+The King has five nights to learn how to braid hair. His teacher lives in the broom cupboard and can speak for one minute at midnight.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
