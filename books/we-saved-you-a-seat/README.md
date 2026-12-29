@@ -958,6 +958,12 @@ A young barber has wool, glue and a fork. If only the cabinetmaker would leave a
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
+## Book 158 · [The Applause in Lane Three](158-the-applause-in-lane-three.md)
+
+June wants a grand entrance, a speech, a prize and terrific applause. She’d like the whole thing to be very, very quiet.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
