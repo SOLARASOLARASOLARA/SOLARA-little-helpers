@@ -934,6 +934,12 @@ Grandma’s fishing village is missing a bit of sky. The weather office opens fo
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three minutes
 
+## Book 154 · [A Leaf, Still Falling](154-a-leaf-still-falling.md)
+
+Four mice can deliver a leaf to Mole in a matter of minutes. It’s the falling that’s hard to carry.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
