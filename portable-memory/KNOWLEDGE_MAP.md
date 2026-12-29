@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 177 passages from 89 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 180 passages from 91 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -69,9 +69,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Coastal science
 
+- [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
+
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Communication
+
+- [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
 
 - [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
 
@@ -140,6 +144,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Creativity
+
+- [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
 
 - [How to Mail a Puddle — A small leak and The survey — recover the actual goal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md#L20-L64) — A fictional child fails to mail water, then learns that a reflective miniature can preserve the part of the puddle his friend wants to see. *(Fiction.)*
 
@@ -572,6 +578,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Governance
 
+- [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
+
 - [The Secret Ballot of the Sardines — Friday evening — an individual choice after a collective decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L84-L116) · fiction. A fictional child honors the group's night off while choosing a small voluntary performance herself, showing how a collective decision need not erase an individual's preference.
 - [The Secret Ballot of the Sardines — The question / A point of order / Behind the sponge / The count](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L26-L82) · fiction. A fictional secretary separates a visibly unanimous movement that followed one sardine from separately recorded choices, revealing why a measurement procedure can change what its count means.
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
@@ -654,6 +662,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learning
 
+- [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
+
 - [The Lending Library for Dogs — How to borrow a book and How to read one](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1392f977c63e44129bc98edcbb62413cc6d2f289/books/we-saved-you-a-seat/144-the-lending-library-for-dogs.md#L6-L20) · fiction. A fictional lending library changes desk height, reading medium and page-turn signal to suit its unusual readers.
 
 - [Does an Education Survive? — A fairer second chance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/78175c3ab277b2e1754043aab37bae2eab71f24d/books/a-field-guide-to-each-other/005/README.md#L420-L426) · research note. A proposed unrun comparison would distinguish first attempts on fresh problems from prompted retries and retain nonresponders.
@@ -671,6 +681,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 2 — Greek comedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L119-L127) · historical discussion. An ancient comedy refers to a transparent optical material; its literary use is a source for historical ideas, not a mineral identification, mining record or proof that the imagined act occurred.
 
 ### Maps
+
+- [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
 
 - [Turn Left at My Aunt — Walk number seven — a visitor asks for a correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2465a3fb04f28cccaa7d2040cb60394a8cf60cc5/books/we-saved-you-a-seat/131-turn-left-at-my-aunt.md#L102-L128) — A fictional visitor draws the newly discovered walk and invites a local reader to correct her map, making room for another person's knowledge. (Fiction.)
 - [Turn Left at My Aunt — The aunt chooses a walk — replace the landmark](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2465a3fb04f28cccaa7d2040cb60394a8cf60cc5/books/we-saved-you-a-seat/131-turn-left-at-my-aunt.md#L54-L90) — A fictional child replaces a person used as a navigation landmark with a sign and familiar objects, then observes whether five visitors turn in the intended direction. (Fiction.)
@@ -838,6 +850,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
+
+- [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
 
 - [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
 
@@ -1056,6 +1072,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Observation
 
+- [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
+
 - [The Case of the Missing Flashes — The investigation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md#L34-L68) · fiction. A fictional child changes the porch-light condition and observes flashes returning, distinguishing failure to see a signal from its disappearance.
 
 - [The Raspberry Scale — A discovery at tea and My entry for the science fair](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L6-L36) · fiction. An invented jelly-shake comparison changes whether elbows touch the table, illustrating a possible confound rather than a validated scale.
@@ -1176,6 +1194,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check observation availability
 
+- [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
+
 - [The Case of the Missing Flashes — The investigation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md#L34-L68) · fiction. A fictional child changes the porch-light condition and observes flashes returning, distinguishing failure to see a signal from its disappearance.
 
 - [The First Edition of Everything — A question from the reader](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/we-saved-you-a-seat/116-the-first-edition-of-everything.md#L26-L54) · fiction. A fictional novice's explanation fails when the reader cannot see the example, showing why access to a reference must be checked rather than assumed.
@@ -1186,6 +1206,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
 
 ### Check shared dependencies
+
+- [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
 
 - [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 
@@ -1239,6 +1261,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
 
 - [Traffic on the Landing — Monday through The return journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md#L46-L122) · fiction. A fictional child asks which part of a former routine mattered to its participant, then recreates conversation rather than simply offering diversions.
 
@@ -1413,6 +1437,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
 
 ### Ground teaching in a shared reference
+
+- [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
 
 - [Press Four for the Carpet — A new recording — change the viewpoint](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L24-L44) — A fictional child gives an experienced museum guide a different way to look at familiar exhibits, using a specific viewing position and details she can check. *(Fiction.)*
 
@@ -1610,6 +1636,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect agency
 
+- [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
+
 - [Turn Left at My Aunt — The aunt chooses a walk — replace the landmark](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2465a3fb04f28cccaa7d2040cb60394a8cf60cc5/books/we-saved-you-a-seat/131-turn-left-at-my-aunt.md#L54-L90) — A fictional child replaces a person used as a navigation landmark with a sign and familiar objects, then observes whether five visitors turn in the intended direction. (Fiction.)
 - [The Boots on My Ceiling — Friday to Sunday — help becomes an invitation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab16619c62bb3d5a0ced47cc72b02436edb78304/books/we-saved-you-a-seat/130-the-boots-on-my-ceiling.md#L66-L108) · fiction. A fictional neighbor offers a practical comfort and then a voluntary invitation, illustrating how a small accommodation can become a relationship without demanding repayment.
 - [The Secret Ballot of the Sardines — Friday evening — an individual choice after a collective decision](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f24021b29e50f731f1580514beca8cf2f3b2a82/books/we-saved-you-a-seat/129-the-secret-ballot-of-the-sardines.md#L84-L116) · fiction. A fictional child honors the group's night off while choosing a small voluntary performance herself, showing how a collective decision need not erase an individual's preference.
@@ -1664,6 +1692,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Respect the learner's pace
+
+- [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
 
 - [How to Mail a Puddle — A small leak and The survey — recover the actual goal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/002-how-to-mail-a-puddle.md#L20-L64) — A fictional child fails to mail water, then learns that a reflective miniature can preserve the part of the puddle his friend wants to see. *(Fiction.)*
 
@@ -1793,6 +1823,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Verify usable resource availability
 
+- [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
+
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 - [The Inheritance of Maintenance — Chapter 3 — A Receipt Is Not a Spare](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L91-L103) · fiction. A fictional maintainer follows a paid record to a real part but still needs current location, exact version, condition and authorized suitability checks.
 - [The Inheritance of Maintenance — Chapter 4 — The Cupboard with Three Owners](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L123-L133) · fiction. A fictional dry-run reveals a compatible-looking part with the wrong version and the inventory cost required to keep the shared directory accurate.
@@ -1913,6 +1945,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — The blacksmith and A little farther](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L54-L102) · fiction. An impossible mountain hinge replaces an imagined eleven-mile move, showing how an alternative fictional mechanism serves the same purpose without claiming real geological feasibility.
 
 ### Check what the observer can actually see
+
+- [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
 
 - [The Case of the Missing Flashes — The investigation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md#L34-L68) · fiction. A fictional child changes the porch-light condition and observes flashes returning, distinguishing failure to see a signal from its disappearance.
 

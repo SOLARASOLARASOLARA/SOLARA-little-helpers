@@ -4811,6 +4811,44 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/103-traffic-on-the-landing.md ; text blob 70fdf7b75ec50889cb1c5ad1a0c10ecb59761730; pinned/current text and relevant rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-145",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Lady Who Waved Back",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "relationships",
+        "communication"
+      ],
+      "body": "Complete existing public reading edition. A child and mother use a familiar shoe movement to recognize each other from opposite ends of a lighthouse. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md ; text blob 8cb64a91431dac9a2329130cbdfcfddd702a8b16; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
+    },
+    {
+      "id": "seat-104",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Last Ten Minutes",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "relationships",
+        "creativity"
+      ],
+      "body": "Complete existing public reading edition. A brother willingly leaves a film ending unknown so he can hear the ending his sibling invents. Free reading, download and link sharing only.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md ; text blob 08c96483da2465b23fef098bc13990c3a49cd330; pinned/current text and relevant rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only, not a new edition or evidence of the depicted behavior. No additional reuse or adaptation license inferred."
     }
   ]
 }

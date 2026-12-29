@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "177 verified passage pointers from 89 books; not exhaustive",
+  "coverage": "180 verified passage pointers from 91 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -3986,6 +3986,71 @@
         "Report unresolved obligations"
       ],
       "teaches": "A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-145-recognizable-signal",
+      "book": "The Lady Who Waved Back",
+      "section": "On Sunday through Halfway down",
+      "path": "books/we-saved-you-a-seat/145-the-lady-who-waved-back.md",
+      "source_commit": "d4c393e24668bd9c719873dc0622e69197f0f93d",
+      "start_line": 66,
+      "end_line": 108,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108",
+      "subjects": [
+        "Relationships",
+        "Communication",
+        "Observation"
+      ],
+      "lessons": [
+        "Ground teaching in a shared reference",
+        "Check what the observer can actually see"
+      ],
+      "teaches": "A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.",
+      "kind": "fiction"
+    },
+    {
+      "id": "seat-104-leave-room-for-an-ending",
+      "book": "The Last Ten Minutes",
+      "section": "Len returns through My ending",
+      "path": "books/we-saved-you-a-seat/104-the-last-ten-minutes.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 58,
+      "end_line": 114,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114",
+      "subjects": [
+        "Creativity",
+        "Relationships",
+        "Learning"
+      ],
+      "lessons": [
+        "Respect agency",
+        "Respect the learner's pace",
+        "Compare perspectives"
+      ],
+      "teaches": "A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.",
+      "kind": "fiction"
+    },
+    {
+      "id": "thren-evacuation-gate-check",
+      "book": "The Impossible Institute",
+      "section": "Chapter Four — A Wall With Too Much Confidence: evacuation gate",
+      "path": "books/the-impossible-institute-book-one/BOOK.md",
+      "source_commit": "4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4",
+      "start_line": 524,
+      "end_line": 550,
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550",
+      "subjects": [
+        "Maps",
+        "Coastal science",
+        "Governance"
+      ],
+      "lessons": [
+        "Verify usable resource availability",
+        "Check observation availability",
+        "Check shared dependencies"
+      ],
+      "teaches": "A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.",
       "kind": "fiction"
     }
   ],
