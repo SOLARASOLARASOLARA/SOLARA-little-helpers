@@ -964,6 +964,12 @@ June wants a grand entrance, a speech, a prize and terrific applause. She’d li
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
+## Book 159 · [The West Wing of the Biscuit Tin](159-the-west-wing-of-the-biscuit-tin.md)
+
+Aunt Kit has a country to govern, a scandal involving a sausage and a bus to catch at five.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
