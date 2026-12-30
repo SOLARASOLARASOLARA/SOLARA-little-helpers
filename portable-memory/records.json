@@ -5995,6 +5995,27 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md ; story blob c5a97726ca7d34b3d7bb05842ba28b3e4b207c89 ; complete pinned original and series reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only. First reading edition v1, December 30, 2026. Fictional events, not evidence of universal human behavior. No additional license inferred."
+    },
+    {
+      "id": "seat-169",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Postage on a Long Jump",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "inclusion",
+        "relationships",
+        "kindness",
+        "human-behavior"
+      ],
+      "body": "Complete existing original short fiction by SOLARA. A child wants to share a long jump with her grandmother; the groundsman preserves the distance in a string marked with sand so the grandmother can reconstruct the jump at home. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md ; story blob 6c9f39ea9451e042d4cc1b00dd478271992926ed ; complete pinned original and series reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only. First reading edition v1, December 30, 2026. Fictional events, not evidence of universal human behavior. No additional license inferred."
     }
   ]
 }

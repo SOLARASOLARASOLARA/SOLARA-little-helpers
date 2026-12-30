@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 271 passages from 142 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 273 passages from 143 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -679,6 +679,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Fiction
 
+- [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
+
+- [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
+
 - [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
 
 - [The Department of Everything Is Free — The Kilogram With a Passport (chain of provenance and consent)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L811-L849) · fiction. A fictional conversation with a kilogram of copper distinguishes a traceable material history from authority to take or use something; the ethical discussion is not a finding about actual mines.
@@ -1272,6 +1276,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Measurement
 
+- [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
+
+- [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
+
 - [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
 
 - [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
@@ -1458,6 +1466,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
 
 - [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
 
@@ -1782,6 +1792,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Family
 
+- [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
+
 - [If I Can Be the Rain — The pencil and The equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/014-if-i-can-be-the-rain.md#L18-L46) · fiction. A fictional child reads the condition attached to a relative's agreement and changes the part so he can participate on his own terms.
 
 - [The Raspberry Scale — Friday afternoon, Results and Packing up](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/24afc3fb8d369965e6f9950f8a6a02813614be84/books/we-saved-you-a-seat/142-the-raspberry-scale.md#L38-L108) · fiction. A fictional sibling stops insisting on a demonstration with his sister, changes the exhibit, and leaves her free to return voluntarily.
@@ -2073,6 +2085,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check what measurements determine
 
+- [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
+
 - [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
 
 - [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
@@ -2148,6 +2162,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
 
 - [Twelve People Who Might Be Mum — A private word through The next eleven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78) · fiction. A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.
 
@@ -2308,6 +2324,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — Companion game — Switch places](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105) · fiction. A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.
 
 ### Distinguish evidence from inference
+
+- [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
 
 - [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
 
@@ -2532,6 +2550,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Make measurement instructions repeatable
 
+- [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
+
 - [One Gran — Saturday afternoon](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60) · fiction. A familiar baker's informal quantity becomes a marked reference that another person can use.
 - [One Gran — The amendment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L78-L122) · fiction. A trial reveals that an unnoticed routine changes the final amount, so the family records a second reference instead of discarding the first.
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: blind identification scope](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252) · fiction. A fictional mineral experiment hides treatment labels, includes controls, and limits scoring to a defined pattern library rather than claiming to recover arbitrary histories.
@@ -2547,6 +2567,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
 
 - [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
 
@@ -3099,6 +3121,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Is Eileen Coming Out? — Monday through The match — respect a changing choice](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b666233e21a0d82f2f8a528428ebf6153ba7baa0/books/we-saved-you-a-seat/135-is-eileen-coming-out.md#L26-L92) — A fictional child accepts his grandmother's refusal one day and invites her another day, when she tells him she wants to play. *(Fiction.)*
 
 ### Adapt to the learner or recipient
+
+- [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
 
 - [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
 

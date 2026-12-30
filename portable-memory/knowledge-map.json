@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "271 verified passage pointers from 142 books; not exhaustive",
+  "coverage": "273 verified passage pointers from 143 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -6127,6 +6127,50 @@
       "teaches": "An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595"
+    },
+    {
+      "id": "seat-169-measure-and-string",
+      "book": "The Postage on a Long Jump",
+      "section": "The groundsman through The bit in the middle",
+      "path": "books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md",
+      "source_commit": "be38b0d61bc14a63355d6c83bff0c1cb117ae0ea",
+      "start_line": 44,
+      "end_line": 92,
+      "subjects": [
+        "Fiction",
+        "Measurement",
+        "Relationships"
+      ],
+      "lessons": [
+        "Check what measurements determine",
+        "Make measurement instructions repeatable",
+        "Adapt to the learner or recipient"
+      ],
+      "teaches": "A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92"
+    },
+    {
+      "id": "seat-169-reconstruction",
+      "book": "The Postage on a Long Jump",
+      "section": "Friday",
+      "path": "books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md",
+      "source_commit": "be38b0d61bc14a63355d6c83bff0c1cb117ae0ea",
+      "start_line": 108,
+      "end_line": 140,
+      "subjects": [
+        "Fiction",
+        "Family",
+        "Measurement"
+      ],
+      "lessons": [
+        "Compare perspectives",
+        "Distinguish evidence from inference",
+        "Practice kindness"
+      ],
+      "teaches": "A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140"
     }
   ],
   "pending_topics": [
