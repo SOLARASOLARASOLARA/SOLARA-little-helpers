@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 279 passages from 145 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 281 passages from 146 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -107,6 +107,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Communication
+
+- [Ten Minutes of Thursday — A better angle through Incoming](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108) · fiction. A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.
+
+- [Ten Minutes of Thursday — The news from Gran through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68) · fiction. A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.
 
 - [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
 
@@ -691,6 +695,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Fiction
 
+- [Ten Minutes of Thursday — A better angle through Incoming](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108) · fiction. A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.
+
+- [Ten Minutes of Thursday — The news from Gran through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68) · fiction. A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.
+
 - [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
 
 - [Measuring Albert — A matter of inches through His sporting career](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L20-L66) · fiction. A fictional child and sister use a consistent height-marking procedure, date the first mark and repeat measurements weekly to retain a record of change rather than trying to prevent it.
@@ -1210,6 +1218,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learning
 
+- [Ten Minutes of Thursday — A better angle through Incoming](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108) · fiction. A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.
+
 - [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
 
 - [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
@@ -1508,6 +1518,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [Ten Minutes of Thursday — A better angle through Incoming](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108) · fiction. A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.
+
+- [Ten Minutes of Thursday — The news from Gran through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68) · fiction. A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.
 
 - [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
 
@@ -1878,6 +1892,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Observation
+
+- [Ten Minutes of Thursday — The news from Gran through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68) · fiction. A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.
 
 - [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
 
@@ -2381,6 +2397,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish evidence from inference
 
+- [Ten Minutes of Thursday — The news from Gran through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68) · fiction. A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.
+
 - [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
 
 - [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
@@ -2491,6 +2509,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ground teaching in a shared reference
 
+- [Ten Minutes of Thursday — A better angle through Incoming](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108) · fiction. A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.
+
 - [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
 
 - [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
@@ -2578,6 +2598,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Learn from corrections
+
+- [Ten Minutes of Thursday — A better angle through Incoming](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108) · fiction. A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.
 
 - [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
 
@@ -3202,6 +3224,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to the learner or recipient
 
+- [Ten Minutes of Thursday — A better angle through Incoming](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108) · fiction. A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.
+
 - [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
 
 - [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
@@ -3325,6 +3349,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check what the observer can actually see
 
+- [Ten Minutes of Thursday — The news from Gran through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68) · fiction. A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.
+
 - [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
 
 - [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
@@ -3375,6 +3401,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
 ### Ask what is actually needed
+
+- [Ten Minutes of Thursday — The news from Gran through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68) · fiction. A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.
 
 - [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
 

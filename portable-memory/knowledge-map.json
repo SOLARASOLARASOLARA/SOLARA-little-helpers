@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "279 verified passage pointers from 145 books; not exhaustive",
+  "coverage": "281 verified passage pointers from 146 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -6309,6 +6309,52 @@
       "teaches": "A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102"
+    },
+    {
+      "id": "seat-172-recording-scope",
+      "book": "Ten Minutes of Thursday",
+      "section": "The news from Gran through Thursday",
+      "path": "books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md",
+      "source_commit": "3be15bcc020521a0959d63433503167296781478",
+      "start_line": 22,
+      "end_line": 68,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Observation",
+        "Relationships"
+      ],
+      "lessons": [
+        "Check what the observer can actually see",
+        "Distinguish evidence from inference",
+        "Ask what is actually needed"
+      ],
+      "teaches": "A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68"
+    },
+    {
+      "id": "seat-172-camera-and-feedback",
+      "book": "Ten Minutes of Thursday",
+      "section": "A better angle through Incoming",
+      "path": "books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md",
+      "source_commit": "3be15bcc020521a0959d63433503167296781478",
+      "start_line": 70,
+      "end_line": 108,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Learning",
+        "Relationships"
+      ],
+      "lessons": [
+        "Adapt to the learner or recipient",
+        "Ground teaching in a shared reference",
+        "Learn from corrections"
+      ],
+      "teaches": "A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108"
     }
   ],
   "pending_topics": [
