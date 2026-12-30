@@ -994,6 +994,12 @@ Six women are stitching a parade for the King. Down below, Kit has a silver bell
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
+## Book 164 · [An Echo for Agnes](164-an-echo-for-agnes.md)
+
+Every day Ben cycles to the lake to hear his name come back. One wet Wednesday he climbs the mountain to meet the voice.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
