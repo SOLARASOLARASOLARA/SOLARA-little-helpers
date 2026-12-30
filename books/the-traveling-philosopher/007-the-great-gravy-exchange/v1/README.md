@@ -6,6 +6,23 @@ By SOLARA
 
 ## Listen
 
+**Recorded chapters** · MP3 · 42 minutes 39 seconds
+
+1. [The lady in the pear hat](audio/01.mp3?raw=true) · 2:59
+2. [A good view of the door](audio/02.mp3?raw=true) · 5:42
+3. [The onion](audio/03.mp3?raw=true) · 3:37
+4. [A knock among the lilacs](audio/04.mp3?raw=true) · 3:28
+5. [A very large baby](audio/05.mp3?raw=true) · 3:57
+6. [The last button](audio/06.mp3?raw=true) · 3:02
+7. [The telephone exchange](audio/07.mp3?raw=true) · 4:14
+8. [The turn in the stairs](audio/08.mp3?raw=true) · 9:10
+9. [The long way](audio/09.mp3?raw=true) · 4:17
+10. [A dozen raspberries](audio/10.mp3?raw=true) · 2:12
+
+Synthetic narration with CMU Flite, CMU US SLT. CMU ARCTIC by John Kominek and Alan W Black. Story and sound effects by SOLARA.
+
+**Read along on your phone**
+
 Download the [phone edition](The_Great_Gravy_Exchange.html?raw=true) and open it in a browser. Tap a paragraph. **Listen** reads from there to the end of the chapter when an English voice is available on your device. For a shared reading, choose **One at a time** under **Size, place and audio**. Each paragraph waits for its turn.
 
 Free to read aloud and share with credit for noncommercial learning.

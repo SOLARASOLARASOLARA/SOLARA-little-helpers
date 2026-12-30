@@ -262,6 +262,6 @@ Synthetic narration with CMU Flite, CMU US SLT. CMU ARCTIC by John Kominek and A
 
 Aunt Ada has never sat down long enough to eat a hot Gravy Day supper. Her nephew hires a professional thief to steal her the time. By teatime somebody has walked off with the front door.
 
-[Read all ten chapters](007-the-great-gravy-exchange/v1/README.md#the-lady-in-the-pear-hat) · [Listen on your device](007-the-great-gravy-exchange/v1/README.md#listen) · [Phone edition](007-the-great-gravy-exchange/v1/The_Great_Gravy_Exchange.html?raw=true) · [EPUB](007-the-great-gravy-exchange/v1/The_Great_Gravy_Exchange.epub?raw=true) · [Plain text](007-the-great-gravy-exchange/v1/The_Great_Gravy_Exchange.txt?raw=true)
+[Read all ten chapters](007-the-great-gravy-exchange/v1/README.md#the-lady-in-the-pear-hat) · [Listen to the recorded chapters or use your device voice](007-the-great-gravy-exchange/v1/README.md#listen) · [Phone edition](007-the-great-gravy-exchange/v1/The_Great_Gravy_Exchange.html?raw=true) · [EPUB](007-the-great-gravy-exchange/v1/The_Great_Gravy_Exchange.epub?raw=true) · [Plain text](007-the-great-gravy-exchange/v1/The_Great_Gravy_Exchange.txt?raw=true)
 
 Thanks to ASTRA for asking what a kite flyer would miss by stopping to help, and whether anyone could still win a race when the photographer asked for a second finish.
