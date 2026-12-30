@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 245 passages from 131 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 247 passages from 132 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -192,6 +192,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Creativity
+
+- [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
+
+- [The Last Shoe — The complaint through A rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56) · fiction. A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.
 
 - [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
 
@@ -620,6 +624,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
+
+- [The Last Shoe — The complaint through A rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56) · fiction. A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.
 
 - [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
 
@@ -1309,6 +1317,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Relationships
 
+- [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
+
+- [The Last Shoe — The complaint through A rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56) · fiction. A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.
+
 - [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
 
 - [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
@@ -1818,6 +1830,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check observation availability
 
+- [The Last Shoe — The complaint through A rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56) · fiction. A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.
+
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
 
 - [The Case of the Missing Flashes — The investigation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/016-the-case-of-the-missing-flashes.md#L34-L68) · fiction. A fictional child changes the porch-light condition and observes flashes returning, distinguishing failure to see a signal from its disappearance.
@@ -2256,6 +2270,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Make a low-pressure practice opportunity
 
+- [The Last Shoe — The complaint through A rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56) · fiction. A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.
+
 - [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
 
 - [The Other Ninety-Nine — The book through The long way home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L24-L62) · fiction. In this story a shared spelling routine becomes a collection of imaginative sentences, and a sibling lets the learner choose what to tell their father after a setback.
@@ -2285,6 +2301,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
 
 - [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
 
@@ -2544,6 +2562,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect the learner's pace
 
+- [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
+
 - [The Other Ninety-Nine — The book through The long way home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L24-L62) · fiction. In this story a shared spelling routine becomes a collection of imaginative sentences, and a sibling lets the learner choose what to tell their father after a setback.
 
 - [The Last Ten Minutes — Len returns through My ending](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/104-the-last-ten-minutes.md#L58-L114) · fiction. A fictional sibling willingly leaves an ending unknown and listens while another person invents the rest of their shared story.
@@ -2792,6 +2812,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to the learner or recipient
 
+- [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
+
 - [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
 
 - [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
@@ -2943,6 +2965,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
 ### Ask what is actually needed
+
+- [The Last Shoe — The complaint through A rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56) · fiction. A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.
 
 - [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
 

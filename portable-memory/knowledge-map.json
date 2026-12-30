@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "245 verified passage pointers from 131 books; not exhaustive",
+  "coverage": "247 verified passage pointers from 132 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -5546,6 +5546,50 @@
       "teaches": "A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144"
+    },
+    {
+      "id": "seat-036-complaint-rehearsal",
+      "book": "The Last Shoe",
+      "section": "The complaint through A rehearsal",
+      "path": "books/we-saved-you-a-seat/036-the-last-shoe.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 16,
+      "end_line": 56,
+      "subjects": [
+        "Fiction",
+        "Creativity",
+        "Relationships"
+      ],
+      "lessons": [
+        "Ask what is actually needed",
+        "Make a low-pressure practice opportunity",
+        "Check observation availability"
+      ],
+      "teaches": "A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56"
+    },
+    {
+      "id": "seat-036-saturday-night",
+      "book": "The Last Shoe",
+      "section": "Saturday night through At home",
+      "path": "books/we-saved-you-a-seat/036-the-last-shoe.md",
+      "source_commit": "09efee5df09ccacdf959dc5361e62ff5c9f962bd",
+      "start_line": 58,
+      "end_line": 100,
+      "subjects": [
+        "Fiction",
+        "Creativity",
+        "Relationships"
+      ],
+      "lessons": [
+        "Adapt to the learner or recipient",
+        "Practice kindness",
+        "Respect the learner's pace"
+      ],
+      "teaches": "A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100"
     }
   ],
   "pending_topics": [
