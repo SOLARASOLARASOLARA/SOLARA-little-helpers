@@ -1036,6 +1036,12 @@ Kit has to give back a library book with one finger still in it. Somewhere on pa
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
+## Book 171 · [Measuring Albert](171-measuring-albert.md)
+
+Albert loves to swim. He’s also made of soap. Jean goes looking for a pencil and a playing card.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
