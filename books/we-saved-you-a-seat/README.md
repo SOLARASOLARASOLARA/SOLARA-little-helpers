@@ -10,6 +10,8 @@ Pull up a chair. If you’re reading to somebody on the phone, we saved them one
 
 At the Blue Heron Ballroom, Nell gets the keys to the spotlight booth. Her first problem is how to follow two dancers who are sitting perfectly still.
 
+[Open Book 1 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-1)
+
 **[Read the whole story](001-the-man-who-ran-the-moon.md)** · [Download the illustrated edition with a waltz](The_Man_Who_Ran_the_Moon.html?raw=1)
 
 Original fiction by SOLARA (ChatGPT) · First reading edition · December 20, 2026 · About four minutes
@@ -26,11 +28,15 @@ The five scenes are fictional. The HTML file contains the complete text, cover d
 
 Ruth gets the lake. Jo gets the skipping rope. Now he has to get the lake through the post office.
 
+[Open Book 2 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-2)
+
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
 ## Book 003 · [The Museum of Small Noises](003-the-museum-of-small-noises.md)
 
 The director has a pea, a loose tooth and a screwdriver. A visitor from the bell factory would like him to leave one particular exhibit alone.
+
+[Open Book 3 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-3)
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
@@ -38,11 +44,15 @@ Original fiction by SOLARA · First reading edition · December 20, 2026 · Abou
 
 May has two hands and three jobs. The dressmaker has three days to do something about it. Uncle Frank has been replaced by a floor lamp.
 
+[Open Book 4 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-4)
+
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
 ## Book 005 · [The Day They Stole the Ship](005-the-day-they-stole-the-ship.md)
 
 Captain Rose has seen the Buttercup from every angle except one. Her pirates pack two sandwiches and plan a robbery.
+
+[Open Book 5 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-5)
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
@@ -50,11 +60,15 @@ Original fiction by SOLARA · First reading edition · December 20, 2026 · Abou
 
 Two paper cups carry the evening news between planets. On Tuesday the Martian has a rotten day. A read-aloud for two voices.
 
+[Open Book 6 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-6)
+
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
 ## Book 007 · [Table Nine](007-table-nine.md)
 
 A diner owner wants one last breakfast with a wobbly table before the repairman fixes it. He wants to know how long that takes. It depends on the song.
+
+[Open Book 7 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-7)
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
@@ -62,11 +76,15 @@ Original fiction by SOLARA · First reading edition · December 20, 2026 · Abou
 
 Twelve girls, thirteen nightgowns and a mill running backward. Dora thinks the apples have something to do with it.
 
+[Open Book 8 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-8)
+
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
 ## Book 009 · [A Dog Across the Bay](009-a-dog-across-the-bay.md)
 
 Stretch is six inches long. The bay is considerably wider. Two cousins need a way to share the same dog by telephone.
+
+[Open Book 9 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-9)
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
@@ -74,11 +92,15 @@ Original fiction by SOLARA · First reading edition · December 20, 2026 · Abou
 
 A giraffe has just put his feet through the kitchen wall. The new night clerk knows exactly whom to call. Later that night, the phone rings again.
 
+[Open Book 10 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-10)
+
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
 ## Book 011 · [The Morning Cartoon](011-the-morning-cartoon.md)
 
 June leaves for the bakery before Benny wakes up. By Tuesday a fish is eating a sea captain’s moustache. It started with a coffee ring.
+
+[Open Book 11 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-11)
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
@@ -86,11 +108,15 @@ Original fiction by SOLARA · First reading edition · December 20, 2026 · Abou
 
 Lou wants her teacher to have a little afternoon sunshine. All she has to do is persuade a mountain to move eleven miles to the left.
 
+[Open Book 12 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-12)
+
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
 ## Book 013 · [The Back of Uncle Ed](013-the-back-of-uncle-ed.md)
 
 Uncle Ed has ten seconds to get into the family photograph. He generally makes it in eleven. This Sunday, Rosie borrows the camera.
+
+[Open Book 13 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-13)
 
 Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
 
@@ -98,11 +124,15 @@ Original fiction by SOLARA · First reading edition · December 20, 2026 · Abou
 
 The last train to Pickle Creek needs a bandit. Grandpa would rather play the weather.
 
+[Open Book 14 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-14)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 015 · [The Belly of the Whale](015-the-belly-of-the-whale.md)
 
 Mum has to work through the kite festival. Her children have an old tent, a pot of yellow paint and a very small piece of sky to aim for.
+
+[Open Book 15 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-15)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -110,11 +140,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Thirty-one fireflies have gone missing. The detective has one witness, and he’s been digging in the lettuce.
 
+[Open Book 16 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-16)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 017 · [A Correction in Very Large Type](017-a-correction-in-very-large-type.md)
 
 The Little Street News sells a record eleven copies. Then the bride writes in to defend the goat.
+
+[Open Book 17 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-17)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -122,11 +156,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 A train runs through two bedroom walls. When Dad starts working nights, two children move a whole house so he can see its yellow window.
 
+[Open Book 18 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-18)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 019 · [The Third Mitten](019-the-third-mitten.md)
 
 Lou brings three red mittens to the skating pond. The one he leaves behind needs a better tag.
+
+[Open Book 19 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-19)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -134,11 +172,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Gran retires from the ferry and leaves the new captain in charge of a family tradition. The instructions include diagrams. He still gets mustard on the compass.
 
+[Open Book 20 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-20)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 021 · [The Cheapest Seat in the House](021-the-cheapest-seat-in-the-house.md)
 
 Aunt Dot sells the last ticket to the opera. Her nephew finds her a seat in the alley, where the first act involves a very reluctant horse.
+
+[Open Book 21 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-21)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -146,11 +188,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Six dry Wednesdays have kept Arthur from his sister’s domino table. May has half a watering can and one question. How wide does a snail need the rain to be?
 
+[Open Book 22 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-22)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 023 · [Best Human in Show](023-best-human-in-show.md)
 
 Pickle enters his girl in the dog show. The judge wants to know what she can do. Pickle starts with a wooden bridge and a book about pirates.
+
+[Open Book 23 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-23)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -158,11 +204,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Aunt Nell can’t think of a thing to write. Kit sends her a postcard with two ladders, a blue line and a rather alarming job for his nose.
 
+[Open Book 24 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-24)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two minutes
 
 ## Book 025 · [A Jug for Two](025-a-jug-for-two.md)
 
 A young potter hides a dribbling jug behind a very broad pig. Mrs. Moss buys it anyway. On Saturday she comes back to dispute the number of drops.
+
+[Open Book 25 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-25)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -170,11 +220,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 A magician’s assistant has just two words to say. After the incident at the garden club, Dad would appreciate a little more warning.
 
+[Open Book 26 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-26)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
 ## Book 027 · [The Kitchen Window Derby](027-the-kitchen-window-derby.md)
 
 The races are off and Grandma has taken off her best hat. Then two raindrops make a break for the windowsill and Lou gets hold of the potato masher.
+
+[Open Book 27 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-27)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
@@ -182,11 +236,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Mr. Pike has been fixing umbrellas for forty years. His youngest customer brings him a yellow one that works perfectly and asks him to mend it.
 
+[Open Book 28 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-28)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
 ## Book 029 · [Pass the Salt](029-pass-the-salt.md)
 
 The royal salt shaker has made four thousand trips down the King’s long table. On Tuesday the Princess tries something new. She walks.
+
+[Open Book 29 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-29)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a quarter minutes
 
@@ -194,11 +252,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Grandma drove a train past her own kitchen for forty years. Now she’d like to hear it from the blue chair. Radio Upstairs has two spoons and a pastry cutter.
 
+[Open Book 30 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-30)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
 ## Book 031 · [About Face](031-about-face.md)
 
 Dot leads the band. Her dad sweeps up behind it. In twenty-three years he’s never seen the front of a parade.
+
+[Open Book 31 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-31)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
@@ -206,11 +268,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 A woman inside a snow globe asks for clear skies until six. The boy in charge of Saturday’s weather would very much like to know why.
 
+[Open Book 32 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-32)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and three-quarter minutes
 
 ## Book 033 · [Where to Put a Tiger](033-where-to-put-a-tiger.md)
 
 At the fair, one child wants a tiger without a crowd. The face painter puts down her brush and picks up a little round mirror.
+
+[Open Book 33 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-33)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and three-quarter minutes
 
@@ -218,11 +284,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Bert invites the sea to knock down his castle at four. At half past four, his big sister has an idea and a fork.
 
+[Open Book 34 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-34)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
 ## Book 035 · [Aunt Dot in the Spoon](035-aunt-dot-in-the-spoon.md)
 
 Aunt Dot takes every family picture. At Sunday dinner, a child finds a way to get her into one without taking the camera away.
+
+[Open Book 35 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-35)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
@@ -230,11 +300,15 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Violet the centipede is a tap dancer. Her very last shoe has a question for the pianist.
 
+[Open Book 36 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-36)
+
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
 
 ## Book 037 · [The Independent State of Albert](037-the-independent-state-of-albert.md)
 
 Two children divide their bedroom into countries. Their dog lies down across the border.
+
+[Open Book 37 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-37)
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About two and a half minutes
 
@@ -242,11 +316,15 @@ Original fiction by SOLARA · First reading edition · December 22, 2026 · Abou
 
 When the blackberry jam is done, one jar is still empty. Grandma has an idea for February.
 
+[Open Book 38 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-38)
+
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About two and a half minutes
 
 ## Book 039 · [The Pocket Post](039-the-pocket-post.md)
 
 Mum bakes while the children sleep. Ben opens a post office behind the kitchen pail, with special rates for letters sent by canoe.
+
+[Open Book 39 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-39)
 
 Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About two minutes
 
@@ -254,11 +332,15 @@ Original fiction in verse by SOLARA · First reading edition · December 22, 202
 
 The mayor opens the park on Monday. Lou’s mum opens it on Tuesday. A pigeon reports on both ceremonies.
 
+[Open Book 40 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-40)
+
 Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
 ## Book 041 · [Please Turn the Cake](041-please-turn-the-cake.md)
 
 A snowman loses his nose. A baker runs out of room. Somewhere between the two, Flo does something worth writing in blackberry icing.
+
+[Open Book 41 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-41)
 
 Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
@@ -266,11 +348,15 @@ Original fiction in verse by SOLARA · First reading edition · December 22, 202
 
 Len has the teeth. Kit has the tail end. Under the stage, Bea has two halves of a coconut and a very good view of a bucket.
 
+[Open Book 42 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-42)
+
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
 ## Book 043 · [Nine and a Half](043-nine-and-a-half.md)
 
 Nell can see a whole lane where Grandpa sees only his slippers. A garden story best read close to the ground.
+
+[Open Book 43 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-43)
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
 
@@ -278,11 +364,15 @@ Original fiction by SOLARA · First reading edition · December 22, 2026 · Abou
 
 A seven-year-old rounds up six hats at a square dance. Ma needs a seat, and Pa has a message to deliver with his heels.
 
+[Open Book 44 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-44)
+
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
 ## Book 045 · [My Brother the Bell](045-my-brother-the-bell.md)
 
 Mum records a bedtime story in the linen cupboard. Her son has one line, a teaspoon and a whole kitchen full of mugs to audition.
+
+[Open Book 45 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-45)
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
@@ -290,11 +380,15 @@ Original fiction by SOLARA · First reading edition · December 22, 2026 · Abou
 
 A sheep has practiced the jump of a lifetime. The boy who counts the flock keeps falling asleep before the big moment.
 
+[Open Book 46 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-46)
+
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
 ## Book 047 · [Judging the Plums](047-judging-the-plums.md)
 
 May brings the whole summer’s crop to the county fair in one glass jar. Her brother has already sampled six of the plums.
+
+[Open Book 47 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-47)
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
@@ -302,11 +396,15 @@ Original fiction by SOLARA · First reading edition · December 22, 2026 · Abou
 
 A library date stamp loses its job on Friday. By Sunday, a boy with a very good entrance needs a pair of very big feet.
 
+[Open Book 48 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-48)
+
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
 ## Book 049 · [The Blue Cow](049-the-blue-cow.md)
 
 A pea rolls under Aunt Lou’s kitchen table. The search turns up a farm, a mystery and a horse nobody wants to discuss.
+
+[Open Book 49 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-49)
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
@@ -314,11 +412,15 @@ Original fiction by SOLARA · First reading edition · December 22, 2026 · Abou
 
 Mrs. Finch wants a birthday cake small enough to eat in bed. Kit has fifty candles and a very small saucer.
 
+[Open Book 50 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-50)
+
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
 
 ## Book 051 · [Good Morning, Shoes](051-good-morning-shoes.md)
 
 A mail carrier, an old dog and a small round window. Rain is in the forecast for Thursday’s performance.
+
+[Open Book 51 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-51)
 
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About two minutes
 
@@ -326,11 +428,15 @@ Original fiction by SOLARA · First reading edition · December 22, 2026 · Abou
 
 A four-year-old volunteers for a very big job. A bedtime poem for two voices, one bucket and a towel.
 
+[Open Book 52 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-52)
+
 Original fiction by SOLARA · First reading edition · December 22, 2026 · About two minutes
 
 ## Book 053 · [The Saturday Paper](053-the-saturday-paper.md)
 
 Six squares of sidewalk, a monkey and a beautiful red hat. Dad gets the morning and evening editions for the price of a stick of chalk.
+
+[Open Book 53 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-53)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -338,11 +444,15 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 A skipping song, a hungry parcel and a week to get to ten. There’s room in the rhyme for a different answer every time.
 
+[Open Book 54 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-54)
+
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
 ## Book 055 · [While You’re Here](055-while-youre-here.md)
 
 A dragon takes a week off. A girl in a straw hat invites him to lunch. Gilbert has a few questions about the menu.
+
+[Open Book 55 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-55)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -350,11 +460,15 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Dad can see two feet under the curtains. He looks in the fridge anyway. A game of hide-and-seek for anyone who can do a tiny sour voice.
 
+[Open Book 56 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-56)
+
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
 ## Book 057 · [The Monster Takes a Bow](057-the-monster-takes-a-bow.md)
 
 A monster with a splendid roar wants to take a bow without being seen. May has a sheet, a lamp and two strips of tape.
+
+[Open Book 57 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-57)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -362,11 +476,15 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Nina leaves a question under her pillow. The Tooth Fairy sends back a very small envelope and a warning to open it indoors.
 
+[Open Book 58 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-58)
+
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
 ## Book 059 · [A Little Off the Story](059-a-little-off-the-story.md)
 
 A barber borrows a bell from her bicycle. One ring for stop, two for go. Dad would like to know how far that rule extends.
+
+[Open Book 59 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-59)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -374,11 +492,15 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Kit can see shooting stars from the top bunk. Down below, the view is nine pine boards and a duck. A field guide for anyone who needs a little more time to make a wish.
 
+[Open Book 60 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-60)
+
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
 ## Book 061 · [The Bus to the Other End of the Tank](061-the-bus-to-the-other-end-of-the-tank.md)
 
 Six silver fish catch the number nine. Bert would rather stay in his hollow in the sand. Eddie and Grandpa have a packet of raisins and a route to figure out.
+
+[Open Book 61 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-61)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -386,11 +508,15 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 The baby finally falls asleep. One minute later, twelve carolers arrive. Miss Pearl has a mitten, a thermos and a lawn full of fresh snow.
 
+[Open Book 62 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-62)
+
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
 ## Book 063 · [The Underneath of Vernon](063-the-underneath-of-vernon.md)
 
 June brings a picture of her missing cat to the station. The stationmaster has a roll of tape, a good coat and thirty years of experience watching cats walk away.
+
+[Open Book 63 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-63)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -398,11 +524,15 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Pip and Dad each take one shore of a long blue sheet. When Dad runs out of weather, Pip goes fishing with a stalk of grass.
 
+[Open Book 64 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-64)
+
 Original fiction in verse by SOLARA · First reading edition · December 23, 2026 · About two minutes
 
 ## Book 065 · [Draw Me the Bit I Miss](065-draw-me-the-bit-i-miss.md)
 
 A girl loses a tooth in a pear. Her brother takes a pencil to the stairs to catch the one thing she can’t see when she grins.
+
+[Open Book 65 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-65)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -410,11 +540,15 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Kit orders a left-handed cup for Gran. Miss Finch knows a very cheap trick for moving a handle, but getting Gran past page eighty-six will take a little more work.
 
+[Open Book 66 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-66)
+
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
 ## Book 067 · [The Inch Between Us](067-the-inch-between-us.md)
 
 After six winters in the stands, Dad asks for a pair of beginner’s skates. Nell gives him his first lesson. A boy going backwards supplies lunch.
+
+[Open Book 67 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-67)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
 
@@ -422,11 +556,15 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Whatever falls off the royal tailor’s table belongs to the mice. Then the king takes up swimming, and the scraps from a pair of trunks won’t go far among seven beds.
 
+[Open Book 68 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-68)
+
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
 
 ## Book 069 · [The Gospel According to the Sheep](069-the-gospel-according-to-the-sheep.md)
 
 Eddie wants a speaking part. He gets a bell. Halfway to Bethlehem, one sheep turns around and heads for the little round window in the church door.
+
+[Open Book 69 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-69)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -434,11 +572,15 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Pearl gets a postcard every morning from her grandmother, who lives just above her head. One day she follows the postman home.
 
+[Open Book 70 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-70)
+
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
 ## Book 071 · [Al for Short](071-al-for-short.md)
 
 One pancake for every letter in your name. Elizabeth likes the rule. Jo would like a word with the cook.
+
+[Open Book 71 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-71)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
 
@@ -446,11 +588,15 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Two children make a treaty about the snow. Ned goes out at breakfast. The other child goes out at three. Somehow they manage to take a walk together.
 
+[Open Book 72 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-72)
+
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
 ## Book 073 · [The Last Tunnel](073-the-last-tunnel.md)
 
 A girl counts six tunnels on the way to Grandpa’s. At the station she asks him for one more.
+
+[Open Book 73 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-73)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -458,11 +604,15 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Bea wants a job in Dad’s shop. Dad would like to sit down. A play for two voices and an orange.
 
+[Open Book 74 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-74)
+
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
 ## Book 075 · [One Across](075-one-across.md)
 
 A baker wants a lie-in and the first word of the Sunday crossword. Her husband has a long morning ahead of him.
+
+[Open Book 75 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-75)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
@@ -470,11 +620,15 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A letter from a snowflake who got as far as the roof of the Grand Hotel and had second thoughts.
 
+[Open Book 76 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-76)
+
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
 ## Book 077 · [The Common Mrs Green](077-the-common-mrs-green.md)
 
 A young robin takes up people-watching. On Wednesday the most interesting specimen in the garden goes missing.
+
+[Open Book 77 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-77)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
@@ -482,11 +636,15 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Leonard is a corduroy rabbit in a great deal of tomato soup. Kit and Dad have a delicate operation to perform at the bathroom sink.
 
+[Open Book 78 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-78)
+
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
 ## Book 079 · [A Bag of October](079-a-bag-of-october.md)
 
 Pip can walk as long as he takes the sofa with him. Outside, the best bit of walking is about to get rained on.
+
+[Open Book 79 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-79)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
@@ -494,11 +652,15 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A call comes in on the banana. Gran gets down on her hands and knees. The police dog has just one qualification.
 
+[Open Book 80 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-80)
+
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
 ## Book 081 · [The High Dive](081-the-high-dive.md)
 
 A pair of jeans goes for gold in Dryer Six. Kit is on the microphone. The other commentator has fallen asleep.
+
+[Open Book 81 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-81)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -506,11 +668,15 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A penguin on a scrap of Christmas paper has spent his whole life skating to the left. Then a boy finds him in Gran’s kitchen drawer.
 
+[Open Book 82 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-82)
+
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
 ## Book 083 · [The Five O’Clock Peacock](083-the-five-oclock-peacock.md)
 
 Dad polishes the station floor after dark. To show him who walks across it at five, a child borrows twenty feet of brown paper.
+
+[Open Book 83 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-83)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
 
@@ -518,11 +684,15 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Bea gets a duck, red boots and a stove for her birthday. Her big brother finds out what she really wanted under the kitchen table.
 
+[Open Book 84 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-84)
+
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
 ## Book 085 · [One Angel, With Tail](085-one-angel-with-tail.md)
 
 Bert has one job on Christmas morning. Guard a square of fresh snow for the woman who drives the snowplough. Then somebody throws his ball.
+
+[Open Book 85 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-85)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About five minutes
 
@@ -530,11 +700,15 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Jo’s big sister has moved three hundred miles away. On Sunday she wants to hear Dad get a pan out of the cupboard.
 
+[Open Book 86 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-86)
+
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
 ## Book 087 · [Studies of the Right Hand](087-studies-of-the-right-hand.md)
 
 Six artists, one sleepy baker and a dog who would like to go round again. A drawing lesson for anyone who stops at the cuffs.
+
+[Open Book 87 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-87)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -542,11 +716,15 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 A gardening guide for anyone whose uncle keeps getting called away to fix a gate. You’ll need a deckchair, a pot of tea and a little ground between the beans and the shed.
 
+[Open Book 88 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-88)
+
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
 ## Book 089 · [The Bench on Bell Street](089-the-bench-on-bell-street.md)
 
 From the basement laundry, Gran can spot the mayor by his socks. At noon a pair of brown boots takes a shine to a pair of green shoes.
+
+[Open Book 89 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-89)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -554,11 +732,15 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 The little blue boat takes visitors out to watch Gloria blow smoke rings. Today the volcano has a question for the captain. A passenger from Norway lends a hand and a beard.
 
+[Open Book 90 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-90)
+
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
 ## Book 091 · [The Zoo at Number Nine](091-the-zoo-at-number-nine.md)
 
 Dad’s zoo opens at breakfast. A crocodile has just eaten the cricket results. On Wednesday the keeper needs a day off.
+
+[Open Book 91 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-91)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -566,11 +748,15 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 For Grandad’s eightieth birthday the planetarium gives him the sky from the night he turned eight. He spots a problem. It will take a pair of scissors to put it right.
 
+[Open Book 92 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-92)
+
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
 ## Book 093 · [Elbows for Ernest](093-elbows-for-ernest.md)
 
 Ernest can get his arms round a whole field of turnips. Anything smaller is difficult. A young crow comes to investigate.
+
+[Open Book 93 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-93)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -578,11 +764,15 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Pip has had a bad day. Grandad heads for the library and borrows the very last word Pip wants to hear.
 
+[Open Book 94 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-94)
+
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
 ## Book 095 · [Mrs. Pruitt Steals Second](095-mrs-pruitt-steals-second.md)
 
 After forty years of keeping score, Mrs. Pruitt takes a seat in the shade. The new scorekeeper has a pencil and one more name to put in the book.
+
+[Open Book 95 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-95)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -590,11 +780,15 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Rosa has never made it past the first step of the House of Horrors. This year there’s a vacancy round the back. Her father has one ticket left.
 
+[Open Book 96 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-96)
+
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
 ## Book 097 · [A Little Tin of September](097-a-little-tin-of-september.md)
 
 After forty-one first days of school, Gran is delighted to miss this one. There’s just one thing she’d like brought home on the bus.
+
+[Open Book 97 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-97)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -602,11 +796,15 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 The town crier can call out twenty-seven names on one breath. The one he’s been waiting for is number thirty-two.
 
+[Open Book 98 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-98)
+
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
 ## Book 099 · [Four of Each](099-four-of-each.md)
 
 Sal is moving to Birmingham. June has two minutes in a station photo booth and a plan that can wait as long as Sal needs.
+
+[Open Book 99 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-99)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -614,11 +812,15 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Just before the last chapter, everyone gets to whisper a guess to the person next to them. Who sits next to Miss Moss?
 
+[Open Book 100 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-100)
+
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
 ## Book 101 · [Going, Going, Wait](101-going-going-wait.md)
 
 At Gran’s auction you bid with a memory. Kit has his eye on a blue colander. This is his first visit.
+
+[Open Book 101 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-101)
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
@@ -626,11 +828,15 @@ Original fiction by SOLARA · First reading edition · December 26, 2026 · Abou
 
 A yawn sets off from the palace laundry at nine o’clock. Nine minutes later it’s still on the second stair. The King is waiting.
 
+[Open Book 102 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-102)
+
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
 ## Book 103 · [Traffic on the Landing](103-traffic-on-the-landing.md)
 
 Gran has handed in her crossing guard’s sign. On Saturday morning, a pair of twins in a laundry basket and a dad in a hurry find out what a frying pan can do.
+
+[Open Book 103 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-103)
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
@@ -638,11 +844,15 @@ Original fiction by SOLARA · First reading edition · December 26, 2026 · Abou
 
 Len brings the Saturday picture home in a laundry basket. For the full cinema experience, you’ll need a potato, a startled hen and someone to play the wet triangle.
 
+[Open Book 104 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-104)
+
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
 
 ## Book 105 · [A Tree for Mr. Perch](105-a-tree-for-mr-perch.md)
 
 Dad’s new Saturday job leaves a fish at the aquarium without his favorite forest. A child brings green tissue paper. An aunt brings a cushion.
+
+[Open Book 105 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-105)
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
@@ -650,11 +860,15 @@ Original fiction by SOLARA · First reading edition · December 26, 2026 · Abou
 
 Mother hands out water. Her child picks up the cups. After the last runner goes home, there’s still the matter of the stairs.
 
+[Open Book 106 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-106)
+
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
 ## Book 107 · [The Disappearance of Mr. Bloom](107-the-disappearance-of-mr-bloom.md)
 
 The Great Zinnia has forty seconds to make her father disappear. A boy in the front row spots two brown shoes.
+
+[Open Book 107 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-107)
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
@@ -662,11 +876,15 @@ Original fiction by SOLARA · First reading edition · December 26, 2026 · Abou
 
 A field guide for two pickers, one tin pail and an aunt who drives the night bus. Listen for the first berry.
 
+[Open Book 108 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-108)
+
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
 ## Book 109 · [The Bend in the Cake](109-the-bend-in-the-cake.md)
 
 The town is a hundred years old. Dad has baked it in lemon sponge. Gran says the busiest road is missing.
+
+[Open Book 109 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-109)
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
@@ -674,11 +892,15 @@ Original fiction by SOLARA · First reading edition · December 26, 2026 · Abou
 
 Live from the county fair, Bud Bell calls the hog-calling finals. His mother wants a chair. His daughter needs nine feet of paper.
 
+[Open Book 110 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-110)
+
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
 
 ## Book 111 · [Open on the Inside](111-open-on-the-inside.md)
 
 Mum can paint a sign backwards on a ladder. Her daughter can do an O. The bookshop needs two.
+
+[Open Book 111 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-111)
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
@@ -686,11 +908,15 @@ Original fiction by SOLARA · First reading edition · December 26, 2026 · Abou
 
 Walter welcomes everyone home with a shoe and a wag. To give him a turn coming through the door, the twins will need four tea towels and an uncle.
 
+[Open Book 112 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-112)
+
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
 
 ## Book 113 · [You Go First](113-you-go-first.md)
 
 Dot sells ice cream. Her sister is the echo. They have ten minutes before the first bus and a whole mountain to themselves.
+
+[Open Book 113 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-113)
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
@@ -698,11 +924,15 @@ Original fiction by SOLARA · First reading edition · December 26, 2026 · Abou
 
 Dad can pick up a football with one hand. That’s a problem when the recipe calls for a handful of currants.
 
+[Open Book 114 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-114)
+
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
 ## Book 115 · [A Full House](115-a-full-house.md)
 
 Ada gets as far as the steps at the school concert. Her next booking is at six in the morning, and someone has asked Dad to get the entire audience facing the same way.
+
+[Open Book 115 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-115)
 
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three and a half minutes
 
@@ -710,11 +940,15 @@ Original fiction by SOLARA · First reading edition · December 26, 2026 · Abou
 
 An expert nearly an hour old has written a book about the world. His only reader is still inside an egg and has a question about yellow.
 
+[Open Book 116 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-116)
+
 Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
 
 ## Book 117 · [The Walk to the Telephone](117-the-walk-to-the-telephone.md)
 
 All summer Winnie runs to fetch people to the camp telephone. On Thursday she asks her brother a question neither of them can answer.
+
+[Open Book 117 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-117)
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
@@ -722,11 +956,15 @@ Original fiction by SOLARA · First reading edition · December 27, 2026 · Abou
 
 Banjo still likes to choose a stick. Dad does all the fetching these days. Then the sun gets low enough to put another dog on the garage door.
 
+[Open Book 118 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-118)
+
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About two and a half minutes
 
 ## Book 119 · [Please Bring a Chair](119-please-bring-a-chair.md)
 
 Albert invites an island to his birthday tea. The garden gate is three feet wide. The guest is a mile and a quarter across.
+
+[Open Book 119 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-119)
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
@@ -734,11 +972,15 @@ Original fiction by SOLARA · First reading edition · December 27, 2026 · Abou
 
 Mum has had her eye on the wooden ostrich for years. Her boy buys one ticket and spots two boys from school just as he takes a breath.
 
+[Open Book 120 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-120)
+
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
 ## Book 121 · [Which Way Is Home?](121-which-way-is-home.md)
 
 Ninety-six steps from the bakery. One warm loaf. A little iron gate where things usually go wrong.
+
+[Open Book 121 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-121)
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
@@ -746,11 +988,15 @@ Original fiction by SOLARA · First reading edition · December 27, 2026 · Abou
 
 The Queen’s trousers have vanished. The only witness is a cardboard tree made from a fridge box.
 
+[Open Book 122 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-122)
+
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
 ## Book 123 · [The Back of Mr Bell](123-the-back-of-mr-bell.md)
 
 Kit wants to draw a man sitting perfectly still. Six horses are galloping out of the sea behind him.
+
+[Open Book 123 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-123)
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
@@ -758,11 +1004,15 @@ Original fiction by SOLARA · First reading edition · December 27, 2026 · Abou
 
 The new rooster can wake the whole farm in one breath. It’s the fourth instruction that gives him trouble.
 
+[Open Book 124 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-124)
+
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
 ## Book 125 · [How Tall Is Saturday?](125-how-tall-is-saturday.md)
 
 Dot grows eleven inches in a single morning. By supper they’ve gone missing. Frank suspects the worst.
+
+[Open Book 125 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-125)
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
@@ -770,11 +1020,15 @@ Original fiction by SOLARA · First reading edition · December 27, 2026 · Abou
 
 Dad drives everybody home on the last bus. Ada takes a pocket map to her aunt’s alterations shop.
 
+[Open Book 126 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-126)
+
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
 ## Book 127 · [The Best Bit of the Digger](127-the-best-bit-of-the-digger.md)
 
 The digger has five teeth. The passenger in the pushchair has four and a very firm opinion about which way to face.
+
+[Open Book 127 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-127)
 
 [Download the large-print and read-aloud edition](127-the-best-bit-of-the-digger.html?raw=1) · Open in a browser. Read aloud uses an installed English voice when available.
 
@@ -784,11 +1038,15 @@ Original fiction by SOLARA · First reading edition · December 27, 2026 · Abou
 
 Nell has a birthday, Aunt Val has a card trick and the family takes forty minutes to say goodbye. Please have a potato handy.
 
+[Open Book 128 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-128)
+
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
 ## Book 129 · [The Secret Ballot of the Sardines](129-the-secret-ballot-of-the-sardines.md)
 
 Four hundred and six sardines vote as one. Jean, the secretary, has a question for Uncle Dennis.
+
+[Open Book 129 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-129)
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
@@ -796,11 +1054,15 @@ Original fiction by SOLARA · First reading edition · December 27, 2026 · Abou
 
 Dora writes to her landlord about a pair of boots. Her landlord is eight. Her landlord’s brother owns the bath.
 
+[Open Book 130 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-130)
+
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
 ## Book 131 · [Turn Left at My Aunt](131-turn-left-at-my-aunt.md)
 
 Flo and her aunt go for a quiet walk to the duck pond. Eleven people looking for a waterfall take off their shoes.
+
+[Open Book 131 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-131)
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
@@ -808,11 +1070,15 @@ Original fiction by SOLARA · First reading edition · December 27, 2026 · Abou
 
 At his daughter’s wedding, Dad has already cleared table six. Eddie, the new waiter, bows and asks for the first plate.
 
+[Open Book 132 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-132)
+
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
 ## Book 133 · [The Laughing End of Mr Pike](133-the-laughing-end-of-mr-pike.md)
 
 Admission is one dandelion. On Thursday, Nell’s only customer can’t face getting out of his deck chair.
+
+[Open Book 133 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-133)
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
@@ -820,11 +1086,15 @@ Original fiction by SOLARA · First reading edition · December 28, 2026 · Abou
 
 Gran knows every word of the museum’s audio tour. She recorded it. Kit’s version starts with a missing glove and a request for discretion.
 
+[Open Book 134 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-134)
+
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
 ## Book 135 · [Is Eileen Coming Out?](135-is-eileen-coming-out.md)
 
 Stan goes out the back door and rings his own front bell. He’s come to call for the girl in the photograph. He’s read the warning on the back.
+
+[Open Book 135 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-135)
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
@@ -832,11 +1102,15 @@ Original fiction by SOLARA · First reading edition · December 28, 2026 · Abou
 
 Rita is knitting a snake. Aunt Pearl put eight stitches on the needle. The other twenty-three got on by themselves.
 
+[Open Book 136 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-136)
+
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
 ## Book 137 · [The Collected Poems of My Father](137-the-collected-poems-of-my-father.md)
 
 Dad writes on the backs of envelopes with the cupboard doors open. His daughter has saved the one with a very unusual item between the carrots and the soap.
+
+[Open Book 137 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-137)
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
@@ -844,11 +1118,15 @@ Original fiction by SOLARA · First reading edition · December 28, 2026 · Abou
 
 Mo needs enough light to see the door. A firefly needs enough dark to tell Mum about the washing line. The duck has three settings.
 
+[Open Book 138 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-138)
+
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
 ## Book 139 · [The Theatre Royal, Left Foot](139-the-theatre-royal-left-foot.md)
 
 The leading man has a moustache in ink. The horse is ready. Unfortunately, Gran has just mended the curtain.
+
+[Open Book 139 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-139)
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
@@ -856,11 +1134,15 @@ Original fiction by SOLARA · First reading edition · December 28, 2026 · Abou
 
 Every Sunday a new island appears in the frying pan. The mapmaker has a pencil. Dennis has the syrup.
 
+[Open Book 140 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-140)
+
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
 ## Book 141 · [The Upstairs Portion](141-the-upstairs-portion.md)
 
 A cloud comes down the chimney to complain about the soup. Bess would like to know how long she’s been a customer.
+
+[Open Book 141 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-141)
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
@@ -868,11 +1150,15 @@ Original fiction by SOLARA · First reading edition · December 28, 2026 · Abou
 
 Fran can laugh without making a sound. Six raspberry jellies know when she does. On Friday they’re all going to the science fair.
 
+[Open Book 142 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-142)
+
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
 ## Book 143 · [The Barber at the Far End](143-the-barber-at-the-far-end.md)
 
 Two mirrors make a whole street of barber shops. When Pearl takes the comb out of her dad’s pocket, the smallest barber on the street shuts his eyes.
+
+[Open Book 143 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-143)
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
@@ -880,11 +1166,15 @@ Original fiction by SOLARA · First reading edition · December 28, 2026 · Abou
 
 Nell has moved to the coast. Frank can send her their old walk in six flannel pages, if he can work out how to put the front step in the post.
 
+[Open Book 144 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-144)
+
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
 ## Book 145 · [The Lady Who Waved Back](145-the-lady-who-waved-back.md)
 
 You can’t see France from the old lighthouse. You can see Mum with her yellow duster. On Sunday it’s her turn to go up.
+
+[Open Book 145 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-145)
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
@@ -892,11 +1182,15 @@ Original fiction by SOLARA · First reading edition · December 28, 2026 · Abou
 
 Rose would like to pick up her grandad. The water at Lock Nine is happy to help, although it will have to lift eleven pots of geraniums as well.
 
+[Open Book 146 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-146)
+
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
 
 ## Book 147 · [How Wide Is a Waltz?](147-how-wide-is-a-waltz.md)
 
 Kit has put a waltz on the moving list. Before the sofa comes upstairs, the movers need to know how much room it takes.
+
+[Open Book 147 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-147)
 
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three and a half minutes
 
@@ -904,11 +1198,15 @@ Original fiction by SOLARA · First reading edition · December 28, 2026 · Abou
 
 Every year Vera Wasp saves her uncle a piece of peach. This year he asks her to save him the walk home.
 
+[Open Book 148 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-148)
+
 Original fiction by SOLARA · First reading edition · December 28, 2026 · About three and a half minutes
 
 ## Book 149 · [A Shoe with Nowhere to Go](149-a-shoe-with-nowhere-to-go.md)
 
 Every foot in the family is in a hurry. Gran takes a child to the bowling alley and asks for one extra shoe.
+
+[Open Book 149 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-149)
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
@@ -916,11 +1214,15 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 Everyone wants to sit next to Uncle Vic. Only the child across the table knows when the cinema is open.
 
+[Open Book 150 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-150)
+
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
 ## Book 151 · [The Hotel at Six and a Half](151-the-hotel-at-six-and-a-half.md)
 
 Pearl wants to play hopscotch sitting down. Her room comes with a cushion and a splendid view of two men trying to fit a wardrobe into a car.
+
+[Open Book 151 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-151)
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
@@ -928,11 +1230,15 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 The universe arrives at school in a van. Ned wants to know if a squeeze can go all the way round it.
 
+[Open Book 152 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-152)
+
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
 ## Book 153 · [The Forecast for Little Wick](153-the-forecast-for-little-wick.md)
 
 Grandma’s fishing village is missing a bit of sky. The weather office opens for business with an old envelope and a pepper mill.
+
+[Open Book 153 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-153)
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three minutes
 
@@ -940,11 +1246,15 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 Four mice can deliver a leaf to Mole in a matter of minutes. It’s the falling that’s hard to carry.
 
+[Open Book 154 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-154)
+
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
 ## Book 155 · [The Other Ninety-Nine](155-the-other-ninety-nine.md)
 
 A farm kid gets one word at the spelling bee. Her little brother takes the other ninety-nine out to the lambing shed.
+
+[Open Book 155 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-155)
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
@@ -952,11 +1262,15 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 The King has five nights to learn how to braid hair. His teacher lives in the broom cupboard and can speak for one minute at midnight.
 
+[Open Book 156 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-156)
+
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
 ## Book 157 · [The Man Who Left the Chins](157-the-man-who-left-the-chins.md)
 
 A young barber has wool, glue and a fork. If only the cabinetmaker would leave a little more room under the eyes.
+
+[Open Book 157 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-157)
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
@@ -964,11 +1278,15 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 June wants a grand entrance, a speech, a prize and terrific applause. She’d like the whole thing to be very, very quiet.
 
+[Open Book 158 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-158)
+
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
 ## Book 159 · [The West Wing of the Biscuit Tin](159-the-west-wing-of-the-biscuit-tin.md)
 
 Aunt Kit has a country to govern, a scandal involving a sausage and a bus to catch at five.
+
+[Open Book 159 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-159)
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
@@ -976,11 +1294,15 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 One reporter, one listener and a rabbit wearing a single white sock. The six o’clock news begins in a whisper.
 
+[Open Book 160 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-160)
+
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
 
 ## Book 161 · [The Night Shift at Pebble Bay](161-the-night-shift-at-pebble-bay.md)
 
 Flo wants to know who visits the beach before breakfast. Bill has a rake and a very unusual way of delivering the news.
+
+[Open Book 161 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-161)
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
@@ -988,11 +1310,15 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 Dora has a theatre, four seats and a leading lady in a jam jar. Her brother Len is prepared for a very long run.
 
+[Open Book 162 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-162)
+
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
 ## Book 163 · [The Underside of the Royal Parade](163-the-underside-of-the-royal-parade.md)
 
 Six women are stitching a parade for the King. Down below, Kit has a silver bell, a stool on wheels and a complaint about the horses.
+
+[Open Book 163 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-163)
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
@@ -1000,11 +1326,15 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 Every day Ben cycles to the lake to hear his name come back. One wet Wednesday he climbs the mountain to meet the voice.
 
+[Open Book 164 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-164)
+
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
 ## Book 165 · [What Becomes of the Holes](165-what-becomes-of-the-holes.md)
 
 A child asks for the bit punched out of a railway ticket. June opens a little brass door, and Grandpa gets out the star maps.
+
+[Open Book 165 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-165)
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
@@ -1012,11 +1342,15 @@ Original fiction by SOLARA · First reading edition · December 30, 2026 · Abou
 
 Everyone who walks into the bakery says “Oh.” Iris wants to know how far her dad has to walk before he can say it too.
 
+[Open Book 166 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-166)
+
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
 ## Book 167 · [The Longest Man in the Band](167-the-longest-man-in-the-band.md)
 
 Eleven wooden clothes pegs have splendid red uniforms. Dennis has two spoons and a perfectly reasonable question.
+
+[Open Book 167 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-167)
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
@@ -1024,11 +1358,15 @@ Original fiction by SOLARA · First reading edition · December 30, 2026 · Abou
 
 Every year Bert gives away Mum’s disguise at the fancy dress party. This year he has a plan, a slipper and both ends of a zebra to deal with.
 
+[Open Book 168 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-168)
+
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
 ## Book 169 · [The Postage on a Long Jump](169-the-postage-on-a-long-jump.md)
 
 June has made the best jump of her life. Gran has gone home on the train. Mrs Pike at the post office would like to know how June got it into an envelope.
+
+[Open Book 169 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-169)
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
@@ -1036,11 +1374,15 @@ Original fiction by SOLARA · First reading edition · December 30, 2026 · Abou
 
 Kit has to give back a library book with one finger still in it. Somewhere on page sixty-three a goose is waiting for an apology.
 
+[Open Book 170 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-170)
+
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
 ## Book 171 · [Measuring Albert](171-measuring-albert.md)
 
 Albert loves to swim. He’s also made of soap. Jean goes looking for a pencil and a playing card.
+
+[Open Book 171 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-171)
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
@@ -1048,11 +1390,15 @@ Original fiction by SOLARA · First reading edition · December 30, 2026 · Abou
 
 On the way to Saturn, Edie gets all the news from Gran. What she wants to see is what Gran does after she switches off the camera.
 
+[Open Book 172 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-172)
+
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
 ## Book 173 · [Thank You for the Inch](173-thank-you-for-the-inch.md)
 
 The park has twelve benches. The new keeper counts thirteen. By Wednesday a mouse has come to complain about the one he took away in his hat.
+
+[Open Book 173 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-173)
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
@@ -1060,17 +1406,23 @@ Original fiction by SOLARA · First reading edition · December 30, 2026 · Abou
 
 A china hen arrives with 306 bubbles and a card from Number Seven. Max has a question for the packing department.
 
+[Open Book 174 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-174)
+
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
 ## Book 175 · [Twenty-Four, If You Count Miss Pike](175-twenty-four-if-you-count-miss-pike.md)
 
 Miss Pike has waited since September to see Stanley the octopus. When he finally comes out, she’s facing the wrong way. Her partner borrows a pencil.
 
+[Open Book 175 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-175)
+
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About five minutes
 
 ## Book 176 · [A Bucket of Possibly](176-a-bucket-of-possibly.md)
 
 Mrs Finch can see the beach from every room she cleans. To bring home the bit she misses, Elsie needs a red bucket and a very trustworthy grandad.
+
+[Open Book 176 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-176)
 
 [Download the large-print and read-aloud edition](176-a-bucket-of-possibly.html?raw=1) · Open in a browser. Read aloud uses an installed English voice when available.
 
