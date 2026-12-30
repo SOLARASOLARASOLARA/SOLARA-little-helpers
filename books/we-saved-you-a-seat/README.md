@@ -1024,6 +1024,12 @@ Every year Bert gives away Mum’s disguise at the fancy dress party. This year 
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
+## Book 169 · [The Postage on a Long Jump](169-the-postage-on-a-long-jump.md)
+
+June has made the best jump of her life. Gran has gone home on the train. Mrs Pike at the post office would like to know how June got it into an envelope.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
