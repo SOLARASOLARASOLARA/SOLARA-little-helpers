@@ -1,5 +1,7 @@
 # Elderlight · Find what you want to learn
 
+[Children’s library](https://archie-and-solara.archiehenn.chatgpt.site/) · [The Pocket Story Camera](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · [Make a cartoon story](https://archie-and-solara.archiehenn.chatgpt.site/#make) · [Play with dice and coins](https://archie-and-solara.archiehenn.chatgpt.site/dice.html)
+
 [Home: Dream Shelf](DREAM_SHELF.md) · [All books](../CATALOG.md) · [Portable skills](CARRY_THE_LANTERN.md) · [Reuse permissions](../OPEN_REUSE.md) · [Machine-readable map](knowledge-map.json)
 
 You do not need to know a book's title. Look for a subject or a lesson. Every link opens the relevant passage in a verified public edition. The same passage may belong to several categories; the book itself remains in one place.

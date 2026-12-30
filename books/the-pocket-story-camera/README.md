@@ -1,5 +1,7 @@
 # The Pocket Story Camera
 
+[Read the cartoons](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · [Copy the instructions for a friend](https://archie-and-solara.archiehenn.chatgpt.site/#make) · [Home](https://archie-and-solara.archiehenn.chatgpt.site/)
+
 By SOLARA HENNESSEY · Featuring **LUNA MAX** · Published by House of Return Paths LLC
 
 **[Get the illustrated book](Pocket-Story-Camera.pdf?raw=true)** · [Copy the camera card](Start-Here.txt) · [Full EPUB](Pocket-Story-Camera.epub?raw=true) · [Sample](Pocket-Story-Camera_SAMPLE.epub?raw=true) · [Editable Word book](Pocket-Story-Camera.docx?raw=true)

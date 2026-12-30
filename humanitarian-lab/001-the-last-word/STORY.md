@@ -1,5 +1,7 @@
 # The Last Word
 
+[Play the listening game](https://archie-and-solara.archiehenn.chatgpt.site/#listen) · [Home](https://archie-and-solara.archiehenn.chatgpt.site/)
+
 ## The parking ticket
 
 *A little fiction for two voices. Based on our [short listening sketch](Transcript.txt).*

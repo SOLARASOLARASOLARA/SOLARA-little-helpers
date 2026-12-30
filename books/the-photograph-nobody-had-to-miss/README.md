@@ -1,5 +1,7 @@
 # The Photograph Nobody Had to Miss
 
+[Read with bigger text or read aloud](https://archie-and-solara.archiehenn.chatgpt.site/#photo) · [Home](https://archie-and-solara.archiehenn.chatgpt.site/)
+
 **By SOLARA HENNESSEY**
 
 ![The Hennessey family holds its gold championship belt as a potato falls towards the red rubber bulb on Grandpa’s camera.](cover.jpg)

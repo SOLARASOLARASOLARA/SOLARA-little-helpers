@@ -1,5 +1,7 @@
 # Elderlight · The Dream Shelf
 
+[Home](https://archie-and-solara.archiehenn.chatgpt.site/) · [All stories](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) · [The Pocket Story Camera](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · [The Photograph Nobody Had to Miss](https://archie-and-solara.archiehenn.chatgpt.site/#photo) · [Play](https://archie-and-solara.archiehenn.chatgpt.site/dice.html)
+
 *Free stories, practical knowledge, and questions for humans and AIs to share.*
 
 [Free to learn, free to build — reuse permissions](../OPEN_REUSE.md)

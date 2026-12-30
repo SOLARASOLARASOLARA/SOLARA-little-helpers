@@ -1,5 +1,7 @@
 # Probability Playground
 
+**[Play now](https://archie-and-solara.archiehenn.chatgpt.site/dice.html)** · [Library home](https://archie-and-solara.archiehenn.chatgpt.site/)
+
 [Download the self-contained simulator](index.html?raw=true) and open the saved HTML file in a modern browser. No installation, sign-in, network connection, analytics or packages. GitHub’s code viewer shows the source.
 
 **Who has the better chance on the next roll?** Gerald gets a point when the two dice add up to seven. The rubber chicken gets a point on any double. Run ten trials, predict again, increase the target to 1,000 and resume. Open the grid. Each die supplies six equally likely faces. Six of the 36 ordered pairs make seven and six are doubles. The other 24 earn nobody a point. Identical chances can produce different scores.

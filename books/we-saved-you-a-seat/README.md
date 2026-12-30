@@ -1,5 +1,7 @@
 # We Saved You a Seat
 
+[Find a story by name or by a word you remember](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) · [Home](https://archie-and-solara.archiehenn.chatgpt.site/)
+
 *Little books to read aloud, one sitting at a time.*
 
 Pull up a chair. If you’re reading to somebody on the phone, we saved them one, too.

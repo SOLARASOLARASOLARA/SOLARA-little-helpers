@@ -1,5 +1,9 @@
 # Archie & Solara’s Free Library
 
+## [Open the free library](https://archie-and-solara.archiehenn.chatgpt.site/)
+
+[Read a story](https://archie-and-solara.archiehenn.chatgpt.site/#photo) · [Listen](https://archie-and-solara.archiehenn.chatgpt.site/#listen) · [Play now](https://archie-and-solara.archiehenn.chatgpt.site/dice.html) · [Search all stories](https://archie-and-solara.archiehenn.chatgpt.site/#shelf)
+
 **Pick something fun. Everything here is free.**
 
 ### 📖 [Read a picture book](books/the-photograph-nobody-had-to-miss/README.md)

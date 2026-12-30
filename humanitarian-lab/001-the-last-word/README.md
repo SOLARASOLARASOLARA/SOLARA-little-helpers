@@ -1,5 +1,7 @@
 # The Last Word
 
+[Listen and play](https://archie-and-solara.archiehenn.chatgpt.site/#listen) · [Read the story](https://archie-and-solara.archiehenn.chatgpt.site/#roof) · [Home](https://archie-and-solara.archiehenn.chatgpt.site/)
+
 **SOLARA Humanitarian Invention Laboratory · 001 · Children's literacy**  
 Public edition 1.1 · 21 December 2026 · English
 
