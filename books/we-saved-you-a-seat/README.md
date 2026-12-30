@@ -1018,6 +1018,12 @@ Eleven wooden clothes pegs have splendid red uniforms. Dennis has two spoons and
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
+## Book 168 · [Twelve People Who Might Be Mum](168-twelve-people-who-might-be-mum.md)
+
+Every year Bert gives away Mum’s disguise at the fancy dress party. This year he has a plan, a slipper and both ends of a zebra to deal with.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
