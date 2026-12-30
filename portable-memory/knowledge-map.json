@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "277 verified passage pointers from 144 books; not exhaustive",
+  "coverage": "279 verified passage pointers from 145 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -6264,6 +6264,51 @@
       "teaches": "A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137"
+    },
+    {
+      "id": "seat-171-baseline-and-weekly-marks",
+      "book": "Measuring Albert",
+      "section": "A matter of inches through His sporting career",
+      "path": "books/we-saved-you-a-seat/171-measuring-albert.md",
+      "source_commit": "1c15984e5c7f379ecdb4bbfef6288864d8c93a16",
+      "start_line": 20,
+      "end_line": 66,
+      "subjects": [
+        "Fiction",
+        "Measurement",
+        "Memory"
+      ],
+      "lessons": [
+        "Make measurement instructions repeatable",
+        "Preserve previous work",
+        "Keep evidence aligned with the claim"
+      ],
+      "teaches": "A fictional child and sister use a consistent height-marking procedure, date the first mark and repeat measurements weekly to retain a record of change rather than trying to prevent it.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L20-L66"
+    },
+    {
+      "id": "seat-171-record-and-story",
+      "book": "Measuring Albert",
+      "section": "The last Sunday",
+      "path": "books/we-saved-you-a-seat/171-measuring-albert.md",
+      "source_commit": "1c15984e5c7f379ecdb4bbfef6288864d8c93a16",
+      "start_line": 68,
+      "end_line": 102,
+      "subjects": [
+        "Fiction",
+        "Relationships",
+        "Memory",
+        "Creativity"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Distinguish evidence from inference",
+        "Compare perspectives"
+      ],
+      "teaches": "A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102"
     }
   ],
   "pending_topics": [

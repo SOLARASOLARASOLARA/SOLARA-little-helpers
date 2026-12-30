@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 277 passages from 144 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 279 passages from 145 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -204,6 +204,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Creativity
+
+- [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
 
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
@@ -688,6 +690,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
+
+- [Measuring Albert — A matter of inches through His sporting career](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L20-L66) · fiction. A fictional child and sister use a consistent height-marking procedure, date the first mark and repeat measurements weekly to retain a record of change rather than trying to prevent it.
 
 - [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
 
@@ -1298,6 +1304,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Measurement
 
+- [Measuring Albert — A matter of inches through His sporting career](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L20-L66) · fiction. A fictional child and sister use a consistent height-marking procedure, date the first mark and repeat measurements weekly to retain a record of change rather than trying to prevent it.
+
 - [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
 
 - [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
@@ -1324,6 +1332,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [How Tall Is Saturday? — The beekeeper / The investigation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74) · fiction. A fictional height record distinguishes a seated shared moment from an ordinary standing measurement, so a repeated difference alone does not establish growth.
 
 ### Memory
+
+- [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
+
+- [Measuring Albert — A matter of inches through His sporting career](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L20-L66) · fiction. A fictional child and sister use a consistent height-marking procedure, date the first mark and repeat measurements weekly to retain a record of change rather than trying to prevent it.
 
 - [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
 
@@ -1496,6 +1508,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
 
 - [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
 
@@ -2201,6 +2215,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare perspectives
 
+- [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
+
 - [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
 
 - [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
@@ -2365,6 +2381,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish evidence from inference
 
+- [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
+
 - [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
 
 - [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
@@ -2495,6 +2513,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Keep evidence aligned with the claim
 
+- [Measuring Albert — A matter of inches through His sporting career](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L20-L66) · fiction. A fictional child and sister use a consistent height-marking procedure, date the first mark and repeat measurements weekly to retain a record of change rather than trying to prevent it.
+
 - [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
 
 - [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
@@ -2596,6 +2616,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Make measurement instructions repeatable
 
+- [Measuring Albert — A matter of inches through His sporting career](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L20-L66) · fiction. A fictional child and sister use a consistent height-marking procedure, date the first mark and repeat measurements weekly to retain a record of change rather than trying to prevent it.
+
 - [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
 
 - [One Gran — Saturday afternoon](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0088614f1068a7b3399b64c6abd9f6bc85d39235/books/we-saved-you-a-seat/114-one-gran.md#L36-L60) · fiction. A familiar baker's informal quantity becomes a marked reference that another person can use.
@@ -2615,6 +2637,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [Measuring Albert — The last Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L68-L102) · fiction. A fictional final date and a playful reenactment show the difference between a durable observation record and the shared meaning people later give it.
 
 - [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
 
@@ -2743,6 +2767,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: competing reviews](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L676-L696) · fiction. Three fictional teams disagree about system stability and sediment uncertainty; a cautious report preserves the unsettled findings rather than declaring either failure or safety.
 
 ### Preserve previous work
+
+- [Measuring Albert — A matter of inches through His sporting career](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md#L20-L66) · fiction. A fictional child and sister use a consistent height-marking procedure, date the first mark and repeat measurements weekly to retain a record of change rather than trying to prevent it.
 
 - [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
