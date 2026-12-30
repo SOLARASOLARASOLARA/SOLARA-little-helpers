@@ -1042,6 +1042,12 @@ Albert loves to swim. He’s also made of soap. Jean goes looking for a pencil a
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
+## Book 172 · [Ten Minutes of Thursday](172-ten-minutes-of-thursday.md)
+
+On the way to Saturn, Edie gets all the news from Gran. What she wants to see is what Gran does after she switches off the camera.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
