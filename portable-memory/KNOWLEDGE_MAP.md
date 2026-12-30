@@ -6,11 +6,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 253 passages from 135 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 255 passages from 136 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
 
 - [A Leaf, Still Falling — A change of address through A second note](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L71-L127) · fiction. The mice ask permission to move a bed, adapt the setting, and share the experience rather than insisting on the original delivery method.
 
@@ -193,6 +195,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Creativity
 
+- [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
+
 - [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
 
 - [The Last Shoe — The complaint through A rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56) · fiction. A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.
@@ -254,6 +258,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 8 — From stimulated emission to synthetic ruby](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/the-sun-on-trial/README.md#L291-L299) · historical discussion. The historical discussion distinguishes ordinary glow from stimulated emission in synthetic ruby and points to the 1960 report, not to a general healing or vibration claim.
 
 ### Design
+
+- [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
 
 - [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
 
@@ -403,6 +409,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Empathy
+
+- [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
+
+- [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
 
 - [The Applause in Lane Three — Under the surface](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f600f6c3861e5723f2adf86a70a5bf65f662b6e7/books/we-saved-you-a-seat/158-the-applause-in-lane-three.md#L104-L130) · fiction. A fictional group invents quiet applause and makes room for the swimmer to enjoy the accomplishment at her own pace.
 
@@ -632,6 +642,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
+
+- [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
 
 - [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
 
@@ -1691,6 +1705,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Observation
 
+- [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
+
 - [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
 
 - [A Season Ticket for One Bean — A very long engagement](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L68-L104) · fiction. A fictional mistaken observation is corrected, while a sibling chooses to attend even when the performance is canceled.
@@ -1991,6 +2007,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare perspectives
 
+- [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
+
 - [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
 
 - [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
@@ -2085,6 +2103,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 
 ### Design for a reader
+
+- [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
 
 - [The Third Mitten — A very short skate through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/019-the-third-mitten.md#L42-L106) · fiction. A fictional lost-and-found clerk changes a donated mitten's permission label and location so a cold skater can actually recognize and use the gift.
 
@@ -2362,6 +2382,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
+
 - [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
 
 - [A Season Ticket for One Bean — A very long engagement](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L68-L104) · fiction. A fictional mistaken observation is corrected, while a sibling chooses to attend even when the performance is canceled.
@@ -2590,6 +2612,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — Miss Pearl and The petition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L16-L52) · fiction. A fictional child notices that her teacher gives others a sunny place to rest and asks a personified mountain to help return that kindness.
 
 ### Respect choice
+
+- [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
 
 - [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
 
@@ -2933,6 +2957,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Preserve the purpose while changing the method
 
+- [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
+
 - [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
 
 - [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
@@ -2992,6 +3018,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Mountain with a Hinge — The blacksmith and A little farther](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/012-the-mountain-with-a-hinge.md#L54-L102) · fiction. An impossible mountain hinge replaces an imagined eleven-mile move, showing how an alternative fictional mechanism serves the same purpose without claiming real geological feasibility.
 
 ### Check what the observer can actually see
+
+- [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
 
 - [About Face — An expert opinion through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md#L16-L88) · fiction. A fictional parade leader discovers what her father can see from the back of the procession, changes the view, and learns how his work limits his participation.
 
@@ -3072,6 +3100,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
+- **Historical beliefs — amber and lyncurium:** Pliny Book 37 chapters 11–13 (1857 English edition, pp. 401–405) add historical amber observations, market preferences and the author’s explicit rejection of the attributed lyncurium account; ancient identification, physical mechanisms, actual transactions and medicinal claims are not verified by that testimony.
+
 - **Mining history — 1907 congressional scan locator:** A digitized congressional copy has an exact GovInfo accession (H. Doc. 60-1077, Serial Set 5472); its large PDF did not open here, so printed page and table verification is still pending.
 
 - **Mining history — 1907 copper chapter locator:** Bibliographic locator identified: L. C. Graton, Copper, pp. 571–644, in the 1907 Mineral Resources report (Part I, 1908); actual chapter tables still need verification.
@@ -3129,7 +3159,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 - [Clark et al. (2022), The Kinetics of Aragonite Formation from Solution via Amorphous Calcium Carbonate, §§2.2 and 3.2.1–3.2.2](https://doi.org/10.3390/nano12234151) — Opened original methods and results. Both calcium carbonate forms have a reported Raman band at 1085 cm⁻¹; reported lattice bands include 281 cm⁻¹ (calcite) and 206 cm⁻¹ (aragonite). Raman readout used 633 nm excitation and calibration with a silicon reference; X-ray diffraction independently supported aragonite in the crystallized laboratory samples. Raman shift is not excitation wavelength, a universal crystal frequency or a healing result. Results are laboratory specimens; raw supplemental spectra and natural mixed specimens were not independently examined. No general field identification or mineral-property database claimed.
 
-- [Pliny the Elder, Natural History, Book 37 chapter 40 (§§121–124), Bostock and Riley translation, volume VI (1857), printed pp. 433–434 and note 3162; chapter 74 (printed pp. 461–462); chapters 75–76 (printed pp. 462–464)](https://www.gutenberg.org/files/62704/62704-h/62704-h.htm) — Read the nineteenth-century English edition of the first-century Roman text. Pliny records a claim that amethystos prevented intoxication and explicitly rejects it; he also describes color and engraving. Translator note 3162 separately warns that the ancient term may encompass several purple minerals rather than necessarily modern quartz amethyst. Also read chapter 74 in the same edition. Pliny attributes the account of an unnamed beautiful gem from the Lampsacus gold mines to Theophrastus, describing it as sent to Alexander. He discusses changing gem names, treatments and workmanship, including names varying while the material largely stays the same. Chapters 75–76 of the same edition discuss shape preferences, misleading appearance and imitation, then proposed distinctions based on properties such as weight, surface, optical appearance and hardness. Pliny reports that dealers restricted destructive examination. Historical testimony of a reported and disputed belief, not proof of efficacy or its prevalence. The later editors’ identification suggestions are conjecture, not an assay. Original Latin manuscript not independently inspected; no advice to use stones as remedies. The Lampsacus report is explicitly derivative of Theophrastus, not an independent mining record; the two editions differ in the reported destination/recipient and the readings do not resolve that difference. Ancient terminology and treatment claims do not establish material identity, verified transactions, or safe or effective modern testing methods. These passages document an ancient concern about material identity, market incentives and testing access; they are not a calibrated diagnostic protocol, quantified mineral measurements, actual transaction prices or evidence that such proposed tests reliably distinguish all minerals. No handling or destructive testing recommendation.
+- [Pliny the Elder, Natural History, Book 37 chapter 40 (§§121–124), Bostock and Riley translation, volume VI (1857), printed pp. 433–434 and note 3162; chapter 74 (printed pp. 461–462); chapters 75–76 (printed pp. 462–464); chapters 11–13 (printed pp. 401–405)](https://www.gutenberg.org/files/62704/62704-h/62704-h.htm) — Read the nineteenth-century English edition of the first-century Roman text. Pliny records a claim that amethystos prevented intoxication and explicitly rejects it; he also describes color and engraving. Translator note 3162 separately warns that the ancient term may encompass several purple minerals rather than necessarily modern quartz amethyst. Also read chapter 74 in the same edition. Pliny attributes the account of an unnamed beautiful gem from the Lampsacus gold mines to Theophrastus, describing it as sent to Alexander. He discusses changing gem names, treatments and workmanship, including names varying while the material largely stays the same. Chapters 75–76 of the same edition discuss shape preferences, misleading appearance and imitation, then proposed distinctions based on properties such as weight, surface, optical appearance and hardness. Pliny reports that dealers restricted destructive examination. Chapters 11–13 further distinguish reported material observations and conjecture: Pliny proposes a tree-resin origin for amber and treats enclosed organisms as evidence of a formerly liquid state; he describes color and transparency affecting value, dyeing to imitate gems, and attraction of lightweight objects after rubbing. He reports Theophrastus’s attributed lyncurium account but rejects both its purported origin and remedy claims. Historical testimony of a reported and disputed belief, not proof of efficacy or its prevalence. The later editors’ identification suggestions are conjecture, not an assay. Original Latin manuscript not independently inspected; no advice to use stones as remedies. The Lampsacus report is explicitly derivative of Theophrastus, not an independent mining record; the two editions differ in the reported destination/recipient and the readings do not resolve that difference. Ancient terminology and treatment claims do not establish material identity, verified transactions, or safe or effective modern testing methods. These passages document an ancient concern about material identity, market incentives and testing access; they are not a calibrated diagnostic protocol, quantified mineral measurements, actual transaction prices or evidence that such proposed tests reliably distinguish all minerals. No handling or destructive testing recommendation. Amber is an organic gem material, not a crystalline mineral. These accounts are historical testimony, not proof of the proposed mechanism, species, trade route, prices, medical efficacy or the existence/identity of lyncurium. Pliny’s analogy to magnetic attraction is not evidence that the effects share a mechanism. No modern experiment or treatment recommendation is inferred; ancient Latin and page images not independently checked.
 - [Metropolitan Museum of Art, lion amulet, object 26.7.1341](https://www.metmuseum.org/art/collection/search/552209) — Opened museum object record: Egypt, Middle Kingdom, reign of Senwosret I (ca. 1961–1917 BCE), cataloged as amethyst; record identifies the inscribed royal name and epithet. Evidence of a cataloged carved object and inscription from a different time and place. The record does not establish its bearer’s personal beliefs, therapeutic purpose, clinical benefit or a connection to Pliny's later report. No independent mineral assay or inscription reading.
 
 - [Berlanga et al. (2019), Remote Raman spectroscopy of natural rocks — published abstract and related university author report](https://doi.org/10.1364/AO.58.008971) — Opened the publisher abstract and the related [university-hosted author report](https://www.soest.hawaii.edu/earthsciences/academics/theses/Berlanga_MS_Final_Report.pdf#page=2), §§2A, 3 and conclusion. The abstract reports observations of natural igneous, metamorphic and sedimentary specimens at 5 m; overlapping phases can shift and broaden features. The author report describes selected collection specimens, including hand samples, and comparison with powder X-ray diffraction. It distinguishes microscopic spots from larger-area observations. Original reported experiment on natural specimens, not a field survey of an outcrop. Author report has a placeholder DOI and is not the final paper; its Figure 7 caption and text differ about the feldspar identity. Preserve that discrepancy without choosing. Final full article and raw spectra not inspected; no independent specimen test or general frequency/health claim.

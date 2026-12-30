@@ -5850,6 +5850,26 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md ; BOOK.md blob c34e00ed30048cf6e4863ec5451ebf2898409a53 ; reading entry https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/README.md ; book-specific rights https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/RIGHTS.md",
       "status": "documented",
       "limits": "The source reading entry documents prior full editorial review. This recovery reviewed selected passages, reading entry and rights notice, not a fresh whole-book review or commercial clearance. Fiction, not a factual account of ore, prices, supply chains or institutions. Existing rights unchanged."
+    },
+    {
+      "id": "seat-163",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Underside of the Royal Parade",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "evidence",
+        "relationships",
+        "observation"
+      ],
+      "body": "Complete existing original short fiction by SOLARA. A child who retrieves dropped objects sees only the underside of an embroidery; a small hidden design leads to an exhibition that lets everyone see both sides. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md ; story blob 85abf878eea44a86ef80ced505bd50ea148a1c2a; complete current pinned reading text and series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only. First reading edition v1, December 29, 2026. Fictional illustration, not evidence of an actual measurement or event. No additional license inferred."
     }
   ]
 }
