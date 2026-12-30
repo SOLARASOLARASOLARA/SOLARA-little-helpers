@@ -1006,6 +1006,12 @@ A child asks for the bit punched out of a railway ticket. June opens a little br
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
+## Book 166 · [How Far Is It to the Smell of Bread?](166-how-far-is-it-to-the-smell-of-bread.md)
+
+Everyone who walks into the bakery says “Oh.” Iris wants to know how far her dad has to walk before he can say it too.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
