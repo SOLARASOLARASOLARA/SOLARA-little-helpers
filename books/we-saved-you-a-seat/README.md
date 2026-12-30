@@ -1060,6 +1060,12 @@ A china hen arrives with 306 bubbles and a card from Number Seven. Max has a que
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
+## Book 175 · [Twenty-Four, If You Count Miss Pike](175-twenty-four-if-you-count-miss-pike.md)
+
+Miss Pike has waited since September to see Stanley the octopus. When he finally comes out, she’s facing the wrong way. Her partner borrows a pencil.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About five minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
