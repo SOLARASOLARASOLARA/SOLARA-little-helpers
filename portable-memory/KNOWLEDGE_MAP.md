@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 263 passages from 140 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 265 passages from 141 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -420,6 +420,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Empathy
 
+- [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
+
 - [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
 
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
@@ -662,6 +664,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
+
+- [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
 
 - [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
 
@@ -1082,6 +1088,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Human behavior
 
+- [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
+
 - [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
 
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
@@ -1414,6 +1422,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
+
+- [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
 
 - [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
 
@@ -1936,6 +1948,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check hidden assumptions
 
+- [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
+
 - [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
 
 - [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
@@ -2080,6 +2094,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
 
 - [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
 
@@ -2471,6 +2487,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
 
 - [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
 
@@ -3016,6 +3034,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to the learner or recipient
 
+- [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
+
+- [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
+
 - [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
 
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
@@ -3210,6 +3232,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
+- **Mining history (1907 refinery discrepancy):** The August 8, 1908 Roseburg Review page image and text identify 42,350,963 lb of domestic blister exported unrefined in 1907, an exact match to the previously indexed 1907 difference in the 1910/1915 refinery figures. Candidate export-classification explanation only; no reconciliation or revised total established.
+
 - **Mining history (original copper tables):** The December 1908 federal publications catalog lists Graton’s 78-page separate copper report for calendar 1907; it offers another possible original-source route. The report itself and printed table images remain unverified.
 
 - **Mining history and economics:** Agricola’s De Re Metallica Books II and IV add a verified historical description of mine expenditure, ownership and accounting, with geology and water as operating constraints (1912 English translation, printed pp. 27–30, 96–98). Historical recommendations are not modern financial or engineering evidence; no new copper production figures established.
@@ -3386,6 +3410,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 
 - [Monthly catalogue, United States public documents, December 1908, Geological Survey copper listing](https://www.govinfo.gov/content/pkg/GOVPUB-GP3-29cf3bfe13acabc9ed62579163aa2f08/pdf/GOVPUB-GP3-29cf3bfe13acabc9ed62579163aa2f08.pdf#page=35) — The catalog text lists L. C. Graton’s separate 1908 copper production report for calendar year 1907, 78 pages, extracted from Mineral Resources, 1907. This identifies an alternative smaller publication to seek in addition to the bound 743-page first part. Bibliographic locator only; no original copper tables or page image were retrieved. Does not establish a corrected historical quantity, source-stage definition, or independent measurement. Search for the 78-page offprint by title and author; keep the previous discrepancies open.
+
+
+- [Roseburg Review, August 8, 1908, p. 1, Copper production in 1907](https://oregonnews.uoregon.edu/lccn/2003260226/1908-08-08/ed-1/seq-1.pdf#page=1) — Opened the University of Oregon digitized newspaper text and page image, fourth column. The contemporary report attributed to USGS analyst L. C. Graton gives 42,350,963 lb of domestic blister copper exported unrefined. This is exactly the difference between the previously indexed 1915 and 1910 USGS refinery entries for calendar 1907 (826,622,390 minus 784,271,427 lb). The match identifies an export-classification hypothesis worth checking. Contemporary secondary reporting, not independent measurement or a source-stage definition for the later tables. The two old USGS PDFs could not be reopened this pass; comparison uses their previously indexed extracted figures, which still need page-image verification. The numerical match does not prove inclusion, explain either table convention, or resolve the 1906 difference. The original 1907 report and underlying records remain open.
 
 
 ## How the map grows
