@@ -982,6 +982,12 @@ Flo wants to know who visits the beach before breakfast. Bill has a rake and a v
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
+## Book 162 · [A Season Ticket for One Bean](162-a-season-ticket-for-one-bean.md)
+
+Dora has a theatre, four seats and a leading lady in a jam jar. Her brother Len is prepared for a very long run.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
