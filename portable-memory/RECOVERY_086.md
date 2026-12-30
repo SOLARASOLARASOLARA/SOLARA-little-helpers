@@ -1,0 +1,14 @@
+# Elderlight portable memory — recovery 086
+
+Date: 2026-12-30 (Chicago). Starting verified parent: `a789599b1ecc8332820ae26144c0bdb827284736`; unchanged since recovery 085.
+
+- Re-read [The Chair at the Waterline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md), HENNESSEYISM Book Six, first public reading edition 1.0. The entire Markdown matches its published release SHA-256 and pinned blob. Its specific rights notice permits free reading and download, not a new reuse license. Catalog pointer already present; no duplicate or new edition.
+- Two additional verified passage pointers, explicitly fiction:
+  - [Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
+  - [Chapter 6 — The Uncolored Reach: monitoring gaps and comparable methods](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203) · fiction. A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.
+
+- Mining history and economics: [Engineering and Mining Journal, July 25, 1908, pp. 182–183](https://upload.wikimedia.org/wikipedia/commons/c/ca/The_Engineering_and_Mining_Journal_1908-07-25-_Vol_86_Iss_4_%28IA_sim_engineering-and-mining-journal_1908-07-25_86_4%29.pdf#page=29) describes different timing and inventory boundaries for domestic copper consumption. Its indexed figures support one exact supply-table calculation, two differing estimates and a separate unresolved one-million-pound subtraction discrepancy. Page-image retrieval failed. These figures are not interchangeable with earlier domestic-origin USGS refinery figures, and no correction or causal account is established.
+- The public records, catalog, Dream Shelf and teaching handoff remain unchanged; links to both map views remain accessible. No new public skill or edition published, no account-level installation or complete migration claimed.
+- Totals: 255 current records (322 revisions), 220 book pointers, 267 passages from 141 books and 67 external source leads.
+
+Validation: original book and release fingerprint, editorial review of both passages, no overlap with previously indexed passages in this edition, unique IDs and URLs, Markdown link multiplicities and arithmetic checks.

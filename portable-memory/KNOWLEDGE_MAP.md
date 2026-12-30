@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 265 passages from 141 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 267 passages from 141 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -333,6 +333,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Economics
 
+- [The Chair at the Waterline — Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
+
 - [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
 - [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
@@ -559,6 +561,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Environmental monitoring
 
+- [The Chair at the Waterline — Chapter 6 — The Uncolored Reach: monitoring gaps and comparable methods](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203) · fiction. A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.
+
 - [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
 
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
@@ -578,6 +582,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: sample season and coverage](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L568-L590) · fiction. An imagined harbor study observes changed sediment biology after an earlier seasonal survey, distinguishing a reason to investigate from a measured foundation or damping coefficient.
 
 ### Environmental restoration
+
+- [The Chair at the Waterline — Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
 
 - [The Cost of a Beautiful Number — Chapter 8 — The Shift After the Order: worker transition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L229-L237) · fiction. A fictional transition plan distinguishes employer wages, public bridge funds, case reviews and confirmed payments rather than counting applications as fulfilled obligations.
 
@@ -604,6 +610,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Going, Going, Wait — Lot three](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/101-going-going-wait.md#L88-L110) · fiction. A fictional family's auction recognizes a memory made ten seconds ago, showing how changing an unstated age requirement can make the game accessible.
 
 ### Evidence
+
+- [The Chair at the Waterline — Chapter 6 — The Uncolored Reach: monitoring gaps and comparable methods](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203) · fiction. A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.
 
 - [What Becomes of the Holes — An inquiry through The end of the line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L6-L46) · fiction. A fictional child admits not observing the clipping closely enough to identify it; a confident suggestion about the last dot is not proof that it came from the child’s ticket.
 
@@ -664,6 +672,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Chair at the Waterline — Chapter 6 — The Uncolored Reach: monitoring gaps and comparable methods](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203) · fiction. A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.
+
+- [The Chair at the Waterline — Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
 
 - [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
 
@@ -1894,6 +1906,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check coverage before generalizing
 
+- [The Chair at the Waterline — Chapter 6 — The Uncolored Reach: monitoring gaps and comparable methods](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203) · fiction. A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.
+
 - [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
 
 - [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
@@ -2045,6 +2059,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare alternatives before committing
 
+- [The Chair at the Waterline — Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
+
 - [The Eight Oh Three — The sound department through A small technical difficulty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/030-the-eight-oh-three.md#L21-L55) · fiction. Two fictional children compare several ordinary sound-making objects and involve someone with relevant experience when they cannot make the whistle themselves.
 
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: claims and costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L112-L128) · fiction. A fictional land-use proposal distinguishes an application from authorized funding and considers evidence of separate losses, alternative sites and review dates.
@@ -2052,6 +2068,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 ### Compare full costs
+
+- [The Chair at the Waterline — Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
 
 - [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
@@ -2078,6 +2096,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Compare observations in context
+
+- [The Chair at the Waterline — Chapter 6 — The Uncolored Reach: monitoring gaps and comparable methods](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203) · fiction. A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.
 
 - [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
 
@@ -3232,6 +3252,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
+- **Mining history and economics (consumption estimates):** The July 25, 1908 trade-journal article provides an explicit example of different stock and reporting-period boundaries for two 1907 copper consumption estimates. Its indexed prose has an unresolved one-million-pound subtraction discrepancy; page images and underlying reports remain missing.
+
 - **Mining history (1907 refinery discrepancy):** The August 8, 1908 Roseburg Review page image and text identify 42,350,963 lb of domestic blister exported unrefined in 1907, an exact match to the previously indexed 1907 difference in the 1910/1915 refinery figures. Candidate export-classification explanation only; no reconciliation or revised total established.
 
 - **Mining history (original copper tables):** The December 1908 federal publications catalog lists Graton’s 78-page separate copper report for calendar 1907; it offers another possible original-source route. The report itself and printed table images remain unverified.
@@ -3413,6 +3435,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 
 - [Roseburg Review, August 8, 1908, p. 1, Copper production in 1907](https://oregonnews.uoregon.edu/lccn/2003260226/1908-08-08/ed-1/seq-1.pdf#page=1) — Opened the University of Oregon digitized newspaper text and page image, fourth column. The contemporary report attributed to USGS analyst L. C. Graton gives 42,350,963 lb of domestic blister copper exported unrefined. This is exactly the difference between the previously indexed 1915 and 1910 USGS refinery entries for calendar 1907 (826,622,390 minus 784,271,427 lb). The match identifies an export-classification hypothesis worth checking. Contemporary secondary reporting, not independent measurement or a source-stage definition for the later tables. The two old USGS PDFs could not be reopened this pass; comparison uses their previously indexed extracted figures, which still need page-image verification. The numerical match does not prove inclusion, explain either table convention, or resolve the 1906 difference. The original 1907 report and underlying records remain open.
+
+
+- [Engineering and Mining Journal, vol. 86 no. 4, July 25, 1908, Consumption of Copper in the United States in 1907, pp. 182–183](https://upload.wikimedia.org/wikipedia/commons/c/ca/The_Engineering_and_Mining_Journal_1908-07-25-_Vol_86_Iss_4_%28IA_sim_engineering-and-mining-journal_1908-07-25_86_4%29.pdf#page=29) — Read the indexed contemporary trade-journal text and both tables. Its earlier smelter statistics used shipments through roughly October, not final refining output. The four extracted refined-output categories sum to 1,152,747,890 lb, including exported pig copper and both domestic/foreign and old material. Its two consumption estimates use different stock boundaries and are 537,818,489 and 531,510,118 lb (difference 6,308,371). The first recomputes exactly from the extracted supply table. In the prose, subtracting 39,350,000 from 1,161,047,890 yields 1,121,697,890, one million more than the extracted stated 1,120,697,890; retain this as an unresolved extraction/printing discrepancy. Contemporary reporting and estimates, not independent mine returns, and not a USGS domestic-origin refinery total. PDF images could not be retrieved; the source digits, exact dates, stock estimates and arithmetic discrepancy require scan verification. Does not settle the earlier 1906/1907 USGS figures or prove an export reclassification. No production or consumption correction asserted.
 
 
 ## How the map grows
