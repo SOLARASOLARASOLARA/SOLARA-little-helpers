@@ -6,11 +6,15 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 283 passages from 146 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 285 passages from 147 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [Thank You for the Inch — A little engineering through Friday: fit and feedback](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L88-L152) · fiction. A fictional park keeper makes a visitor-requested one-inch adjustment, then uses a donated matchbox to create another seating option and hears a further request rather than assuming the fit is final.
+
+- [Thank You for the Inch — Monday through Lunch: physical count and shared use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L6-L86) · fiction. A fictional park keeper discovers why two differently sized seats with the same number are used together, after an inventory count led him to remove one.
 
 - [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
 
@@ -62,6 +66,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Upstairs Portion — Table seven and What the cook ordered](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md#L58-L120) · fiction. A fictional host sews a large visible table number, adjusts the pepper pot and shares lunch, adapting the route and experience to an unusual guest's viewpoint.
 
 ### Accounting
+
+- [Thank You for the Inch — Monday through Lunch: physical count and shared use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L6-L86) · fiction. A fictional park keeper discovers why two differently sized seats with the same number are used together, after an inventory count led him to remove one.
 
 - [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
 
@@ -279,6 +285,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Design
 
+- [Thank You for the Inch — A little engineering through Friday: fit and feedback](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L88-L152) · fiction. A fictional park keeper makes a visitor-requested one-inch adjustment, then uses a donated matchbox to create another seating option and hears a further request rather than assuming the fit is final.
+
+- [Thank You for the Inch — Monday through Lunch: physical count and shared use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L6-L86) · fiction. A fictional park keeper discovers why two differently sized seats with the same number are used together, after an inventory count led him to remove one.
+
 - [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
 
 - [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
@@ -344,6 +354,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 
 ### Economics
+
+- [Thank You for the Inch — A little engineering through Friday: fit and feedback](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L88-L152) · fiction. A fictional park keeper makes a visitor-requested one-inch adjustment, then uses a donated matchbox to create another seating option and hears a further request rather than assuming the fit is final.
 
 - [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
 
@@ -700,6 +712,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Thank You for the Inch — A little engineering through Friday: fit and feedback](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L88-L152) · fiction. A fictional park keeper makes a visitor-requested one-inch adjustment, then uses a donated matchbox to create another seating option and hears a further request rather than assuming the fit is final.
+
+- [Thank You for the Inch — Monday through Lunch: physical count and shared use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L6-L86) · fiction. A fictional park keeper discovers why two differently sized seats with the same number are used together, after an inventory count led him to remove one.
 
 - [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
 
@@ -1978,6 +1994,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to different abilities
 
+- [Thank You for the Inch — A little engineering through Friday: fit and feedback](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L88-L152) · fiction. A fictional park keeper makes a visitor-requested one-inch adjustment, then uses a donated matchbox to create another seating option and hears a further request rather than assuming the fit is final.
+
 - [The Sea Is Late — Half past four through The job](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md#L34-L82) · fiction. A fictional sibling separates a shared goal from its location and helps rebuild a castle where the children can watch the sea arrive.
 
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
@@ -2002,6 +2020,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Fetch, in the Evening — The game and One more](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8ce086347b8eac46ff460ab8c361e4ef8addd8e4/books/we-saved-you-a-seat/118-fetch-in-the-evening.md#L50-L80) · fiction. A fictional child helps a parent adapt a familiar game to an older dog’s abilities, preserving shared enjoyment without requiring the old performance.
 
 ### Avoid destructive deduplication
+
+- [Thank You for the Inch — Monday through Lunch: physical count and shared use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L6-L86) · fiction. A fictional park keeper discovers why two differently sized seats with the same number are used together, after an inventory count led him to remove one.
 
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 - [The Sun on Trial — Chapter 4 — The day the sun went out: surviving manuscripts](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L161-L169) · historical discussion. The book describes lost originals, translation and complementary surviving manuscripts, showing why catalog titles alone cannot establish that two historical witnesses duplicate one another.
@@ -2077,6 +2097,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Traveling Philosopher — The Standing Ovation — correction and original headline](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-traveling-philosopher/README.md#L124-L160) · fiction. A fictional reporter gives a material correction the prominence of the original headline and distinguishes an observable event from unverified audience approval.
 
 ### Check for double counting
+
+- [Thank You for the Inch — Monday through Lunch: physical count and shared use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L6-L86) · fiction. A fictional park keeper discovers why two differently sized seats with the same number are used together, after an inventory count led him to remove one.
 
 - [Every Receipt Has a Shore — Chapter 10 — The Last Open Line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L299-L311) · fiction. A fictional reconciliation verifies the order tied to a payment, distinguishes trial spending from later emergency work, preserves appeal records and does not equate a proposal with approved funding.
 
@@ -2624,6 +2646,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Learn from corrections
+
+- [Thank You for the Inch — A little engineering through Friday: fit and feedback](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L88-L152) · fiction. A fictional park keeper makes a visitor-requested one-inch adjustment, then uses a donated matchbox to create another seating option and hears a further request rather than assuming the fit is final.
 
 - [Ten Minutes of Thursday — A better angle through Incoming](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108) · fiction. A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.
 
@@ -3379,6 +3403,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check what the observer can actually see
 
+- [Thank You for the Inch — Monday through Lunch: physical count and shared use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L6-L86) · fiction. A fictional park keeper discovers why two differently sized seats with the same number are used together, after an inventory count led him to remove one.
+
 - [Ten Minutes of Thursday — The news from Gran through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68) · fiction. A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.
 
 - [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
@@ -3431,6 +3457,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cheapest Seat in the House — Row A through The other half](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/021-the-cheapest-seat-in-the-house.md#L40-L120) · fiction. A fictional child finds a listening seat, enabling two singers to exchange verses, so the famous performer becomes a learner as well as a teacher.
 
 ### Ask what is actually needed
+
+- [Thank You for the Inch — A little engineering through Friday: fit and feedback](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L88-L152) · fiction. A fictional park keeper makes a visitor-requested one-inch adjustment, then uses a donated matchbox to create another seating option and hears a further request rather than assuming the fit is final.
 
 - [Ten Minutes of Thursday — The news from Gran through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L22-L68) · fiction. A fictional child requests a different recording window and discovers that a prepared message and the later camera view reveal different parts of an ordinary day.
 

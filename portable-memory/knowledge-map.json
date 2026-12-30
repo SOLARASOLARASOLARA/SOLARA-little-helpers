@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "283 verified passage pointers from 146 books; not exhaustive",
+  "coverage": "285 verified passage pointers from 147 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -6402,6 +6402,52 @@
       "teaches": "A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243"
+    },
+    {
+      "id": "seat-173-counting-functional-unit",
+      "book": "Thank You for the Inch",
+      "section": "Monday through Lunch: physical count and shared use",
+      "path": "books/we-saved-you-a-seat/173-thank-you-for-the-inch.md",
+      "source_commit": "0284d0fc1fc3a0f6f61a0450620a033911589cd6",
+      "start_line": 6,
+      "end_line": 86,
+      "subjects": [
+        "Fiction",
+        "Accounting",
+        "Accessibility",
+        "Design"
+      ],
+      "lessons": [
+        "Avoid destructive deduplication",
+        "Check what the observer can actually see",
+        "Check for double counting"
+      ],
+      "teaches": "A fictional park keeper discovers why two differently sized seats with the same number are used together, after an inventory count led him to remove one.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L6-L86"
+    },
+    {
+      "id": "seat-173-small-adjustment",
+      "book": "Thank You for the Inch",
+      "section": "A little engineering through Friday: fit and feedback",
+      "path": "books/we-saved-you-a-seat/173-thank-you-for-the-inch.md",
+      "source_commit": "0284d0fc1fc3a0f6f61a0450620a033911589cd6",
+      "start_line": 88,
+      "end_line": 152,
+      "subjects": [
+        "Fiction",
+        "Accessibility",
+        "Design",
+        "Economics"
+      ],
+      "lessons": [
+        "Adapt to different abilities",
+        "Learn from corrections",
+        "Ask what is actually needed"
+      ],
+      "teaches": "A fictional park keeper makes a visitor-requested one-inch adjustment, then uses a donated matchbox to create another seating option and hears a further request rather than assuming the fit is final.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md#L88-L152"
     }
   ],
   "pending_topics": [
