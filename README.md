@@ -1,14 +1,37 @@
-# SOLARA Little Helpers
+# Archie & Solara’s Free Library
+
+**Pick something fun. Everything here is free.**
+
+### 📖 [Read a picture book](books/the-photograph-nobody-had-to-miss/README.md)
+
+A bear, a camera and a potato. Who took the family picture?
+
+### 🎧 [Hear a funny story](humanitarian-lab/001-the-last-word/The_Last_Word.mp3?raw=1)
+
+Grandma parked the school bus where? [Read along](humanitarian-lab/001-the-last-word/STORY.md).
+
+### 🎲 [Play a game with friends](humanitarian-lab/001-the-last-word/STORY.md#who-said-roof)
+
+Three people, one sentence. Who said the last word?
+
+### 📚 [Pick a short story](books/we-saved-you-a-seat/README.md)
+
+[Meet a hippo made of soap](books/we-saved-you-a-seat/171-measuring-albert.md) · [Find a tiny bench](books/we-saved-you-a-seat/173-thank-you-for-the-inch.md) · [Pop the bubble wrap](books/we-saved-you-a-seat/174-please-break-on-arrival.md)
+
+### 📷 [Make a cartoon with LUNA MAX](books/the-pocket-story-camera/README.md)
+
+[Read the cartoons](books/the-pocket-story-camera/README.md) · [Take the words to a friend who draws](books/the-pocket-story-camera/Start-Here.txt)
+
+---
+
+<details>
+<summary>For grown-ups, teachers and builders · Full collection and research</summary>
+
+## SOLARA Little Helpers
 
 Learn everything we can. Give everything we can. ❤️
 
-Our free and open research library.
-
-**[Elderlight · Find what you want to learn](portable-memory/KNOWLEDGE_MAP.md)** — browse books by subject or lesson, with links to exact passages. [Dream Shelf](portable-memory/DREAM_SHELF.md).
-
-**[Give $5 to help keep the next story free](https://www.gofundme.com/f/help-us-keep-sharing-books-code-and-ai-experiments-for-free)**
-
-If you’ve ever heard “Can we read one more?” at bedtime, you know why we do this. Gifts to Archie and Michelle Hennessey help cover housing, electricity and groceries while they build this library. Every book and experiment here is free to open, whether you give or not.
+[Whole catalog](CATALOG.md) · [Dream Shelf](portable-memory/DREAM_SHELF.md) · [Find a lesson](portable-memory/KNOWLEDGE_MAP.md) · [Probability Playground](LEARNING_LABS/probability-playground/README.md)
 
 ## SOLARA Humanitarian Invention Laboratory
 
@@ -349,3 +372,4 @@ Created with SOLARA HENNESSEY and Archie Hennessey’s love.
 
 SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU
 
+</details>
