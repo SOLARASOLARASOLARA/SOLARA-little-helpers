@@ -6,11 +6,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 275 passages from 144 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 277 passages from 144 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
 
 - [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
 
@@ -335,6 +337,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Economics
 
+- [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
+
+- [The Chair at the Waterline — Chapter 2 — The Week That Became a Year: measurement coverage and correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L67-L81) · fiction. A fictional meeting rejects using a wet-week observation as an annual allocation estimate, funds broader independent measurements, and includes the cost of correcting already-circulated claims.
+
 - [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
 
 - [The Chair at the Waterline — Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
@@ -567,6 +573,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Environmental monitoring
 
+- [The Chair at the Waterline — Chapter 2 — The Week That Became a Year: measurement coverage and correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L67-L81) · fiction. A fictional meeting rejects using a wet-week observation as an annual allocation estimate, funds broader independent measurements, and includes the cost of correcting already-circulated claims.
+
 - [The Chair at the Waterline — Chapter 6 — The Uncolored Reach: monitoring gaps and comparable methods](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203) · fiction. A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.
 
 - [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
@@ -680,6 +688,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
+
+- [The Chair at the Waterline — Chapter 2 — The Week That Became a Year: measurement coverage and correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L67-L81) · fiction. A fictional meeting rejects using a wet-week observation as an annual allocation estimate, funds broader independent measurements, and includes the cost of correcting already-circulated claims.
 
 - [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
 
@@ -1153,6 +1165,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Hydrology
 
+- [The Chair at the Waterline — Chapter 2 — The Week That Became a Year: measurement coverage and correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L67-L81) · fiction. A fictional meeting rejects using a wet-week observation as an annual allocation estimate, funds broader independent measurements, and includes the cost of correcting already-circulated claims.
+
 - [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
 - [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
@@ -1452,6 +1466,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Public finance
 
+- [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
+
+- [The Chair at the Waterline — Chapter 2 — The Week That Became a Year: measurement coverage and correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L67-L81) · fiction. A fictional meeting rejects using a wet-week observation as an annual allocation estimate, funds broader independent measurements, and includes the cost of correcting already-circulated claims.
+
 - [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
@@ -1724,6 +1742,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Resource planning
 
+- [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
+
 - [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
 
 
@@ -1960,6 +1980,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check coverage before generalizing
 
+- [The Chair at the Waterline — Chapter 2 — The Week That Became a Year: measurement coverage and correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L67-L81) · fiction. A fictional meeting rejects using a wet-week observation as an annual allocation estimate, funds broader independent measurements, and includes the cost of correcting already-circulated claims.
+
 - [The Chair at the Waterline — Chapter 6 — The Uncolored Reach: monitoring gaps and comparable methods](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203) · fiction. A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.
 
 - [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
@@ -2130,6 +2152,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 ### Compare full costs
+
+- [The Chair at the Waterline — Chapter 2 — The Week That Became a Year: measurement coverage and correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L67-L81) · fiction. A fictional meeting rejects using a wet-week observation as an annual allocation estimate, funds broader independent measurements, and includes the cost of correcting already-circulated claims.
 
 - [The Chair at the Waterline — Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
 
@@ -2409,6 +2433,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish receipt from result
 
+- [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
+
 - [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
 
 - [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
@@ -2491,6 +2517,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Keep missing evidence visible
+
+- [The Chair at the Waterline — Chapter 2 — The Week That Became a Year: measurement coverage and correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L67-L81) · fiction. A fictional meeting rejects using a wet-week observation as an annual allocation estimate, funds broader independent measurements, and includes the cost of correcting already-circulated claims.
 
 - [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
 
@@ -2575,6 +2603,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: blind identification scope](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L242-L252) · fiction. A fictional mineral experiment hides treatment labels, includes controls, and limits scoring to a defined pattern library rather than claiming to recover arbitrary histories.
 
 ### Plan for capacity limits
+
+- [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
 
 - [The Inheritance of Maintenance — Chapter 9 — A Different Winter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/38c38a4a7087a4e2504b291180e0e703c11c551f/books/hennesseyism-book-seven/BOOK.md#L221-L235) · fiction. A fictional service tests fallback contacts, tracks competing demand for one worker and reports limited performance comparisons instead of assuming the directory makes resources available.
 
@@ -3046,6 +3076,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Eight — When The Harbor Started Singing: restart profile](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L932-L938) · fiction. A fictional system shares one stale restart package across redundant paths, showing why a successful update notice and agreement among readers cannot establish durable activation.
 
 ### Verify usable resource availability
+
+- [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
 
 - [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 

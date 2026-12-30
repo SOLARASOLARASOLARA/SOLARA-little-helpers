@@ -159,7 +159,7 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 ## Book 019 — HENNESSEYISM · Book Six, The Chair at the Waterline
 
-Verified passage map: [Observations and model estimates](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · [Trial costs and risk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219). Fiction, not real measurements or budgets.
+Verified passage map: [Observations and model estimates](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · [Trial costs and risk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · [seasonal sampling and correction costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L67-L81) · [funded, tested service backup](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137). Fiction, not real measurements or budgets.
 
 [Open the book and downloads](books/hennesseyism-book-six/README.md) · [Read online](books/hennesseyism-book-six/BOOK.md) · [Reading PDF](books/hennesseyism-book-six/Hennesseyism_Six.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-six/Hennesseyism_Six.epub?raw=1)
 
