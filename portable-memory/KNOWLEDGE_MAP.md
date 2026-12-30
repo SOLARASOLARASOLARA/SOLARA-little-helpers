@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 269 passages from 142 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 271 passages from 142 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -333,6 +333,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Economics
 
+- [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
+
 - [The Chair at the Waterline — Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
 
 - [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
@@ -599,6 +601,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ethics
 
+- [The Department of Everything Is Free — The Kilogram With a Passport (chain of provenance and consent)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L811-L849) · fiction. A fictional conversation with a kilogram of copper distinguishes a traceable material history from authority to take or use something; the ethical discussion is not a finding about actual mines.
+
 - [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
 
 - [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
@@ -674,6 +678,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
+
+- [The Department of Everything Is Free — The Kilogram With a Passport (chain of provenance and consent)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L811-L849) · fiction. A fictional conversation with a kilogram of copper distinguishes a traceable material history from authority to take or use something; the ethical discussion is not a finding about actual mines.
 
 - [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
 
@@ -1036,6 +1044,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Governance
 
+- [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
+
 - [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
 
 - [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
@@ -1262,6 +1272,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Measurement
 
+- [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
+
 - [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
 
 - [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
@@ -1325,6 +1337,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Two — The Scientist Who Hated Miracles: separate the test designer from the decoding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L210-L228) · fiction. Fictional researchers narrow an extraordinary mineral-memory claim to an ordered sensor response and separate the person selecting test patterns from the people interpreting observations.
 
 ### Minerals
+
+- [The Department of Everything Is Free — The Kilogram With a Passport (chain of provenance and consent)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L811-L849) · fiction. A fictional conversation with a kilogram of copper distinguishes a traceable material history from authority to take or use something; the ethical discussion is not a finding about actual mines.
 
 - [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
 
@@ -1404,6 +1418,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
 
 ### Provenance
+
+- [The Department of Everything Is Free — The Kilogram With a Passport (chain of provenance and consent)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L811-L849) · fiction. A fictional conversation with a kilogram of copper distinguishes a traceable material history from authority to take or use something; the ethical discussion is not a finding about actual mines.
 
 - [What Becomes of the Holes — An inquiry through The end of the line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L6-L46) · fiction. A fictional child admits not observing the clipping closely enough to identify it; a confident suggestion about the last dot is not proof that it came from the child’s ticket.
 
@@ -1974,6 +1990,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check hidden assumptions
 
+- [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
+
 - [Twelve People Who Might Be Mum — A private word through The next eleven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78) · fiction. A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.
 
 - [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
@@ -2054,6 +2072,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — A correction can arrive at the wrong time](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318) · research note. The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.
 
 ### Check what measurements determine
+
+- [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
 
 - [The Kitchen Window Derby — A steward’s inquiry through The winner’s enclosure](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/027-the-kitchen-window-derby.md#L42-L92) · fiction. A fictional merged pair of racing raindrops changes the meaning of winning, and the adults adapt their roles to let the child join the game.
 
@@ -2267,6 +2287,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish consent from access
 
+- [The Department of Everything Is Free — The Kilogram With a Passport (chain of provenance and consent)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L811-L849) · fiction. A fictional conversation with a kilogram of copper distinguishes a traceable material history from authority to take or use something; the ethical discussion is not a finding about actual mines.
+
 - [The Things We Chose to Forget — Chapter 5 — The Museum’s Good Reason](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-thirteen/BOOK.md#L215-L221) · fiction. A fictional exhibit adopts invented examples and public findings in place of protected records while acknowledging that a safe transformation is not guaranteed to have the same educational effect.
 - [The Question We Kept — Chapter 4 — What the Century Could Not Remember](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L113-L117) · fiction. A fictional archive distinguishes limited permission to record testimony from permission for subsequent display and keeps unavailable participants and private evidence out of the public exhibit.
 
@@ -2410,6 +2432,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Keep evidence aligned with the claim
+
+- [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
 
 - [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
 
@@ -2931,6 +2955,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Trace sources
 
+- [The Department of Everything Is Free — The Kilogram With a Passport (chain of provenance and consent)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L811-L849) · fiction. A fictional conversation with a kilogram of copper distinguishes a traceable material history from authority to take or use something; the ethical discussion is not a finding about actual mines.
+
 - [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
 
 - [The Crowd Goes Mild — The other side of the card](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md#L579-L615) · fiction. A fictional scorekeeper preserves the game score and separately records who supplied each contribution, asking a previously unnamed helper for her name before giving credit.
@@ -3266,6 +3292,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Separate evidence from authority
 
+- [The Department of Everything Is Free — The Kilogram With a Passport (chain of provenance and consent)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L811-L849) · fiction. A fictional conversation with a kilogram of copper distinguishes a traceable material history from authority to take or use something; the ethical discussion is not a finding about actual mines.
+
 - [The Cost of a Beautiful Number — Chapter 7 — More Than a Matching Color: correction and livelihood](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L203-L217) · fiction. A fictional review preserves a useful monitoring series while correcting the broader claim, distinguishes evidence from a court's authority and leaves workers' unresolved pay questions visible.
 
 ### Check the requested scope of help
@@ -3273,6 +3301,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
 
 ## Topics still being recovered
+
+- **Mining history (geology, transport and valuation):** Moffit and Maddren (1908), pp. 127–128, provide a historical contrast between producing and prospecting districts driven partly by transport access, with explicit limitations on assay sampling and economic valuation. The chapter and full-volume text extractions agree; printed page images, independent sample evidence and current resource/feasibility claims remain unverified.
 
 - **Mining history and economics (consumption estimates):** The July 25, 1908 trade-journal article provides an explicit example of different stock and reporting-period boundaries for two 1907 copper consumption estimates. Its indexed prose has an unresolved one-million-pound subtraction discrepancy; page images and underlying reports remain missing.
 
@@ -3460,6 +3490,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 
 - [Engineering and Mining Journal, vol. 86 no. 4, July 25, 1908, Consumption of Copper in the United States in 1907, pp. 182–183](https://upload.wikimedia.org/wikipedia/commons/c/ca/The_Engineering_and_Mining_Journal_1908-07-25-_Vol_86_Iss_4_%28IA_sim_engineering-and-mining-journal_1908-07-25_86_4%29.pdf#page=29) — Read the indexed contemporary trade-journal text and both tables. Its earlier smelter statistics used shipments through roughly October, not final refining output. The four extracted refined-output categories sum to 1,152,747,890 lb, including exported pig copper and both domestic/foreign and old material. Its two consumption estimates use different stock boundaries and are 537,818,489 and 531,510,118 lb (difference 6,308,371). The first recomputes exactly from the extracted supply table. In the prose, subtracting 39,350,000 from 1,161,047,890 yields 1,121,697,890, one million more than the extracted stated 1,120,697,890; retain this as an unresolved extraction/printing discrepancy. Contemporary reporting and estimates, not independent mine returns, and not a USGS domestic-origin refinery total. PDF images could not be retrieved; the source digits, exact dates, stock estimates and arithmetic discrepancy require scan verification. Does not settle the earlier 1906/1907 USGS figures or prove an export reclassification. No production or consumption correction asserted.
+
+
+- [F. H. Moffit and A. G. Maddren, The Mineral Resources of the Kotsina and Chitina Valleys, Copper River Region (1908), USGS Bulletin 345-C, printed pp. 127–128](https://pubs.usgs.gov/bul/0345c/report.pdf#page=1) — The USGS publication record (https://pubs.usgs.gov/publication/b345C) verifies the authors, date and edition. Text of printed pp. 127–128 was read in the chapter PDF and compared with a separate full-volume text extraction (https://pubs.usgs.gov/bul/0345/report.pdf#page=134). The authors contrast coastal producing districts with interior prospects where transport of supplies and ore impeded development. Their explicit sampling limitation explains why they did not estimate commercial property values or publish owner-provided assays with uncertain sampling provenance. Historical field report and explicitly attributed author observations; not proof of modern resources, feasibility, or assay accuracy. The two text extractions agree on these points but are not independent field evidence. Page images were not accessible. The chapter cites Graton’s 1906 report; it does not resolve the 1907 national refinery discrepancy.
 
 
 ## How the map grows
