@@ -1054,6 +1054,12 @@ The park has twelve benches. The new keeper counts thirteen. By Wednesday a mous
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
+## Book 174 · [Please Break on Arrival](174-please-break-on-arrival.md)
+
+A china hen arrives with 306 bubbles and a card from Number Seven. Max has a question for the packing department.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
