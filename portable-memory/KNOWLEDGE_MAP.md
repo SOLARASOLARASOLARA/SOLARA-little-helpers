@@ -6,11 +6,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 259 passages from 138 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 261 passages from 139 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
 - [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
 
@@ -198,6 +200,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Things We Chose to Forget — Chapter 7 — The Original Was Not the Exhibit: isolated restoration rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/118586c7c3d1f6f2efa1d24fa79e93c2edda8c48/books/hennesseyism-book-thirteen/BOOK.md#L269-L285) · fiction. A fictional archive catches an outdated public index in an isolated restoration rehearsal and reports the retest without claiming all backups or access routes were checked.
 
 ### Creativity
+
+- [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
 - [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
 
@@ -416,6 +420,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Empathy
 
+- [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
+
 - [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
 - [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
@@ -595,6 +601,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Evidence
 
+- [What Becomes of the Holes — An inquiry through The end of the line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L6-L46) · fiction. A fictional child admits not observing the clipping closely enough to identify it; a confident suggestion about the last dot is not proof that it came from the child’s ticket.
+
 - [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
 
 - [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
@@ -652,6 +660,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
+
+- [What Becomes of the Holes — An inquiry through The end of the line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L6-L46) · fiction. A fictional child admits not observing the clipping closely enough to identify it; a confident suggestion about the last dot is not proof that it came from the child’s ticket.
 
 - [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
@@ -1355,6 +1367,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Provenance
 
+- [What Becomes of the Holes — An inquiry through The end of the line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L6-L46) · fiction. A fictional child admits not observing the clipping closely enough to identify it; a confident suggestion about the last dot is not proof that it came from the child’s ticket.
+
 - [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
 
 - [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
@@ -1390,6 +1404,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
 - [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
@@ -2045,6 +2061,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare perspectives
 
+- [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
+
 - [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
 - [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
@@ -2432,6 +2450,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
+
 - [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
 - [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
@@ -2585,6 +2605,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sixth Gate — Two ways to know a cost](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-sixth-gate/BOOK.md#L203-L216) · mathematical explanation. Distinguish a construction that establishes an upper bound from an obstruction establishing a lower bound.
 
 ### Recognize missing information
+
+- [What Becomes of the Holes — An inquiry through The end of the line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L6-L46) · fiction. A fictional child admits not observing the clipping closely enough to identify it; a confident suggestion about the last dot is not proof that it came from the child’s ticket.
 
 - [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
@@ -2953,6 +2975,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish assumption from evidence
 
+- [What Becomes of the Holes — An inquiry through The end of the line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L6-L46) · fiction. A fictional child admits not observing the clipping closely enough to identify it; a confident suggestion about the last dot is not proof that it came from the child’s ticket.
+
 - [Press Four for the Carpet — The long gallery and Four — notice the learner's real question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9cb1ed6a474ba098eead0bf1039853a4a94d62fc/books/we-saved-you-a-seat/134-press-four-for-the-carpet.md#L46-L86) — A fictional guide slows down to hear a child's questions, and the child explains the worn carpet that the guide had mistaken for a leak. *(Fiction.)*
 
 - [The Laughing End of Mr Pike — The stalls — a different sign of laughter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md#L82-L94) — A fictional child notices movement and listens to the neighbor's explanation, rather than treating the absence of the usual audible laugh as proof he did not enjoy the pictures. *(Fiction.)*
@@ -2965,6 +2989,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Is Eileen Coming Out? — Monday through The match — respect a changing choice](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b666233e21a0d82f2f8a528428ebf6153ba7baa0/books/we-saved-you-a-seat/135-is-eileen-coming-out.md#L26-L92) — A fictional child accepts his grandmother's refusal one day and invites her another day, when she tells him she wants to play. *(Fiction.)*
 
 ### Adapt to the learner or recipient
+
+- [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
 - [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
 

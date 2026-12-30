@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "259 verified passage pointers from 138 books; not exhaustive",
+  "coverage": "261 verified passage pointers from 139 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -5862,6 +5862,51 @@
       "teaches": "A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219"
+    },
+    {
+      "id": "seat-165-identifying-a-dot",
+      "book": "What Becomes of the Holes",
+      "section": "An inquiry through The end of the line",
+      "path": "books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md",
+      "source_commit": "30a22c2b449893e818d1c73ad7fd11c74753cdf9",
+      "start_line": 6,
+      "end_line": 46,
+      "subjects": [
+        "Fiction",
+        "Provenance",
+        "Evidence"
+      ],
+      "lessons": [
+        "Distinguish assumption from evidence",
+        "Recognize missing information"
+      ],
+      "teaches": "A fictional child admits not observing the clipping closely enough to identify it; a confident suggestion about the last dot is not proof that it came from the child’s ticket.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L6-L46"
+    },
+    {
+      "id": "seat-165-the-window-gift",
+      "book": "What Becomes of the Holes",
+      "section": "Friday through Ten past nine",
+      "path": "books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md",
+      "source_commit": "30a22c2b449893e818d1c73ad7fd11c74753cdf9",
+      "start_line": 70,
+      "end_line": 132,
+      "subjects": [
+        "Fiction",
+        "Creativity",
+        "Empathy",
+        "Relationships",
+        "Accessibility"
+      ],
+      "lessons": [
+        "Adapt to the learner or recipient",
+        "Practice kindness",
+        "Compare perspectives"
+      ],
+      "teaches": "A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132"
     }
   ],
   "pending_topics": [
