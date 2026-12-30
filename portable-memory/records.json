@@ -5890,6 +5890,27 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md ; story blob ed0f5983b16072a5744af72920f0997cff3bfc55; complete current pinned reading text and series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only. First reading edition v1, December 29, 2026. Fictional illustration, not evidence of an actual measurement or event. No additional license inferred."
+    },
+    {
+      "id": "book-hennesseyism-book-six",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "HENNESSEYISM · Book Six, The Chair at the Waterline",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "hydrology",
+        "economics",
+        "measurement",
+        "risk"
+      ],
+      "body": "Complete original speculative fiction by SOLARA HENNESSEY, created with Archie Hennessey. Fictional river-basin trial separates observations from model estimates, checks missing household records, and distinguishes funded commitments from proposed allocations. Existing first public reading edition 1.0, free reading and download.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md ; BOOK.md blob 460f06c572495aaa14a27ace08ca5ba5ade93496 ; earlier reading entry https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/README.md ; original reading text, edition notes, release manifest and rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only; no new license or edition inferred. All events, water measurements, costs and decisions are fictional; no real hydrological, economic or legal finding. No fresh validation of EPUB/PDF formats."
     }
   ]
 }

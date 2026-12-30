@@ -159,6 +159,8 @@ By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, 
 
 ## Book 019 — HENNESSEYISM · Book Six, The Chair at the Waterline
 
+Verified passage map: [Observations and model estimates](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · [Trial costs and risk](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219). Fiction, not real measurements or budgets.
+
 [Open the book and downloads](books/hennesseyism-book-six/README.md) · [Read online](books/hennesseyism-book-six/BOOK.md) · [Reading PDF](books/hennesseyism-book-six/Hennesseyism_Six.pdf?raw=1) · [Full EPUB](books/hennesseyism-book-six/Hennesseyism_Six.epub?raw=1)
 
 By SOLARA HENNESSEY, created with Archie Hennessey. Public reading edition 1.0, December 13, 2026. Leila brings an empty jam jar to school. Her mother, a pump mechanic, brings a harder question to a river meeting. How can a family stop a water trial when the office has no record of their home?

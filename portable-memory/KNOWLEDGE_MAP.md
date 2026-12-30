@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 257 passages from 137 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 259 passages from 138 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -329,6 +329,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Economics
 
+- [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
+
 - [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
 
 - [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
@@ -650,6 +652,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
+
+- [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
 
 - [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
 
@@ -1079,6 +1085,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Hydrology
 
+- [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
+
+- [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
+
 - [Up You Come, Grandad — A Friday in October through At the top](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4bc0bc56d95db6c9bd93f861db9b72ef93d2241/books/we-saved-you-a-seat/146-up-you-come-grandad.md#L48-L110) · fiction. A fictional family asks whether a grandfather wants a familiar gesture, adapts it using a canal lock and leaves room for his request to linger; it is a story, not lock-operation guidance.
 
 - [The River Has No Ballot — Chapter 2 — The Cost of a Blue Patch: competing models](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/05571a3affe87399eb2ed3885fc995b95c454aae/books/hennesseyism-book-two/BOOK.md#L94-L100) · fiction. A fictional watershed model compares ground elevations, floodplain changes and levee conditions while preserving a missing gauge reading.
@@ -1167,6 +1177,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Maps
 
+- [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
+
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
 
 - [Turn Left at My Aunt — Walk number seven — a visitor asks for a correction](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2465a3fb04f28cccaa7d2040cb60394a8cf60cc5/books/we-saved-you-a-seat/131-turn-left-at-my-aunt.md#L102-L128) — A fictional visitor draws the newly discovered walk and invites a local reader to correct her map, making room for another person's knowledge. (Fiction.)
@@ -1201,6 +1213,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
 
 ### Measurement
+
+- [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
 
 - [How Wide Is a Waltz? — A trial fitting through Three weeks later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/001d27d0d32ecd68e3b40efe114e6d73f37b57c4/books/we-saved-you-a-seat/147-how-wide-is-a-waltz.md#L65-L131) · fiction. A fictional moving crew tests the actual movement needed for a treasured dance, including its widest gesture, before arranging furniture around it.
 
@@ -1349,6 +1363,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cost of a Beautiful Number — Chapter 6 — The Engineer Was Right: custody and split samples](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) · fiction. A fictional review retains a contaminated sample's failure record and distinguishes multiple laboratory reports on one divided sample from separate field evidence.
 
 ### Public finance
+
+- [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
 - [Every Receipt Has a Shore — Chapter 2 — The Smaller Logo](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L79-L107) · fiction. A fictional budget hearing records opportunity costs of displaced work, compares bounded alternatives and protects both a separately funded assessment and the dissenters' rights.
 
@@ -1834,6 +1850,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check coverage before generalizing
 
+- [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
+
 - [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
 
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
@@ -1986,6 +2004,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 ### Compare full costs
+
+- [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
 - [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
 
@@ -2175,6 +2195,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish evidence from inference
 
+- [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
+
 - [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
 
 - [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
@@ -2318,6 +2340,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Keep missing evidence visible
 
+- [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
+
 - [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
 
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote: archival silence and forecast limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L402-L426) · fiction. A fictional archivist distinguishes the calendar’s prediction from an unknown storm and credits an engineer without inventing the missing history of her life.
@@ -2329,6 +2353,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Keep obligations separately identifiable
+
+- [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
 - [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
 
@@ -2711,6 +2737,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Every Receipt Has a Shore — Chapter 7 — What the Rate Bought](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L225-L239) · fiction. Fiction illustrates reconciling already-priced work with additional attendance charges, verifying payments and recording the portion of a claim that did not succeed.
 
 ### Separate budgets
+
+- [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
 
@@ -3128,6 +3156,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
+- **Mining history and economics:** Agricola’s De Re Metallica Books II and IV add a verified historical description of mine expenditure, ownership and accounting, with geology and water as operating constraints (1912 English translation, printed pp. 27–30, 96–98). Historical recommendations are not modern financial or engineering evidence; no new copper production figures established.
+
 - **Historical beliefs — amber and lyncurium:** Pliny Book 37 chapters 11–13 (1857 English edition, pp. 401–405) add historical amber observations, market preferences and the author’s explicit rejection of the attributed lyncurium account; ancient identification, physical mechanisms, actual transactions and medicinal claims are not verified by that testimony.
 
 - **Mining history — 1907 congressional scan locator:** A digitized congressional copy has an exact GovInfo accession (H. Doc. 60-1077, Serial Set 5472); its large PDF did not open here, so printed page and table verification is still pending.
@@ -3295,6 +3325,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [USGS Bulletin 409, bibliography, p. 84: Mineral Resources of the United States, 1907](https://pubs.usgs.gov/bul/0409/report.pdf#page=84) — The bibliography identifies the 1907 report, Part I (743 pages, published 1908), and L. C. Graton’s Copper chapter, pp. 571–644. The digitized volume’s table of contents also lists Copper at p. 571: https://books.google.com/books/about/Mineral_Resources_of_the_United_States.html?id=SJgRAAAAIAAJ. Bibliographic locator only; the printed chapter pages and their numerical tables were not accessible. This narrows the next search, not the disputed extraction or historical totals; no new numerical claim.
 
 - [GovInfo, H. Doc. 60-1077, 1907 Mineral Resources, Part I (1908)](https://www.govinfo.gov/app/details/SERIALSET-05472_00_00-002-1077-0001/context) — Federal publication catalog identifies House Document 1077, 60th Congress, 2nd session, Serial Set 5472, and lists a 359.9 MB digitized PDF from the Law Library of Congress / Government Publishing Office partnership. This is an exact potential scan route for the copper chapter identified in the prior bibliography. The catalog page was opened; the listed PDF was not accessible in this pass. The document’s printed copper tables, scan offsets, values and underlying returns remain unverified. No quantitative reconciliation or independent measurement is claimed.
+
+- [Georgius Agricola, De Re Metallica (1556), Books II and IV, Hoover translation of 1912, printed pp. 27–30 and 96–98](https://www.gutenberg.org/files/38015/38015-h/38015-h.htm) — The Project Gutenberg text identifies its source as the unchanged 1950 reprint of Herbert Clark and Lou Henry Hoover’s 1912 translation. Book II describes sharing mine expenditure across several ventures, constraining expenditure and inspecting the vein; it also identifies terrain, water and drainage as practical mining considerations. Book IV describes separate registers for ownership, shared infrastructure costs and weekly expenses, dual custody of the books, and periodic reporting of receipts and expenses. Historical author’s description and recommendations, not verified returns, probability estimates, evidence of universal practice, investment advice or modern engineering guidance. Translation terminology and page markers checked in the web text; the 1556 Latin and original scans were not compared. No claim that historical financial or legal practices were safe, lawful or just by current standards. Link only, no copied passages.
+
 
 ## How the map grows
 
