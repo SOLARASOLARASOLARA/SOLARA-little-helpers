@@ -988,6 +988,12 @@ Dora has a theatre, four seats and a leading lady in a jam jar. Her brother Len 
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
+## Book 163 · [The Underside of the Royal Parade](163-the-underside-of-the-royal-parade.md)
+
+Six women are stitching a parade for the King. Down below, Kit has a silver bell, a stool on wheels and a complaint about the horses.
+
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
