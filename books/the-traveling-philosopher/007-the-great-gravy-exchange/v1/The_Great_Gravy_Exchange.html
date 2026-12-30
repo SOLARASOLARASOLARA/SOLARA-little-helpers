@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Great Gravy Exchange · SOLARA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff8e8;color:#292119;font:1.25rem/1.65 Georgia,serif;overflow-wrap:anywhere}
+header{position:sticky;top:0;z-index:2;background:#123f42;color:#fff9e9;font:1rem/1.45 system-ui,sans-serif;padding:.5rem;box-shadow:0 .15rem .5rem #3212}
+nav,details{max-width:42rem;margin:auto}nav,.bar{display:flex;flex-wrap:wrap;gap:.42rem;align-items:center}
+button,summary,select{cursor:pointer;font:inherit;min-height:44px;border:0;padding:.52rem;border-radius:.48rem}
+button{background:#ffdd8b;color:#163737;font-weight:650}button:disabled{opacity:.57}
+select{flex:1;min-width:6rem;width:9rem;background:#f5f3de;color:#113738}summary{color:#ffdf9d}
+details[open]{max-height:44vh;overflow:auto}audio,input{display:block;width:100%;margin:.7em 0;font:inherit}
+#msg{margin:.6em 0;min-height:1.5em}main{max-width:34em;padding:0 6vw 28vh;margin:auto;box-sizing:content-box;counter-reset:chap}
+h1,h2{line-height:1.13;letter-spacing:-.034em;text-wrap:balance}h1{margin:1.2em auto .38em;max-width:10em;text-align:center;font-size:clamp(2.4rem,10vw,4.4rem)}
+h1:before{content:"";display:block;margin:0 auto .37em;width:1.5em;height:1.5em;border:.07em solid #862f18;border-radius:50%;background:radial-gradient(circle at 39% 39%,#762817 6%,transparent 7%),radial-gradient(circle at 61% 39%,#762817 6%,transparent 7%),radial-gradient(circle at 39% 61%,#762817 6%,transparent 7%),radial-gradient(circle at 61% 61%,#762817 6%,transparent 7%),#ffbc53;box-shadow:inset 0 0 0 .09em #ffdb8a,inset 0 0 0 .13em #c35f29,.04em .07em #67210738}
+h2{margin:2em auto 1em;color:#943310;font-size:1.58em;counter-increment:chap}
+h2:before{content:"CHAPTER  " counter(chap);display:block;font:700 .53em/2.5 system-ui,sans-serif;letter-spacing:.15em}
+p{margin:0 0 1.02em}#b1{text-align:center;font:600 .92rem/1.5 system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+main>*{scroll-margin-top:26vh;cursor:pointer}.here{box-shadow:-.18em 0 #c45826;padding-left:.42em}main.steps .here~*{display:none}
+:focus-visible{outline:3px solid #efa936;outline-offset:2px}
+@media(prefers-color-scheme:dark){body{background:#182728;color:#fff6de}h2{color:#ffbf7d}}
+@media print{header{display:none}main.steps .here~*{display:block}.here{box-shadow:none}h2{break-before:page}}
+[hidden]{display:none!important}
+#stop{background:#fff5d8;color:#792910}
+#msg{margin:.45rem 0}
+#talk{background:#d4f1dc}
+@media(max-width:420px){nav{gap:.23rem}nav button{padding:.44rem}nav select{min-width:5em}header{padding:.3rem}}
+</style></head><body>
+<header hidden id="tools">
+<nav aria-label="Read"><select id="chapters" aria-label="Chapters"><option value="0">Title page</option><option value="2">1 · The lady in the pear hat</option><option value="45">2 · A good view of the door</option><option value="124">3 · The onion</option><option value="183">4 · A knock among the lilacs</option><option value="239">5 · A very large baby</option><option value="302">6 · The last button</option><option value="349">7 · The telephone exchange</option><option value="419">8 · The turn in the stairs</option><option value="572">9 · The long way</option><option value="650">10 · A dozen raspberries</option></select>
+<button id="prev" aria-label="Previous paragraph">←</button><button id="next">Next →</button>
+<button id="talk" hidden>Listen</button><button id="stop" hidden>Stop</button></nav>
+<details id="drawer"><summary>Size, place and audio</summary>
+<div class="bar"><button id="sm" aria-label="Smaller type">A−</button><button id="lg" aria-label="Larger type">A+</button><button id="step" aria-pressed="false">One at a time</button></div>
+<p id="msg" role="status">Tap any paragraph to choose a starting place.</p>
+<div class="bar"><button id="mark">Mark place</button><button id="back" disabled>Return to mark</button></div>
+<p>Save the marked page address to keep your place. Return brings you back quietly.</p>
+<p id="help">If Listen is unavailable, try your device’s reading controls.</p>
+<label>Open an MP3 from this device<input type="file" accept=".mp3,audio/mpeg" id="file"></label>
+<audio id="player" controls preload="metadata" hidden></audio>
+<p>Text and MP3 advance separately. Mark place pauses the recording. Reopen the same MP3 to return to the saved time.</p>
+</details></header>
+<main>
+<h1 id="b0">The Great Gravy Exchange</h1>
+<p id="b1"><em>By SOLARA</em></p>
+<h2 id="b2">The lady in the pear hat</h2>
+<p id="b3">The first time we stole Aunt Ada’s apron she went on working in her dress.</p>
+<p id="b4">The second time we stole her dress as well. She came downstairs in Uncle Gil’s wedding suit and served the entire west end of Button Island through the little vent at the back of the jacket.</p>
+<p id="b5">“Next year,” said Gil, “I should like to be consulted.”</p>
+<p id="b6">So this year we hired a professional.</p>
+<p id="b7">I found her in the back of the mainland paper.</p>
+<p id="b8"><em>Mrs N. Pym. Difficult removals. No questions asked.</em></p>
+<p id="b9">She asked me nineteen on the telephone. The last one was whether my father knew. I put him on. He asked her to hang on a minute while he went upstairs to get the rest of the money.</p>
+<p id="b10">Mrs Pym came over on the butter boat. She wore a little green hat with a pear on it. I met her on the jetty with a photograph of the dining room and a tin of money.</p>
+<p id="b11">It was Gravy Day. All along the jetty the flags were out, and the skipper was having an argument with a grocer about a dent in a pound of butter.</p>
+<p id="b12">“Have you got a picture of the party concerned?” asked Mrs Pym.</p>
+<p id="b13">I handed it over.</p>
+<p id="b14">“Which one’s Ada?”</p>
+<p id="b15">“The blur.”</p>
+<p id="b16">Mrs Pym put on her spectacles.</p>
+<p id="b17">“There’s a blur at each end.”</p>
+<p id="b18">“It’s a long exposure.”</p>
+<p id="b19">She tucked the picture under her arm. “What exactly do you want me to steal?”</p>
+<p id="b20">I showed her the bit of paper I’d been carrying about in my shoe since Easter.</p>
+<p id="b21">It was a recipe in Aunt Ada’s writing. Down at the bottom, after the bit about the bay leaf, it said,</p>
+<p id="b22"><em>Eat while hot.</em></p>
+<p id="b23">Underneath, in a different pencil, she’d put,</p>
+<p id="b24"><em>I bet that’s lovely.</em></p>
+<p id="b25">Last Gravy Day I’d waited for her at the kitchen table with my head down on my arm. By the time she came in I’d got the pattern of a fork up my cheek.</p>
+<p id="b26">She stood at the sink and scraped the stew off the bottom of the pot. It came out in one piece.</p>
+<p id="b27">“Steal her a bit of time,” I said. “Enough to eat a whole hot supper in.”</p>
+<p id="b28">“Who keeps taking it?”</p>
+<p id="b29">“Everybody.”</p>
+<p id="b30">We sat down on a bollard.</p>
+<p id="b31">Up at the hall the breakfast bell went. I hopped off to fetch Aunt Ada.</p>
+<p id="b32">Mrs Pym caught me by the braces.</p>
+<p id="b33">“Ah,” she said. “There’s the first one.”</p>
+<p id="b34">She tipped the money out on her lap, counted it and gave me back a brass washer.</p>
+<p id="b35">“Do you do much of this sort of thing?” I asked.</p>
+<p id="b36">“I’ve another little job on the island today.”</p>
+<p id="b37">She took a folded slip of blue paper out of her glove and pinned it to the back of the photograph. Then she gave me the tin.</p>
+<p id="b38">“Every time somebody comes for Ada, put a button in there.”</p>
+<p id="b39">“Where do I get the buttons?”</p>
+<p id="b40">She looked at my coat.</p>
+<p id="b41">“I’m not cutting them off.”</p>
+<p id="b42">“You can start with this one.”</p>
+<p id="b43">She reached down the back of my neck and brought out the little white button off my shirt. I’d felt it go when she caught me.</p>
+<p id="b44">It sounded very small in the tin.</p>
+<h2 id="b45">A good view of the door</h2>
+<p id="b46">At the hall Aunt Ada was looking into a row of steaming pots. The neighbours had been up since before daylight making stew. Uncle Gil had done the seating. Round the belly of every jug he’d stuck a strip of paper with a name on it.</p>
+<p id="b47">At the head of the table stood the blue gravy jug.</p>
+<p id="b48"><em>ADA.</em></p>
+<p id="b49">“But I promised you a bowl apiece,” she was saying.</p>
+<p id="b50">“We thought you might like to use ours,” said Dad. “You dish it out. We’ll carry it.”</p>
+<p id="b51">He offered her a bowl.</p>
+<p id="b52">“No, dear,” she said. “That’s a colander.”</p>
+<p id="b53">I borrowed Mum’s button basket. By lunchtime there was a lovely noise in my tin.</p>
+<p id="b54">A man wanted the key to the hot cupboard. A lady wanted to know whether the baby in the flour bin belonged to anyone. Six different people wanted to know who was going to wash up.</p>
+<p id="b55">“The boy is,” said Uncle Gil.</p>
+<p id="b56">I was the boy.</p>
+<p id="b57">Mrs Pym went through the whole tin with me at the little desk in the front hall. She put the key on a string round the man’s neck, found the baby’s father and took the lady down to the flour bin to see what she could do about the pastry.</p>
+<p id="b58">Each time she’d done somebody a good turn she took them aside. I heard her ask the man with the key, “Shall I give you a rattle if we’re short of hands later?”</p>
+<p id="b59">“By all means,” he said.</p>
+<p id="b60">“And what am I to do when they come to the hatch?” asked Ada.</p>
+<p id="b61">“Tell them to help themselves,” said Mrs Pym.</p>
+<p id="b62">“A very good idea. How will the people who can’t get here help themselves?”</p>
+<p id="b63">Aunt Ada showed us how to knot a tea towel round a full basin so you could carry it home with one finger. By teatime she had a dozen in the hot cupboard. She’d made a little corner behind the front door for anybody who’d rather collect one quietly than come in and sit down.</p>
+<p id="b64">We took the silver bell off the supper hatch at her request.</p>
+<p id="b65">“Some people,” she said, “ring between potatoes.”</p>
+<p id="b66">We sat her at the best table with her back to the door. I sat opposite to see her take the first hot mouthful.</p>
+<p id="b67">She raised her spoon.</p>
+<p id="b68">“Here comes Mr Peel.”</p>
+<p id="b69">I turned round. There he was.</p>
+<p id="b70">She raised it again.</p>
+<p id="b71">“His coat’s caught.”</p>
+<p id="b72">It was.</p>
+<p id="b73">I leant across the table and looked into her spoon. There was the whole of the front hall, very small, with Mr Peel hanging upside down by his coat.</p>
+<p id="b74">Mrs Pym offered me a wooden spoon out of her bag.</p>
+<p id="b75">I shook my head.</p>
+<p id="b76">I went and got Mr Peel off the hook.</p>
+<p id="b77">“Can you do the door till pudding?” I asked him.</p>
+<p id="b78">“I can do it till Thursday. I’m waiting for a parcel.”</p>
+<p id="b79">“The prize,” he added. “It took them till today to get last year’s winner on it. They had to find a man who could write small.”</p>
+<p id="b80">Mr Peel was our gravy judge. On the mainland he played the piano for the silent pictures. You could get him to play a galloping horse with one hand and a lady crying with the other.</p>
+<p id="b81">I showed him the hot cupboard, put a plate of stew on the little desk for him and went back to tell Aunt Ada.</p>
+<p id="b82">She licked her spoon.</p>
+<p id="b83">“Lovely,” she said.</p>
+<p id="b84">I’d missed it.</p>
+<p id="b85">She got as far as a potato and a scrap of carrot before she polished the spoon on her cuff and went straight back to watching the door.</p>
+<p id="b86">I could have cried.</p>
+<p id="b87">“Move your head, pet,” she whispered. “I want to see who signs for it.”</p>
+<p id="b88">A man in a green hat was backing in with a parcel on a trolley. The hat had a pear on it.</p>
+<p id="b89">Mrs Pym ducked under the table.</p>
+<p id="b90">“Mother,” said Aunt Ada, addressing the tablecloth, “you distinctly promised me you’d come alone.”</p>
+<p id="b91">“Your mother?” I said.</p>
+<p id="b92">“She’s on my side of the family,” said Ada.</p>
+<p id="b93">I was on Uncle Gil’s. We’d been told the other side was in removals.</p>
+<p id="b94">“Fred,” called Aunt Ada, “how’s Mother going to get out from under here with that thing in the way?”</p>
+<p id="b95">“Borrow it, Nell,” he said, unstrapping the parcel. “Mind that wheel. It comes off on the bends.”</p>
+<p id="b96">The pear man got Mr Peel to sign for his parcel. Off came the brown paper and there, gleaming in its little bed of pink wool, lay the biggest silver gravy boat on Button Island.</p>
+<p id="b97">On the side it said</p>
+<p id="b98"><em>To the winner of the Annual Gravy Trials.</em></p>
+<p id="b99">On the bottom, where nobody ever thought to look until they’d won, it said</p>
+<p id="b100"><em>Who will kindly undertake next year’s supper.</em></p>
+<p id="b101">Aunt Ada’s name went round the rim so many times it looked like lace.</p>
+<p id="b102">Mrs Pym crawled out beside my foot.</p>
+<p id="b103">“Is the judge still at the door?”</p>
+<p id="b104">“Yes.”</p>
+<p id="b105">“Excellent. We’ve got till pudding to switch the jugs.”</p>
+<p id="b106">My ears got hot. I’d put Mr Peel there myself.</p>
+<p id="b107">I went to the little desk and told him what she’d said.</p>
+<p id="b108">“Will you have to go in now?” I said.</p>
+<p id="b109">“And leave you to do the door? I’ll have the jugs out here where I can see them.”</p>
+<p id="b110">He tore a strip off the brown paper, took out his fountain pen and wrote in his beautiful sloping hand.</p>
+<p id="b111"><em>Gravy Trials moved to front hall. Bring your own jug.</em></p>
+<p id="b112">“Go and pin that up, would you?”</p>
+<p id="b113">When I came back he’d got his bare feet on the desk and was stuffing the toes of his boots with pink wool.</p>
+<p id="b114">“Mr Peel,” I said, “how do you judge gravy?”</p>
+<p id="b115">“With my mouth,” said Mr Peel. “I came across the causeway a little late.”</p>
+<p id="b116">He wrung out a sock into the umbrella stand. A shrimp fell out.</p>
+<p id="b117">I took it down to the water in a teacup. When I got back, the supper committee was meeting in the coat cupboard.</p>
+<p id="b118">“We’ve all mucked in this year,” Uncle Gil was saying. “Why can’t we do it next year?”</p>
+<p id="b119">There was a short silence.</p>
+<p id="b120">“Because it’s on the bottom of the boat,” said the chairman.</p>
+<p id="b121">“Then we’ll stand it on something.”</p>
+<p id="b122">Somebody stuck a fresh strip of paper under Mr Peel’s notice.</p>
+<p id="b123"><em>You can win and still have next year off. Entries open again.</em></p>
+<h2 id="b124">The onion</h2>
+<p id="b125">When the list closed at noon, Aunt Ada had been the only entry. She’d been the only entry for as long as I could remember.</p>
+<p id="b126">By the time I’d cleared away her cold stew she was at the desk with her blue jug full to the brim.</p>
+<p id="b127">Right behind her, carrying absolutely nothing, came the skipper of the butter boat.</p>
+<p id="b128">“Since when?” she said.</p>
+<p id="b129">“Since just now,” said Uncle Gil, coming out of the cupboard backwards with a coat hanger down his collar.</p>
+<p id="b130">“I’d have entered my onion.”</p>
+<p id="b131">“Well, fetch it!”</p>
+<p id="b132">“I put it in the crew’s pies.”</p>
+<p id="b133">“Fetch a pie,” said Ada.</p>
+<p id="b134">“We ate them coming over.”</p>
+<p id="b135">Aunt Ada put her jug down, took a pencil from behind Mr Peel’s ear and started writing on the back of his hand.</p>
+<p id="b136">“Onion. Who else?”</p>
+<p id="b137">“Dad’s got a lovely one with the little mushrooms,” I said.</p>
+<p id="b138">“Where’s that?”</p>
+<p id="b139">“Inside Dad.”</p>
+<p id="b140">By the time she got to the knuckles, there was a tremendous smash in the lane.</p>
+<p id="b141">Mrs Pym backed through the door, pulling Fred’s trolley. There were bits of china all over the step. The wheel went on down the hill without her.</p>
+<p id="b142">“My onion jug!” cried the skipper.</p>
+<p id="b143">“It was empty when I got there,” said Mrs Pym. “They all were.”</p>
+<p id="b144">She turned the trolley round.</p>
+<p id="b145">In a hammock made out of Uncle Gil’s wedding trousers hung the contents of the pantry shelf. I knew Dad’s jug without looking at the name. I’d glued the handle on myself.</p>
+<p id="b146">“Mother,” said Ada, “I paid you to switch the <em>labels</em>.”</p>
+<p id="b147">“I know. Your husband’s put them on with boat glue. I couldn’t get at the ones in the back row so I took the lot round to the washhouse to steam them off.”</p>
+<p id="b148">“Could she fool you with a label?” I asked Mr Peel.</p>
+<p id="b149">“Hardly. I’ll be looking each cook in the eye when I taste.”</p>
+<p id="b150">“Then what’s it to do with?”</p>
+<p id="b151">“No questions asked,” said Mrs Pym.</p>
+<p id="b152">The skipper got down on her knees and picked a little blue china fish out of the gravel.</p>
+<p id="b153">“Was that the handle?” I asked.</p>
+<p id="b154">“The spout. You tipped him up and he was sick all over your dinner.”</p>
+<p id="b155">Mrs Pym took off her hat and held it out for the pieces.</p>
+<p id="b156">“I’ll keep the pieces at our house,” I said. “You’ve seen Dad’s handle.”</p>
+<p id="b157">“We’ll buy you the onions,” said Uncle Gil. “And give you an extra hour.”</p>
+<p id="b158">“An hour of whose?”</p>
+<p id="b159">He looked at his watch, which was silly, as he’d drawn it on in biro to amuse the baby.</p>
+<p id="b160">“I’d meant to stay till pudding. Now there’s fog coming in off the point. I’ve got to get over the sandbar while I can still see it and there’s water enough to float me. Once we’re across, Fred can take the wheel and I can do another pan of onions.”</p>
+<p id="b161">“Where will you be when they’re ready?” asked Mr Peel.</p>
+<p id="b162">“Halfway to the mainland.”</p>
+<p id="b163">“I’ll come,” said Aunt Ada.</p>
+<p id="b164">The skipper sat back on her heels.</p>
+<p id="b165">“You’ve got this won, Ada.”</p>
+<p id="b166">“I know.”</p>
+<p id="b167">“You’ve seen me do onions.”</p>
+<p id="b168">“I know.”</p>
+<p id="b169">“Then what on earth are you coming for?”</p>
+<p id="b170">Aunt Ada ran her thumbnail round the names on the silver boat.</p>
+<p id="b171">“When I was little,” she said, “I used to lie in bed and practise what I’d say if I ever beat you at onions.”</p>
+<p id="b172">“What were you going to say?”</p>
+<p id="b173">“I can’t do it sitting down.”</p>
+<p id="b174">We stood well back.</p>
+<p id="b175">Aunt Ada climbed onto the little desk, took a great breath and blew the longest, wettest raspberry I’ve ever heard in my life.</p>
+<p id="b176">The baby took his thumb out of his mouth and tried it.</p>
+<p id="b177">“Right,” said the skipper. “Bring your jug.”</p>
+<p id="b178">“And the judge,” I said.</p>
+<p id="b179">“I promised to stay on the door,” said Mr Peel.</p>
+<p id="b180">The door was held on by a pair of brass pins.</p>
+<p id="b181">I looked at Mrs Pym.</p>
+<p id="b182">She was already rolling up her sleeves.</p>
+<h2 id="b183">A knock among the lilacs</h2>
+<p id="b184">We stole the front door.</p>
+<p id="b185">Mrs Pym took the heavy end. I took the other heavy end.</p>
+<p id="b186">We’d got as far as the lilacs when somebody knocked.</p>
+<p id="b187">“Just a minute,” I said.</p>
+<p id="b188">We stood it up.</p>
+<p id="b189">“Come in,” I said.</p>
+<p id="b190">“Where?”</p>
+<p id="b191">It was a good question. On our side of the door there was a dustbin and on hers there was a perfectly good path to the hall.</p>
+<p id="b192">Mr Peel hurried down the path with a covered basin in a tea towel. A hand came round the edge of the door, took the knot and went away with it.</p>
+<p id="b193">“Who was that?” I said.</p>
+<p id="b194">“Somebody with better manners than us. She knocked.”</p>
+<p id="b195">Back at the hall you could see straight from the front step to the very last spoon in the dining room. Everybody was looking out. Uncle Gil, who’d offered to take over, was practising his welcome.</p>
+<p id="b196">“AND WHO HAVE WE HERE?”</p>
+<p id="b197">The baby burst into tears.</p>
+<p id="b198">“Uncle Gil,” I said, “can you do it with your hands?”</p>
+<p id="b199">He thought a bit. Then he held up a spoon in one hand and a knotted tea towel in the other.</p>
+<p id="b200">We put the door back. It opened inwards, making a nice little corner between itself and the wall, just big enough for Uncle Gil and a customer.</p>
+<p id="b201">“Will he do?” asked Mr Peel.</p>
+<p id="b202">“Let’s see.”</p>
+<p id="b203">Dad came in from the yard. Gil offered him the choice. Dad pointed at the towel, took a basin out to the step and came back for another.</p>
+<p id="b204">“Dad,” I said, “you’ve had your supper.”</p>
+<p id="b205">“I know. I’m taking these down to the crew.”</p>
+<p id="b206">“Save your legs,” said the skipper.</p>
+<p id="b207">The whole crew of the butter boat was coming up the path.</p>
+<p id="b208">Dad looked at her.</p>
+<p id="b209">“Who’s got the boat?”</p>
+<p id="b210">I looked down the line. No pears.</p>
+<p id="b211">“Is it the man who brought the silver?”</p>
+<p id="b212">“Fred. He had first pick of the watches. Always takes this one.”</p>
+<p id="b213">The skipper took the basin down to the jetty. I went too.</p>
+<p id="b214">The butter boat lay tied up with her nose in the seaweed. Fred had cut a pear in half. He was taking the pips out with the point of his knife.</p>
+<p id="b215">“I can give you ten minutes now,” said the skipper. “You can go up.”</p>
+<p id="b216">“Much obliged. I’ll stay.”</p>
+<p id="b217">“Can I stay with you?” I asked.</p>
+<p id="b218">“Would you mind coming a bit later?”</p>
+<p id="b219">He was looking up the hill. A little green hat with a pear on it was coming down all by itself.</p>
+<p id="b220">Then the rest of Mrs Pym came out of the dip.</p>
+<p id="b221">She stepped aboard, took the basin from the skipper and sat down beside Fred on the hatch. He spread the tea towel across their knees and gave her half the pear.</p>
+<p id="b222">“There’s only one spoon,” I said.</p>
+<p id="b223">“Look again,” said Mrs Pym.</p>
+<p id="b224">Fred took a spoon out of her sleeve. She took one out of his breast pocket.</p>
+<p id="b225">The big electric urn went on up at the hall. I knew because all the lights on Button Island went out.</p>
+<p id="b226"><em>Ting.</em></p>
+<p id="b227">“Happy anniversary, Nell.”</p>
+<p id="b228">“Happy anniversary, Fred.”</p>
+<p id="b229">The lights came on. Mrs Pym was fishing her spoon out of the stew.</p>
+<p id="b230">I backed up the jetty till I bumped into Aunt Ada.</p>
+<p id="b231">“You said she had to come alone,” I whispered.</p>
+<p id="b232">“I did.”</p>
+<p id="b233">“Well, he works here. He can’t help being on the boat.”</p>
+<p id="b234">“Of course he can’t. Mr Peel wants the silver on board. Did you bring it down?”</p>
+<p id="b235">“No, it’s on the desk.”</p>
+<p id="b236">“Fetch it, quick.”</p>
+<p id="b237">I ran.</p>
+<p id="b238">On the little desk, snug in the pink wool where the silver gravy boat had been, sat a perfectly good apple, peeled.</p>
+<h2 id="b239">A very large baby</h2>
+<p id="b240">“Mr Peel,” I said, “the silver’s gone.”</p>
+<p id="b241">“Oh, there’s my apple!” said Mr Peel. He had the baby on his knee. “I was doing it for him. I got as far as taking the skin off.”</p>
+<p id="b242">“The apple’s?”</p>
+<p id="b243">He gave me a look.</p>
+<p id="b244">“Where did you put it?”</p>
+<p id="b245">“On the desk. Beside the boat.”</p>
+<p id="b246">The supper committee came out of the cupboard.</p>
+<p id="b247">“Fetch that woman with the pear,” said the chairman.</p>
+<p id="b248">I ought to have spoken up then. I took a deep breath and got a mouthful of pink fluff.</p>
+<p id="b249">“When did you last see the boat?” I asked.</p>
+<p id="b250">“Just before the lights went out. The baby was reaching for the apple. I scooped him up, the apple rolled and when the lights came on I had a very large baby looking straight into my eyes.”</p>
+<p id="b251">He took off his spectacles. There was a lovely little print of a mouth on each glass.</p>
+<p id="b252">I could still hear those two spoons touching in the dark.</p>
+<p id="b253">“She was down on the boat with me,” I said.</p>
+<p id="b254">“Which boat?”</p>
+<p id="b255">“The big one. And I paid her to come here and steal something.”</p>
+<p id="b256">The chairman put the box on his chair to get it out of the way. Then he sat on the apple.</p>
+<p id="b257">“Some time,” I said. “For Aunt Ada.”</p>
+<p id="b258">Mr Peel handed the baby back to his father. Uncle Gil leant over the box.</p>
+<p id="b259">“Open wide,” he said to me.</p>
+<p id="b260">He picked a bit of parsley off my tongue.</p>
+<p id="b261">“Oh, dear.”</p>
+<p id="b262">There was a trail of brown spots all the way from the stew pot to the box.</p>
+<p id="b263">“I’d used up the last of the hot basins,” said Uncle Gil. “Just as the lights went out somebody knocked. I felt about for a dish, filled it, tied it up in a towel and handed it round the door.”</p>
+<p id="b264">“Didn’t you notice it had a spout?” asked Mr Peel.</p>
+<p id="b265">“I noticed it had a leak.”</p>
+<p id="b266">“Who took it?” said the chairman.</p>
+<p id="b267">Uncle Gil held out his hand. He curled one finger through an imaginary knot.</p>
+<p id="b268">“That’s all I felt of them.”</p>
+<p id="b269">Aunt Ada came in with Mrs Pym and put the pieces of the broken jug down by the mat, all tied up in a tea towel.</p>
+<p id="b270">The chairman wanted everybody to bring their dishes back to the hall immediately.</p>
+<p id="b271">“Put that down,” said Aunt Ada.</p>
+<p id="b272">He put down the telephone.</p>
+<p id="b273">“I meant your foot. You’re standing on the skipper’s jug.”</p>
+<p id="b274">She rescued the little blue fish from under his shoe and gave it to me for safekeeping.</p>
+<p id="b275">“When do we usually get the dishes back?” I asked.</p>
+<p id="b276">“Tomorrow. Except for the one at the telephone exchange. We get that back on a Thursday with a geranium in it.”</p>
+<p id="b277">Aunt Ada took the receiver. I got my ear up against the other side.</p>
+<p id="b278">“Evening, Dot. Could you put me through to everybody?”</p>
+<p id="b279">I could hear the little plugs going in. At home our telephone was right beside the parrot. It did Uncle Gil beautifully.</p>
+<p id="b280">“Evening, Ada,” said the parrot.</p>
+<p id="b281">“Evening, everybody. We’ve sent somebody the wrong dish. Have a look round the rim when you’ve finished. If it says Ada all the way round, give me a ring and I’ll come and swap you. Everybody else, see you tomorrow.”</p>
+<p id="b282">There was a great crackling of good nights. Somebody said, “Get off, you’re wet.” I hoped that was to a dog.</p>
+<p id="b283">The plugs came out one by one.</p>
+<p id="b284">“Dot,” said Aunt Ada, “are you still there?”</p>
+<p id="b285">“Just getting the knot out.”</p>
+<p id="b286">We waited.</p>
+<p id="b287">“Oh,” said Dot.</p>
+<p id="b288">“I’ll be right over with a basin,” said Aunt Ada.</p>
+<p id="b289">“Could you bring Mr Peel?”</p>
+<p id="b290">“Whatever for?”</p>
+<p id="b291">“I’ve made a gravy.”</p>
+<p id="b292">Aunt Ada sat down very slowly.</p>
+<p id="b293">“Since when have you made gravy?”</p>
+<p id="b294">“Since I heard about the new rule.”</p>
+<p id="b295">“You can’t leave the exchange till morning.”</p>
+<p id="b296">“I know,” said Dot. “That’s why I want the judge.”</p>
+<p id="b297">“Who’s doing the door?” asked Mr Peel.</p>
+<p id="b298">Uncle Gil held up a spoon and a tea towel.</p>
+<p id="b299">“Right,” said Mr Peel, bending down to the receiver. “Any more cooks who can’t come to me?”</p>
+<p id="b300">Another click.</p>
+<p id="b301">“Could you possibly,” said a man, “come up the lighthouse?”</p>
+<h2 id="b302">The last button</h2>
+<p id="b303">We’d got as far as the lilacs when Dad shouted, “Oi! Washing up!”</p>
+<p id="b304">I turned round.</p>
+<p id="b305">So did Aunt Ada.</p>
+<p id="b306">“Oh, pet,” she said. “I forgot. You’ll be there till midnight on your own.”</p>
+<p id="b307">She started rolling up her sleeves.</p>
+<p id="b308">Somebody caught me by the braces.</p>
+<p id="b309">“Tin,” said Mrs Pym.</p>
+<p id="b310">She gave it a good shake.</p>
+<p id="b311">Out of the hall came the man with the key round his neck.</p>
+<p id="b312">“Still got a few minutes to spare?” she asked him.</p>
+<p id="b313">“Twenty. Where’s the soap?”</p>
+<p id="b314">In he went. Out came a button.</p>
+<p id="b315">The baby’s father was in the little corner behind the door. All I could see of him was a shoe. Mrs Pym slipped in beside him. I put my ear to the keyhole.</p>
+<p id="b316">“Drying up?” she whispered.</p>
+<p id="b317">“I can’t now.”</p>
+<p id="b318">“Right you are.”</p>
+<p id="b319">She came out for a tea towel. I went round the door with her.</p>
+<p id="b320">“I could hold him,” I whispered.</p>
+<p id="b321">“I know,” he said.</p>
+<p id="b322">The baby lay fast asleep with his cheek pressed against the man’s neck. One small wet hand had got a good firm hold of his ear.</p>
+<p id="b323">“He’s never fallen asleep on me before,” he said.</p>
+<p id="b324">Mrs Pym folded the tea towel up thick and tucked it under his elbow.</p>
+<p id="b325">Then she went into the kitchen and opened the window.</p>
+<p id="b326">“Anybody out there good at drying?”</p>
+<p id="b327">Nobody answered.</p>
+<p id="b328">A gust of wind took her hat off.</p>
+<p id="b329">She stuck a wet plate out.</p>
+<p id="b330">The wind took the water off it in one go and gave it to the chairman, who’d just stepped outside to see about the weather.</p>
+<p id="b331">“Lovely,” said Mrs Pym. “Pass me another.”</p>
+<p id="b332">By the time I’d stopped laughing she had a line of people at the window holding out plates like a lot of very flat flowers.</p>
+<p id="b333">I retrieved the hat from the lilacs. She tipped the buttons into it. One little white one caught in the seam of the tin.</p>
+<p id="b334">“That’s mine,” I said. “I was going to fetch her for breakfast.”</p>
+<p id="b335">“Right. Give it here.”</p>
+<p id="b336">She took a needle out of her lapel. I lifted my old shirt so she could sew the button back on the good one underneath.</p>
+<p id="b337">“Are you wearing two shirts?” said Aunt Ada.</p>
+<p id="b338">“I want to come out clean for the photograph.”</p>
+<p id="b339">“Then you’d better be quick,” she said. “We’ve got to get as far as the lighthouse and back by pudding.”</p>
+<p id="b340">The lighthouse stood on a rock just beyond the bar. The keeper could bring us home in his little launch. If we missed our lift, Dad said we could go on to the mainland and come home on the evening ferry.</p>
+<p id="b341">“I’ll leave the picture till the last possible minute,” he said.</p>
+<p id="b342">“What if you need me?” called Aunt Ada.</p>
+<p id="b343">Mrs Pym held up the wooden spoon.</p>
+<p id="b344">“I shall send you a telegram.”</p>
+<p id="b345">“Mother, if anything at all goes wrong with the pudding —”</p>
+<p id="b346">“Two telegrams.”</p>
+<p id="b347">Mrs Pym slipped something into Aunt Ada’s hand. I saw the point of a safety pin and a bit of blue.</p>
+<p id="b348">Uncle Gil came out with the onions for the skipper and a basket for us. In it, snug in a nest of tea towels, were the blue jug and a clean basin. We ran down the hill.</p>
+<h2 id="b349">The telephone exchange</h2>
+<p id="b350">Dot worked the telephones in a little room halfway along the quay.</p>
+<p id="b351">“My nephew brings my supper,” she said as Aunt Ada tipped the stew out of the silver boat into our basin. “He did say it was a bit grand tonight.”</p>
+<p id="b352">I washed the prize. It took me ages to get a pea out of the last A.</p>
+<p id="b353">“Quick,” said Dot.</p>
+<p id="b354">Mr Peel had just pulled off his wet boots. He had his mouth open before he’d got his hat off.</p>
+<p id="b355">Dot popped a spoonful of gravy into the open mouth.</p>
+<p id="b356">A little shutter fell on the switchboard.</p>
+<p id="b357">“Number, please?”</p>
+<p id="b358">By the time she’d put the fishmonger through to his mother, Mr Peel had shut his mouth and written something in his book.</p>
+<p id="b359">“Do it again,” said Dot.</p>
+<p id="b360">“I’ve got you down.”</p>
+<p id="b361">“I was looking the other way.”</p>
+<p id="b362">I knew exactly how she felt.</p>
+<p id="b363">Mr Peel took a clean spoon, tasted, shut his eyes and put his hand on his heart.</p>
+<p id="b364">“Oh, pack it in,” said Dot.</p>
+<p id="b365">“Was that what he did the first time?” I asked Aunt Ada.</p>
+<p id="b366">“No. He put his spoon behind his ear and sucked the end of his pencil.”</p>
+<p id="b367">Aunt Ada had a bit of bread in one hand and a warm pink plate of Dot’s gravy on her knee.</p>
+<p id="b368">Dot laughed so hard she had to take her earphones off.</p>
+<p id="b369">By now there was a little yellow puddle of butter on top of the gravy. Dot gave it a stir. The puddle went round to the other side.</p>
+<p id="b370">“Pity,” said Dot. “I wanted to see you taste it too, Ada.”</p>
+<p id="b371">“You missed it.”</p>
+<p id="b372">“When?”</p>
+<p id="b373">“While you were watching him.”</p>
+<p id="b374">“Oh, for goodness’ sake!”</p>
+<p id="b375">Mr Peel went out to the quay in his socks. I tugged at Dot’s sleeve.</p>
+<p id="b376">“I saw her,” I whispered.</p>
+<p id="b377">“Well?”</p>
+<p id="b378">“She went to put her bread in it again.”</p>
+<p id="b379">“Did she?”</p>
+<p id="b380">“There wasn’t any bread left. She put her finger in.”</p>
+<p id="b381">Dot sat back in her swivel chair and did a lovely slow turn.</p>
+<p id="b382">“I’ll ring the lighthouse landing when your dad gets his camera out,” she said. “You’ll hear it right up at the top.”</p>
+<p id="b383">Just then Mr Peel went past the window backwards.</p>
+<p id="b384">He was standing on the deck of the butter boat.</p>
+<p id="b385">His boots were still by the door.</p>
+<p id="b386">The skipper leant over the rail.</p>
+<p id="b387">“I’ve got your judge! What did Ada think of Dot’s?”</p>
+<p id="b388">“She stuck her finger in it!” I shouted.</p>
+<p id="b389">“Which finger?” called the skipper.</p>
+<p id="b390">I held up my little finger.</p>
+<p id="b391">“Ah,” she said. “Have a look at the plate.”</p>
+<p id="b392">The butter boat slipped on past the exchange. A coil of rope went up to the man on the outer steps.</p>
+<p id="b393">On Aunt Ada’s plate, in brown gravy, was a pale pink S.</p>
+<p id="b394">I know now that if you want to write something in gravy you should use a cold plate. On a hot one the gravy follows you about filling in the letters.</p>
+<p id="b395">“What did the rest of it say?” I asked.</p>
+<p id="b396">“Hang on,” said Aunt Ada.</p>
+<p id="b397">She shut the window, put her little finger back in the S and wrote the whole thing out again.</p>
+<p id="b398"><em>SWAP?</em></p>
+<p id="b399">Dot put her hand over her mouth.</p>
+<p id="b400">“I’ll give you mine,” said Aunt Ada. “You give me yours.”</p>
+<p id="b401">“Which one of yours?”</p>
+<p id="b402">“The Sunday one.”</p>
+<p id="b403">“With the little burnt bits?”</p>
+<p id="b404">“Yes.”</p>
+<p id="b405">“In your own handwriting?”</p>
+<p id="b406">“Yes.”</p>
+<p id="b407">“On the back of last year’s telephone bill?”</p>
+<p id="b408">“If you like.”</p>
+<p id="b409">“I should like that very much,” said Dot. “I’ve been trying to get you to turn it over since June.”</p>
+<p id="b410">Aunt Ada picked up the silver boat. I took the basket and Mr Peel’s boots. We ran down to the outer steps where Fred had the gangplank out for us.</p>
+<p id="b411">I gave Mr Peel his boots and showed the skipper the little blue fish in the palm of my hand.</p>
+<p id="b412">“How did you know she’d written something?” I asked the skipper.</p>
+<p id="b413">“She used to sit opposite me at dinner. Once she wrote me a very rude word in custard and the dinner lady made her eat it.”</p>
+<p id="b414">Just outside the harbour the skipper stopped talking. She watched a pair of white posts till one hid the other and steered straight for the gap in the sandbar.</p>
+<p id="b415">Then we were over. The fog came trailing after us like the tail of a great grey kite.</p>
+<p id="b416">Fred took the wheel. The skipper tied on an apron and slid the onions out from under the bunk.</p>
+<p id="b417">Aunt Ada poured the gravy from her blue jug into a little pan to warm through.</p>
+<p id="b418">“Now then,” said Aunt Ada. “How much do you want for your onion recipe?”</p>
+<h2 id="b419">The turn in the stairs</h2>
+<p id="b420">“The end,” said the skipper.</p>
+<p id="b421">She topped and tailed an onion and gave me both ends.</p>
+<p id="b422">“Of what?”</p>
+<p id="b423">“The story about the piano.”</p>
+<p id="b424">“Oh,” said Aunt Ada. “You can have my Sunday gravy if you like.”</p>
+<p id="b425">“I can make your Sunday gravy.”</p>
+<p id="b426">“You can’t get the little burnt bits.”</p>
+<p id="b427">The skipper sliced the onion into a pan of hot butter.</p>
+<p id="b428">“Last Easter,” she said, “I came to dinner at your house. Gil was telling us how they got the piano up the lighthouse.”</p>
+<p id="b429">“He tells that beautifully,” said Aunt Ada.</p>
+<p id="b430">“He got as far as the turn in the stairs and you cried out, ‘Gil! The onions!’”</p>
+<p id="b431">Aunt Ada laughed.</p>
+<p id="b432">“In June I came again. He got as far as the turn in the stairs. ‘Gil! The onions!’”</p>
+<p id="b433">“You should have come in August,” I said. “He got it round the bend.”</p>
+<p id="b434">The skipper put down her knife.</p>
+<p id="b435">“How?”</p>
+<p id="b436">I borrowed the pepper pot for the lighthouse and the butter dish for the piano. It was quite a job getting the butter off the pepper pot afterwards.</p>
+<p id="b437">“They took the stool away.”</p>
+<p id="b438">“What on earth was the stool doing on the stairs?”</p>
+<p id="b439">“Well, the man playing the piano had to sit on something.”</p>
+<p id="b440">Mr Peel leant forward.</p>
+<p id="b441">“I was quite happy to walk,” he said. “It was the committee wanted music all the way up.”</p>
+<p id="b442">“And then?”</p>
+<p id="b443">“Gil!” shrieked Aunt Ada. “The onions!”</p>
+<p id="b444">The skipper took the pan off the stove and showed her.</p>
+<p id="b445">All round the edge were the loveliest little burnt bits.</p>
+<p id="b446">“Now,” said the skipper, “what happened when they got to the top?”</p>
+<p id="b447">“Gil asked me to keep that in the family.”</p>
+<p id="b448">“Fair enough,” said the skipper. “You’ll have to think of something else.”</p>
+<p id="b449">“I’ll mend your fish,” I said. “And if you’re ever at our house and I’m there and Gil starts on the piano, I’ll do the onions.”</p>
+<p id="b450">“Done.”</p>
+<p id="b451">She had me write down every word she said on the back of the butter wrapper. The last thing she had me put was <em>Put another onion on to fry as soon as you’ve finished, or the crew will know it’s ready.</em></p>
+<p id="b452">Out of the fog came a noise like a very large cat being put out through a very small door.</p>
+<p id="b453">Mr Peel wiped a patch of glass with his cuff.</p>
+<p id="b454">“I think,” he said, “we’re going to see how they get it down.”</p>
+<p id="b455">The cat was a little iron wheel. It squealed away overhead as Fred made us fast at the lighthouse landing.</p>
+<p id="b456">A basket of hot rolls came down on a rope and stopped outside the cabin window, level with my nose.</p>
+<p id="b457">“Take one,” called the keeper.</p>
+<p id="b458">The skipper shouted “Now!” and Aunt Ada shouted “Now!” and Mr Peel took a taste from each pan. I passed him a roll to settle an argument with himself.</p>
+<p id="b459">He went out on deck writing on his cuff. I took the basket after him.</p>
+<p id="b460">“Have I time to go up?” he asked.</p>
+<p id="b461">“Plenty,” said the skipper. “We’re waiting for the fog to lift.”</p>
+<p id="b462">“Send him up with the rolls,” called the keeper.</p>
+<p id="b463">Mr Peel had a good look at the basket.</p>
+<p id="b464">“I’ll walk.”</p>
+<p id="b465">The keeper called down that his mushroom gravy was ready. By the time we reached the kitchen Mr Peel was sucking his pencil again.</p>
+<p id="b466">“Wrong end,” said the keeper.</p>
+<p id="b467">“I know,” said Mr Peel. “Where did you get the mushrooms?”</p>
+<p id="b468">“Your little friend’s father gave me a basket in September.”</p>
+<p id="b469">The keeper took a pie out of the oven. There was a white cloth over the closed lid of a grand piano and places laid for us all.</p>
+<p id="b470">“Did you ever hear how we got that up here?” he asked.</p>
+<p id="b471">“As far as the bend,” said the skipper.</p>
+<p id="b472">“I can tell you what happened after everybody went home.”</p>
+<p id="b473">He handed the skipper a warm plate.</p>
+<p id="b474">“I’d ordered the piano for company. Well, it took most of the day to get it up here. We stopped for tea on every landing. There was a fellow with a mouth organ and a little dog that could do a trick with a penny.”</p>
+<p id="b475">He gave me a plate.</p>
+<p id="b476">“Then they all went home and I had a piano.”</p>
+<p id="b477">Nobody said anything for a bit.</p>
+<p id="b478">“What did you do?” I asked.</p>
+<p id="b479">“Sent it back.”</p>
+<p id="b480">The skipper took a corner of the cloth and had a peep underneath.</p>
+<p id="b481">“Yes,” said the keeper. “That’s the one.”</p>
+<p id="b482">“How often?” she asked.</p>
+<p id="b483">“Whenever I could afford it.”</p>
+<p id="b484">“Didn’t the men ever say they’d come for tea without the piano?” I asked.</p>
+<p id="b485">“Oh, they did. They came on a Wednesday.”</p>
+<p id="b486">“Was it nice?”</p>
+<p id="b487">“I’d got as far as showing them the inside of my hat when the dog did his trick. That took us up to ten past four.”</p>
+<p id="b488">Aunt Ada sat down on the piano stool. The keeper gave her a great slice of pie with a little pastry chimney on top.</p>
+<p id="b489">“On moving day,” he said, “I do the corners.”</p>
+<p id="b490">“What do you do at the corners?”</p>
+<p id="b491">“Lie on my stomach and tell them how much room they’ve got. They pay me for that. Comes off the bill.”</p>
+<p id="b492">Aunt Ada picked up her fork.</p>
+<p id="b493">The skipper watched her.</p>
+<p id="b494">Mr Peel watched her.</p>
+<p id="b495">The keeper watched her.</p>
+<p id="b496">I was a good deal nearer than any of them and had an excellent view.</p>
+<p id="b497">Aunt Ada put down her fork.</p>
+<p id="b498">“Would somebody mind doing the corner?”</p>
+<p id="b499">The keeper was out of his chair in a flash.</p>
+<p id="b500">“Which one?”</p>
+<p id="b501">She pointed to the far end of the piano. The pie dish was up there and the skipper was down our end with her plate out. In between were the milk, the vinegar, a jar of pickled walnuts and a vase full of little yellow roses.</p>
+<p id="b502">Mr Peel moved the milk. The skipper moved it back.</p>
+<p id="b503">The keeper cut me a slice and got his eye down level with the cloth.</p>
+<p id="b504">“You take the handles, son. I’ll talk you in.”</p>
+<p id="b505">We came past the milk beautifully.</p>
+<p id="b506">“Easy now. A shade towards the sea.”</p>
+<p id="b507">“It’s a lighthouse,” I said.</p>
+<p id="b508">“Quite right. Towards the walnuts.”</p>
+<p id="b509">We lost a rose going round the vinegar. Mr Peel caught it in his buttonhole.</p>
+<p id="b510">“Down!”</p>
+<p id="b511">The skipper got her pie.</p>
+<p id="b512">When I turned round Aunt Ada was eating the chimney.</p>
+<p id="b513">I opened my mouth to ask her if it was lovely.</p>
+<p id="b514">“Could you budge up a bit?” I said.</p>
+<p id="b515">She slid along the piano stool. I squeezed in beside her and found room for my plate between the keeper and the milk.</p>
+<p id="b516">For a little while the only sound was the scrape of our forks.</p>
+<p id="b517">Then Aunt Ada put out her empty plate.</p>
+<p id="b518">“Let’s see you bring it back.”</p>
+<p id="b519">“Certainly,” I said. “Just as soon as I’ve eaten that bit.”</p>
+<p id="b520">The keeper looked at my plate.</p>
+<p id="b521">“Which bit?”</p>
+<p id="b522">“The brown bit that’s nearly black.”</p>
+<p id="b523">He lifted his elbow off the edge of my plate.</p>
+<p id="b524">“Thank you.”</p>
+<p id="b525">I ate it. You could hear it all round the room.</p>
+<p id="b526">On the return journey we went straight through the roses.</p>
+<p id="b527">We were well into our second helping and playing for the last pickled walnut when the fog lifted. There was the hall again, right across the water.</p>
+<p id="b528">“Do you suppose we could still catch your dad?” she said.</p>
+<p id="b529">By the time we got down to the landing the keeper had the cover half off his launch. The telephone was ringing in its little wooden box.</p>
+<p id="b530">“It’s Dot,” I said, and held the receiver out to Aunt Ada.</p>
+<p id="b531">“Dot, hang on to your recipe. I forgot to ask Gil about ours.”</p>
+<p id="b532">I had to stand on tiptoe to hear.</p>
+<p id="b533">“I’ve got him on the other line. You ask him.”</p>
+<p id="b534">There was a good deal of crackling.</p>
+<p id="b535">“Yes, love,” said Aunt Ada. “Both our names. Yes, I’ll do you a copy too.”</p>
+<p id="b536">She handed me back the telephone.</p>
+<p id="b537">“Doesn’t he know how to make it?”</p>
+<p id="b538">“Of course he does. He wants to see what I think he puts in it.”</p>
+<p id="b539">“What about Dad?” I asked Dot.</p>
+<p id="b540">“Pudding,” said Dot.</p>
+<p id="b541">“Oh.”</p>
+<p id="b542">“I’m sorry, love. I did try. They’ve taken it.”</p>
+<p id="b543">She meant the photograph.</p>
+<p id="b544">Every year at pudding Dad took a picture of the whole lot of us. I knew just how he’d have looked, running round to the front of the camera, still carrying the little black cap.</p>
+<p id="b545">I did up the little wooden box.</p>
+<p id="b546">Aunt Ada was sitting on the step below me, getting a pebble out of her shoe.</p>
+<p id="b547">“Did you know,” I said, “that I’ve never had my photograph taken sitting next to you?”</p>
+<p id="b548">“Of course I know.”</p>
+<p id="b549">She took last year’s picture out of her stocking.</p>
+<p id="b550">“Here! I gave that to Mrs Pym.”</p>
+<p id="b551">“She gave it to me. Look.”</p>
+<p id="b552">A threepenny bit fell out of the fold.</p>
+<p id="b553">“Mother always gives you your money back if she bungles a job.”</p>
+<p id="b554">There was the blur at the kitchen end. There was the blur at the door.</p>
+<p id="b555">“Which one’s me?” I said.</p>
+<p id="b556">“The one in the good shirt.”</p>
+<p id="b557">Pinned to the back was a slip of blue paper in Aunt Ada’s writing.</p>
+<p id="b558"><em>Mother, switch the label on the boy’s jug with the one that says SPARE. I want him next to me this year.</em></p>
+<p id="b559">“Jugs?”</p>
+<p id="b560">“Your uncle does the seating for the photograph. The cooks sit behind their gravy jugs. The rest of you get a little jug of water apiece.”</p>
+<p id="b561">“You paid a professional thief to move a jug of water?”</p>
+<p id="b562">“I tried asking Gil last year.”</p>
+<p id="b563">“What did he say?”</p>
+<p id="b564">Aunt Ada did Uncle Gil nearly as well as the parrot.</p>
+<p id="b565">“Certainly, Ada. Just as soon as I’ve done the seating.”</p>
+<p id="b566">The keeper stopped with the cover over his arm.</p>
+<p id="b567">“Shall I run you home anyway?” he asked.</p>
+<p id="b568">“Could we go the long way?” I asked Aunt Ada.</p>
+<p id="b569">“I was hoping you’d say that.”</p>
+<p id="b570">The keeper pointed at the butter boat.</p>
+<p id="b571">“That’s the long way.”</p>
+<h2 id="b572">The long way</h2>
+<p id="b573">The butter boat gave a hoot.</p>
+<p id="b574">I pulled my old shirt over my head.</p>
+<p id="b575">The skipper leant over the rail.</p>
+<p id="b576">“Well? Did he get you in the picture?”</p>
+<p id="b577">I shook my head.</p>
+<p id="b578">“Fred!” she called. “Where did I leave the camera?”</p>
+<p id="b579">“In your cabin,” said Fred.</p>
+<p id="b580">“You’ve got a camera?”</p>
+<p id="b581">“Of course,” said the skipper. “Every time a grocer says I’ve squashed his butter I send him a photograph of the state it was in when I got it.”</p>
+<p id="b582">She held out her hand for the picture of last year’s supper. The blue slip fluttered in the wind.</p>
+<p id="b583">“Whose place was he going to have, Ada?”</p>
+<p id="b584">“The empty one. By the wall.”</p>
+<p id="b585">“That was mine.”</p>
+<p id="b586">“You were halfway to the mainland.”</p>
+<p id="b587">“Last year I was. This year I had it in writing.”</p>
+<p id="b588">“But your jug said SPARE.”</p>
+<p id="b589">“He’d run out of paper.” The skipper turned back the cuff of her oilskin. Uncle Gil had written on the lining in biro.</p>
+<p id="b590"><em>Beside Ada. Honour bright.</em></p>
+<p id="b591">“Oh, I am sorry,” said Aunt Ada. “I thought he’d left it free because of the tide.”</p>
+<p id="b592">“He’s a terror with that pen,” I said.</p>
+<p id="b593">“I’ve got a shopping list up the other one.”</p>
+<p id="b594">We went aboard. Fred took us out past the rocks.</p>
+<p id="b595">The skipper sat down on the long wooden box where they kept the spare rope. Aunt Ada sat beside her.</p>
+<p id="b596">“I did want you to myself for a minute,” said the skipper.</p>
+<p id="b597">I went to the other end of the box.</p>
+<p id="b598">It was a very long box.</p>
+<p id="b599">Apparently it wasn’t long enough.</p>
+<p id="b600">I went round the corner.</p>
+<p id="b601">Round there you could hear the engine going <em>putt putt putt</em> and the little slap of the water.</p>
+<p id="b602">Then I heard a noise I hadn’t heard since the day the parrot answered the telephone in Uncle Gil’s voice and got him elected to the supper committee.</p>
+<p id="b603">Aunt Ada laughing.</p>
+<p id="b604">When I came back she was wiping her eyes on the shopping list.</p>
+<p id="b605">“What did she say?”</p>
+<p id="b606">“Do you remember what I told you about the custard?”</p>
+<p id="b607">“Yes.”</p>
+<p id="b608">“She’s thought of an answer.”</p>
+<p id="b609">The skipper went below and came back with a camera in a brown leather case.</p>
+<p id="b610">“Now then. Where do you two want to sit?”</p>
+<p id="b611">“Here,” I said.</p>
+<p id="b612">She peered through the little window in the back of the camera.</p>
+<p id="b613">“Bit of trouble with the light?” I asked.</p>
+<p id="b614">“No,” she said. “I can get you both in beautifully. Come and see.”</p>
+<p id="b615">There was Aunt Ada, sitting all by herself on a very long box.</p>
+<p id="b616">“Would you mind keeping your finger there,” I said, “till I get round the front?”</p>
+<p id="b617">“I had intended to,” said the skipper.</p>
+<p id="b618">I sat down beside Aunt Ada just as Mr Peel came up from below rolling down his sleeves.</p>
+<p id="b619">“Are you ready for the result?”</p>
+<p id="b620">“Wait,” said Aunt Ada.</p>
+<p id="b621">She did up my top button.</p>
+<p id="b622">“Right.”</p>
+<p id="b623">“In third place, the onion.”</p>
+<p id="b624">The skipper lowered the camera.</p>
+<p id="b625">“Second, the blue jug.”</p>
+<p id="b626">“I beat you,” said Aunt Ada, almost too softly to hear.</p>
+<p id="b627">“Pardon?” said the skipper.</p>
+<p id="b628">I undid my top button so I could cheer.</p>
+<p id="b629">“Would you mind getting off the box a minute, love?” said Aunt Ada.</p>
+<p id="b630">I got off. She climbed up.</p>
+<p id="b631">I’ve often wondered what the passengers on the ferry going the other way thought we were doing.</p>
+<p id="b632">A lady up on a box blowing a raspberry at a lady taking her photograph.</p>
+<p id="b633">And a gentleman waving a silver gravy boat in the air and shouting “Dot at the exchange!” into the wind.</p>
+<p id="b634">“Got you,” said the skipper.</p>
+<p id="b635">“Oh, I do hope so,” said Aunt Ada. “Send me a dozen.”</p>
+<p id="b636">“First place to Dot!” shouted Mr Peel. “Has anybody got a clean cuff? I shall have to telephone the committee when we get in.”</p>
+<p id="b637">“Is there another picture left?” I asked.</p>
+<p id="b638">“Just,” said the skipper. “If anybody squashes any butter between here and the mainland I shall have to draw it.”</p>
+<p id="b639">I got back on the box.</p>
+<p id="b640">Aunt Ada put her arm round me.</p>
+<p id="b641">“Actually,” I said, “I’d like to have mine round you as well.”</p>
+<p id="b642">It took a bit of arranging. We had an elbow too many at the back till we found we could tuck one down the crack behind the lid.</p>
+<p id="b643">“Comfortable?”</p>
+<p id="b644">“Yes.”</p>
+<p id="b645">“Lovely,” said the skipper.</p>
+<p id="b646">Click.</p>
+<p id="b647">She buckled up the brown leather case and went to take over from Fred.</p>
+<p id="b648">After a bit Aunt Ada said, “I think we can move now.”</p>
+<p id="b649">“Yes,” I said.</p>
+<h2 id="b650">A dozen raspberries</h2>
+<p id="b651">At the mainland quay Mr Peel rang the hall. I went into the telephone box with him to hold his cuff up to the light.</p>
+<p id="b652">Dot told me afterwards that the committee had asked her to put them through to herself.</p>
+<p id="b653">When they told her she’d won, she put them through to her mother so they could tell her too.</p>
+<p id="b654">Then she put them through to her old headmistress.</p>
+<p id="b655">Then she got out the book and started at A.</p>
+<p id="b656">We came home on the evening ferry with the prize wrapped up in my old shirt.</p>
+<p id="b657">Mrs Pym had left the bits of the skipper’s jug on our kitchen table. I got the blue fish out of my pocket. Dad held the tail. I held the head. We sat up long after the glue had set because neither of us quite dared let go.</p>
+<p id="b658">Next morning we took Dot her silver boat. Tucked inside was our Sunday recipe on the back of the bill. She gave Aunt Ada hers on the back of an envelope.</p>
+<p id="b659">Uncle Gil got his copy.</p>
+<p id="b660">“Good heavens,” he said. “Is that what you think I put in it?”</p>
+<p id="b661">By the time we left there were three people outside with recipes for Dot and a man with a jar of pickled walnuts who’d settle for anything without walnuts in it.</p>
+<p id="b662">Uncle Gil borrowed a bit of soap and wrote on the window in great big letters, backwards, so you could read it from the street.</p>
+<p id="b663"><em>THE GREAT GRAVY EXCHANGE</em></p>
+<p id="b664">He had to go outside twice to see how he was getting on.</p>
+<p id="b665">We took the jug down to the quay when the butter boat came in. The skipper tried it out with a little cold tea.</p>
+<p id="b666">“Sick as ever,” she said, beaming. “Here are your prints.”</p>
+<p id="b667">Aunt Ada counted her raspberries out on the kitchen table. She sent the loudest one to the skipper.</p>
+<p id="b668">Mrs Pym came to see what I’d got for my money.</p>
+<p id="b669">You can see every button on my shirt. You can see the little holes where Aunt Ada had her ears pierced when she was a girl. You can even see the bit of cotton I’d been meaning to bite off her collar.</p>
+<p id="b670">“Still a blur,” said Mrs Pym.</p>
+<p id="b671">“That’s Button Island,” I said.</p>
+<p id="b672">On the back I wrote,</p>
+<p id="b673"><em>Our supper photograph. Taken on the butter boat after supper.</em></p>
+<p id="b674">Underneath, in a different pencil, Aunt Ada put,</p>
+<p id="b675"><em>We sat like that all the way to the mainland.</em></p>
+</main>
+<script>
+'use strict';
+const by=id=>document.getElementById(id), page=document.querySelector('main'), lines=page.children, player=by('player'), drawer=by('drawer'), toc=by('chapters');
+let here=0, size=1.25, mark=null, url=null, file=null, voice=null, seq=0, speaking=false, utter=null;
+const synth=window.speechSynthesis;
+function note(s){by('msg').textContent=s}
+function show(n,scroll=true){
+ lines[here].classList.remove('here');
+ here=Math.max(0,Math.min(lines.length-1,n));
+ const el=lines[here];el.classList.add('here');
+ let ch=0;for(const op of toc.options)if(+op.value<=here)ch=+op.value;
+ toc.value=String(ch);by('prev').disabled=here===0;by('next').disabled=here===lines.length-1;
+ if(scroll){drawer.open=false;el.scrollIntoView({block:el.offsetHeight>window.innerHeight*.65?'start':'center'})}
+}
+function voiceOptions(){
+ voice=synth.getVoices().find(v=>v.localService&&/^en(-|_|$)/i.test(v.lang));
+ by('talk').hidden=!voice||speaking;
+ if(voice)by('help').textContent='Listen uses an English voice on this device from the selected paragraph to the chapter break. One at a time stops after each paragraph. Stop keeps your place at the current paragraph.'
+}
+function hush(){
+ seq++;
+ if(speaking){speaking=false;synth.cancel()}
+ utter=null;by('stop').hidden=true;by('talk').hidden=!voice;
+}
+function read(n,token){
+ if(token!==seq||!speaking)return;
+ show(n);const u=new SpeechSynthesisUtterance(lines[n].textContent);utter=u;u.voice=voice;u.lang=voice.lang;u.rate=.94;
+ u.onerror=()=>{if(token!==seq)return;hush();drawer.open=true;note('Voice unavailable. Try your device’s reading controls.')};
+ u.onend=()=>{if(token!==seq)return;
+ if(n+1>=lines.length||lines[n+1].tagName==='H2'&&n>1||page.classList.contains('steps')){hush();return}
+ setTimeout(()=>read(n+1,token),n===327?1350:lines[n].tagName==='P'?270:760)};
+ synth.speak(u)
+}
+function pause(){hush();player.pause()}
+function move(n){pause();show(n)}
+by('talk').onclick=()=>{if(!voice)return;pause();speaking=true;by('talk').hidden=true;by('stop').hidden=false;read(here,seq)};
+by('stop').onclick=pause;player.onplay=hush;
+by('prev').onclick=()=>move(here-1);by('next').onclick=()=>move(here+1);
+toc.onchange=()=>move(+toc.value);
+page.onclick=e=>{const el=e.target.closest('p,h1,h2');if(el&&!window.getSelection().toString()){hush();show(+el.id.slice(1),false)}};
+function mode(on){page.classList.toggle('steps',on);by('step').setAttribute('aria-pressed',String(on));by('step').textContent=on?'Show all':'One at a time'}
+by('step').onclick=()=>{pause();mode(!page.classList.contains('steps'));show(here)};
+function resize(d){size=Math.min(2.5,Math.max(1,size+d));page.style.fontSize=size+'rem'}
+by('sm').onclick=()=>resize(-.15);by('lg').onclick=()=>resize(.15);
+function remember(){const m=/^#read-(\d{1,3})-(\d{1,12})-(\d{1,10})(-step)?$/.exec(location.hash);if(!m||+m[1]>=lines.length)return;
+ mark={i:+m[1],bytes:+m[2],ms:+m[3],step:!!m[4]};by('back').disabled=false;note('Place marked. Save this page address to keep it.')}
+by('mark').onclick=()=>{pause();location.hash='read-'+here+'-'+(file?file.size:0)+'-'+Math.round((player.currentTime||0)*1000)+(page.classList.contains('steps')?'-step':'');remember()};
+by('back').onclick=()=>{if(!mark)return;pause();mode(mark.step);show(mark.i);
+ if(mark.bytes){drawer.open=true;if(file&&mark.bytes===file.size&&player.readyState){player.currentTime=Math.min(player.duration,mark.ms/1000);note('Ready. Press Play when you like.')}else note('Choose the same MP3, then Return to mark.')}};
+by('file').onchange=e=>{const f=e.target.files[0];if(!f)return;pause();if(url)URL.revokeObjectURL(url);file=f;player.src=url=URL.createObjectURL(f);player.hidden=false;note('Use Play to start, or Return to mark.')};
+player.onerror=()=>note('Could not open this audio. Try a different MP3.');
+by('tools').hidden=false;remember();if(mark)mode(mark.step);show(mark?mark.i:0,!!mark);if(mark&&mark.bytes){drawer.open=true;note('Open your MP3, then Return to mark.')}
+if(synth&&window.SpeechSynthesisUtterance){voiceOptions();synth.onvoiceschanged=voiceOptions}
+window.addEventListener('pagehide',pause);
+</script></body></html>
