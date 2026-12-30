@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "255 verified passage pointers from 136 books; not exhaustive",
+  "coverage": "257 verified passage pointers from 137 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -5770,6 +5770,52 @@
       "teaches": "A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160"
+    },
+    {
+      "id": "seat-164-question-over-tea",
+      "book": "An Echo for Agnes",
+      "section": "A question over tea",
+      "path": "books/we-saved-you-a-seat/164-an-echo-for-agnes.md",
+      "source_commit": "d91eab5f46095c3a2a099ea95b59957b4ec8f918",
+      "start_line": 50,
+      "end_line": 78,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Empathy",
+        "Relationships"
+      ],
+      "lessons": [
+        "Compare perspectives",
+        "Practice kindness",
+        "Recognize missing information"
+      ],
+      "teaches": "A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78"
+    },
+    {
+      "id": "seat-164-change-of-shift",
+      "book": "An Echo for Agnes",
+      "section": "The change of shift through Take two",
+      "path": "books/we-saved-you-a-seat/164-an-echo-for-agnes.md",
+      "source_commit": "d91eab5f46095c3a2a099ea95b59957b4ec8f918",
+      "start_line": 80,
+      "end_line": 144,
+      "subjects": [
+        "Fiction",
+        "Communication",
+        "Learning",
+        "Evidence"
+      ],
+      "lessons": [
+        "Check hidden assumptions",
+        "Ground teaching in a shared reference",
+        "Learn from corrections"
+      ],
+      "teaches": "A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144"
     }
   ],
   "pending_topics": [

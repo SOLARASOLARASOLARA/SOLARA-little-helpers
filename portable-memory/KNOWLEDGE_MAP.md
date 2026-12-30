@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 255 passages from 136 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 257 passages from 137 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -101,6 +101,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Research Notes — Astronomical timing does not predict a storm](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/the-impossible-institute-book-one/BOOK.md#L1320-L1326) · research note. The nonfiction research note points to NOAA's explanation of larger tidal ranges near Earth’s new and full moons while explicitly separating actual astronomy from the fictional planet and invented storm hazards.
 
 ### Communication
+
+- [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
+
+- [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
 - [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
 
@@ -410,6 +414,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Empathy
 
+- [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
+
 - [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
 
 - [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
@@ -587,6 +593,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Evidence
 
+- [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
+
 - [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
 
 - [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
@@ -642,6 +650,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
+
+- [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
 - [The Underside of the Royal Parade — The audience through The unveiling](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L108-L160) · fiction. A fictional exhibition changes from a one-sided wall display to a two-sided hanging after the overlooked audience explains what would otherwise be lost.
 
@@ -1100,6 +1112,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learning
 
+- [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
+
 - [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
 
 - [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
@@ -1360,6 +1374,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
 - [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
 
@@ -1870,6 +1886,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check hidden assumptions
 
+- [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
+
 - [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
 
 - [Other Minds — The ribbon drawer through The other Acorn](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L171-L219) · illustrative experiment. An added counterexample preserves two past answers while changing the next plan, demonstrating that identification in a closed deck need not generalize.
@@ -2006,6 +2024,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
 - [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
 
@@ -2255,6 +2275,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ground teaching in a shared reference
 
+- [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
+
 - [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
 
 - [The Lady Who Waved Back — On Sunday through Halfway down](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4c393e24668bd9c719873dc0622e69197f0f93d/books/we-saved-you-a-seat/145-the-lady-who-waved-back.md#L66-L108) · fiction. A fictional child and parent use a shared recognizable movement to acknowledge each other at a distance when ordinary waving is ambiguous.
@@ -2331,6 +2353,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learn from corrections
 
+- [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
+
 - [The Mop’s First Ball — Monday through Wednesday, Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L24-L86) · fiction. A fictional teacher consents to practice, gives feedback, and checks that a learner stops immediately when asked.
 
 - [A Leaf, Still Falling — First delivery through Second delivery](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6d6dd64a6363f6f6fbfca5e143f3ad220b00f4fd/books/we-saved-you-a-seat/154-a-leaf-still-falling.md#L27-L69) · fiction. Two fictional attempts to deliver an object reveal that the requested experience includes something the object alone cannot supply.
@@ -2381,6 +2405,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
 - [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
 
@@ -2533,6 +2559,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sixth Gate — Two ways to know a cost](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-sixth-gate/BOOK.md#L203-L216) · mathematical explanation. Distinguish a construction that establishes an upper bound from an obstruction establishing a lower bound.
 
 ### Recognize missing information
+
+- [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
 
 - [I Wish You Could Have Heard Me Singing — What the cards support; What actually failed](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/001/README.md#L548-L569) · illustrative experiment. Separate what someone reported, what they wanted, and what the available evidence never supplied.
 - [Reading the Human Heart — What a lucky guess costs](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/a-field-guide-to-each-other/002/README.md#L371-L408) · philosophical reflection. Distinguish a guess about another person's feelings from permission to speak for them.

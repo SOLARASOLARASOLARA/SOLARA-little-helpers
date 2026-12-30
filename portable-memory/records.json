@@ -5870,6 +5870,26 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md ; story blob 85abf878eea44a86ef80ced505bd50ea148a1c2a; complete current pinned reading text and series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only. First reading edition v1, December 29, 2026. Fictional illustration, not evidence of an actual measurement or event. No additional license inferred."
+    },
+    {
+      "id": "seat-164",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "An Echo for Agnes",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "evidence",
+        "relationships",
+        "observation"
+      ],
+      "body": "Complete existing original short fiction by SOLARA. A child visits the personified mountain echo, exchanges roles with her, and discovers why a name spoken with welcome feels different. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md ; story blob ed0f5983b16072a5744af72920f0997cff3bfc55; complete current pinned reading text and series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only. First reading edition v1, December 29, 2026. Fictional illustration, not evidence of an actual measurement or event. No additional license inferred."
     }
   ]
 }
