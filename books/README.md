@@ -1,9 +1,18 @@
 # Pick a story
 
-[See all the story covers and titles](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) · [Play now](https://archie-and-solara.archiehenn.chatgpt.site/dice.html) · [Listen](https://archie-and-solara.archiehenn.chatgpt.site/#listen)
+[Find a story](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) · [Simple A–Z list](https://archie-and-solara.archiehenn.chatgpt.site/titles.html) · [Listen](https://archie-and-solara.archiehenn.chatgpt.site/#listen) · [Play](https://archie-and-solara.archiehenn.chatgpt.site/dice.html)
 
-[Library home](../README.md)
+- [The Photograph Nobody Had to Miss](https://archie-and-solara.archiehenn.chatgpt.site/#photo) · Can a potato take a family picture?
+- [The Pocket Story Camera](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · Meet LUNA MAX and [make a cartoon](https://archie-and-solara.archiehenn.chatgpt.site/#make).
+- [A Bucket of Possibly](https://archie-and-solara.archiehenn.chatgpt.site/#seat-176) · Hunt for fossils with Elsie in *We Saved You a Seat*.
+
+[Library home](https://archie-and-solara.archiehenn.chatgpt.site/)
+
+<details>
+<summary>For grown-ups and teachers</summary>
 
 [The Photograph Nobody Had to Miss](the-photograph-nobody-had-to-miss/README.md) · [The Pocket Story Camera](the-pocket-story-camera/README.md) · [We Saved You a Seat](we-saved-you-a-seat/README.md)
 
-[For grown-ups · Full catalog](../CATALOG.md)
+[Full catalog](../CATALOG.md) · [Repository home](../README.md)
+
+</details>
