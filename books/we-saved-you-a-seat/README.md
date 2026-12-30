@@ -1000,6 +1000,12 @@ Every day Ben cycles to the lake to hear his name come back. One wet Wednesday h
 
 Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
+## Book 165 · [What Becomes of the Holes](165-what-becomes-of-the-holes.md)
+
+A child asks for the bit punched out of a railway ticket. June opens a little brass door, and Grandpa gets out the star maps.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
