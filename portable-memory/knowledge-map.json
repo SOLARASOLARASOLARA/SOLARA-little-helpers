@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "267 verified passage pointers from 141 books; not exhaustive",
+  "coverage": "269 verified passage pointers from 142 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -6038,6 +6038,49 @@
       "teaches": "A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203"
+    },
+    {
+      "id": "seat-168-secret",
+      "book": "Twelve People Who Might Be Mum",
+      "section": "A private word through The next eleven",
+      "path": "books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md",
+      "source_commit": "4abc52fcc919c0b9074f290f778310ac16cb1084",
+      "start_line": 22,
+      "end_line": 78,
+      "subjects": [
+        "Fiction",
+        "Human behavior",
+        "Relationships"
+      ],
+      "lessons": [
+        "Check hidden assumptions",
+        "Compare perspectives",
+        "Practice kindness"
+      ],
+      "teaches": "A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78"
+    },
+    {
+      "id": "seat-168-welcome",
+      "book": "Twelve People Who Might Be Mum",
+      "section": "Half past eight through Half past ten",
+      "path": "books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md",
+      "source_commit": "4abc52fcc919c0b9074f290f778310ac16cb1084",
+      "start_line": 80,
+      "end_line": 124,
+      "subjects": [
+        "Fiction",
+        "Empathy",
+        "Relationships"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Adapt to the learner or recipient"
+      ],
+      "teaches": "A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124"
     }
   ],
   "pending_topics": [

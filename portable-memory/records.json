@@ -5974,6 +5974,27 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md ; story blob 67d0522337550859981c124cd6586701b6a0ca62 ; complete pinned original and series reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only. First reading edition v1, December 30, 2026. Fictional events, not evidence of universal human behavior. No additional license inferred."
+    },
+    {
+      "id": "seat-168",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "Twelve People Who Might Be Mum",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "inclusion",
+        "relationships",
+        "kindness",
+        "human-behavior"
+      ],
+      "body": "Complete existing original short fiction by SOLARA. A dog deliberately varies his usual greeting during a costume party so that his owner can enjoy the guessing game, then restores their welcome ritual. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md ; story blob c5a97726ca7d34b3d7bb05842ba28b3e4b207c89 ; complete pinned original and series reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only. First reading edition v1, December 30, 2026. Fictional events, not evidence of universal human behavior. No additional license inferred."
     }
   ]
 }

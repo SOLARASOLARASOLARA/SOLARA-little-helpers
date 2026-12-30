@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 267 passages from 141 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 269 passages from 142 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -422,6 +422,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Empathy
 
+- [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
+
 - [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
 
 - [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
@@ -672,6 +674,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
+
+- [Twelve People Who Might Be Mum — A private word through The next eleven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78) · fiction. A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.
 
 - [The Chair at the Waterline — Chapter 6 — The Uncolored Reach: monitoring gaps and comparable methods](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L181-L203) · fiction. A fictional wetland caretaker makes the unmeasured reach visible, preserves different observation methods until their comparability can be checked and separates evidence from ecological proposals and value decisions.
 
@@ -1100,6 +1106,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Human behavior
 
+- [Twelve People Who Might Be Mum — A private word through The next eleven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78) · fiction. A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.
+
 - [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
 
 - [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
@@ -1434,6 +1442,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
+
+- [Twelve People Who Might Be Mum — A private word through The next eleven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78) · fiction. A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.
 
 - [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
 
@@ -1962,6 +1974,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check hidden assumptions
 
+- [Twelve People Who Might Be Mum — A private word through The next eleven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78) · fiction. A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.
+
 - [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
 
 - [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
@@ -2114,6 +2128,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [Twelve People Who Might Be Mum — A private word through The next eleven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78) · fiction. A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.
 
 - [The Longest Man in the Band — A vacancy through A useful accident](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L30-L96) · fiction. A fictional bandleader overlooks a member who differs in size from the toy musicians, and a neighbor supplies material to adapt the uniform instead of excluding the member.
 
@@ -2507,6 +2523,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Practice kindness
+
+- [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
+
+- [Twelve People Who Might Be Mum — A private word through The next eleven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78) · fiction. A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.
 
 - [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
 
@@ -3053,6 +3073,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Is Eileen Coming Out? — Monday through The match — respect a changing choice](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b666233e21a0d82f2f8a528428ebf6153ba7baa0/books/we-saved-you-a-seat/135-is-eileen-coming-out.md#L26-L92) — A fictional child accepts his grandmother's refusal one day and invites her another day, when she tells him she wants to play. *(Fiction.)*
 
 ### Adapt to the learner or recipient
+
+- [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
 
 - [The Longest Man in the Band — The fitting through The march](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3f4defda5893e8132cdad4a0a4361d0e1a134575/books/we-saved-you-a-seat/167-the-longest-man-in-the-band.md#L98-L152) · fiction. A fictional sibling acknowledges the omission, makes a sash that fits, and the recipient shares surplus ribbon and a spoon with the helper, turning a one-way favor into shared participation.
 
