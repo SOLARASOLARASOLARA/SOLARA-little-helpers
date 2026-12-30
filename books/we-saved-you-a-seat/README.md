@@ -1048,6 +1048,12 @@ On the way to Saturn, Edie gets all the news from Gran. What she wants to see is
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
+## Book 173 · [Thank You for the Inch](173-thank-you-for-the-inch.md)
+
+The park has twelve benches. The new keeper counts thirteen. By Wednesday a mouse has come to complain about the one he took away in his hat.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
