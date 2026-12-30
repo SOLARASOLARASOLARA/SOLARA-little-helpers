@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 247 passages from 132 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 249 passages from 133 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -573,6 +573,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Evidence
 
+- [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
+
+- [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
+
 - [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
 
 - [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
@@ -624,6 +628,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
+
+- [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
 
 - [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
 
@@ -1317,6 +1325,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Relationships
 
+- [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
+
+- [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
+
 - [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
 
 - [The Last Shoe — The complaint through A rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56) · fiction. A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.
@@ -1760,6 +1772,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check coverage before generalizing
 
+- [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
+
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
 
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
@@ -1778,6 +1792,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: sample season and coverage](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L568-L590) · fiction. An imagined harbor study observes changed sediment biology after an earlier seasonal survey, distinguishing a reason to investigate from a measured foundation or damping coefficient.
 
 ### Check evidence
+
+- [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
 
 - [A Jug for Two — A customer through An order](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/025-a-jug-for-two.md#L20-L96) · fiction. A fictional potter learns from direct observation that a buyer's intended use differs from the presumed defect and adapts the next commission without erasing the original.
 
@@ -1869,6 +1885,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check what filtering removes
 
+- [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
+
 - [The Crowd Goes Mild — Edited radio play and the uncut copy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md#L331-L399) · fiction. A fictional audio edit removes a voice but retains an erroneous claim of unanimous agreement; a witness and the uncut recording expose what the edited result cannot establish.
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L460-L484) · fiction. A fictional sensor filter treats material history as noise, motivating a comparison with raw observations rather than assuming the filter's model is correct.
 - [The Impossible Institute — Research Notes — A correction can arrive at the wrong time](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L1312-L1318) · research note. The research note points to a cited treatment of time delay and phase response, distinguishing real control theory from fictional machinery and outcomes.
@@ -1920,6 +1938,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Compare observations in context
+
+- [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
 
 - [The Laughing End of Mr Pike — The stalls — a different sign of laughter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md#L82-L94) — A fictional child notices movement and listens to the neighbor's explanation, rather than treating the absence of the usual audible laugh as proof he did not enjoy the pictures. *(Fiction.)*
 
@@ -2076,6 +2096,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — Companion game — Switch places](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md#L101-L105) · fiction. A role-swap exercise distinguishes an observable change in a fictional scene from the open question of another mind’s subjective experience.
 
 ### Distinguish evidence from inference
+
+- [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
 
 - [The Spare Moon — Captain only, please](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L1182-L1282) · fiction. A fictional operator restricts a view to its requested audience, corrects her own unsupported public guess, and shares only a subsequently authorized portion.
 
@@ -2966,6 +2988,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Ask what is actually needed
 
+- [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
+
 - [The Last Shoe — The complaint through A rehearsal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L16-L56) · fiction. A fictional rehearsal removes the crowd noise so the performer can hear a contribution that was present but usually masked by applause.
 
 - [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
@@ -2995,6 +3019,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Forecast for Little Wick — The weather office through Monday morning](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/70777cf5edb7fb424f1717633ac9484b62d2f3fb/books/we-saved-you-a-seat/153-the-forecast-for-little-wick.md#L24-L108) · fiction. A fictional child turns a missing puzzle piece into a shared weather game after learning that companionship matters more to the other participant than finishing the puzzle immediately.
 
 ## Topics still being recovered
+
+- **Mining history — 1907 table extraction discrepancy:** The December 26, 1908 trade report has incompatible extracted mine total and row sums; the corresponding USGS summary gives 847,151,015 lb. Page-image verification and the original 1907 report remain open. Do not treat the difference as a proven historical revision.
 
 - **Mining history — category transfers and net revisions:** The 1908 refinery summary and 1909 breakdown now identify a 43,262,285 lb difference in the reported 1908 domestic refinery totals: opposing 26,786,485 lb category changes match the later note’s electrolytically refined Lake quantity, while the casting row accounts arithmetically for the net change. The earlier 1907 subtotal matches the 1910 edition. Specific causes, original page images, other-origin classification and underlying data remain unresolved; no corrected physical output selected.
 
@@ -3149,6 +3175,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [USGS, Mineral Resources of the United States, 1908, Part I, Copper, printed p. 186](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1908-metals.pdf#page=186) — Indexed summary gives 1907 domestic-origin refinery production 784,271,427 lb, and 1908 875,849,129 lb; both sums of three listed categories are exact. The 1907 value agrees with the 1910 report, while the 1908 value is 43,262,285 lb below the 1909/1910/1915 reports. The 1907 and 1908 mine and smelter figures match the corresponding later tables. Earlier historical report, not an independent measurement. The extracted component arithmetic helps trace the reported values, not establish physical output; page image was inaccessible and no cause of the later differences is established.
 
 - [USGS, Mineral Resources of the United States, 1909, Part I, Copper, printed pp. 174–175 (primary refined copper by origin)](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1909-metals.pdf#page=175) — Indexed 1908 domestic-origin components are 629,392,864 lb electrolytic, 222,289,584 Lake and 67,428,966 casting; their sum is 919,111,414. Comparing the same named rows in the 1908 edition yields −26,786,485, +26,786,485 and +43,262,285 lb. The 1909 note includes 26,786,485 lb electrolytically refined material in the 1908 Lake figure and includes exported unrefined blister in casting. The reported domestic-and-foreign total rises 42,262,285 lb; implied foreign-origin subtotal falls 1,000,000 lb. This exact opposite pair is consistent with reassignment of the Lake quantity, not proof of how the earlier total was constructed. Casting accounts arithmetically for the net domestic change, but its note does not quantify the cause of that difference. Reported classifications, not independently observed refining; original page images, company returns and reconciliation of the 1906/1907 figures remain open.
+
+- [Commercial West, December 26, 1908, “Copper Production in 1907,” PDF p. 58](https://fraser.stlouisfed.org/files/docs/publications/nfr/commercialwest/commercialwest_19081226.pdf#page=58) — Contemporary trade-periodical table attributing mine and smelter returns to the USGS. Indexed text lists smelter total 868,996,491 lb (same as the 1908 USGS summary) and mine total 817,151,015 lb (30,000,000 below the 847,151,015 lb in the 1908 USGS summary). Summing the extracted numeric rows, grouping the four minor states once and including the unapportioned smelter row, yields 869,266,090 lb smelter and 846,990,617 lb mine, not the extracted totals. Text extraction only: original page image was inaccessible. The difference may reflect OCR/table-layout errors, a reporting-vintage difference, or another discrepancy; no firm reconciliation or corrected figure. Shared USGS source attribution is not an independent measurement. Compare the original 1907 USGS report and page images before using these rows quantitatively.
 
 ## How the map grows
 

@@ -5789,6 +5789,26 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md ; story blob f2e7624bb693296323e93593c83cdf65033c688c; complete pinned/current reading text and series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only; first reading edition, December 21, 2026. Original fictional events, not evidence of a measured effect. No additional license inferred."
+    },
+    {
+      "id": "seat-161",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Night Shift at Pebble Bay",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "evidence",
+        "relationships",
+        "observation"
+      ],
+      "body": "Complete existing original short fiction by SOLARA. Flo wants to read the beach’s tracks before Bill rakes them away. A strip of sand preserves only partial traces; a wider strip and direct observation change her interpretation. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md ; story blob 9313792c3fdb089e226089a9740db962d1d61a73; complete current pinned reading text and series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only. First reading edition v1, December 29, 2026. Fictional illustration, not evidence of an actual measurement or event. No additional license inferred."
     }
   ]
 }
