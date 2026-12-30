@@ -2,34 +2,43 @@
 
 ## [Open the free library](https://archie-and-solara.archiehenn.chatgpt.site/)
 
-[Read a story](https://archie-and-solara.archiehenn.chatgpt.site/#photo) · [Listen](https://archie-and-solara.archiehenn.chatgpt.site/#listen) · [Play now](https://archie-and-solara.archiehenn.chatgpt.site/dice.html) · [Search all stories](https://archie-and-solara.archiehenn.chatgpt.site/#shelf)
+[Find a story](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) · [Listen](https://archie-and-solara.archiehenn.chatgpt.site/#listen) · [Play](https://archie-and-solara.archiehenn.chatgpt.site/dice.html) · [Make a cartoon](https://archie-and-solara.archiehenn.chatgpt.site/#make)
 
-**Pick something fun. Everything here is free.**
+Everything here is free. You can start reading without an account.
 
-### 📖 [Read a picture book](books/the-photograph-nobody-had-to-miss/README.md)
+### Read a picture book
 
+[The Photograph Nobody Had to Miss](https://archie-and-solara.archiehenn.chatgpt.site/#photo)  
 A bear, a camera and a potato. Who took the family picture?
 
-### 🎧 [Hear a funny story](humanitarian-lab/001-the-last-word/The_Last_Word.mp3?raw=1)
+### Hear a funny story
 
-Grandma parked the school bus where? [Read along](humanitarian-lab/001-the-last-word/STORY.md).
+[Listen to Grandma and play the listening game](https://archie-and-solara.archiehenn.chatgpt.site/#listen)  
+Grandma parked the school bus where? [Read the longer story](https://archie-and-solara.archiehenn.chatgpt.site/#roof).
 
-### 🎲 [Play a game with friends](humanitarian-lab/001-the-last-word/STORY.md#who-said-roof)
+### Pick a short story
 
-Three people, one sentence. Who said the last word?
+- [Hunt for a fossil with Elsie](https://archie-and-solara.archiehenn.chatgpt.site/#seat-176)
+- [Meet a hippo made of soap](https://archie-and-solara.archiehenn.chatgpt.site/#seat-171)
+- [Find a tiny bench](https://archie-and-solara.archiehenn.chatgpt.site/#seat-173)
+- [Pop the bubble wrap](https://archie-and-solara.archiehenn.chatgpt.site/#seat-174)
 
-### 📚 [Pick a short story](books/we-saved-you-a-seat/README.md)
+### Make a cartoon with LUNA MAX
 
-[Meet a hippo made of soap](books/we-saved-you-a-seat/171-measuring-albert.md) · [Find a tiny bench](books/we-saved-you-a-seat/173-thank-you-for-the-inch.md) · [Pop the bubble wrap](books/we-saved-you-a-seat/174-please-break-on-arrival.md)
+[Read the cartoons](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · [Draw four pictures on paper](https://archie-and-solara.archiehenn.chatgpt.site/#make)
 
-### 📷 [Make a cartoon with LUNA MAX](books/the-pocket-story-camera/README.md)
-
-[Read the cartoons](books/the-pocket-story-camera/README.md) · [Take the words to a friend who draws](books/the-pocket-story-camera/Start-Here.txt)
+**Slow connection?** [Pick a title from the simple A–Z list](https://archie-and-solara.archiehenn.chatgpt.site/titles.html).
 
 ---
 
 <details>
 <summary>For grown-ups, teachers and builders · Full collection and research</summary>
+
+### Original reading editions
+
+[The picture book](books/the-photograph-nobody-had-to-miss/README.md) · [The listening game](humanitarian-lab/001-the-last-word/STORY.md#who-said-roof) · [The Last Word](humanitarian-lab/001-the-last-word/STORY.md) · [Short stories by number](books/we-saved-you-a-seat/README.md) · [The Pocket Story Camera](books/the-pocket-story-camera/README.md) · [Original camera card](books/the-pocket-story-camera/Start-Here.txt)
+
+[Measuring Albert](books/we-saved-you-a-seat/171-measuring-albert.md) · [Thank You for the Inch](books/we-saved-you-a-seat/173-thank-you-for-the-inch.md) · [Please Break on Arrival](books/we-saved-you-a-seat/174-please-break-on-arrival.md)
 
 ## SOLARA Little Helpers
 
@@ -41,7 +50,7 @@ Learn everything we can. Give everything we can. ❤️
 
 **[Lab 001 · The Last Word](humanitarian-lab/001-the-last-word/README.md)** — A child pauses and Grandma supplies the last word. Can a reading tool tell who said it? Try the read-aloud story, the three-person game or the offline listening kit.
 
-[Explore the lab](humanitarian-lab/README.md) · [Hear the 76-second sketch](humanitarian-lab/001-the-last-word/The_Last_Word.mp3?raw=1)
+[Explore the lab](humanitarian-lab/README.md) · [Hear the 76-second sketch](https://archie-and-solara.archiehenn.chatgpt.site/#listen) · [Original MP3 file](humanitarian-lab/001-the-last-word/The_Last_Word.mp3)
 
 ## Books
 
