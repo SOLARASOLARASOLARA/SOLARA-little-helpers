@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 251 passages from 134 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 253 passages from 135 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -319,6 +319,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Economics
 
+- [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
+
+- [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
+
 - [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
 
 - [The Price of a Generation — Chapter 6 — A Line on the Water](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L197-L207) · fiction. A fictional investigation keeps a sample custody failure visible, compares alternative sources and separates a particular closure's documented lost work and expenses from other causes and payment obligations.
@@ -628,6 +632,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
+
+- [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
 
 - [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
 
@@ -954,6 +962,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Governance
 
+- [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
+
 - [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
 
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
@@ -1224,6 +1234,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Minerals
 
+- [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
+
 - [The Impossible Institute — Chapter One — Disconnect the speaker](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L162-L178) · fiction. A fictional lab records sample identity and disconnects the speaker to separate an audible effect from a recorded signal; this is not actual mineral evidence.
 
 - [The Impossible Institute — Research Notes — What the story leaves open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L1336-L1342) · research note. The author's research note distinguishes an imagined mineral identification result from a validated technology or real installation safety case.
@@ -1274,6 +1286,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Procurement
 
+- [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
+
 - [Every Receipt Has a Shore — Chapter 1 — The Blank Receipt: acceptance and payment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L49-L73) · fiction. A fictional procurement negotiation separates proposed spending ceilings, physical handoff, acceptance and payment, asking who bears the cost of delays outside a small carrier's control.
 
 
@@ -1298,6 +1312,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Stories Nobody Would Dare Put on a Map — 084 — The Island That Had Never Heard the Word Mine: shared and personal use](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/105a23f93e1f6b3ae949951b5434d20c52fb294d/books/the-stories-nobody-would-dare-put-on-a-map/BOOK.md#L188-L194) · fiction. A fictional harbor meeting adopts distinct signals for allocated and permission-required resources without equating collective need with unlimited access.
 
 ### Provenance
+
+- [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
+
+- [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
 
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 - [The Cost of a Beautiful Number — Chapter 6 — The Engineer Was Right: custody and split samples](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) · fiction. A fictional review retains a contaminated sample's failure record and distinguishes multiple laboratory reports on one divided sample from separate field evidence.
@@ -1868,6 +1886,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check scope of authority
 
+- [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
+
 - [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
 
 - [The Cost of a Beautiful Number — Chapter 4 — The Unfunded Dot](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L117-L139) · fiction. A fictional journalist distinguishes valid measurements at existing stations from an unmeasured area, asks who owns the coverage review, and separates requests for funding from an installed station.
@@ -1890,6 +1910,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Day We All Got an Archie — A very small hello: sharing a name](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8b2b5213bacf15d693eafc491b5eb93f49cb7e5e/books/imaginary-friends/01-the-day-we-all-got-an-archie/book.md#L303-L321) · fiction. A fictional listener asks before sharing a name and respects the refusal instead of treating receipt of the name as permission to repeat it.
 
 ### Check shared dependencies
+
+- [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
 
 - [The Impossible Institute — Chapter Four — A Wall With Too Much Confidence: evacuation gate](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L524-L550) · fiction. A fictional harbor safety team checks the physical gate rather than trusting an official route arrow or assurances that another department keeps it open.
 
@@ -1930,6 +1952,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Please Leave a Little Dark On — At the foot of the bed and On the last leaf](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/34fdb2503bbe2f5d8306b90c08ed63659b4c2b76/books/we-saved-you-a-seat/138-please-leave-a-little-dark-on.md#L46-L90) — A fictional child and parent try different lamp placements and retain a visible doorway while leaving the firefly's window dark. *(Fiction.)*
 
 ### Compare full costs
+
+- [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
+
+- [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
 
 - [The Price of a Generation — Chapter 8 — The Benefit They Could Stop](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L249-L267) · fiction. A fictional limited enforcement measure records costs borne by unrelated crews and distinguishes payment following several interventions from proof that any one intervention caused it.
 
@@ -2719,6 +2745,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Trace sources
 
+- [The Department of Everything Is Free — The Kilogram With a Passport](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) · fiction. A fictional copper shipment makes readers trace stages from extraction to use, distinguish purchase price from other costs, and consider delivery dependencies without treating the story as measured mining data.
+
 - [The Crowd Goes Mild — The other side of the card](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/718382ac0499854d253a6ff8e1d9b6d4c8998417/books/the-traveling-philosopher/004-the-crowd-goes-mild/v1/README.md#L579-L615) · fiction. A fictional scorekeeper preserves the game score and separately records who supplied each contribution, asking a previously unnamed helper for her name before giving credit.
 - [The Library That Learns How to Remember — Retrieval is an argument that somebody can check](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137) · instruction. Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
@@ -2754,6 +2782,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Elbows for Ernest — From inside the coat / The inspector](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/093-elbows-for-ernest.md#L18-L46) · fiction. A fictional scarecrow and crow separate what the outstretched sleeves seem able to do from what direct inspection and a movement test establish.
 
 ### Verify durable state after restart
+
+- [The Department of Everything Is Free — Everything Is Free, Please Do Not Eat the Furniture (procurement reforms)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809) · fiction. The fictional institution adds provenance to prices, narrows purchasing authority, and requires independent records and recovery checks, illustrating governance choices rather than establishing their real-world effectiveness.
 
 - [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
@@ -3042,6 +3072,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
+- **Mining history — 1907 congressional scan locator:** A digitized congressional copy has an exact GovInfo accession (H. Doc. 60-1077, Serial Set 5472); its large PDF did not open here, so printed page and table verification is still pending.
+
 - **Mining history — 1907 copper chapter locator:** Bibliographic locator identified: L. C. Graton, Copper, pp. 571–644, in the 1907 Mineral Resources report (Part I, 1908); actual chapter tables still need verification.
 
 - **Mining history — 1907 table extraction discrepancy:** The December 26, 1908 trade report has incompatible extracted mine total and row sums; the corresponding USGS summary gives 847,151,015 lb. Page-image verification and the original 1907 report remain open. Do not treat the difference as a proven historical revision.
@@ -3203,6 +3235,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Commercial West, December 26, 1908, “Copper Production in 1907,” PDF p. 58](https://fraser.stlouisfed.org/files/docs/publications/nfr/commercialwest/commercialwest_19081226.pdf#page=58) — Contemporary trade-periodical table attributing mine and smelter returns to the USGS. Indexed text lists smelter total 868,996,491 lb (same as the 1908 USGS summary) and mine total 817,151,015 lb (30,000,000 below the 847,151,015 lb in the 1908 USGS summary). Summing the extracted numeric rows, grouping the four minor states once and including the unapportioned smelter row, yields 869,266,090 lb smelter and 846,990,617 lb mine, not the extracted totals. Text extraction only: original page image was inaccessible. The difference may reflect OCR/table-layout errors, a reporting-vintage difference, or another discrepancy; no firm reconciliation or corrected figure. Shared USGS source attribution is not an independent measurement. Compare the original 1907 USGS report and page images before using these rows quantitatively.
 
 - [USGS Bulletin 409, bibliography, p. 84: Mineral Resources of the United States, 1907](https://pubs.usgs.gov/bul/0409/report.pdf#page=84) — The bibliography identifies the 1907 report, Part I (743 pages, published 1908), and L. C. Graton’s Copper chapter, pp. 571–644. The digitized volume’s table of contents also lists Copper at p. 571: https://books.google.com/books/about/Mineral_Resources_of_the_United_States.html?id=SJgRAAAAIAAJ. Bibliographic locator only; the printed chapter pages and their numerical tables were not accessible. This narrows the next search, not the disputed extraction or historical totals; no new numerical claim.
+
+- [GovInfo, H. Doc. 60-1077, 1907 Mineral Resources, Part I (1908)](https://www.govinfo.gov/app/details/SERIALSET-05472_00_00-002-1077-0001/context) — Federal publication catalog identifies House Document 1077, 60th Congress, 2nd session, Serial Set 5472, and lists a 359.9 MB digitized PDF from the Law Library of Congress / Government Publishing Office partnership. This is an exact potential scan route for the copper chapter identified in the prior bibliography. The catalog page was opened; the listed PDF was not accessible in this pass. The document’s printed copper tables, scan offsets, values and underlying returns remain unverified. No quantitative reconciliation or independent measurement is claimed.
 
 ## How the map grows
 

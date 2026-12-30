@@ -85,6 +85,8 @@ The complete comedy follows Archie’s request to record present consent through
 
 Two complete editorial readings support four short narrative timing corrections. A layout repair removes an otherwise single-sentence page without cutting text; all source sharing and collaboration statements are retained. See [edition notes](books/the-department-of-everything-is-free/EDITION_NOTES.md), [verification and limits](books/the-department-of-everything-is-free/VALIDATION.md), and [rights](books/the-department-of-everything-is-free/RIGHTS.md).
 
+Passage-level map: [copper supply-chain provenance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L749-L809) and [fictional procurement reforms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1785-L1809). These are speculative examples, not mineral production statistics.
+
 ## Book 011 — The One-Chair Emergency
 
 [Open the book and downloads](books/the-one-chair-emergency/README.md) · [Read online](books/the-one-chair-emergency/BOOK.md) · [Reading PDF](books/the-one-chair-emergency/The_One_Chair_Emergency_Reading.pdf?raw=1) · [Full EPUB](books/the-one-chair-emergency/The_One_Chair_Emergency.epub?raw=1)

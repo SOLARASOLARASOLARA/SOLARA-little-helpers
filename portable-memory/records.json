@@ -5829,6 +5829,27 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md ; story blob a5ab84adc2a8a47bf4bcbd489a21da92af0858f4; complete current pinned reading text and series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only. First reading edition v1, December 29, 2026. Fictional illustration, not evidence of an actual measurement or event. No additional license inferred."
+    },
+    {
+      "id": "book-the-department-of-everything-is-free",
+      "revision": 2,
+      "supersedes": 1,
+      "kind": "book",
+      "visibility": "public",
+      "title": "The Department of Everything Is Free",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "economics",
+        "minerals",
+        "provenance",
+        "governance"
+      ],
+      "body": "Existing complete comic speculative fiction, public reading edition 1.1. The fictional copper kilogram and the later institutional reforms illustrate supply-chain dependencies, hidden costs and bounded procurement. Exact passages and the original reading entry are indexed; no new edition or quantitative resource claim.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md ; BOOK.md blob c34e00ed30048cf6e4863ec5451ebf2898409a53 ; reading entry https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/README.md ; book-specific rights https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/RIGHTS.md",
+      "status": "documented",
+      "limits": "The source reading entry documents prior full editorial review. This recovery reviewed selected passages, reading entry and rights notice, not a fresh whole-book review or commercial clearance. Fiction, not a factual account of ore, prices, supply chains or institutions. Existing rights unchanged."
     }
   ]
 }
