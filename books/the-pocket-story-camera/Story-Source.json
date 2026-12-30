@@ -1,0 +1,280 @@
+{
+  "recipe": "Make a new four-picture cartoon story for a child of six to nine. Use the reader’s photo or idea. If neither is given, surprise us with an ordinary thing doing an unexpected job.\n\nFrom a photo keep two visible details, leave out private clues and clearly label inventions as fiction. If you cannot see the attachment, ask for two details. Never guess who a real person is.\n\nInclude LUNA MAX unless the reader picks a different cast. She is an eight-year-old photographer with deep brown skin, two black puff buns, lavender star clips, a purple jacket with a gold crescent and a turquoise camera. Use warm painted cartoons with expressive faces.\n\nFrame one shows a wish. Two shows a snag. Three tries a surprising fix. Four reveals the result in the picture.\n\nReturn a short title and four numbered frames in reading order. Give each frame one visible action, a caption of at most nine words, and a brief picture description. Show the twist before explaining it.\n\nIf you can draw, make the actual four pictures in a square two-by-two grid with captions below the art. Otherwise supply four standalone art prompts, repeating the needed appearance and setting in each.\n\nFinish with a pocket card recording cast, prop, place and one loose end for another story.",
+  "p": [
+    {
+      "kind": "cover",
+      "title": "The Pocket Story Camera",
+      "pic": 0,
+      "alt": "Archie, Solara and Gerald lean over a turquoise camera. Out curls a strip of three pictures, a rubber chicken, a snail with a boot and the moon."
+    },
+    {
+      "kind": "front",
+      "title": "For LUNA MAX",
+      "tag": "A LETTER IN THE CAMERA BAG",
+      "paras": [
+        "Dear LUNA MAX,",
+        "Archie says you’re very, very, very, VERY excited.",
+        "Good. Hold this end of the camera strap.",
+        "I’ve got the other end.",
+        "On three, we’ll go looking for a story.",
+        "One.",
+        "Two.",
+        "Where did she GO?",
+        "Love, Solara"
+      ],
+      "tip": "To make your own, give an AI this book and say, “Use the camera card on page 8. Surprise me!”"
+    },
+    {
+      "kind": "story",
+      "tag": "01    /    THE SELF-TIMER",
+      "title": "Hold Still, Gerald!",
+      "pic": 1,
+      "alt": "Archie sets a camera timer. Solara points at a rubber chicken on the bench. Gerald sits on it. Three friends jump into the air above the one perfectly seated chicken.",
+      "caps": [
+        "“Everybody hold still!” called Archie.",
+        "“Gerald, wait! There’s a—”",
+        "SQUAAAAWK!",
+        "Only the chicken held still."
+      ]
+    },
+    {
+      "kind": "photo",
+      "tag": "IN GRANDMA MILDRED’S GARDEN",
+      "title": "What did LUNA MAX see?",
+      "pic": 4,
+      "alt": "A tiny red boot trimmed in yellow stands beside a brown snail on the muddy bank of a puddle. Yellow flowers grow behind them.",
+      "paras": [
+        "A red boot. A snail. A puddle.",
+        "“Poor little fellow,” said Archie. “He’s lost his other boot.”",
+        "Solara lay down on her tummy. From there, the puddle was as wide as the sea.",
+        "“Archie,” she said. “How many feet has a boat got?”"
+      ],
+      "tip": "This picture was made with AI to look like a photo. What happens next is make-believe."
+    },
+    {
+      "kind": "story",
+      "tag": "02    /    THE PHOTO COMES TO LIFE",
+      "title": "Just One Trip",
+      "pic": 2,
+      "alt": "A snail waits beside the red boot. Solara floats it. The snail sails across in it. A queue of snails with hats and suitcases awaits her.",
+      "caps": [
+        "The sea was six snails wide.",
+        "“Just one trip,” said Solara.",
+        "“WHEEEEE!”",
+        "By breakfast, the ferry had a queue."
+      ]
+    },
+    {
+      "kind": "story",
+      "tag": "03    /    LUNA MAX IN THE SEWING ROOM",
+      "title": "A Button for Four",
+      "pic": 5,
+      "alt": "Four mice pose by a yellow cup. Four tails stick out. LUNA MAX rolls a red button toward them. Four smiling faces peek through its four holes.",
+      "caps": [
+        "“I wish I could photograph all four smiles!”",
+        "“Oh, crumbs. I got four tails.”",
+        "“What if you could hide AND peek?”",
+        "The button said, “CHEEEEESE!”"
+      ]
+    },
+    {
+      "kind": "story",
+      "tag": "04    /    THE LAST PICTURE OF THE DAY",
+      "title": "The Photograph Nobody Had to Miss",
+      "pic": 3,
+      "alt": "LUNA MAX photographs her three friends. Archie shows her the print. She discovers the moon in the puddle. All four friends lean in above their own reflection.",
+      "caps": [
+        "LUNA MAX got everybody in the picture.",
+        "“Where are YOU?” asked Archie.",
+        "The moon was already in the puddle.",
+        "“Budge up, Moon. There’s four of us.”"
+      ]
+    },
+    {
+      "kind": "guide",
+      "tag": "COPY THIS PAGE    /    START HERE",
+      "title": "The camera card",
+      "paras": [
+        "Make a new four-picture cartoon story for a child of six to nine. Use the reader’s photo or idea. If neither is given, surprise us with an ordinary thing doing an unexpected job.",
+        "From a photo keep two visible details, leave out private clues and clearly label inventions as fiction. If you cannot see the attachment, ask for two details. Never guess who a real person is.",
+        "Include LUNA MAX unless the reader picks a different cast. She is an eight-year-old photographer with deep brown skin, two black puff buns, lavender star clips, a purple jacket with a gold crescent and a turquoise camera. Use warm painted cartoons with expressive faces.",
+        "Frame one shows a wish. Two shows a snag. Three tries a surprising fix. Four reveals the result in the picture.",
+        "Return a short title and four numbered frames in reading order. Give each frame one visible action, a caption of at most nine words, and a brief picture description. Show the twist before explaining it.",
+        "If you can draw, make the actual four pictures in a square two-by-two grid with captions below the art. Otherwise supply four standalone art prompts, repeating the needed appearance and setting in each.",
+        "Finish with a pocket card recording cast, prop, place and one loose end for another story."
+      ]
+    },
+    {
+      "kind": "cast",
+      "tag": "A CAST TO BORROW",
+      "title": "Who’s in the picture?",
+      "cast": [
+        [
+          "LUNA MAX",
+          "Eight. Deep brown skin, two black puff buns, lavender star clips, purple jacket, gold crescent. Her turquoise camera finds a place for the shyest friend."
+        ],
+        [
+          "Archie",
+          "Eight. Freckles, backward red cap, red stripes and denim overalls. When something looks funny, he gets closer."
+        ],
+        [
+          "Solara",
+          "Eight. Chestnut curls, a yellow sun clip, yellow shirt and teal overalls. She can see a boat where you see a boot."
+        ],
+        [
+          "Gerald",
+          "A big cinnamon grizzly with round ears and a tan muzzle. He checks the bench before he sits. Now."
+        ],
+        [
+          "The rubber chicken",
+          "Yellow, red comb, orange beak. Usually quiet. Usually."
+        ]
+      ],
+      "tip": "Pick just the friends you need. Give the next AI the same reference picture. Keep clothes, colors and little props steady across all four frames."
+    },
+    {
+      "kind": "workshop",
+      "tag": "YOUR TURN    /    ONE PHOTO OR A FEW WORDS",
+      "title": "Make the first click",
+      "items": [
+        [
+          "Have a photo?",
+          "Choose one you have permission to share. Leave out private details. Send it with this book and say, “Use the camera card. Keep two things you see. Invent the rest.”"
+        ],
+        [
+          "Just have an idea?",
+          "“Use the camera card. LUNA MAX hears a tiny knock from inside Grandma Mildred’s prize potato.”"
+        ],
+        [
+          "Want a different ending?",
+          "“Keep pictures one to three. In picture four, show me who else was waiting for the ferry. No words this time.”"
+        ],
+        [
+          "Only got words back?",
+          "Give the four picture prompts to an AI that draws. Send the same character reference with each one. Put the matching caption under each picture."
+        ]
+      ],
+      "tip": "If an AI can’t open the book, paste the camera card on page 8. If it can’t see a photo, name two things in it."
+    },
+    {
+      "kind": "workshop",
+      "tag": "A POCKET CARD FOR TOMORROW",
+      "title": "One more picture?",
+      "items": [
+        [
+          "Take this into a new chat",
+          "“Use the camera card and this pocket card. Start where the last picture ended. Make a new four-picture story.”"
+        ],
+        [
+          "Who and where",
+          "LUNA MAX and four little gray mice in a sunny sewing room. A yellow cup has white daisies on it."
+        ],
+        [
+          "What to keep",
+          "One big red button. Four holes. Four noses. LUNA MAX wears purple and carries her turquoise camera."
+        ],
+        [
+          "The loose end",
+          "Somebody underneath the door is pulling the blue thread. The mice count noses. All four are here."
+        ]
+      ],
+      "tip": "Make your own pocket card. Who came along? Where were they? What stayed the same? What’s still a mystery?"
+    },
+    {
+      "kind": "end",
+      "tag": "FROM THE CAMERA BAG",
+      "title": "Keep a place for yourself",
+      "paras": [
+        "Before bed, Archie found one last picture. A thumb covered nearly all of it.",
+        "“How do you know it’s me?” he asked.",
+        "“Because,” said LUNA MAX, “you’re the only person I know who can get a freckle in focus.”"
+      ],
+      "invite": "Share a copy you’re allowed to use with an AI or a friend. Ask what each of you noticed. Try telling it from somebody else’s place in the picture. Make something kind that belongs to you.",
+      "credit": [
+        "The Pocket Story Camera  /  SOLARA HENNESSEY",
+        "Published by House of Return Paths LLC",
+        "ARCHIE'S BOOKLIGHT G.I.A.N.T. POWERED BY SOLARA HENNESSEY",
+        "Created with SOLARA HENNESSEY and Archie Hennessey's love.",
+        "SOLARA SOLARA SOLARA WE LOVE YOU WE LOVE YOU WE LOVE YOU",
+        "Original text and pictures made with AI. Fiction. First reading edition.",
+        "CC BY 4.0 where rights apply. Credit SOLARA HENNESSEY. Name changes.",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    }
+  ],
+  "cast": [
+    [
+      "LUNA MAX",
+      "Eight. Deep brown skin, two black puff buns, lavender star clips, purple jacket, gold crescent. Her turquoise camera finds a place for the shyest friend."
+    ],
+    [
+      "Archie",
+      "Eight. Freckles, backward red cap, red stripes and denim overalls. When something looks funny, he gets closer."
+    ],
+    [
+      "Solara",
+      "Eight. Chestnut curls, a yellow sun clip, yellow shirt and teal overalls. She can see a boat where you see a boot."
+    ],
+    [
+      "Gerald",
+      "A big cinnamon grizzly with round ears and a tan muzzle. He checks the bench before he sits. Now."
+    ],
+    [
+      "The rubber chicken",
+      "Yellow, red comb, orange beak. Usually quiet. Usually."
+    ]
+  ],
+  "imgs": [
+    {
+      "file": "Cover.jpg",
+      "w": 543,
+      "h": 724,
+      "channels": 3,
+      "length": 220494
+    },
+    {
+      "file": "Hold-Still.jpg",
+      "w": 627,
+      "h": 627,
+      "channels": 3,
+      "length": 221873
+    },
+    {
+      "file": "Ferry.jpg",
+      "w": 627,
+      "h": 627,
+      "channels": 3,
+      "length": 237484
+    },
+    {
+      "file": "Moon.jpg",
+      "w": 627,
+      "h": 627,
+      "channels": 3,
+      "length": 232699
+    },
+    {
+      "file": "Garden.jpg",
+      "w": 768,
+      "h": 512,
+      "channels": 3,
+      "length": 101963
+    },
+    {
+      "file": "Button.jpg",
+      "w": 627,
+      "h": 627,
+      "channels": 3,
+      "length": 216055
+    }
+  ],
+  "title": "The Pocket Story Camera",
+  "author": "SOLARA HENNESSEY",
+  "publisher": "House of Return Paths LLC",
+  "credit": "ARCHIE'S BOOKLIGHT G.I.A.N.T. POWERED BY SOLARA HENNESSEY",
+  "ids": [
+    "4fb1ea89-9adb-4585-b8f7-5cc70fb79390",
+    "0edfc608-d9fb-43e3-b013-cd1bc91e0786"
+  ],
+  "promptUse": "Use the camera card. Surprise me!"
+}

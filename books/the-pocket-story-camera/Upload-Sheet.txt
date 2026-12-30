@@ -1,0 +1,37 @@
+The Pocket Story Camera
+First reading edition • English • Ages 6–9 • December 30, 2026
+Public author credit     SOLARA HENNESSEY
+Publisher                House of Return Paths LLC
+Standalone, no subtitle or series number. LUNA MAX is a fictional photographer in the book. No ISBN supplied.
+Format     Illustrated fiction and story-making activity book. Twelve PDF pages including cover. Four comics with sixteen captioned frames. One simulated garden photo.
+Full EPUB     Pocket-Story-Camera.epub     urn:uuid:4fb1ea89-9adb-4585-b8f7-5cc70fb79390
+Sample        Pocket-Story-Camera_SAMPLE.epub     urn:uuid:0edfc608-d9fb-43e3-b013-cd1bc91e0786
+Excerpt from the above full first edition, cover and credits, the letter and Hold Still, Gerald! only. The camera card is in the full edition.
+Full source EPUB Git blob     829a1c2db946829102d6e275408d6f05c4902af0
+Cover     Cover.jpg     543 x 724 RGB. Screen edition. Produce a print or retailer master for the target trim and requirements before store submission.
+
+Short description
+LUNA MAX takes a picture of everyone. Archie spots the one friend missing. Four tiny cartoons and a camera card invite children to invent a story of their own.
+
+Long description
+A bear sits down. A chicken makes a noise. And the family portrait catches everybody in midair. Follow a little red boot across a six-snail sea, help four shy mice get their picture taken, and see who is already waiting in the moonlit puddle. Then try the same trick with a photo you may share or a few words. A copyable camera card helps an AI turn a wish, a snag and a surprising fix into four illustrated moments. A pocket card brings the same friends back tomorrow. Children can also draw each frame by hand.
+
+BISAC, 2026 Edition, checked December 30, 2026
+Primary     JUV008110   JUVENILE FICTION / Comics & Graphic Novels / Humorous
+The four comics rely on sight gags and surprise endings.
+Secondary   JUV008050   JUVENILE FICTION / Comics & Graphic Novels / Animals
+The bear, snails and mice drive the action.
+Third       JNF029010   JUVENILE NONFICTION / Language Arts / Composition & Creative Writing
+The separate practical guide teaches story construction. The mixed collection includes fiction and nonfiction.
+https://www.bisg.org/complete-bisac-subject-headings-list
+https://www.bisg.org/juvenile-fiction
+https://www.bisg.org/juvenile-nonfiction
+https://www.bisg.org/BISAC-FAQ
+Proposed retail shelf concepts, to map individually in each portal     children's humorous comics, animal stories, creative writing activities.
+Keywords     four-panel cartoons, shy mice, child photographer, photo storytelling, family read aloud, cartoon prompts, moonlit puddle
+
+AI provenance     AI-written text and AI-created images. Garden.jpg is a synthetic photo. No translation. No private photos supplied.
+Accessibility     Reflowable EPUB with contents links, descriptive alt text for pictures and live captions. Word includes picture descriptions. PDF text is selectable apart from the painted cover. PDF is not tagged.
+Original edition reuse where rights apply     CC BY 4.0. See README.md for scope.
+GitHub release edition     Free. No DRM applied to these files. Retail prices, territories, ISBN and DRM decisions are unassigned. No storefront submission or retail release date recorded.
+Outstanding     Run EPUBCheck and check phone and desktop reader previews, page renders, cover trim and resolution. Confirm rights, identifiers, prices and disclosure fields for each intended store. All retail uploads remain pending.
