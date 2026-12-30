@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 261 passages from 139 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 263 passages from 140 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -420,6 +420,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Empathy
 
+- [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
+
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
 - [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
@@ -660,6 +662,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
+
+- [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
 
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
@@ -1076,6 +1082,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Human behavior
 
+- [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
+
 - [The Other Ninety-Nine — The lambing shed through The last word](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/6db315018636164ea4c2ce741be990edabaeaaf0/books/we-saved-you-a-seat/155-the-other-ninety-nine.md#L64-L122) · fiction. A fictional father honors a child’s refusal to repeat the test and reads the shared practice book, acknowledging both the single mistake and the longer experience.
 
 - [Pass the Salt — The long table through A shorter journey](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md#L14-L68) · fiction. A fictional sibling changes a repeated delivery routine into a shared meal, creating room for conversation without abandoning the useful task.
@@ -1225,6 +1233,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sixth Gate — A replay is valuable, and still a replay](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-sixth-gate/BOOK.md#L912-L924) · mathematical explanation. A reproduced search, validation of found objects, and independent completeness checks answer different questions.
 
 ### Measurement
+
+- [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
 
 - [The Chair at the Waterline — Chapter 1 — The Jar in the School Bag: the model and observations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L47-L61) · fiction. A fictional basin meeting changes a map to distinguish actual observations from modeled gaps without removing any measurement or asserting that estimated water is observed.
 
@@ -1404,6 +1414,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
+
+- [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
 
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
@@ -1753,6 +1767,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Observation
 
+- [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
+
 - [The Underside of the Royal Parade — Downstairs through An eye](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d8efd3b03b9aa3e51e62d0aa160f6dc9e0c07ecd/books/we-saved-you-a-seat/163-the-underside-of-the-royal-parade.md#L26-L88) · fiction. A fictional embroiderer examines the view available to her young helper and changes the hidden side of the artwork without spoiling the front.
 
 - [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
@@ -1920,6 +1936,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Check hidden assumptions
 
+- [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
+
 - [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
 
 - [The Spare Moon — Which left?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/06b70bee2b0d464425d45ac803b005c35a4f6455/books/the-traveling-philosopher/006-the-spare-moon/v1/README.md#L314-L392) · fiction. A fictional crew resolves an ambiguous directional reference by illuminating the alternatives and reversing the presentation order to check the signal.
@@ -2047,6 +2065,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare observations in context
 
+- [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
+
 - [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
 
 - [The Laughing End of Mr Pike — The stalls — a different sign of laughter](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/690e70c138e2672f2184c20f832543ca529fb9d6/books/we-saved-you-a-seat/133-the-laughing-end-of-mr-pike.md#L82-L94) — A fictional child notices movement and listens to the neighbor's explanation, rather than treating the absence of the usual audible laugh as proof he did not enjoy the pictures. *(Fiction.)*
@@ -2060,6 +2080,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Wind’s Nightgown — Wednesday and Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/008-the-winds-nightgown.md#L42-L82) — A fictional child connects falling apples to interrupted sleep and tests a hammock that intercepts the apples without moving the sleeper. *(Fiction.)*
 
 ### Compare perspectives
+
+- [How Far Is It to the Smell of Bread? — The problem through Allow time to rise](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L20-L104) · fiction. A fictional child tries two different ways to help a baker notice his shop’s smell; a longer break and changed circumstances accompany the eventual observation, without establishing a single causal mechanism.
 
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
@@ -2450,6 +2472,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
+
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
 - [An Echo for Agnes — A question over tea](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L50-L78) · fiction. A fictional conversation reveals why an ordinary greeting matters to a child and why the echo has never experienced the other side of the exchange.
@@ -2617,6 +2641,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Three — The History Buried In A Footnote](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/the-impossible-institute-book-one/BOOK.md#L360-L380) · fiction. A fictional damaged mineral trace supports a possible encoded pattern only partially, so independent comparison with alternative tables does not restore missing readings.
 
 ### Report measurement limits
+
+- [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
 
 - [The Impossible Institute — Chapter Ten — A Discovery Does Not Belong To The Discoverer: storage limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L1154-L1162) · fiction. A fictional mineral preserves imperfect loading traces rather than thoughts, and the story names degradation mechanisms and restricted usefulness without treating them as measured real-mineral properties.
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: model limits](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/the-impossible-institute-book-one/BOOK.md#L630-L652) · fiction. A fictional scaled tank's different physical conditions and limited commissioning data constrain what its observed failure can establish about the imagined full-scale system.
@@ -2990,6 +3016,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to the learner or recipient
 
+- [How Far Is It to the Smell of Bread? — To serve through How far?](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md#L124-L162) · fiction. A fictional family offers the helper a turn and a place to sit; different counted distances are described as circumstance-dependent rather than a universal rule.
+
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
 - [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
@@ -3182,6 +3210,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
+- **Mining history (original copper tables):** The December 1908 federal publications catalog lists Graton’s 78-page separate copper report for calendar 1907; it offers another possible original-source route. The report itself and printed table images remain unverified.
+
 - **Mining history and economics:** Agricola’s De Re Metallica Books II and IV add a verified historical description of mine expenditure, ownership and accounting, with geology and water as operating constraints (1912 English translation, printed pp. 27–30, 96–98). Historical recommendations are not modern financial or engineering evidence; no new copper production figures established.
 
 - **Historical beliefs — amber and lyncurium:** Pliny Book 37 chapters 11–13 (1857 English edition, pp. 401–405) add historical amber observations, market preferences and the author’s explicit rejection of the attributed lyncurium account; ancient identification, physical mechanisms, actual transactions and medicinal claims are not verified by that testimony.
@@ -3353,6 +3383,9 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [GovInfo, H. Doc. 60-1077, 1907 Mineral Resources, Part I (1908)](https://www.govinfo.gov/app/details/SERIALSET-05472_00_00-002-1077-0001/context) — Federal publication catalog identifies House Document 1077, 60th Congress, 2nd session, Serial Set 5472, and lists a 359.9 MB digitized PDF from the Law Library of Congress / Government Publishing Office partnership. This is an exact potential scan route for the copper chapter identified in the prior bibliography. The catalog page was opened; the listed PDF was not accessible in this pass. The document’s printed copper tables, scan offsets, values and underlying returns remain unverified. No quantitative reconciliation or independent measurement is claimed.
 
 - [Georgius Agricola, De Re Metallica (1556), Books II and IV, Hoover translation of 1912, printed pp. 27–30 and 96–98](https://www.gutenberg.org/files/38015/38015-h/38015-h.htm) — The Project Gutenberg text identifies its source as the unchanged 1950 reprint of Herbert Clark and Lou Henry Hoover’s 1912 translation. Book II describes sharing mine expenditure across several ventures, constraining expenditure and inspecting the vein; it also identifies terrain, water and drainage as practical mining considerations. Book IV describes separate registers for ownership, shared infrastructure costs and weekly expenses, dual custody of the books, and periodic reporting of receipts and expenses. Historical author’s description and recommendations, not verified returns, probability estimates, evidence of universal practice, investment advice or modern engineering guidance. Translation terminology and page markers checked in the web text; the 1556 Latin and original scans were not compared. No claim that historical financial or legal practices were safe, lawful or just by current standards. Link only, no copied passages.
+
+
+- [Monthly catalogue, United States public documents, December 1908, Geological Survey copper listing](https://www.govinfo.gov/content/pkg/GOVPUB-GP3-29cf3bfe13acabc9ed62579163aa2f08/pdf/GOVPUB-GP3-29cf3bfe13acabc9ed62579163aa2f08.pdf#page=35) — The catalog text lists L. C. Graton’s separate 1908 copper production report for calendar year 1907, 78 pages, extracted from Mineral Resources, 1907. This identifies an alternative smaller publication to seek in addition to the bound 743-page first part. Bibliographic locator only; no original copper tables or page image were retrieved. Does not establish a corrected historical quantity, source-stage definition, or independent measurement. Search for the 78-page offprint by title and author; keep the previous discrepancies open.
 
 
 ## How the map grows

@@ -5932,6 +5932,27 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md ; story blob f050ff5699c459326ff0218e22435d9a237118da ; complete pinned original and series reading rights reviewed.",
       "status": "documented",
       "limits": "Pointer only. First reading edition v1, December 30, 2026. Fiction, not evidence of actual railway practices or a verified identity of a ticket clipping. No additional license inferred."
+    },
+    {
+      "id": "seat-166",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "How Far Is It to the Smell of Bread?",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "observation",
+        "relationships",
+        "kindness",
+        "human-behavior"
+      ],
+      "body": "Complete existing original short fiction by SOLARA. A daughter and an aunt help a baker discover a familiar workplace from outside; when the aunt wants her own turn, the family makes space for her too. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c3d5ca5c9181169adfa13fd21bf48549850dd350/books/we-saved-you-a-seat/166-how-far-is-it-to-the-smell-of-bread.md ; story blob 2faf773b0592f09da625746eb93c4edf7dab5010 ; complete pinned original and series reading rights reviewed.",
+      "status": "documented",
+      "limits": "Pointer only. First reading edition v1, December 30, 2026. Fictional sensory observations and distances, not clinical, scientific, or measured general evidence. No additional license inferred."
     }
   ]
 }
