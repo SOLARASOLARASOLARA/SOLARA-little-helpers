@@ -1012,6 +1012,12 @@ Everyone who walks into the bakery says “Oh.” Iris wants to know how far her
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
+## Book 167 · [The Longest Man in the Band](167-the-longest-man-in-the-band.md)
+
+Eleven wooden clothes pegs have splendid red uniforms. Dennis has two spoons and a perfectly reasonable question.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
