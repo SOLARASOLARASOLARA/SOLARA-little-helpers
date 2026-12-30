@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "273 verified passage pointers from 143 books; not exhaustive",
+  "coverage": "275 verified passage pointers from 144 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -6171,6 +6171,51 @@
       "teaches": "A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140"
+    },
+    {
+      "id": "seat-170-bookmark",
+      "book": "Where I Left the Goose",
+      "section": "Page sixty-three through Two Thursdays later",
+      "path": "books/we-saved-you-a-seat/170-where-i-left-the-goose.md",
+      "source_commit": "7c24c508686b552930a0ab5b167bc26c28417207",
+      "start_line": 24,
+      "end_line": 86,
+      "subjects": [
+        "Fiction",
+        "Memory",
+        "Provenance",
+        "Accessibility"
+      ],
+      "lessons": [
+        "Preserve source lineage",
+        "Adapt to the learner or recipient",
+        "Find prior work"
+      ],
+      "teaches": "A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86"
+    },
+    {
+      "id": "seat-170-shared-reading",
+      "book": "Where I Left the Goose",
+      "section": "Page ninety-two",
+      "path": "books/we-saved-you-a-seat/170-where-i-left-the-goose.md",
+      "source_commit": "7c24c508686b552930a0ab5b167bc26c28417207",
+      "start_line": 88,
+      "end_line": 122,
+      "subjects": [
+        "Fiction",
+        "Relationships",
+        "Learning"
+      ],
+      "lessons": [
+        "Practice kindness",
+        "Learn from unexpected teachers",
+        "Compare perspectives"
+      ],
+      "teaches": "A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122"
     }
   ],
   "pending_topics": [

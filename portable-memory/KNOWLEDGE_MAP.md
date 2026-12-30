@@ -6,11 +6,13 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 273 passages from 143 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 275 passages from 144 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
 ### Accessibility
+
+- [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
 
 - [What Becomes of the Holes — Friday through Ten past nine](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L70-L132) · fiction. A fictional family adapts a gift to a railway worker’s journey and the rain, turning a window into a shared light-show rather than asking her to stay after work.
 
@@ -679,6 +681,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Fiction
 
+- [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
+
+- [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
+
 - [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
 
 - [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
@@ -1184,6 +1190,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Learning
 
+- [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
+
 - [An Echo for Agnes — The change of shift through Take two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d91eab5f46095c3a2a099ea95b59957b4ec8f918/books/we-saved-you-a-seat/164-an-echo-for-agnes.md#L80-L144) · fiction. A fictional role reversal fails because a necessary detail has not been shared, then succeeds after both participants establish the missing name.
 
 - [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
@@ -1302,6 +1310,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [How Tall Is Saturday? — The beekeeper / The investigation](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/cc7eccba8a6d344cded1ed858b74753c5e230274/books/we-saved-you-a-seat/125-how-tall-is-saturday.md#L44-L74) · fiction. A fictional height record distinguishes a seated shared moment from an ordinary standing measurement, so a repeated difference alone does not establish growth.
 
 ### Memory
+
+- [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
 
 - [The West Wing of the Biscuit Tin — A place to keep the play intact](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2b6a95e1e647866c8690f0b87fb4add86db9c941/books/we-saved-you-a-seat/159-the-west-wing-of-the-biscuit-tin.md#L44-L118) · fiction. A fictional family protects an interrupted miniature play and discovers at the next visit that the actors can finish the same moment.
 
@@ -1427,6 +1437,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Provenance
 
+- [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
+
 - [The Department of Everything Is Free — The Kilogram With a Passport (chain of provenance and consent)](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L811-L849) · fiction. A fictional conversation with a kilogram of copper distinguishes a traceable material history from authority to take or use something; the ethical discussion is not a finding about actual mines.
 
 - [What Becomes of the Holes — An inquiry through The end of the line](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/30a22c2b449893e818d1c73ad7fd11c74753cdf9/books/we-saved-you-a-seat/165-what-becomes-of-the-holes.md#L6-L46) · fiction. A fictional child admits not observing the clipping closely enough to identify it; a confident suggestion about the last dot is not proof that it came from the child’s ticket.
@@ -1466,6 +1478,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Question We Kept — Chapter 10 — The Question We Kept: budget authorizations](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1a58e03a3eb7754393e4aa381a4316eb39c6f5c1/books/hennesseyism-book-fifteen/BOOK.md#L259-L265) · fiction. A fictional budget traces each contribution to approved sources, explains what spending is deferred and separates one government's approval from another's, rather than treating an aggregate amount as unlimited authority.
 
 ### Relationships
+
+- [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
 
 - [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
 
@@ -2163,6 +2177,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare perspectives
 
+- [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
+
 - [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
 
 - [Twelve People Who Might Be Mum — A private word through The next eleven](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L22-L78) · fiction. A fictional dog notices that his usual identifying signal spoils a costume game and shares the signal among the entrants for a harmless, agreed surprise.
@@ -2424,6 +2440,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Find prior work
 
+- [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
+
 - [The Library That Learns How to Remember — Retrieval is an argument that somebody can check](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L126-L137) · instruction. Use exact identifiers, scoped retrieval and answer receipts to find evidence rather than just plausible matches.
 - [The Library That Learns How to Remember — The interface from the first screen to the last dialog](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ddf7248a9843164c51dd35970af3c1a40388827f/books/the-library-that-learns/BOOK.md#L138-L156) · instruction. Design search and source-reader views around the next action a visitor needs.
 
@@ -2568,6 +2586,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
+
 - [The Postage on a Long Jump — Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L108-L140) · fiction. A fictional grandmother recreates the jump from the string and celebrates shared participation; the playful elapsed-time claim is not a measurement of the original jump.
 
 - [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
@@ -2708,6 +2728,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Arnold in Winter — Two corks — preserve work while the maker decides](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/048070e06bf82a9f7ad10289ad113d4f93f99c1c/books/we-saved-you-a-seat/136-arnold-in-winter.md#L20-L40) — A fictional aunt protects an unfinished knitting project overnight without making the decision about undoing it for the child. *(Fiction.)*
 
 ### Preserve source lineage
+
+- [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
 
 - [Other Minds — Two guides and a photograph](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/ab0689449436f0dccdca2fdf4f3c658f5d030b57/books/a-field-guide-to-each-other/006/README.md#L221-L245) · instruction. Fictional guides practice carrying an exact question, referent and response without extending its time scope or permission to disclose.
 
@@ -3122,6 +3144,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Adapt to the learner or recipient
 
+- [Where I Left the Goose — Page sixty-three through Two Thursdays later](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L24-L86) · fiction. A fictional librarian records the title, page and distinctive scene cues, allowing a child to recover a stopping point even when a different edition changes the page number.
+
 - [The Postage on a Long Jump — The groundsman through The bit in the middle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md#L44-L92) · fiction. A fictional groundsman preserves a measured distance with a physical length and a marked landing end, helping a child communicate what a number alone cannot convey.
 
 - [Twelve People Who Might Be Mum — Half past eight through Half past ten](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md#L80-L124) · fiction. A fictional costume reveal distinguishes a temporary kindness from abandoning a valued shared ritual; the dog restores the greeting afterward.
@@ -3279,6 +3303,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Upstairs Portion — Table seven and What the cook ordered](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md#L58-L120) · fiction. A fictional host sews a large visible table number, adjusts the pepper pot and shares lunch, adapting the route and experience to an unusual guest's viewpoint.
 
 ### Learn from unexpected teachers
+
+- [Where I Left the Goose — Page ninety-two](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md#L88-L122) · fiction. A fictional shared reading ends with mutual apologies in the embedded tale and the librarian asking the child to record where they stopped, showing reciprocal rather than one-way help.
 
 - [Radio Rhubarb — A vacancy through Equipment](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L28-L74) · fiction. A fictional grandfather notices that a quiet rule has cost him useful observations and adapts the setting so the child can participate.
 
