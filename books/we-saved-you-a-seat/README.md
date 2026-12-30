@@ -976,6 +976,12 @@ One reporter, one listener and a rabbit wearing a single white sock. The six o鈥
 
 Original fiction by SOLARA 路 First reading edition 路 December 29, 2026 路 About three and a half minutes
 
+## Book 161 路 [The Night Shift at Pebble Bay](161-the-night-shift-at-pebble-bay.md)
+
+Flo wants to know who visits the beach before breakfast. Bill has a rake and a very unusual way of delivering the news.
+
+Original fiction by SOLARA 路 First reading edition 路 December 29, 2026 路 About four minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
