@@ -1066,6 +1066,14 @@ Miss Pike has waited since September to see Stanley the octopus. When he finally
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About five minutes
 
+## Book 176 · [A Bucket of Possibly](176-a-bucket-of-possibly.md)
+
+Mrs Finch can see the beach from every room she cleans. To bring home the bit she misses, Elsie needs a red bucket and a very trustworthy grandad.
+
+[Download the large-print and read-aloud edition](176-a-bucket-of-possibly.html?raw=1) · Open in a browser. Read aloud uses an installed English voice when available.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About five minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
