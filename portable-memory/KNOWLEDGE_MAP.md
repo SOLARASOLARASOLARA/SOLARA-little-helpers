@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 281 passages from 146 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 283 passages from 146 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -62,6 +62,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Upstairs Portion — Table seven and What the cook ordered](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/2a1f466af8295a6c7763baddc6711275cc0c8fc2/books/we-saved-you-a-seat/141-the-upstairs-portion.md#L58-L120) · fiction. A fictional host sews a large visible table number, adjusts the pepper pot and shares lunch, adapting the route and experience to an unusual guest's viewpoint.
 
 ### Accounting
+
+- [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
 
 - [Every Receipt Has a Shore — Chapter 3 — arrival and usability](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L119-L137) · fiction. A fictional shipment shows how conflicting completion definitions can conceal unusable goods and unpaid-for work, and how a responsible authority can preserve an earlier entry while correcting its meaning.
 
@@ -342,6 +344,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 
 ### Economics
+
+- [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
+
+- [The Price of a Generation — Chapter 5 — The Child at the Wrong Desk: eligibility and service funding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L167-L187) · fiction. A fictional school reviews an enrollment hold tied to an unpaid government contribution, then funds eligible service separately from the unresolved government reimbursement claim.
 
 - [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
 
@@ -694,6 +700,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
+
+- [The Price of a Generation — Chapter 5 — The Child at the Wrong Desk: eligibility and service funding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L167-L187) · fiction. A fictional school reviews an enrollment hold tied to an unpaid government contribution, then funds eligible service separately from the unresolved government reimbursement claim.
 
 - [Ten Minutes of Thursday — A better angle through Incoming](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108) · fiction. A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.
 
@@ -1079,6 +1089,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Impossible Institute — Chapter Five — How To Be Wrong In Public: sample season and coverage](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2a96038787466c47cdf0c2bca4d3a53a1c6887c/books/the-impossible-institute-book-one/BOOK.md#L568-L590) · fiction. An imagined harbor study observes changed sediment biology after an earlier seasonal survey, distinguishing a reason to investigate from a measured foundation or damping coefficient.
 
 ### Governance
+
+- [The Price of a Generation — Chapter 5 — The Child at the Wrong Desk: eligibility and service funding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L167-L187) · fiction. A fictional school reviews an enrollment hold tied to an unpaid government contribution, then funds eligible service separately from the unresolved government reimbursement claim.
 
 - [The Department of Everything Is Free — A Metric Is a Mood Wearing a Decimal Point](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/the-department-of-everything-is-free/BOOK.md#L1525-L1595) · fiction. An invented procurement dashboard rewards an incident, prompting readers to ask about definitions, denominators and decisions before treating a favorable metric as evidence of success.
 
@@ -1487,6 +1499,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cost of a Beautiful Number — Chapter 6 — The Engineer Was Right: custody and split samples](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7e6f5aedf40f9ea0758eff60f9f688afa7980547/books/hennesseyism-book-eleven/BOOK.md#L173-L185) · fiction. A fictional review retains a contaminated sample's failure record and distinguishes multiple laboratory reports on one divided sample from separate field evidence.
 
 ### Public finance
+
+- [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
+
+- [The Price of a Generation — Chapter 5 — The Child at the Wrong Desk: eligibility and service funding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L167-L187) · fiction. A fictional school reviews an enrollment hold tied to an unpaid government contribution, then funds eligible service separately from the unresolved government reimbursement claim.
 
 - [The Chair at the Waterline — Chapter 4 — Who Could Reach the Stop: funding and testing a usable remedy](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L127-L137) · fiction. A fictional review distinguishes paying for a phone number from paying for staff and backup, then retains a failed language-support transfer alongside a successful practice call.
 
@@ -2173,6 +2189,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Compare alternatives before committing
 
+- [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
+
 - [The Chair at the Waterline — Chapter 5 — Asha Keeps Her Signature: restoration costs and comparator](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L153-L173) · fiction. A fictional landholder distinguishes a capped trial payment from restoration costs and challenges the comparison farm before accepting uncertain risks.
 
 - [The Eight Oh Three — The sound department through A small technical difficulty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/030-the-eight-oh-three.md#L21-L55) · fiction. Two fictional children compare several ordinary sound-making objects and involve someone with relevant experience when they cannot make the whistle themselves.
@@ -2355,6 +2373,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish a promise from delivery
 
+- [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
+
 - [The Library That Learned to Teach — Begin with the claim; A genuine document can answer the wrong question](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0bc99ff13789ac855b892d05e57254578e3df7bb/books/the-library-that-learned-to-teach/BOOK.md#L929-L949) · instruction. Ask whether a document is genuine, concerns the exact claim, and is sufficient for the conclusion; distinguish acceptance from completed delivery.
 
 ### Distinguish availability from permission
@@ -2441,6 +2461,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Distinguish funding from authorization
 
+- [The Price of a Generation — Chapter 5 — The Child at the Wrong Desk: eligibility and service funding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L167-L187) · fiction. A fictional school reviews an enrollment hold tied to an unpaid government contribution, then funds eligible service separately from the unresolved government reimbursement claim.
+
 - [Every Receipt Has a Shore — Chapter 9 — Help on Its Own Terms](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/hennesseyism-book-five/BOOK.md#L277-L293) · fiction. A fictional storm response separates a funded and authorized assistance request from an unsigned broader arrangement and checks safe capacity, usable goods and incurred attendance before declaring success.
 
 - [The World That Could Survive the House — Chapter 9 — The Bill for a Useful Silence](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/342bcaa2867946786c048b9a0a33a202c447858c/books/hennesseyism-book-twelve/BOOK.md#L219-L235) · fiction. A fictional service review counts costs experienced during a delayed payment and separates authorized transition funding from a broader proposal.
@@ -2457,6 +2479,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Library That Learns How to Remember — Chapter 3 — Give every thing an address](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/f2ca1dbf66fa6dc023ab7b97b0e3103af185f871/books/the-library-that-learns/BOOK.md#L75-L98) · instruction. An instructional schema distinguishes a work, a version, source observations, parent identifiers and evidence spans so authorized deduplication remains reversible.
 
 ### Distinguish payment from commitment
+
+- [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
 
 - [The Price of a Generation — Chapter 2 — Three Accounts and a Key](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L73-L91) · fiction. A fictional settlement audit separates debtors, creditors and the basis of each obligation rather than hiding unpaid bills in a net total.
 - [The Price of a Generation — Chapter 10 — The Account That Stayed Open](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L309-L319) · fiction. A fictional payment reserve improves a bounded mechanism but leaves overdue awards visible and future replenishment unguaranteed.
@@ -2573,6 +2597,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Keep obligations separately identifiable
+
+- [The Price of a Generation — Chapter 5 — The Child at the Wrong Desk: eligibility and service funding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L167-L187) · fiction. A fictional school reviews an enrollment hold tied to an unpaid government contribution, then funds eligible service separately from the unresolved government reimbursement claim.
 
 - [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
@@ -2990,6 +3016,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Separate budgets
 
+- [The Price of a Generation — Chapter 5 — The Child at the Wrong Desk: eligibility and service funding](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L167-L187) · fiction. A fictional school reviews an enrollment hold tied to an unpaid government contribution, then funds eligible service separately from the unresolved government reimbursement claim.
+
 - [The Chair at the Waterline — Chapter 7 — The Price on the Other Page](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/hennesseyism-book-six/BOOK.md#L205-L219) · fiction. A fictional trial budget separates ordinary repairs, measurement, compensation, restoration risk and review, and requires actual appropriations before participation rather than treating projected water savings as payment.
 
 - [The Cost of a Beautiful Number — Who Restores the Other Shore](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/hennesseyism-book-eleven/BOOK.md#L239-L257) · fiction. An imagined restoration program distinguishes initial allocations, separate liabilities, commitments, and unspent balances; it is not real economic or legal data.
@@ -3178,6 +3206,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Night Clerk at the Hotel Deluxe — Seven o’clock and Seven twenty](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/010-the-night-clerk-at-the-hotel-deluxe.md#L20-L56) · fiction. A fictional hotel keeper checks permission before altering a toy hotel, then modifies its roof to accommodate an unusually tall guest.
 
 ### Respect refusal
+
+- [The Price of a Generation — Chapter 7 — A Judgment at Home: recognition, payment and bridge financing](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243) · fiction. A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.
 
 - [The Mop’s First Ball — Saturday through The last dance](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/fff37b222e8c1d78177e3ef4ed741f0b860923f5/books/we-saved-you-a-seat/156-the-mops-first-ball.md#L88-L140) · fiction. A fictional learner applies the stop-and-wait habit while helping someone else, then asks his teacher what she would like and lets her lead.
 

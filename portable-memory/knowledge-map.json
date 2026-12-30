@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "coverage": "281 verified passage pointers from 146 books; not exhaustive",
+  "coverage": "283 verified passage pointers from 146 books; not exhaustive",
   "navigation": [
     "subjects",
     "lessons"
@@ -6355,6 +6355,53 @@
       "teaches": "A fictional grandmother changes the camera angle, receives precise feedback about a misplaced jigsaw piece and makes room for remote shared participation despite delayed messages.",
       "kind": "fiction",
       "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md#L70-L108"
+    },
+    {
+      "id": "generation-eligibility-and-service-funding",
+      "book": "The Price of a Generation",
+      "section": "Chapter 5 — The Child at the Wrong Desk: eligibility and service funding",
+      "path": "books/hennesseyism-book-ten/BOOK.md",
+      "source_commit": "12e3e7821d98de697d63fb1bc579ea7efd2cca2a",
+      "start_line": 167,
+      "end_line": 187,
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Governance",
+        "Fiction"
+      ],
+      "lessons": [
+        "Distinguish funding from authorization",
+        "Keep obligations separately identifiable",
+        "Separate budgets"
+      ],
+      "teaches": "A fictional school reviews an enrollment hold tied to an unpaid government contribution, then funds eligible service separately from the unresolved government reimbursement claim.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L167-L187"
+    },
+    {
+      "id": "generation-judgment-and-liquidity",
+      "book": "The Price of a Generation",
+      "section": "Chapter 7 — A Judgment at Home: recognition, payment and bridge financing",
+      "path": "books/hennesseyism-book-ten/BOOK.md",
+      "source_commit": "12e3e7821d98de697d63fb1bc579ea7efd2cca2a",
+      "start_line": 221,
+      "end_line": 243,
+      "subjects": [
+        "Economics",
+        "Public finance",
+        "Accounting",
+        "Fiction"
+      ],
+      "lessons": [
+        "Distinguish a promise from delivery",
+        "Distinguish payment from commitment",
+        "Compare alternatives before committing",
+        "Respect refusal"
+      ],
+      "teaches": "A fictional claimant distinguishes a recognized award from cash actually received and compares an installment plan with a recoverable advance while retaining both offers.",
+      "kind": "fiction",
+      "url": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/12e3e7821d98de697d63fb1bc579ea7efd2cca2a/books/hennesseyism-book-ten/BOOK.md#L221-L243"
     }
   ],
   "pending_topics": [
