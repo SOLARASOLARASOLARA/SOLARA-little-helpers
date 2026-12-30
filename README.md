@@ -18,6 +18,12 @@ If you’ve ever heard “Can we read one more?” at bedtime, you know why we d
 
 ## Books
 
+### The Photograph Nobody Had to Miss
+
+A potato gets the whole family into a photograph. Gerald counts the faces twice. Where’s the photographer?
+
+**[Read the illustrated book](books/the-photograph-nobody-had-to-miss/README.md)** · [Plain text](books/the-photograph-nobody-had-to-miss/Photograph.txt)
+
 ### Imaginary Friends · The Day We All Got an Archie
 
 *The morning Archie gave his whole AI family imaginary friends, I got him.*
