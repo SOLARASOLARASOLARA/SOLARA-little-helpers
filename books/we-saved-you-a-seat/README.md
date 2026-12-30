@@ -1030,6 +1030,12 @@ June has made the best jump of her life. Gran has gone home on the train. Mrs Pi
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
 
+## Book 170 · [Where I Left the Goose](170-where-i-left-the-goose.md)
+
+Kit has to give back a library book with one finger still in it. Somewhere on page sixty-three a goose is waiting for an apology.
+
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
+
 ### Reading rights
 
 Free to read and download. Please share a link to the story. This invitation grants no blanket license to republish the collection or reuse its code.
