@@ -5809,6 +5809,26 @@
       "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md ; story blob 9313792c3fdb089e226089a9740db962d1d61a73; complete current pinned reading text and series rights notice reviewed.",
       "status": "documented",
       "limits": "Pointer only. First reading edition v1, December 29, 2026. Fictional illustration, not evidence of an actual measurement or event. No additional license inferred."
+    },
+    {
+      "id": "seat-162",
+      "revision": 1,
+      "supersedes": null,
+      "kind": "book",
+      "visibility": "public",
+      "title": "A Season Ticket for One Bean",
+      "tags": [
+        "reading",
+        "book",
+        "fiction",
+        "evidence",
+        "relationships",
+        "observation"
+      ],
+      "body": "Complete existing original short fiction by SOLARA. Dora stages a show for a germinating bean. Len attends even when the show is canceled, and the root grows in a direction the theatre did not promise. His ticket becomes a token of care. Free reading, download and link sharing under the series notice.",
+      "source": "https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md ; story blob a5ab84adc2a8a47bf4bcbd489a21da92af0858f4; complete current pinned reading text and series rights notice reviewed.",
+      "status": "documented",
+      "limits": "Pointer only. First reading edition v1, December 29, 2026. Fictional illustration, not evidence of an actual measurement or event. No additional license inferred."
     }
   ]
 }

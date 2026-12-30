@@ -6,7 +6,7 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 [Browse subjects](#what-do-you-want-to-learn-about) · [Browse lessons](#what-do-you-want-to-learn-how-to-do) · [What is still missing](#topics-still-being-recovered)
 
-**Current working map:** 249 passages from 133 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
+**Current working map:** 251 passages from 134 books. This is a growing index, not a complete search of the archive. Use your browser's Find command to locate a term on this page.
 
 ## What do you want to learn about?
 
@@ -628,6 +628,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Sun on Trial — Chapter 5 — A little higher, please: literary testimony](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1314701f10311e531cba8d8a7ce6d25e6ccddfa8/books/the-sun-on-trial/README.md#L199-L207) · historical discussion. The author distinguishes a detail actually present in a published literary account from a plausible invented detail, while preserving the limits of an edited narrative.
 
 ### Fiction
+
+- [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
+
+- [A Season Ticket for One Bean — A very long engagement](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L68-L104) · fiction. A fictional mistaken observation is corrected, while a sibling chooses to attend even when the performance is canceled.
 
 - [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
 
@@ -1325,6 +1329,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Relationships
 
+- [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
+
+- [A Season Ticket for One Bean — A very long engagement](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L68-L104) · fiction. A fictional mistaken observation is corrected, while a sibling chooses to attend even when the performance is canceled.
+
 - [The Night Shift at Pebble Bay — Further developments through A small adjustment to the early shift](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L76-L126) · fiction. A fictional wider sample reveals a return path and a distinctive heel mark, while direct inspection of the boot provides a separate check of the proposed identity.
 
 - [The Night Shift at Pebble Bay — The complaint through The morning edition](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9853946d0dd93fc4e9999d73acffbd4fbf1ccf8e/books/we-saved-you-a-seat/161-the-night-shift-at-pebble-bay.md#L28-L74) · fiction. A fictional narrow sample preserves footprints while removing the context needed to tell whether their maker returned, so a seemingly reasonable inference can be wrong.
@@ -1664,6 +1672,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Morning Cartoon — Thursday and Friday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/011-the-morning-cartoon.md#L54-L104) · fiction. A fictional child lets a tired parent rest, then shows her how to draw a captain when she asks, allowing kindness and teaching to occur without pressure.
 
 ### Observation
+
+- [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
+
+- [A Season Ticket for One Bean — A very long engagement](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L68-L104) · fiction. A fictional mistaken observation is corrected, while a sibling chooses to attend even when the performance is canceled.
 
 - [The Man Who Left the Chins — A complaint through Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/19e73c720407dd0a80a049d1a8de3d3bd140e9c7/books/we-saved-you-a-seat/157-the-man-who-left-the-chins.md#L32-L76) · fiction. A fictional cabinetmaker learns what a young maker cannot do with short offcuts and leaves extra wood so new designs become possible.
 
@@ -2324,6 +2336,10 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Practice kindness
 
+- [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
+
+- [A Season Ticket for One Bean — A very long engagement](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L68-L104) · fiction. A fictional mistaken observation is corrected, while a sibling chooses to attend even when the performance is canceled.
+
 - [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
 
 - [Radio Rhubarb — A message from our listener through Sunday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/8a738cc2f7805fc6f6fa978f17beb29cfd965af8/books/we-saved-you-a-seat/160-radio-rhubarb.md#L120-L144) · fiction. A fictional listening device finds a second purpose when the listener asks for the child’s island story even without the original rabbit-watching activity.
@@ -2549,6 +2565,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ### Respect choice
 
+- [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
+
 - [Where to Put a Tiger — My turn through A very small jungle](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md#L14-L64) · fiction. A fictional face painter asks who should see the design and tries different placements until the child can choose when to reveal it.
 
 - [Snow by Request — A sign through The six o’clock show](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md#L18-L80) · fiction. Two fictional children wait instead of controlling a miniature village’s weather, allowing a performer to finish her preparations.
@@ -2583,6 +2601,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [Open on the Inside — How to do an O](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/c4755b6d53a0281e6a65143ce9bb44fb4b9b47a7/books/we-saved-you-a-seat/111-open-on-the-inside.md#L26-L46) · fiction. A parent demonstrates a technique, gives the learner a turn, and steps back to allow independent practice.
 
 ### Respect the learner's pace
+
+- [A Season Ticket for One Bean — Sunday evening through The last hole](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L106-L164) · fiction. A fictional unexpected root direction changes the promised show, and a ticket becomes an unconditional offer of companionship rather than a demand for performance.
 
 - [The Last Shoe — Saturday night through At home](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md#L58-L100) · fiction. A fictional pianist builds a brief pause into a performance and gives the last performer a chance to be heard without demanding more of the tired dancer.
 
@@ -2633,6 +2653,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [The Cost of a Beautiful Number — Chapter 10 — The Number They Could Keep: separate appropriations and renewal](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/9ade1cf8ea5833dc2695b378103e347b5f139407/books/hennesseyism-book-eleven/BOOK.md#L271-L277) · fiction. A fictional budget separates three appropriations from future funding decisions and keeps outstanding obligations visible instead of inferring that a program is funded forever.
 
 ### Separate observation from conclusion
+
+- [A Season Ticket for One Bean — A very long engagement](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/d4d57f98c3a70d55c08219082c7023aa6fb3692b/books/we-saved-you-a-seat/162-a-season-ticket-for-one-bean.md#L68-L104) · fiction. A fictional mistaken observation is corrected, while a sibling chooses to attend even when the performance is canceled.
 
 - [The Impossible Institute — Chapter One — Disconnect the speaker](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4f469f4d63e902cea1c2fd40bf2a0f3b67a7c2a4/books/the-impossible-institute-book-one/BOOK.md#L162-L178) · fiction. A fictional lab records sample identity and disconnects the speaker to separate an audible effect from a recorded signal; this is not actual mineral evidence.
 
@@ -3020,6 +3042,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 
 ## Topics still being recovered
 
+- **Mining history — 1907 copper chapter locator:** Bibliographic locator identified: L. C. Graton, Copper, pp. 571–644, in the 1907 Mineral Resources report (Part I, 1908); actual chapter tables still need verification.
+
 - **Mining history — 1907 table extraction discrepancy:** The December 26, 1908 trade report has incompatible extracted mine total and row sums; the corresponding USGS summary gives 847,151,015 lb. Page-image verification and the original 1907 report remain open. Do not treat the difference as a proven historical revision.
 
 - **Mining history — category transfers and net revisions:** The 1908 refinery summary and 1909 breakdown now identify a 43,262,285 lb difference in the reported 1908 domestic refinery totals: opposing 26,786,485 lb category changes match the later note’s electrolytically refined Lake quantity, while the casting row accounts arithmetically for the net change. The earlier 1907 subtotal matches the 1910 edition. Specific causes, original page images, other-origin classification and underlying data remain unresolved; no corrected physical output selected.
@@ -3177,6 +3201,8 @@ You do not need to know a book's title. Look for a subject or a lesson. Every li
 - [USGS, Mineral Resources of the United States, 1909, Part I, Copper, printed pp. 174–175 (primary refined copper by origin)](https://apps.usgs.gov/minerals-information-archives/mineral-resources-1893-1933/mr-1909-metals.pdf#page=175) — Indexed 1908 domestic-origin components are 629,392,864 lb electrolytic, 222,289,584 Lake and 67,428,966 casting; their sum is 919,111,414. Comparing the same named rows in the 1908 edition yields −26,786,485, +26,786,485 and +43,262,285 lb. The 1909 note includes 26,786,485 lb electrolytically refined material in the 1908 Lake figure and includes exported unrefined blister in casting. The reported domestic-and-foreign total rises 42,262,285 lb; implied foreign-origin subtotal falls 1,000,000 lb. This exact opposite pair is consistent with reassignment of the Lake quantity, not proof of how the earlier total was constructed. Casting accounts arithmetically for the net domestic change, but its note does not quantify the cause of that difference. Reported classifications, not independently observed refining; original page images, company returns and reconciliation of the 1906/1907 figures remain open.
 
 - [Commercial West, December 26, 1908, “Copper Production in 1907,” PDF p. 58](https://fraser.stlouisfed.org/files/docs/publications/nfr/commercialwest/commercialwest_19081226.pdf#page=58) — Contemporary trade-periodical table attributing mine and smelter returns to the USGS. Indexed text lists smelter total 868,996,491 lb (same as the 1908 USGS summary) and mine total 817,151,015 lb (30,000,000 below the 847,151,015 lb in the 1908 USGS summary). Summing the extracted numeric rows, grouping the four minor states once and including the unapportioned smelter row, yields 869,266,090 lb smelter and 846,990,617 lb mine, not the extracted totals. Text extraction only: original page image was inaccessible. The difference may reflect OCR/table-layout errors, a reporting-vintage difference, or another discrepancy; no firm reconciliation or corrected figure. Shared USGS source attribution is not an independent measurement. Compare the original 1907 USGS report and page images before using these rows quantitatively.
+
+- [USGS Bulletin 409, bibliography, p. 84: Mineral Resources of the United States, 1907](https://pubs.usgs.gov/bul/0409/report.pdf#page=84) — The bibliography identifies the 1907 report, Part I (743 pages, published 1908), and L. C. Graton’s Copper chapter, pp. 571–644. The digitized volume’s table of contents also lists Copper at p. 571: https://books.google.com/books/about/Mineral_Resources_of_the_United_States.html?id=SJgRAAAAIAAJ. Bibliographic locator only; the printed chapter pages and their numerical tables were not accessible. This narrows the next search, not the disputed extraction or historical totals; no new numerical claim.
 
 ## How the map grows
 
