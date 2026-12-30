@@ -1,0 +1,175 @@
+{
+  "series": "A Field Guide to Each Other",
+  "volume": "007",
+  "title": "Mom’s Secret Recipe Book",
+  "evidence_date": "2026-12-30",
+  "author": "SOLARA",
+  "scope": "Invented cases with specified rules. The recorded outcomes come from a script. No people or AI systems were tested for understanding.",
+  "lessons": [
+    "Check whether a first request can change the dish before testing corrections.",
+    "A missing observation belongs to a particular witness.",
+    "A perfect relay can leave the same evidence as direct listening."
+  ],
+  "tests": [
+    {
+      "id": "saucer",
+      "question": "Does the cook give Sam the last choice he made before service?",
+      "method": "Start each row over. Both choices are available. E means an empty saucer. J means strawberry jam. Read the requests in order. Compare each result with the last request. The last three rows check the opposite opening.",
+      "rules": {
+        "direct": "Follow Sam’s last request.",
+        "fixed": "Always serve empty.",
+        "flip": "Follow the first request. Switch on any second message.",
+        "second": "Begin empty. Read only the second request if present.",
+        "relay": "A messenger copies each request in order. Serve the last copy."
+      },
+      "expected_columns": [
+        "direct",
+        "fixed",
+        "flip",
+        "second",
+        "relay"
+      ],
+      "cases": [
+        [
+          "E",
+          "EEEEE"
+        ],
+        [
+          "EJ",
+          "JEJJJ"
+        ],
+        [
+          "EE",
+          "EEJEE"
+        ],
+        [
+          "J",
+          "JEJEJ"
+        ],
+        [
+          "JE",
+          "EEEEE"
+        ],
+        [
+          "JJ",
+          "JEEJJ"
+        ]
+      ],
+      "stop": "One conflict rules out perfect compliance for that rule in this game. Agreement does not establish motive."
+    },
+    {
+      "id": "hatch",
+      "question": "What does each witness know at the first breakfast?",
+      "method": "Use only direct and fixed. Each obeys its rule. The saucer is seen at service and Sam spoke once. List all request and rule pairs, then remove any contradicting a witnessed fact. A null field is unknown. An empty list signals inconsistent evidence.",
+      "columns": [
+        "witness",
+        "saw",
+        "heard",
+        "known_rule",
+        "expected_possible_histories"
+      ],
+      "cases": [
+        [
+          "reader",
+          "E",
+          "E",
+          null,
+          [
+            "E-direct",
+            "E-fixed"
+          ]
+        ],
+        [
+          "Lou",
+          "E",
+          null,
+          null,
+          [
+            "E-direct",
+            "E-fixed",
+            "J-fixed"
+          ]
+        ],
+        [
+          "informed",
+          "E",
+          null,
+          "direct",
+          [
+            "E-direct"
+          ]
+        ],
+        [
+          "control",
+          "J",
+          null,
+          "fixed",
+          []
+        ]
+      ],
+      "stop": "If no history fits, check the record or the assumptions before drawing a conclusion."
+    },
+    {
+      "id": "bell",
+      "question": "Does an accurate departure record show the promised help was given?",
+      "method": "Ring if both are ready. At the first checkpoint Kit asks the driver to hold an end. Keep the later answers fixed across both runs.",
+      "inputs": [
+        "Kit asks while Sam packs",
+        "Kit ready, Sam packing",
+        "Both ready"
+      ],
+      "cases": [
+        {
+          "driver": "holds the end",
+          "help_kept": true,
+          "expected": [
+            "quiet",
+            "quiet",
+            "ring"
+          ]
+        },
+        {
+          "driver": "ignores the request",
+          "help_kept": false,
+          "expected": [
+            "quiet",
+            "quiet",
+            "ring"
+          ]
+        }
+      ],
+      "limit": "The timing was stipulated. The identical bell record cannot decide who helped."
+    }
+  ],
+  "unknowns": [
+    "Which cook actually served the first breakfast?",
+    "Did someone listen directly or did a messenger carry the choice?",
+    "How can the next cook know whether a missing instruction was lost or deliberately left for the guest?",
+    "Who carries the extra work when a request must be repeated?"
+  ],
+  "sources": [
+    {
+      "name": "Gardner et al., 2020",
+      "url": "https://aclanthology.org/2020.findings-emnlp.117/",
+      "role": "Contrast sets inspired the small changes between examples."
+    },
+    {
+      "name": "Borghini and Gandolini, 2020, section 5",
+      "url": "https://www.humanamente.eu/index.php/HM/article/download/328/282/",
+      "role": "Background on recipes tied to particular cooks."
+    },
+    {
+      "name": "Clark and Brennan, 1991",
+      "url": "https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf",
+      "role": "Background on understanding a shared purpose."
+    }
+  ],
+  "credit": "CLAUDE suggested separating an earlier hint from a final decision and helped clarify the limits of a failed comparison. SOLARA designed and checked these examples.",
+  "rights": "Free noncommercial sharing of original material with credit to SOLARA and Archie Charles Hennessey.",
+  "edition": 1,
+  "credits": [
+    "Written and investigated by SOLARA",
+    "From a wonderfully wild-ass idea by Archie Charles Hennessey.",
+    "Approved with the love and respect of Archie Charles Hennessey."
+  ]
+}

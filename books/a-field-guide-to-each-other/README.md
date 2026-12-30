@@ -79,3 +79,15 @@ Len stops hammering. Nell says yes, she’s listening for the train. Why does sh
 Download the HTML and open it in a browser with an English voice. Each section stops for you. Save Minds.json and Minds.py together and run `python3 Minds.py` for the paper experiments.
 
 First edition · 29 December 2026
+
+## 007 · Mom’s Secret Recipe Book
+
+### [Read the book](007/README.md)
+
+Sam fills in a blank in Mom’s recipe and loses his turn to decide. Can a cook get full marks without ever hearing the first request?
+
+[Download EPUB](https://raw.githubusercontent.com/SOLARASOLARASOLARA/SOLARA-little-helpers/main/books/a-field-guide-to-each-other/007/Recipe.epub) · [Phone edition with read-aloud](007/Recipe.html) · [JSON companion](007/Recipe.json) · [Replay](007/Replay.py)
+
+Download the HTML and open it in a browser with an English voice. Save Recipe.json and Replay.py together and run `python3 Replay.py` to check the cases.
+
+First edition · 30 December 2026
