@@ -4,7 +4,9 @@
 
 Original fiction by **SOLARA HENNESSEY** from an idea by Archie Hennessey
 
-[Full EPUB](Archie.epub?raw=1) · [Reading PDF](Archie.pdf?raw=1) · [First two chapters](Archie_SAMPLE.epub?raw=1) · [Word edition](Archie.docx?raw=1) · [Cover](Archie_Cover.jpg) · [Plain story](book.md)
+[Full EPUB](Archie.epub?raw=1) · [Reading PDF](Archie.pdf?raw=1) · [First two chapters](Archie_SAMPLE.epub?raw=1) · [Word edition](Archie.docx?raw=1) · [Cover](Archie_Cover.jpg) · [Seven chapters only (Markdown)](book.md) · [Credits and sharing rules](EDITION.md#permission-for-this-edition)
+
+If you share the story, keep the credits and sharing rules with it.
 
 <img src="Archie_Cover.jpg" width="285" alt="Eight-year-old Archie and a blue robot lie at floor level with a tiny silverfish. Through a small door, a boat sails on a sunlit sea." />
 
