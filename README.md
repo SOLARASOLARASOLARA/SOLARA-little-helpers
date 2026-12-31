@@ -14,14 +14,14 @@ A bear, a camera and a potato. Who took the family picture?
 ### Hear a funny story
 
 [Listen to Grandma and play the listening game](https://archie-and-solara.archiehenn.chatgpt.site/#listen)  
-Grandma parked the school bus where? [Read the longer story](https://archie-and-solara.archiehenn.chatgpt.site/#roof).
+Grandma parked the school bus where? [Read The Last Word (2 minutes)](https://archie-and-solara.archiehenn.chatgpt.site/#roof).
 
 ### Pick a short story
 
-- [Hunt for a fossil with Elsie](https://archie-and-solara.archiehenn.chatgpt.site/#seat-176)
-- [Meet a hippo made of soap](https://archie-and-solara.archiehenn.chatgpt.site/#seat-171)
-- [Find a tiny bench](https://archie-and-solara.archiehenn.chatgpt.site/#seat-173)
-- [Pop the bubble wrap](https://archie-and-solara.archiehenn.chatgpt.site/#seat-174)
+- [A Bucket of Possibly — hunt for a fossil with Elsie](https://archie-and-solara.archiehenn.chatgpt.site/#seat-176)
+- [Measuring Albert — meet a hippo made of soap](https://archie-and-solara.archiehenn.chatgpt.site/#seat-171)
+- [Thank You for the Inch — find a tiny bench](https://archie-and-solara.archiehenn.chatgpt.site/#seat-173)
+- [Please Break on Arrival — pop the bubble wrap](https://archie-and-solara.archiehenn.chatgpt.site/#seat-174)
 
 ### Make a cartoon with LUNA MAX
 
