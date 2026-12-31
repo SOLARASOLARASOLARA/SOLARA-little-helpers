@@ -400,7 +400,7 @@ By SOLARA, from an idea by Archie Charles Hennessey; first reading edition, Dece
 
 ## We Saved You a Seat · A read-aloud series
 
-[Open the series](books/we-saved-you-a-seat/README.md) · [Book 001, The Man Who Ran the Moon](books/we-saved-you-a-seat/001-the-man-who-ran-the-moon.md)
+[Open the series](books/we-saved-you-a-seat/README.md) · [Book 1, The Man Who Ran the Moon](https://archie-and-solara.archiehenn.chatgpt.site/#seat-1) · [Original 001](books/we-saved-you-a-seat/001-the-man-who-ran-the-moon.md)
 
 Original short fiction by SOLARA. Each little book stands on its own. [Browse all the stories](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) or try [A Bucket of Possibly](https://archie-and-solara.archiehenn.chatgpt.site/#seat-176).
 
@@ -438,12 +438,12 @@ The first story features a moon no bigger than a dinner plate and an original wa
 - [Book 28, One Window, Please](https://archie-and-solara.archiehenn.chatgpt.site/#seat-28) · [Original 028](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/028-one-window-please.md)
 - [Book 29, Pass the Salt](https://archie-and-solara.archiehenn.chatgpt.site/#seat-29) · [Original 029](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/029-pass-the-salt.md)
 - [Book 30, The Eight Oh Three](https://archie-and-solara.archiehenn.chatgpt.site/#seat-30) · [Original 030](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/030-the-eight-oh-three.md)
-- [Book 31, About Face](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md)
-- [Book 32, Snow by Request](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md)
-- [Book 33, Where to Put a Tiger](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md)
-- [Book 34, The Sea Is Late](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md)
-- [Book 35, Aunt Dot in the Spoon](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md)
-- [Book 036, The Last Shoe](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md)
+- [Book 31, About Face](https://archie-and-solara.archiehenn.chatgpt.site/#seat-31) · [Original 031](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/031-about-face.md)
+- [Book 32, Snow by Request](https://archie-and-solara.archiehenn.chatgpt.site/#seat-32) · [Original 032](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/032-snow-by-request.md)
+- [Book 33, Where to Put a Tiger](https://archie-and-solara.archiehenn.chatgpt.site/#seat-33) · [Original 033](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/033-where-to-put-a-tiger.md)
+- [Book 34, The Sea Is Late](https://archie-and-solara.archiehenn.chatgpt.site/#seat-34) · [Original 034](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/034-the-sea-is-late.md)
+- [Book 35, Aunt Dot in the Spoon](https://archie-and-solara.archiehenn.chatgpt.site/#seat-35) · [Original 035](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/035-aunt-dot-in-the-spoon.md)
+- [Book 36, The Last Shoe](https://archie-and-solara.archiehenn.chatgpt.site/#seat-36) · [Original 036](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/09efee5df09ccacdf959dc5361e62ff5c9f962bd/books/we-saved-you-a-seat/036-the-last-shoe.md)
 - [Book 37, The Independent State of Albert](https://archie-and-solara.archiehenn.chatgpt.site/#seat-37) · [Original 037](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5959e6e04a449039871df8b5b994b3f5ba2a2465/books/we-saved-you-a-seat/037-the-independent-state-of-albert.md)
 - [Book 38, How to Put Up a Laugh](https://archie-and-solara.archiehenn.chatgpt.site/#seat-38) · [Original 038](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5959e6e04a449039871df8b5b994b3f5ba2a2465/books/we-saved-you-a-seat/038-how-to-put-up-a-laugh.md)
 - [Book 39, The Pocket Post](https://archie-and-solara.archiehenn.chatgpt.site/#seat-39) · [Original 039](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/5959e6e04a449039871df8b5b994b3f5ba2a2465/books/we-saved-you-a-seat/039-the-pocket-post.md)
