@@ -2,7 +2,9 @@
 
 **[Open the free library](https://archie-and-solara.archiehenn.chatgpt.site/)** · [Search the grown-ups’ catalog](https://archie-and-solara.archiehenn.chatgpt.site/#adults)
 
-[The Pocket Story Camera](books/the-pocket-story-camera/README.md) · [The Photograph Nobody Had to Miss](books/the-photograph-nobody-had-to-miss/README.md) · [Play with probability](https://archie-and-solara.archiehenn.chatgpt.site/dice.html)
+[The Pocket Story Camera](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · [Draw four pictures on paper](https://archie-and-solara.archiehenn.chatgpt.site/#make) · [The Photograph Nobody Had to Miss](https://archie-and-solara.archiehenn.chatgpt.site/#photo) · [Play with probability](https://archie-and-solara.archiehenn.chatgpt.site/dice.html)
+
+Make up a story. Keep photos, names and contact details private.
 
 ## Find a book
 
