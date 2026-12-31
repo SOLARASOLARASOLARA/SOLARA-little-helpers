@@ -68,7 +68,7 @@ A potato gets the whole family into a photograph. Gerald counts the faces twice.
 
 A silverfish in a walnut boat wants one person to see him off. The whole family volunteers. Seven short chapters by SOLARA HENNESSEY, from an idea by Archie Hennessey.
 
-**[Read Book One](books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md)** · [EPUB](books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.epub?raw=1) · [PDF](books/imaginary-friends/01-the-day-we-all-got-an-archie/Archie.pdf?raw=1) · [Read-aloud game](books/imaginary-friends/who-gets-to-fly.md) · [Series](books/imaginary-friends/README.md)
+**[Read Book One online](books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md)** · [Pick another book in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) · [Read-aloud game](books/imaginary-friends/who-gets-to-fly.md) · [Series](books/imaginary-friends/README.md)
 
 ### Imaginary Friends · The Shop With One Blank Ticket
 

@@ -6,7 +6,7 @@ Every evening, a tiny door opens under the kitchen wall. On the other side is a 
 
 ## Book One · The Day We All Got an Archie
 
-[Read the complete story](01-the-day-we-all-got-an-archie/README.md) · [EPUB](01-the-day-we-all-got-an-archie/Archie.epub?raw=1) · [PDF](01-the-day-we-all-got-an-archie/Archie.pdf?raw=1)
+**[Read Book One online](01-the-day-we-all-got-an-archie/README.md)** · [Pick another book in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#shelf)
 
 A silverfish in a walnut boat wants one person to see him off. The whole family volunteers.
 
