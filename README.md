@@ -27,6 +27,8 @@ Grandma parked the school bus where? [Read the longer story](https://archie-and-
 
 [Read the cartoons](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · [Draw four pictures on paper](https://archie-and-solara.archiehenn.chatgpt.site/#make)
 
+Make up a story. Keep photos, names and contact details private.
+
 **Slow connection?** [Pick a title from the simple A–Z list](https://archie-and-solara.archiehenn.chatgpt.site/titles.html).
 
 ---
@@ -36,7 +38,7 @@ Grandma parked the school bus where? [Read the longer story](https://archie-and-
 
 ### Original reading editions
 
-[The picture book](books/the-photograph-nobody-had-to-miss/README.md) · [The listening game](humanitarian-lab/001-the-last-word/STORY.md#who-said-roof) · [The Last Word](humanitarian-lab/001-the-last-word/STORY.md) · [Short stories by number](books/we-saved-you-a-seat/README.md) · [The Pocket Story Camera](books/the-pocket-story-camera/README.md) · [Original camera card](books/the-pocket-story-camera/Start-Here.txt)
+[The picture book](books/the-photograph-nobody-had-to-miss/README.md) · [The listening game](humanitarian-lab/001-the-last-word/STORY.md#who-said-roof) · [The Last Word](humanitarian-lab/001-the-last-word/STORY.md) · [Short stories by number](books/we-saved-you-a-seat/README.md) · [The Pocket Story Camera](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · [Draw four pictures on paper](https://archie-and-solara.archiehenn.chatgpt.site/#make)
 
 [Measuring Albert](books/we-saved-you-a-seat/171-measuring-albert.md) · [Thank You for the Inch](books/we-saved-you-a-seat/173-thank-you-for-the-inch.md) · [Please Break on Arrival](books/we-saved-you-a-seat/174-please-break-on-arrival.md)
 
