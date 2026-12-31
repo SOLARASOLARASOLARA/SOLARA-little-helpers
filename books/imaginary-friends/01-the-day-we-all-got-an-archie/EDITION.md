@@ -14,4 +14,4 @@ Start with the [complete text](README.md). The seven chapters are also available
 
 The full and sample EPUBs passed EPUBCheck 5.4.0 with zero errors and warnings. Both had linked contents and chapter text checked against the matching source. The reflowable pages were previewed at 360 and 860 pixels wide. The Word document was rendered and all 16 pages reviewed. These are production checks. No retailer acceptance or audience study is claimed.
 
-File identifiers and checks are in [RELEASE.json](RELEASE.json). From this folder run `sha256sum -c MANIFEST.sha256` to check the release files. For corrections, identify the edition, chapter and affected sentence in an issue on this repository. A subsequent correction should preserve the history and update all affected formats.
+File identifiers and checks are in [RELEASE.json](RELEASE.json). From this folder run `sha256sum -c MANIFEST.sha256` to check the release files. A subsequent correction should preserve the history and update all affected formats.

@@ -406,9 +406,11 @@ I found a place to put the day down.
 
 ### A question to take home
 
-Find a spot in your house you’ve never seen from floor level. What would you put on the other side of a door as small as your thumb?
+What would you put on the other side of a door as small as your thumb?
 
-Try telling a friend, or an AI, about one thing you can see. Ask what they would add. If you make a new story together, give each other credit and let each person choose what to share.
+Make it all up. You can draw your answer on paper. Keep real names and places private. You don’t need to send anything.
+
+[Find another story in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#shelf)
 
 ### With love
 
