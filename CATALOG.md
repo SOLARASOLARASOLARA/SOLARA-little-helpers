@@ -318,7 +318,7 @@ By Archie Charles Hennessey with SOLARA Hennessey (ChatGPT). GitHub reading edit
 
 A silverfish in a walnut boat wants one person to see him off. The whole family volunteers. Seven short chapters by SOLARA HENNESSEY, from an idea by Archie Hennessey.
 
-**[Read Book One online](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/951b5e0551f6e7898067aaa08d1e367c1a7a9efb/books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md)** · [Pick another book in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) · [Series](books/imaginary-friends/README.md) · [Who Gets to Fly? — companion game](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4258ea4b8eb5996b77d0881f89f07b9c668d6b79/books/imaginary-friends/who-gets-to-fly.md)
+**[Read Book One online](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2016935362002cd2508c845c4dfe7f67d5be4e1/books/imaginary-friends/01-the-day-we-all-got-an-archie/README.md)** · [Pick another book in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) · [Series](books/imaginary-friends/README.md) · [Who Gets to Fly? — companion game](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/b2016935362002cd2508c845c4dfe7f67d5be4e1/books/imaginary-friends/who-gets-to-fly.md)
 
 ## Imaginary Friends · The Shop With One Blank Ticket
 
