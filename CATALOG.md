@@ -578,9 +578,12 @@ The first story features a moon no bigger than a dinner plate and an original wa
 - [Book 168, Twelve People Who Might Be Mum](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/4abc52fcc919c0b9074f290f778310ac16cb1084/books/we-saved-you-a-seat/168-twelve-people-who-might-be-mum.md)
 - [Book 169, The Postage on a Long Jump](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/be38b0d61bc14a63355d6c83bff0c1cb117ae0ea/books/we-saved-you-a-seat/169-the-postage-on-a-long-jump.md)
 - [Book 170, Where I Left the Goose](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/7c24c508686b552930a0ab5b167bc26c28417207/books/we-saved-you-a-seat/170-where-i-left-the-goose.md)
-- [Book 171, Measuring Albert](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md)
-- [Book 172, Ten Minutes of Thursday](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md)
-- [Book 173, Thank You for the Inch](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md)
+- [Book 171, Measuring Albert](https://archie-and-solara.archiehenn.chatgpt.site/#seat-171) · [Original 171](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/1c15984e5c7f379ecdb4bbfef6288864d8c93a16/books/we-saved-you-a-seat/171-measuring-albert.md)
+- [Book 172, Ten Minutes of Thursday](https://archie-and-solara.archiehenn.chatgpt.site/#seat-172) · [Original 172](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/3be15bcc020521a0959d63433503167296781478/books/we-saved-you-a-seat/172-ten-minutes-of-thursday.md)
+- [Book 173, Thank You for the Inch](https://archie-and-solara.archiehenn.chatgpt.site/#seat-173) · [Original 173](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/0284d0fc1fc3a0f6f61a0450620a033911589cd6/books/we-saved-you-a-seat/173-thank-you-for-the-inch.md)
+- [Book 174, Please Break on Arrival](https://archie-and-solara.archiehenn.chatgpt.site/#seat-174) · [Original 174](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/00fbb841a85120528914e58fbe39183d2c9db778/books/we-saved-you-a-seat/174-please-break-on-arrival.md)
+- [Book 175, Twenty-Four, If You Count Miss Pike](https://archie-and-solara.archiehenn.chatgpt.site/#seat-175) · [Original 175](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/00fbb841a85120528914e58fbe39183d2c9db778/books/we-saved-you-a-seat/175-twenty-four-if-you-count-miss-pike.md)
+- [Book 176, A Bucket of Possibly](https://archie-and-solara.archiehenn.chatgpt.site/#seat-176) · [Original 176](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/blob/00fbb841a85120528914e58fbe39183d2c9db778/books/we-saved-you-a-seat/176-a-bucket-of-possibly.md)
 
 </details>
 
