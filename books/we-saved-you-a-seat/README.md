@@ -10,7 +10,7 @@ Pull up a chair. If you’re reading to somebody on the phone, we saved them one
 
 At the Blue Heron Ballroom, Nell gets the keys to the spotlight booth. Her first problem is how to follow two dancers who are sitting perfectly still.
 
-[Open Book 1 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-1)
+[Read The Man Who Ran the Moon in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-1)
 
 **[Read the whole story](001-the-man-who-ran-the-moon.md)** · [For grown-ups · HTML source for the illustrated edition with a waltz](The_Man_Who_Ran_the_Moon.html?raw=1)
 
@@ -262,7 +262,7 @@ Dot leads the band. Her dad sweeps up behind it. In twenty-three years he’s ne
 
 [Open Book 31 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-31)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 032 · [Snow by Request](032-snow-by-request.md)
 
@@ -270,7 +270,7 @@ A woman inside a snow globe asks for clear skies until six. The boy in charge of
 
 [Open Book 32 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-32)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and three-quarter minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 033 · [Where to Put a Tiger](033-where-to-put-a-tiger.md)
 
@@ -278,7 +278,7 @@ At the fair, one child wants a tiger without a crowd. The face painter puts down
 
 [Open Book 33 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-33)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and three-quarter minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 034 · [The Sea Is Late](034-the-sea-is-late.md)
 
@@ -286,7 +286,7 @@ Bert invites the sea to knock down his castle at four. At half past four, his bi
 
 [Open Book 34 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-34)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 035 · [Aunt Dot in the Spoon](035-aunt-dot-in-the-spoon.md)
 
@@ -294,7 +294,7 @@ Aunt Dot takes every family picture. At Sunday dinner, a child finds a way to ge
 
 [Open Book 35 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-35)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 036 · [The Last Shoe](036-the-last-shoe.md)
 
@@ -302,7 +302,7 @@ Violet the centipede is a tap dancer. Her very last shoe has a question for the 
 
 [Open Book 36 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-36)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 037 · [The Independent State of Albert](037-the-independent-state-of-albert.md)
 
