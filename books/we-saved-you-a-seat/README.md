@@ -102,7 +102,7 @@ June leaves for the bakery before Benny wakes up. By Tuesday a fish is eating a 
 
 [Open Book 11 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-11)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 012 · [The Mountain with a Hinge](012-the-mountain-with-a-hinge.md)
 
@@ -110,7 +110,7 @@ Lou wants her teacher to have a little afternoon sunshine. All she has to do is 
 
 [Open Book 12 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-12)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 013 · [The Back of Uncle Ed](013-the-back-of-uncle-ed.md)
 
@@ -134,7 +134,7 @@ Mum has to work through the kite festival. Her children have an old tent, a pot 
 
 [Open Book 15 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-15)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
 ## Book 016 · [The Case of the Missing Flashes](016-the-case-of-the-missing-flashes.md)
 
@@ -142,7 +142,7 @@ Thirty-one fireflies have gone missing. The detective has one witness, and he’
 
 [Open Book 16 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-16)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
 ## Book 017 · [A Correction in Very Large Type](017-a-correction-in-very-large-type.md)
 
@@ -158,7 +158,7 @@ A train runs through two bedroom walls. When Dad starts working nights, two chil
 
 [Open Book 18 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-18)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
 ## Book 019 · [The Third Mitten](019-the-third-mitten.md)
 
@@ -166,7 +166,7 @@ Lou brings three red mittens to the skating pond. The one he leaves behind needs
 
 [Open Book 19 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-19)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
 ## Book 020 · [The Port Side of a Sandwich](020-the-port-side-of-a-sandwich.md)
 
@@ -174,7 +174,7 @@ Gran retires from the ferry and leaves the new captain in charge of a family tra
 
 [Open Book 20 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-20)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
 ## Book 021 · [The Cheapest Seat in the House](021-the-cheapest-seat-in-the-house.md)
 
