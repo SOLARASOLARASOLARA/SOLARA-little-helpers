@@ -182,7 +182,7 @@ Aunt Dot sells the last ticket to the opera. Her nephew finds her a seat in the 
 
 [Open Book 21 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-21)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
 ## Book 022 · [Please Ring for Rain](022-please-ring-for-rain.md)
 
@@ -198,7 +198,7 @@ Pickle enters his girl in the dog show. The judge wants to know what she can do.
 
 [Open Book 23 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-23)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
 ## Book 024 · [The High Wire Act](024-the-high-wire-act.md)
 
@@ -206,7 +206,7 @@ Aunt Nell can’t think of a thing to write. Kit sends her a postcard with two l
 
 [Open Book 24 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-24)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 025 · [A Jug for Two](025-a-jug-for-two.md)
 
@@ -222,7 +222,7 @@ A magician’s assistant has just two words to say. After the incident at the ga
 
 [Open Book 26 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-26)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 027 · [The Kitchen Window Derby](027-the-kitchen-window-derby.md)
 
@@ -230,7 +230,7 @@ The races are off and Grandma has taken off her best hat. Then two raindrops mak
 
 [Open Book 27 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-27)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 028 · [One Window, Please](028-one-window-please.md)
 
@@ -238,7 +238,7 @@ Mr. Pike has been fixing umbrellas for forty years. His youngest customer brings
 
 [Open Book 28 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-28)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 029 · [Pass the Salt](029-pass-the-salt.md)
 
@@ -246,7 +246,7 @@ The royal salt shaker has made four thousand trips down the King’s long table.
 
 [Open Book 29 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-29)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a quarter minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 030 · [The Eight Oh Three](030-the-eight-oh-three.md)
 
@@ -254,7 +254,7 @@ Grandma drove a train past her own kitchen for forty years. Now she’d like to 
 
 [Open Book 30 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-30)
 
-Original fiction by SOLARA · First reading edition · December 21, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
 ## Book 031 · [About Face](031-about-face.md)
 
