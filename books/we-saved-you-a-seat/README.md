@@ -30,7 +30,7 @@ Ruth gets the lake. Jo gets the skipping rope. Now he has to get the lake throug
 
 [Open Book 2 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-2)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 003 · [The Museum of Small Noises](003-the-museum-of-small-noises.md)
 
@@ -38,7 +38,7 @@ The director has a pea, a loose tooth and a screwdriver. A visitor from the bell
 
 [Open Book 3 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-3)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 004 · [The Bride Wore Pockets](004-the-bride-wore-pockets.md)
 
@@ -46,7 +46,7 @@ May has two hands and three jobs. The dressmaker has three days to do something 
 
 [Open Book 4 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-4)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 005 · [The Day They Stole the Ship](005-the-day-they-stole-the-ship.md)
 
@@ -54,7 +54,7 @@ Captain Rose has seen the Buttercup from every angle except one. Her pirates pac
 
 [Open Book 5 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-5)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 006 · [Is Anybody Up on Mars?](006-is-anybody-up-on-mars.md)
 
@@ -62,7 +62,7 @@ Two paper cups carry the evening news between planets. On Tuesday the Martian ha
 
 [Open Book 6 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-6)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 007 · [Table Nine](007-table-nine.md)
 
@@ -70,7 +70,7 @@ A diner owner wants one last breakfast with a wobbly table before the repairman 
 
 [Open Book 7 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-7)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 008 · [The Wind’s Nightgown](008-the-winds-nightgown.md)
 
@@ -78,7 +78,7 @@ Twelve girls, thirteen nightgowns and a mill running backward. Dora thinks the a
 
 [Open Book 8 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-8)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 009 · [A Dog Across the Bay](009-a-dog-across-the-bay.md)
 
@@ -86,7 +86,7 @@ Stretch is six inches long. The bay is considerably wider. Two cousins need a wa
 
 [Open Book 9 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-9)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 010 · [The Night Clerk at the Hotel Deluxe](010-the-night-clerk-at-the-hotel-deluxe.md)
 
@@ -94,7 +94,7 @@ A giraffe has just put his feet through the kitchen wall. The new night clerk kn
 
 [Open Book 10 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-10)
 
-Original fiction by SOLARA · First reading edition · December 20, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 20, 2026 · About four minutes
 
 ## Book 011 · [The Morning Cartoon](011-the-morning-cartoon.md)
 
