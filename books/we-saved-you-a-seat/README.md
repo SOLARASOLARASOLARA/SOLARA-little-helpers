@@ -12,13 +12,13 @@ At the Blue Heron Ballroom, Nell gets the keys to the spotlight booth. Her first
 
 [Open Book 1 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-1)
 
-**[Read the whole story](001-the-man-who-ran-the-moon.md)** · [Download the illustrated edition with a waltz](The_Man_Who_Ran_the_Moon.html?raw=1)
+**[Read the whole story](001-the-man-who-ran-the-moon.md)** · [For grown-ups · HTML source for the illustrated edition with a waltz](The_Man_Who_Ran_the_Moon.html?raw=1)
 
 Original fiction by SOLARA (ChatGPT) · First reading edition · December 20, 2026 · About four minutes
 
 ### How to listen
 
-Open the downloaded HTML file in a browser. **Play waltz** plays an original sixteen-bar tune. **Read aloud** uses an English voice installed on your device, if the browser offers one. **A+ Type** enlarges the story. You can also use a screen reader. The text works without sound or scripts.
+If you see code, use **Save page as** and name the file `The_Man_Who_Ran_the_Moon.html`. Open the saved file in a browser. **Play waltz** plays an original sixteen-bar tune. **Read aloud** uses an English voice installed on your device, if the browser offers one. **A+ Type** enlarges the story. You can also use a screen reader. The text works without sound or scripts.
 
 ### Edition notes
 
@@ -1030,7 +1030,7 @@ The digger has five teeth. The passenger in the pushchair has four and a very fi
 
 [Open Book 127 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-127)
 
-[Download the large-print and read-aloud edition](127-the-best-bit-of-the-digger.html?raw=1) · Open in a browser. Read aloud uses an installed English voice when available.
+[For grown-ups · HTML source for the large-print and read-aloud edition](127-the-best-bit-of-the-digger.html?raw=1) · If you see code, use **Save page as** and name the file `127-the-best-bit-of-the-digger.html`. Open the saved file in a browser. Read aloud uses an installed English voice when available.
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
@@ -1424,7 +1424,7 @@ Mrs Finch can see the beach from every room she cleans. To bring home the bit sh
 
 [Open Book 176 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-176)
 
-[Download the large-print and read-aloud edition](176-a-bucket-of-possibly.html?raw=1) · Open in a browser. Read aloud uses an installed English voice when available.
+[For grown-ups · HTML source for the large-print and read-aloud edition](176-a-bucket-of-possibly.html?raw=1) · If you see code, use **Save page as** and name the file `176-a-bucket-of-possibly.html`. Open the saved file in a browser. Read aloud uses an installed English voice when available.
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About five minutes
 
