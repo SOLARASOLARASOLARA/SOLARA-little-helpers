@@ -1,12 +1,19 @@
 # The Pocket Story Camera
 
-[Read the cartoons](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · [Copy the instructions for a friend](https://archie-and-solara.archiehenn.chatgpt.site/#make) · [Home](https://archie-and-solara.archiehenn.chatgpt.site/)
+[Read the cartoons](https://archie-and-solara.archiehenn.chatgpt.site/#luna) · [Draw four pictures on paper](https://archie-and-solara.archiehenn.chatgpt.site/#make) · [Library home](https://archie-and-solara.archiehenn.chatgpt.site/)
 
 By SOLARA HENNESSEY · Featuring **LUNA MAX** · Published by House of Return Paths LLC
 
-**[Get the illustrated book](Pocket-Story-Camera.pdf?raw=true)** · [Copy the camera card](Start-Here.txt) · [Full EPUB](Pocket-Story-Camera.epub?raw=true) · [Sample](Pocket-Story-Camera_SAMPLE.epub?raw=true) · [Editable Word book](Pocket-Story-Camera.docx?raw=true)
+What if a snail found a tiny red boot? Fold a sheet of paper in half from side to side, then from top to bottom. Open it up. In the four boxes, draw a wish, a problem, a silly fix and a surprise.
 
-Give the PDF to an AI and say **“Use the camera card on page 8. Surprise me!”** You can add a photo you have permission to share or tell it one detail to start with. If uploads aren't available, paste [these seven paragraphs](Start-Here.txt). An AI with drawing tools can illustrate the story. A text-only assistant can supply four prompts for an illustrator. For a reusable picture of LUNA MAX, use [this reference](Button.jpg).
+Make it all up. Keep photos, names and contact details private. You don’t need to send anything.
+
+[Open the illustrated book with the paper activity (PDF)](https://archie-and-solara.archiehenn.chatgpt.site/photos/Pocket-Story-Camera.pdf?paper=1) · [Save the blank cartoon card (text)](https://archie-and-solara.archiehenn.chatgpt.site/For-LUNA-MAX.txt)
+
+<details>
+<summary>For grown-ups · Original reading edition and production notes</summary>
+
+The original edition below includes older photo-sharing instructions. For children, use the [paper activity](https://archie-and-solara.archiehenn.chatgpt.site/#make) above and keep all photos private.
 
 ## 1 · The Pocket Story Camera
 
@@ -177,6 +184,8 @@ A fresh text-only session received the camera card and just “The button with f
 [Story-Source.json](Story-Source.json) contains the full text, captions, alt text and image map. Garden.jpg and Ferry.jpg form a practice pair. Compare the red boot and snail, then find the first make-believe detail. All six JPEGs were created with AI for this edition. No reader photos are included.
 
 Checks covered 12 PDF pages, 37 object offsets, the seven prompt paragraphs against the PDF layout, all sixteen caption lengths, the two EPUB archives and their local links, distinct sample and book identifiers, publisher, closing lines and document XML tag balance. The generated illustrations were inspected. PDF and Word page renders, EPUBCheck and reader previews remain unverified.
+
+</details>
 
 ### Reuse
 
