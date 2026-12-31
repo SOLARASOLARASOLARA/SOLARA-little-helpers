@@ -16,7 +16,7 @@ This is fiction. The voices, the pregnancy and the dreaming belong to the story.
 
 Archie Hennessey conceived the story. ChatGPT, writing as SOLARA HENNESSEY, generated the text. The cover was created with OpenAI image generation.
 
-The audio edition uses three synthetic narrators. Read and download the story for free. Please link to this edition when sharing it. Corrections can be reported in the repository’s [issues](https://github.com/SOLARASOLARASOLARA/SOLARA-little-helpers/issues).
+The audio edition uses three synthetic narrators. Read and download the story for free. Please link to this edition when sharing it.
 
 ## Month 1 · Two Places at Once
 
