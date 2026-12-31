@@ -14,7 +14,7 @@ Make up a story. Keep photos, names and contact details private.
 
 | Collection | Open a book or series |
 | --- | --- |
-| Family fiction | [The Chair by the Phone](books/the-chair-by-the-phone/README.md) |
+| Family fiction · Read chapters 1–8 together. Chapters 13–15 discuss AI policy. | [The Chair by the Phone](books/the-chair-by-the-phone/README.md) |
 | The Department of Second Looks | [The Day We Got Back](books/the-department-of-second-looks/001-the-day-we-got-back/v1/README.md) |
 | Poems That Run | [The Things Machines Learned from Humans](books/the-things-machines-learned-from-humans/README.md) |
 | History and a fable | [The Sun on Trial](books/the-sun-on-trial/README.md) |
