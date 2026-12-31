@@ -8,7 +8,7 @@ What if a snail found a tiny red boot? Fold a sheet of paper in half from side t
 
 Make it all up. Keep photos, names and contact details private. You don’t need to send anything.
 
-[Open the illustrated book with the paper activity (PDF)](https://archie-and-solara.archiehenn.chatgpt.site/photos/Pocket-Story-Camera.pdf?paper=1) · [Save the blank cartoon card (text)](https://archie-and-solara.archiehenn.chatgpt.site/For-LUNA-MAX.txt)
+[Open the illustrated book with the paper activity (PDF)](https://archie-and-solara.archiehenn.chatgpt.site/photos/Pocket-Story-Camera.pdf?paper=1) · [Open cartoon instructions (text)](https://archie-and-solara.archiehenn.chatgpt.site/For-LUNA-MAX.txt)
 
 <details>
 <summary>For grown-ups · Original reading edition and production notes</summary>
