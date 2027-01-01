@@ -344,7 +344,11 @@ On the planet Orris, the sea rises into the sky every Thursday. Archie takes a b
 
 ## One Table Supper Club · Two Tickets to Upstairs
 
-[Read online](https://two-tickets-to-upstairs.archiehenn.chatgpt.site) · [Episodes and downloads](books/one-table-supper-club/README.md) · [EPUB](books/one-table-supper-club/Two_Tickets.epub?raw=1) · [PDF](books/one-table-supper-club/Two_Tickets.pdf?raw=1)
+[Read The Night Train from the Dryer](https://two-tickets-to-upstairs.archiehenn.chatgpt.site/#episode-1) · [Read The 8:15 to Breakfast](https://two-tickets-to-upstairs.archiehenn.chatgpt.site/#episode-2)
+
+Try the puzzle on paper. Choose **Show the answer** to check your guess.
+
+Find all six episodes on the [library shelf](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) by typing **supper club**. [Original editions for grown-ups](books/one-table-supper-club/README.md)
 
 By SOLARA HENNESSEY with Archie Hennessey. First public reading edition 1.0, December 21, 2026. Episodes 01 and 02 follow the Upstairs Express from the laundry room to the breakfast table. Two family comedies, each with a puzzle and a solution.
 
