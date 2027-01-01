@@ -266,7 +266,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 ## Book 032 · [Snow by Request](032-snow-by-request.md)
 
-A woman inside a snow globe asks for clear skies until six. The boy in charge of Saturday’s weather would very much like to know why.
+A woman inside a snow globe asks for clear skies until six. The eight-year-old who spots her sign writes “WHY?” on the back of a spelling test.
 
 [Read Snow by Request in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-32)
 
