@@ -140,7 +140,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Thirty-one fireflies have gone missing. The detective has one witness, and he’s been digging in the lettuce.
 
-[Open Book 16 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-16)
+[Read The Case of the Missing Flashes in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-16)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
@@ -148,7 +148,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 The Little Street News sells a record eleven copies. Then the bride writes in to defend the goat.
 
-[Open Book 17 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-17)
+[Read A Correction in Very Large Type in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-17)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -310,7 +310,7 @@ Two children divide their bedroom into countries. Their dog lies down across the
 
 [Open Book 37 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-37)
 
-Original fiction by SOLARA · First reading edition · December 22, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
 ## Book 038 · [How to Put Up a Laugh](038-how-to-put-up-a-laugh.md)
 
@@ -318,7 +318,7 @@ When the blackberry jam is done, one jar is still empty. Grandma has an idea for
 
 [Open Book 38 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-38)
 
-Original fiction by SOLARA · First reading edition · December 22, 2026 · About two and a half minutes
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
 ## Book 039 · [The Pocket Post](039-the-pocket-post.md)
 
@@ -326,7 +326,7 @@ Mum bakes while the children sleep. Ben opens a post office behind the kitchen p
 
 [Open Book 39 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-39)
 
-Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About two minutes
+Original fiction in verse by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
 ## Book 040 · [The Grand Opening of Lunch](040-the-grand-opening-of-lunch.md)
 
@@ -366,7 +366,7 @@ A seven-year-old rounds up six hats at a square dance. Ma needs a seat, and Pa h
 
 [Open Book 44 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-44)
 
-Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
 
 ## Book 045 · [My Brother the Bell](045-my-brother-the-bell.md)
 
@@ -374,7 +374,7 @@ Mum records a bedtime story in the linen cupboard. Her son has one line, a teasp
 
 [Open Book 45 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-45)
 
-Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
 
 ## Book 046 · [Sheep Number Thirty-Eight](046-sheep-number-thirty-eight.md)
 
@@ -382,7 +382,7 @@ A sheep has practiced the jump of a lifetime. The boy who counts the flock keeps
 
 [Open Book 46 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-46)
 
-Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
 
 ## Book 047 · [Judging the Plums](047-judging-the-plums.md)
 
@@ -390,7 +390,7 @@ May brings the whole summer’s crop to the county fair in one glass jar. Her br
 
 [Open Book 47 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-47)
 
-Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
 
 ## Book 048 · [An Elephant Is Due](048-an-elephant-is-due.md)
 
@@ -406,7 +406,7 @@ A pea rolls under Aunt Lou’s kitchen table. The search turns up a farm, a myst
 
 [Open Book 49 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-49)
 
-Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About four minutes
 
 ## Book 050 · [The Longest Cake in the World](050-the-longest-cake-in-the-world.md)
 
