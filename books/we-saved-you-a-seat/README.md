@@ -212,7 +212,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 A young potter hides a dribbling jug behind a very broad pig. Mrs. Moss buys it anyway. On Saturday she comes back to dispute the number of drops.
 
-[Open Book 25 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-25)
+[Read A Jug for Two in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-25)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -1208,7 +1208,7 @@ Every foot in the family is in a hurry. Gran takes a child to the bowling alley 
 
 [Open Book 149 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-149)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 150 · [The Seat Opposite Uncle Vic](150-the-seat-opposite-uncle-vic.md)
 
@@ -1216,7 +1216,7 @@ Everyone wants to sit next to Uncle Vic. Only the child across the table knows w
 
 [Open Book 150 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-150)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 151 · [The Hotel at Six and a Half](151-the-hotel-at-six-and-a-half.md)
 
@@ -1224,7 +1224,7 @@ Pearl wants to play hopscotch sitting down. Her room comes with a cushion and a 
 
 [Open Book 151 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-151)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About three and a half minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 152 · [The Orbit of a Squeeze](152-the-orbit-of-a-squeeze.md)
 
@@ -1232,7 +1232,7 @@ The universe arrives at school in a van. Ned wants to know if a squeeze can go a
 
 [Open Book 152 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-152)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 153 · [The Forecast for Little Wick](153-the-forecast-for-little-wick.md)
 
@@ -1240,7 +1240,7 @@ Grandma’s fishing village is missing a bit of sky. The weather office opens fo
 
 [Open Book 153 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-153)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
 
 ## Book 154 · [A Leaf, Still Falling](154-a-leaf-still-falling.md)
 
