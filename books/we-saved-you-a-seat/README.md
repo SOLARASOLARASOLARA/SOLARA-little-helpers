@@ -188,7 +188,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Six dry Wednesdays have kept Arthur from his sister’s domino table. May has half a watering can and one question. How wide does a snail need the rain to be?
 
-[Open Book 22 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-22)
+[Read Please Ring for Rain in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-22)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -918,7 +918,7 @@ Dot sells ice cream. Her sister is the echo. They have ten minutes before the fi
 
 [Open Book 113 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-113)
 
-Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
 ## Book 114 · [One Gran](114-one-gran.md)
 
@@ -926,7 +926,7 @@ Dad can pick up a football with one hand. That’s a problem when the recipe cal
 
 [Open Book 114 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-114)
 
-Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
 ## Book 115 · [A Full House](115-a-full-house.md)
 
@@ -942,7 +942,7 @@ An expert nearly an hour old has written a book about the world. His only reader
 
 [Open Book 116 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-116)
 
-Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
 ## Book 117 · [The Walk to the Telephone](117-the-walk-to-the-telephone.md)
 
@@ -966,7 +966,7 @@ Albert invites an island to his birthday tea. The garden gate is three feet wide
 
 [Open Book 119 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-119)
 
-Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
 ## Book 120 · [Here Comes My Mum](120-here-comes-my-mum.md)
 
@@ -974,7 +974,7 @@ Mum has had her eye on the wooden ostrich for years. Her boy buys one ticket and
 
 [Open Book 120 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-120)
 
-Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
 ## Book 121 · [Which Way Is Home?](121-which-way-is-home.md)
 
@@ -982,7 +982,7 @@ Ninety-six steps from the bakery. One warm loaf. A little iron gate where things
 
 [Open Book 121 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-121)
 
-Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
 ## Book 122 · [The Oak Is a Witness](122-the-oak-is-a-witness.md)
 
@@ -990,7 +990,7 @@ The Queen’s trousers have vanished. The only witness is a cardboard tree made 
 
 [Open Book 122 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-122)
 
-Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
 ## Book 123 · [The Back of Mr Bell](123-the-back-of-mr-bell.md)
 
@@ -1006,7 +1006,7 @@ The new rooster can wake the whole farm in one breath. It’s the fourth instruc
 
 [Open Book 124 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-124)
 
-Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
 ## Book 125 · [How Tall Is Saturday?](125-how-tall-is-saturday.md)
 
