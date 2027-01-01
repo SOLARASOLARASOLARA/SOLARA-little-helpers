@@ -436,7 +436,7 @@ Original fiction by SOLARA · First reading edition · December 22, 2026 · Abou
 
 Six squares of sidewalk, a monkey and a beautiful red hat. Dad gets the morning and evening editions for the price of a stick of chalk.
 
-[Open Book 53 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-53)
+[Read The Saturday Paper in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-53)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
 
@@ -444,7 +444,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 A skipping song, a hungry parcel and a week to get to ten. There’s room in the rhyme for a different answer every time.
 
-[Open Book 54 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-54)
+[Read Where We Left the Rope in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-54)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -452,7 +452,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 A dragon takes a week off. A girl in a straw hat invites him to lunch. Gilbert has a few questions about the menu.
 
-[Open Book 55 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-55)
+[Read While You’re Here in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-55)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -460,7 +460,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Dad can see two feet under the curtains. He looks in the fridge anyway. A game of hide-and-seek for anyone who can do a tiny sour voice.
 
-[Open Book 56 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-56)
+[Read Have You Looked in the Pickles? in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-56)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -468,7 +468,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 A monster with a splendid roar wants to take a bow without being seen. May has a sheet, a lamp and two strips of tape.
 
-[Open Book 57 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-57)
+[Read The Monster Takes a Bow in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-57)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -476,7 +476,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Nina leaves a question under her pillow. The Tooth Fairy sends back a very small envelope and a warning to open it indoors.
 
-[Open Book 58 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-58)
+[Read Who Comes for Yours? in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-58)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -484,7 +484,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 A barber borrows a bell from her bicycle. One ring for stop, two for go. Dad would like to know how far that rule extends.
 
-[Open Book 59 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-59)
+[Read A Little Off the Story in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-59)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -492,7 +492,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Kit can see shooting stars from the top bunk. Down below, the view is nine pine boards and a duck. A field guide for anyone who needs a little more time to make a wish.
 
-[Open Book 60 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-60)
+[Read The Star That Backed Up in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-60)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -500,7 +500,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Six silver fish catch the number nine. Bert would rather stay in his hollow in the sand. Eddie and Grandpa have a packet of raisins and a route to figure out.
 
-[Open Book 61 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-61)
+[Read The Bus to the Other End of the Tank in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-61)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -508,7 +508,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 The baby finally falls asleep. One minute later, twelve carolers arrive. Miss Pearl has a mitten, a thermos and a lawn full of fresh snow.
 
-[Open Book 62 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-62)
+[Read The Choir That Came in Flat in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-62)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -516,7 +516,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 June brings a picture of her missing cat to the station. The stationmaster has a roll of tape, a good coat and thirty years of experience watching cats walk away.
 
-[Open Book 63 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-63)
+[Read The Underneath of Vernon in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-63)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -524,7 +524,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Pip and Dad each take one shore of a long blue sheet. When Dad runs out of weather, Pip goes fishing with a stalk of grass.
 
-[Open Book 64 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-64)
+[Read How to Fold a Lake in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-64)
 
 Original fiction in verse by SOLARA · First reading edition · December 23, 2026 · About two minutes
 
