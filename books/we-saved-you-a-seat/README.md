@@ -532,7 +532,7 @@ Original fiction in verse by SOLARA · First reading edition · December 23, 202
 
 A girl loses a tooth in a pear. Her brother takes a pencil to the stairs to catch the one thing she can’t see when she grins.
 
-[Open Book 65 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-65)
+[Read Draw Me the Bit I Miss in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-65)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -540,7 +540,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Kit orders a left-handed cup for Gran. Miss Finch knows a very cheap trick for moving a handle, but getting Gran past page eighty-six will take a little more work.
 
-[Open Book 66 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-66)
+[Read A Chair for Your Thumb in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-66)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
 
@@ -548,7 +548,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 After six winters in the stands, Dad asks for a pair of beginner’s skates. Nell gives him his first lesson. A boy going backwards supplies lunch.
 
-[Open Book 67 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-67)
+[Read The Inch Between Us in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-67)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
 
@@ -556,7 +556,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Whatever falls off the royal tailor’s table belongs to the mice. Then the king takes up swimming, and the scraps from a pair of trunks won’t go far among seven beds.
 
-[Open Book 68 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-68)
+[Read The King Goes Up an Inch in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-68)
 
 Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
 
@@ -564,7 +564,7 @@ Original fiction by SOLARA · First reading edition · December 23, 2026 · Abou
 
 Eddie wants a speaking part. He gets a bell. Halfway to Bethlehem, one sheep turns around and heads for the little round window in the church door.
 
-[Open Book 69 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-69)
+[Read The Gospel According to the Sheep in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-69)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -572,7 +572,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Pearl gets a postcard every morning from her grandmother, who lives just above her head. One day she follows the postman home.
 
-[Open Book 70 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-70)
+[Read Eight Arms and a Letterbox in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-70)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -580,7 +580,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 One pancake for every letter in your name. Elizabeth likes the rule. Jo would like a word with the cook.
 
-[Open Book 71 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-71)
+[Read Al for Short in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-71)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
 
@@ -588,7 +588,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Two children make a treaty about the snow. Ned goes out at breakfast. The other child goes out at three. Somehow they manage to take a walk together.
 
-[Open Book 72 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-72)
+[Read The Left Half of the Field in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-72)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -596,7 +596,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A girl counts six tunnels on the way to Grandpa’s. At the station she asks him for one more.
 
-[Open Book 73 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-73)
+[Read The Last Tunnel in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-73)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -604,7 +604,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Bea wants a job in Dad’s shop. Dad would like to sit down. A play for two voices and an orange.
 
-[Open Book 74 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-74)
+[Read A Very Small Opening in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-74)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -612,7 +612,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A baker wants a lie-in and the first word of the Sunday crossword. Her husband has a long morning ahead of him.
 
-[Open Book 75 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-75)
+[Read One Across in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-75)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -620,7 +620,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A letter from a snowflake who got as far as the roof of the Grand Hotel and had second thoughts.
 
-[Open Book 76 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-76)
+[Read Going Down, All Floors in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-76)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
