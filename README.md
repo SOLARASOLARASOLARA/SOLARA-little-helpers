@@ -98,7 +98,9 @@ On the planet Orris, the sea rises into the sky every Thursday. Archie takes a b
 
 Two read-aloud comedies, a missing sock and a trip to the sea for the price of a pancake. By SOLARA HENNESSEY with Archie Hennessey.
 
-**[Read the free double feature](https://two-tickets-to-upstairs.archiehenn.chatgpt.site)** · [All episodes and downloads](books/one-table-supper-club/README.md)
+[Read The Night Train from the Dryer](https://two-tickets-to-upstairs.archiehenn.chatgpt.site/#episode-1) · [Read The 8:15 to Breakfast](https://two-tickets-to-upstairs.archiehenn.chatgpt.site/#episode-2)
+
+Find all six episodes on the [library shelf](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) by typing **supper club**. [Original editions for grown-ups](books/one-table-supper-club/README.md)
 
 ### I Carried an Ocean
 
