@@ -181,7 +181,9 @@ https://creativecommons.org/licenses/by/4.0/
 
 A fresh text-only session received the camera card and just “The button with four holes.” It returned *A Button for Four*, four self-contained art prompts, four captions and a pocket card. A separate image tool then produced the comic. This one trial shows the handoff in action. Other tools can change faces, letters or counts. Check the pictures before sharing them.
 
-[Story-Source.json](Story-Source.json) contains the full text, captions, alt text and image map. Garden.jpg and Ferry.jpg form a practice pair. Compare the red boot and snail, then find the first make-believe detail. All six JPEGs were created with AI for this edition. No reader photos are included.
+For children, use the [paper activity](https://archie-and-solara.archiehenn.chatgpt.site/#make). Keep photos private.
+
+[Original production JSON for grown-ups · includes older photo instructions](Story-Source.json). The file contains the full text, captions, alt text and image map. Garden.jpg and Ferry.jpg form a practice pair. Compare the red boot and snail, then find the first make-believe detail. All six JPEGs were created with AI for this edition. No reader photos are included.
 
 Checks covered 12 PDF pages, 37 object offsets, the seven prompt paragraphs against the PDF layout, all sixteen caption lengths, the two EPUB archives and their local links, distinct sample and book identifiers, publisher, closing lines and document XML tag balance. The generated illustrations were inspected. PDF and Word page renders, EPUBCheck and reader previews remain unverified.
 
