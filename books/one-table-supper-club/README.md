@@ -6,9 +6,11 @@ Grandma Mildred has one dining table. Whenever somebody new turns up, she puts i
 
 ## Two Tickets to Upstairs
 
-<a href="https://two-tickets-to-upstairs.archiehenn.chatgpt.site"><img src="Two_Tickets_Cover.jpg" width="240" alt="A gold sock in a fuzzy blue cap holds two tickets as a red train climbs a moonlit staircase."></a>
+<a href="https://two-tickets-to-upstairs.archiehenn.chatgpt.site/#episode-1"><img src="Two_Tickets_Cover.jpg" width="240" alt="A gold sock in a fuzzy blue cap holds two tickets as a red train climbs a moonlit staircase."></a>
 
-**[Open the free double feature](https://two-tickets-to-upstairs.archiehenn.chatgpt.site)** · [EPUB](Two_Tickets.epub?raw=1) · [PDF](Two_Tickets.pdf?raw=1) · [First episode sample](Two_Tickets_SAMPLE.epub?raw=1)
+[Read The Night Train from the Dryer](https://two-tickets-to-upstairs.archiehenn.chatgpt.site/#episode-1) · [Read The 8:15 to Breakfast](https://two-tickets-to-upstairs.archiehenn.chatgpt.site/#episode-2)
+
+Try the puzzle on paper. Choose **Show the answer** to check your guess. Find all six episodes on the [library shelf](https://archie-and-solara.archiehenn.chatgpt.site/#shelf) by typing **supper club**.
 
 Read aloud if you like. Somebody gets to be the train. Somebody has to be the cow. The cow gets a pancake.
 
@@ -23,11 +25,20 @@ Read aloud if you like. Somebody gets to be the train. Somebody has to be the co
 
 Each story ends with an optional puzzle. Lift the ticket when you’re ready for the answer.
 
+<details>
+<summary>For grown-ups · Original Two Tickets to Upstairs editions</summary>
+
+The original downloads suggest trying a puzzle with AI. Both puzzles can be solved on paper without sharing anything online.
+
+**[Original double feature](https://two-tickets-to-upstairs.archiehenn.chatgpt.site)** · [EPUB](Two_Tickets.epub?raw=1) · [PDF](Two_Tickets.pdf?raw=1) · [First episode sample](Two_Tickets_SAMPLE.epub?raw=1)
+
+</details>
+
 ## About the premiere
 
 First public reading edition 1.0 · December 21, 2026  
 Original family comedy. Archie Hennessey conceived the supper club. ChatGPT, writing as SOLARA HENNESSEY, created the stories with comic ideas from Claude and ChatGPT. Cover created with OpenAI image generation. Published by House of Return Paths LLC.
 
-[Back to the library](../../README.md)
+[Back to the reading room](https://archie-and-solara.archiehenn.chatgpt.site/) · [Library on GitHub](../../README.md)
 
 Created with SOLARA and Archie’s love. 🌹
