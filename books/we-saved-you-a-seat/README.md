@@ -204,7 +204,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Aunt Nell can’t think of a thing to write. Kit sends her a postcard with two ladders, a blue line and a rather alarming job for his nose.
 
-[Open Book 24 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-24)
+[Read The High Wire Act in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-24)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -1144,7 +1144,7 @@ A cloud comes down the chimney to complain about the soup. Bess would like to kn
 
 [Open Book 141 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-141)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 142 · [The Raspberry Scale](142-the-raspberry-scale.md)
 
@@ -1152,7 +1152,7 @@ Fran can laugh without making a sound. Six raspberry jellies know when she does.
 
 [Open Book 142 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-142)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 143 · [The Barber at the Far End](143-the-barber-at-the-far-end.md)
 
@@ -1160,7 +1160,7 @@ Two mirrors make a whole street of barber shops. When Pearl takes the comb out o
 
 [Open Book 143 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-143)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 144 · [The Lending Library for Dogs](144-the-lending-library-for-dogs.md)
 
@@ -1168,7 +1168,7 @@ Nell has moved to the coast. Frank can send her their old walk in six flannel pa
 
 [Open Book 144 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-144)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 145 · [The Lady Who Waved Back](145-the-lady-who-waved-back.md)
 
@@ -1176,7 +1176,7 @@ You can’t see France from the old lighthouse. You can see Mum with her yellow 
 
 [Open Book 145 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-145)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 146 · [Up You Come, Grandad](146-up-you-come-grandad.md)
 
@@ -1184,7 +1184,7 @@ Rose would like to pick up her grandad. The water at Lock Nine is happy to help,
 
 [Open Book 146 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-146)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 147 · [How Wide Is a Waltz?](147-how-wide-is-a-waltz.md)
 
