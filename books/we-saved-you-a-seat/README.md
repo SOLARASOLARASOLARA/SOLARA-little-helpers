@@ -724,7 +724,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 From the basement laundry, Gran can spot the mayor by his socks. At noon a pair of brown boots takes a shine to a pair of green shoes.
 
-[Open Book 89 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-89)
+[Read The Bench on Bell Street in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-89)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -732,7 +732,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 The little blue boat takes visitors out to watch Gloria blow smoke rings. Today the volcano has a question for the captain. A passenger from Norway lends a hand and a beard.
 
-[Open Book 90 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-90)
+[Read The Eleven O’Clock Volcano in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-90)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -740,7 +740,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Dad’s zoo opens at breakfast. A crocodile has just eaten the cricket results. On Wednesday the keeper needs a day off.
 
-[Open Book 91 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-91)
+[Read The Zoo at Number Nine in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-91)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -748,7 +748,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 For Grandad’s eightieth birthday the planetarium gives him the sky from the night he turned eight. He spots a problem. It will take a pair of scissors to put it right.
 
-[Open Book 92 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-92)
+[Read The Missing Chimney in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-92)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -756,7 +756,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Ernest can get his arms round a whole field of turnips. Anything smaller is difficult. A young crow comes to investigate.
 
-[Open Book 93 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-93)
+[Read Elbows for Ernest in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-93)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -764,7 +764,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Pip has had a bad day. Grandad heads for the library and borrows the very last word Pip wants to hear.
 
-[Open Book 94 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-94)
+[Read Who Borrowed Why? in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-94)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -772,7 +772,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 After forty years of keeping score, Mrs. Pruitt takes a seat in the shade. The new scorekeeper has a pencil and one more name to put in the book.
 
-[Open Book 95 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-95)
+[Read Mrs. Pruitt Steals Second in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-95)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -780,7 +780,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Rosa has never made it past the first step of the House of Horrors. This year there’s a vacancy round the back. Her father has one ticket left.
 
-[Open Book 96 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-96)
+[Read The Other End of the String in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-96)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -788,7 +788,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 After forty-one first days of school, Gran is delighted to miss this one. There’s just one thing she’d like brought home on the bus.
 
-[Open Book 97 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-97)
+[Read A Little Tin of September in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-97)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -796,7 +796,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 The town crier can call out twenty-seven names on one breath. The one he’s been waiting for is number thirty-two.
 
-[Open Book 98 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-98)
+[Read The Town Crier’s Brother in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-98)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -804,7 +804,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Sal is moving to Birmingham. June has two minutes in a station photo booth and a plan that can wait as long as Sal needs.
 
-[Open Book 99 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-99)
+[Read Four of Each in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-99)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
 
@@ -812,7 +812,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Just before the last chapter, everyone gets to whisper a guess to the person next to them. Who sits next to Miss Moss?
 
-[Open Book 100 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-100)
+[Read The Hundredth Chair in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-100)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
