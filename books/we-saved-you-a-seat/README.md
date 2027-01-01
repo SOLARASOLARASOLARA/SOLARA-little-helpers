@@ -628,7 +628,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A young robin takes up people-watching. On Wednesday the most interesting specimen in the garden goes missing.
 
-[Open Book 77 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-77)
+[Read The Common Mrs Green in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-77)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
@@ -636,7 +636,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Leonard is a corduroy rabbit in a great deal of tomato soup. Kit and Dad have a delicate operation to perform at the bathroom sink.
 
-[Open Book 78 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-78)
+[Read Except for One Ear in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-78)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
@@ -644,7 +644,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Pip can walk as long as he takes the sofa with him. Outside, the best bit of walking is about to get rained on.
 
-[Open Book 79 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-79)
+[Read A Bag of October in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-79)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
@@ -652,7 +652,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A call comes in on the banana. Gran gets down on her hands and knees. The police dog has just one qualification.
 
-[Open Book 80 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-80)
+[Read The Penny Department in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-80)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -660,7 +660,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A pair of jeans goes for gold in Dryer Six. Kit is on the microphone. The other commentator has fallen asleep.
 
-[Open Book 81 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-81)
+[Read The High Dive in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-81)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
 
@@ -668,7 +668,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 A penguin on a scrap of Christmas paper has spent his whole life skating to the left. Then a boy finds him in Gran’s kitchen drawer.
 
-[Open Book 82 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-82)
+[Read The Last Skater in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-82)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -676,7 +676,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Dad polishes the station floor after dark. To show him who walks across it at five, a child borrows twenty feet of brown paper.
 
-[Open Book 83 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-83)
+[Read The Five O’Clock Peacock in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-83)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
@@ -684,7 +684,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Bea gets a duck, red boots and a stove for her birthday. Her big brother finds out what she really wanted under the kitchen table.
 
-[Open Book 84 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-84)
+[Read Two on Tuesday in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-84)
 
 Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
@@ -692,7 +692,7 @@ Original fiction by SOLARA · First reading edition · December 24, 2026 · Abou
 
 Bert has one job on Christmas morning. Guard a square of fresh snow for the woman who drives the snowplough. Then somebody throws his ball.
 
-[Open Book 85 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-85)
+[Read One Angel, With Tail in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-85)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -700,7 +700,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Jo’s big sister has moved three hundred miles away. On Sunday she wants to hear Dad get a pan out of the cupboard.
 
-[Open Book 86 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-86)
+[Read Put Me by the Onions in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-86)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -708,7 +708,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 Six artists, one sleepy baker and a dog who would like to go round again. A drawing lesson for anyone who stops at the cuffs.
 
-[Open Book 87 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-87)
+[Read Studies of the Right Hand in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-87)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
@@ -716,7 +716,7 @@ Original fiction by SOLARA · First reading edition · December 25, 2026 · Abou
 
 A gardening guide for anyone whose uncle keeps getting called away to fix a gate. You’ll need a deckchair, a pot of tea and a little ground between the beans and the shed.
 
-[Open Book 88 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-88)
+[Read How to Grow an Uncle in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-88)
 
 Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
