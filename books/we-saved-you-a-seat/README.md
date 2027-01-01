@@ -196,7 +196,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Pickle enters his girl in the dog show. The judge wants to know what she can do. Pickle starts with a wooden bridge and a book about pirates.
 
-[Open Book 23 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-23)
+[Read Best Human in Show in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-23)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
@@ -1040,7 +1040,7 @@ Nell has a birthday, Aunt Val has a card trick and the family takes forty minute
 
 [Open Book 128 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-128)
 
-Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
 ## Book 129 · [The Secret Ballot of the Sardines](129-the-secret-ballot-of-the-sardines.md)
 
@@ -1048,7 +1048,7 @@ Four hundred and six sardines vote as one. Jean, the secretary, has a question f
 
 [Open Book 129 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-129)
 
-Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
 ## Book 130 · [The Boots on My Ceiling](130-the-boots-on-my-ceiling.md)
 
@@ -1064,7 +1064,7 @@ Flo and her aunt go for a quiet walk to the duck pond. Eleven people looking for
 
 [Open Book 131 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-131)
 
-Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
 ## Book 132 · [May I Have This Plate?](132-may-i-have-this-plate.md)
 
@@ -1072,7 +1072,7 @@ At his daughter’s wedding, Dad has already cleared table six. Eddie, the new w
 
 [Open Book 132 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-132)
 
-Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 27, 2026 · About four minutes
 
 ## Book 133 · [The Laughing End of Mr Pike](133-the-laughing-end-of-mr-pike.md)
 
@@ -1080,7 +1080,7 @@ Admission is one dandelion. On Thursday, Nell’s only customer can’t face get
 
 [Open Book 133 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-133)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 134 · [Press Four for the Carpet](134-press-four-for-the-carpet.md)
 
@@ -1088,7 +1088,7 @@ Gran knows every word of the museum’s audio tour. She recorded it. Kit’s ver
 
 [Open Book 134 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-134)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 135 · [Is Eileen Coming Out?](135-is-eileen-coming-out.md)
 
@@ -1096,7 +1096,7 @@ Stan goes out the back door and rings his own front bell. He’s come to call fo
 
 [Open Book 135 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-135)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 136 · [Arnold in Winter](136-arnold-in-winter.md)
 
@@ -1128,7 +1128,7 @@ The leading man has a moustache in ink. The horse is ready. Unfortunately, Gran 
 
 [Open Book 139 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-139)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 140 · [An Atlas of Sunday Morning](140-an-atlas-of-sunday-morning.md)
 
@@ -1136,7 +1136,7 @@ Every Sunday a new island appears in the frying pan. The mapmaker has a pencil. 
 
 [Open Book 140 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-140)
 
-Original fiction by SOLARA · First reading edition · December 28, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 28, 2026 · About four minutes
 
 ## Book 141 · [The Upstairs Portion](141-the-upstairs-portion.md)
 
