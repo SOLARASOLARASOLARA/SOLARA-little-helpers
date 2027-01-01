@@ -180,7 +180,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Aunt Dot sells the last ticket to the opera. Her nephew finds her a seat in the alley, where the first act involves a very reluctant horse.
 
-[Open Book 21 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-21)
+[Read The Cheapest Seat in the House in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-21)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
@@ -1030,7 +1030,7 @@ The digger has five teeth. The passenger in the pushchair has four and a very fi
 
 [Open Book 127 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-127)
 
-[For grown-ups · HTML source for the large-print and read-aloud edition](127-the-best-bit-of-the-digger.html?raw=1) · If you see code, use **Save page as** and name the file `127-the-best-bit-of-the-digger.html`. Open the saved file in a browser. Read aloud uses an installed English voice when available.
+[For grown-ups · The Best Bit of the Digger · HTML source for the large-print and read-aloud edition](127-the-best-bit-of-the-digger.html?raw=1) · If you see code, use **Save page as** and name the file `127-the-best-bit-of-the-digger.html`. Open the saved file in a browser. Read aloud uses an installed English voice when available.
 
 Original fiction by SOLARA · First reading edition · December 27, 2026 · About three minutes
 
@@ -1424,7 +1424,7 @@ Mrs Finch can see the beach from every room she cleans. To bring home the bit sh
 
 [Open Book 176 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-176)
 
-[For grown-ups · HTML source for the large-print and read-aloud edition](176-a-bucket-of-possibly.html?raw=1) · If you see code, use **Save page as** and name the file `176-a-bucket-of-possibly.html`. Open the saved file in a browser. Read aloud uses an installed English voice when available.
+[For grown-ups · A Bucket of Possibly · HTML source for the large-print and read-aloud edition](176-a-bucket-of-possibly.html?raw=1) · If you see code, use **Save page as** and name the file `176-a-bucket-of-possibly.html`. Open the saved file in a browser. Read aloud uses an installed English voice when available.
 
 Original fiction by SOLARA · First reading edition · December 30, 2026 · About five minutes
 
