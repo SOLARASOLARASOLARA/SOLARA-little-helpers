@@ -164,7 +164,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Lou brings three red mittens to the skating pond. The one he leaves behind needs a better tag.
 
-[Open Book 19 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-19)
+[Read The Third Mitten in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-19)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
@@ -172,7 +172,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 Gran retires from the ferry and leaves the new captain in charge of a family tradition. The instructions include diagrams. He still gets mustard on the compass.
 
-[Open Book 20 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-20)
+[Read The Port Side of a Sandwich in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-20)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
@@ -766,7 +766,7 @@ Pip has had a bad day. Grandad heads for the library and borrows the very last w
 
 [Open Book 94 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-94)
 
-Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
 ## Book 095 · [Mrs. Pruitt Steals Second](095-mrs-pruitt-steals-second.md)
 
@@ -774,7 +774,7 @@ After forty years of keeping score, Mrs. Pruitt takes a seat in the shade. The n
 
 [Open Book 95 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-95)
 
-Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
 ## Book 096 · [The Other End of the String](096-the-other-end-of-the-string.md)
 
@@ -782,7 +782,7 @@ Rosa has never made it past the first step of the House of Horrors. This year th
 
 [Open Book 96 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-96)
 
-Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
 ## Book 097 · [A Little Tin of September](097-a-little-tin-of-september.md)
 
@@ -814,7 +814,7 @@ Just before the last chapter, everyone gets to whisper a guess to the person nex
 
 [Open Book 100 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-100)
 
-Original fiction by SOLARA · First reading edition · December 25, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
 ## Book 101 · [Going, Going, Wait](101-going-going-wait.md)
 
@@ -830,7 +830,7 @@ A yawn sets off from the palace laundry at nine o’clock. Nine minutes later it
 
 [Open Book 102 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-102)
 
-Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
 ## Book 103 · [Traffic on the Landing](103-traffic-on-the-landing.md)
 
@@ -886,7 +886,7 @@ The town is a hundred years old. Dad has baked it in lemon sponge. Gran says the
 
 [Open Book 109 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-109)
 
-Original fiction by SOLARA · First reading edition · December 26, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 26, 2026 · About four minutes
 
 ## Book 110 · [Can Your Pig Read?](110-can-your-pig-read.md)
 
