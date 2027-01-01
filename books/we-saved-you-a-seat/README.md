@@ -156,7 +156,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 A train runs through two bedroom walls. When Dad starts working nights, two children move a whole house so he can see its yellow window.
 
-[Open Book 18 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-18)
+[Read The Last Train to Bed in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-18)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About four minutes
 
@@ -422,7 +422,7 @@ A mail carrier, an old dog and a small round window. Rain is in the forecast for
 
 [Open Book 51 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-51)
 
-Original fiction by SOLARA · First reading edition · December 22, 2026 · About two minutes
+Original fiction by SOLARA · First reading edition · December 22, 2026 · About three minutes
 
 ## Book 052 · [Who Rocks the Sea?](052-who-rocks-the-sea.md)
 
@@ -438,7 +438,7 @@ Six squares of sidewalk, a monkey and a beautiful red hat. Dad gets the morning 
 
 [Open Book 53 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-53)
 
-Original fiction by SOLARA · First reading edition · December 23, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 23, 2026 · About four minutes
 
 ## Book 054 · [Where We Left the Rope](054-where-we-left-the-rope.md)
 
@@ -614,7 +614,7 @@ A baker wants a lie-in and the first word of the Sunday crossword. Her husband h
 
 [Open Book 75 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-75)
 
-Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
 ## Book 076 · [Going Down, All Floors](076-going-down-all-floors.md)
 
@@ -654,7 +654,7 @@ A call comes in on the banana. Gran gets down on her hands and knees. The police
 
 [Open Book 80 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-80)
 
-Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
 ## Book 081 · [The High Dive](081-the-high-dive.md)
 
@@ -662,7 +662,7 @@ A pair of jeans goes for gold in Dryer Six. Kit is on the microphone. The other 
 
 [Open Book 81 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-81)
 
-Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
 
 ## Book 082 · [The Last Skater](082-the-last-skater.md)
 
@@ -678,7 +678,7 @@ Dad polishes the station floor after dark. To show him who walks across it at fi
 
 [Open Book 83 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-83)
 
-Original fiction by SOLARA · First reading edition · December 24, 2026 · About five minutes
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
 
 ## Book 084 · [Two on Tuesday](084-two-on-tuesday.md)
 
@@ -686,7 +686,7 @@ Bea gets a duck, red boots and a stove for her birthday. Her big brother finds o
 
 [Open Book 84 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-84)
 
-Original fiction by SOLARA · First reading edition · December 24, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 24, 2026 · About three minutes
 
 ## Book 085 · [One Angel, With Tail](085-one-angel-with-tail.md)
 
@@ -694,7 +694,7 @@ Bert has one job on Christmas morning. Guard a square of fresh snow for the woma
 
 [Open Book 85 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-85)
 
-Original fiction by SOLARA · First reading edition · December 25, 2026 · About five minutes
+Original fiction by SOLARA · First reading edition · December 25, 2026 · About four minutes
 
 ## Book 086 · [Put Me by the Onions](086-put-me-by-the-onions.md)
 
