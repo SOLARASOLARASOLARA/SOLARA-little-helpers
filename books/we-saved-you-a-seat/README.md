@@ -220,7 +220,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 A magician’s assistant has just two words to say. After the incident at the garden club, Dad would appreciate a little more warning.
 
-[Open Book 26 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-26)
+[Read The Great Marzipan in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-26)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -1270,25 +1270,25 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 A young barber has wool, glue and a fork. If only the cabinetmaker would leave a little more room under the eyes.
 
-[Open Book 157 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-157)
+[Read The Man Who Left the Chins in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-157)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 158 · [The Applause in Lane Three](158-the-applause-in-lane-three.md)
 
 June wants a grand entrance, a speech, a prize and terrific applause. She’d like the whole thing to be very, very quiet.
 
-[Open Book 158 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-158)
+[Read The Applause in Lane Three in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-158)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 159 · [The West Wing of the Biscuit Tin](159-the-west-wing-of-the-biscuit-tin.md)
 
 Aunt Kit has a country to govern, a scandal involving a sausage and a bus to catch at five.
 
-[Open Book 159 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-159)
+[Read The West Wing of the Biscuit Tin in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-159)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 160 · [Radio Rhubarb](160-radio-rhubarb.md)
 
@@ -1302,17 +1302,17 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 Flo wants to know who visits the beach before breakfast. Bill has a rake and a very unusual way of delivering the news.
 
-[Open Book 161 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-161)
+[Read The Night Shift at Pebble Bay in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-161)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 162 · [A Season Ticket for One Bean](162-a-season-ticket-for-one-bean.md)
 
 Dora has a theatre, four seats and a leading lady in a jam jar. Her brother Len is prepared for a very long run.
 
-[Open Book 162 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-162)
+[Read A Season Ticket for One Bean in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-162)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 163 · [The Underside of the Royal Parade](163-the-underside-of-the-royal-parade.md)
 
