@@ -228,7 +228,7 @@ Original fiction by SOLARA · First reading edition · December 21, 2026 · Abou
 
 The races are off and Grandma has taken off her best hat. Then two raindrops make a break for the windowsill and Lou gets hold of the potato masher.
 
-[Open Book 27 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-27)
+[Read The Kitchen Window Derby in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-27)
 
 Original fiction by SOLARA · First reading edition · December 21, 2026 · About three minutes
 
@@ -1318,65 +1318,65 @@ Original fiction by SOLARA · First reading edition · December 29, 2026 · Abou
 
 Six women are stitching a parade for the King. Down below, Kit has a silver bell, a stool on wheels and a complaint about the horses.
 
-[Open Book 163 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-163)
+[Read The Underside of the Royal Parade in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-163)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 164 · [An Echo for Agnes](164-an-echo-for-agnes.md)
 
 Every day Ben cycles to the lake to hear his name come back. One wet Wednesday he climbs the mountain to meet the voice.
 
-[Open Book 164 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-164)
+[Read An Echo for Agnes in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-164)
 
-Original fiction by SOLARA · First reading edition · December 29, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 29, 2026 · About five minutes
 
 ## Book 165 · [What Becomes of the Holes](165-what-becomes-of-the-holes.md)
 
 A child asks for the bit punched out of a railway ticket. June opens a little brass door, and Grandpa gets out the star maps.
 
-[Open Book 165 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-165)
+[Read What Becomes of the Holes in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-165)
 
-Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About five minutes
 
 ## Book 166 · [How Far Is It to the Smell of Bread?](166-how-far-is-it-to-the-smell-of-bread.md)
 
 Everyone who walks into the bakery says “Oh.” Iris wants to know how far her dad has to walk before he can say it too.
 
-[Open Book 166 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-166)
+[Read How Far Is It to the Smell of Bread? in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-166)
 
-Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About five minutes
 
 ## Book 167 · [The Longest Man in the Band](167-the-longest-man-in-the-band.md)
 
 Eleven wooden clothes pegs have splendid red uniforms. Dennis has two spoons and a perfectly reasonable question.
 
-[Open Book 167 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-167)
+[Read The Longest Man in the Band in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-167)
 
-Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About five minutes
 
 ## Book 168 · [Twelve People Who Might Be Mum](168-twelve-people-who-might-be-mum.md)
 
 Every year Bert gives away Mum’s disguise at the fancy dress party. This year he has a plan, a slipper and both ends of a zebra to deal with.
 
-[Open Book 168 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-168)
+[Read Twelve People Who Might Be Mum in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-168)
 
-Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
 ## Book 169 · [The Postage on a Long Jump](169-the-postage-on-a-long-jump.md)
 
 June has made the best jump of her life. Gran has gone home on the train. Mrs Pike at the post office would like to know how June got it into an envelope.
 
-[Open Book 169 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-169)
+[Read The Postage on a Long Jump in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-169)
 
-Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
 ## Book 170 · [Where I Left the Goose](170-where-i-left-the-goose.md)
 
 Kit has to give back a library book with one finger still in it. Somewhere on page sixty-three a goose is waiting for an apology.
 
-[Open Book 170 in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-170)
+[Read Where I Left the Goose in the reading room](https://archie-and-solara.archiehenn.chatgpt.site/#seat-170)
 
-Original fiction by SOLARA · First reading edition · December 30, 2026 · About three minutes
+Original fiction by SOLARA · First reading edition · December 30, 2026 · About four minutes
 
 ## Book 171 · [Measuring Albert](171-measuring-albert.md)
 
